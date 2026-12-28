@@ -1,6 +1,6 @@
 # Why each topic is where it is
 
-This covers all 330 topics and all 532 links: 244 topics and 387 links in the main tree, and 86 topics and 145 links in the specializations.
+This covers all 360 topics and all 592 links: 244 topics and 387 links in the main tree, and 116 topics and 205 links in the specializations.
 
 ## How to read a position
 
@@ -24,6 +24,10 @@ Check these first. They are the ones easiest to argue against:
 
 - **Algebra and Trigonometry → Discrete Mathematics:** it uses the same symbolic reasoning, though little actual trigonometry.
 - **Units and Measurement → Water Cycle:** it is a balance of volumes, needing only consistent units.
+- **PID Control → HVAC Controls** (HVAC and Refrigeration): most room and coil loops use PI or PID control.
+- **Mechanics of Materials → Finite Element Analysis** (Machine Design and Materials): beam elements use deflection and strain energy.
+- **Mechanisms → Belts and Chains** (Machine Design and Materials): pulley sizes set the speed ratio, like gears.
+- **Compressors → Combined Cycles and Cogeneration** (Thermal and Fluid Systems): the gas turbine's compressor takes much of its power.
 - **Highway Capacity and Level of Service → Walking and Cycling Design** (Transportation): paths can be graded for service in a similar way.
 - **Reinforced Concrete Design → Masonry Design** (Structural): reinforced masonry is designed in a similar way, though plain masonry is not.
 - **Vibrations → Moving and Impact Loads** (Structural): it explains why a sudden load has a larger effect.
@@ -925,6 +929,148 @@ Check these first. They are the ones easiest to argue against:
 **Production Systems** (core), ring 11. Must be outside Production Planning (ring 10).
 - After **Production Planning**: it decides what flows through the system.
 - After **Facility Layout**: it decides how the work flows.
+
+
+## Mechanical specializations
+
+Each one is a small tree outside the Mechanical area. Its topics come from the published list named in each popup. Row 1 is nearest to the main tree. *Italic* marks a topic in the main tree.
+
+A topic with no link inside its small tree can be on any row, so its row has no meaning.
+
+
+### HVAC and Refrigeration
+
+**Heating and Cooling Loads**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: item 1A.
+- After ***Refrigeration and HVAC***: heat flows through walls, glass and people; the unit must also remove moisture.
+
+**Refrigeration Systems**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: item 2E.
+- After ***Refrigeration and HVAC***: real systems build on the basic refrigeration cycle.
+
+**Cooling Towers and Fluid Coolers**, row 1. It needs only the main tree. Source: item 3A.
+- After ***Refrigeration and HVAC***: evaporation depends on the wet-bulb temperature.
+- After ***Mass Balances***: water lost must be replaced by fresh water.
+
+**Ducts and Air Distribution**, row 2. Must be outside Heating and Cooling Loads (row 1). Source: item 2A.
+- After **Heating and Cooling Loads**: each room's load sets how much air it needs.
+- After ***Pipe Flow***: duct pressure loss uses the friction factor.
+
+**Hydronic, Steam, and Fuel Piping**, row 2. Must be outside Heating and Cooling Loads (row 1). Source: item 2C.
+- After **Heating and Cooling Loads**: the load sets how much water must flow.
+- After ***Pumps***: the pump must overcome the pipe losses.
+
+**Chillers and Heat Pumps**, row 2. Must be outside Refrigeration Systems (row 1). Source: item 3D.
+- After **Refrigeration Systems**: they are complete refrigeration systems.
+- After ***Heat Exchangers***: the evaporator and condenser are heat exchangers.
+
+**Air Conditioning Processes**, row 3. It needs only the main tree, but must come before the topics that build on it. Source: items 1B, 1C.
+- After ***Refrigeration and HVAC***: each process is a path on the psychrometric chart.
+
+**Ventilation and Air Quality**, row 3. It needs only the main tree, but must come before the topics that build on it. Source: item 2B.
+- After ***Refrigeration and HVAC***: outside air must be heated, cooled or dried.
+- After ***Mass Balances***: indoor pollution is what enters minus what leaves.
+
+**HVAC Controls**, row 3. Must be outside Ducts and Air Distribution (row 2). Source: item 2D.
+- After **Ducts and Air Distribution**: dampers and airflow are what the controls change.
+- After **Hydronic, Steam, and Fuel Piping**: valves control the flow of hot and chilled water.
+- After ***PID Control***: most room and coil loops use PI or PID control. *(weak link)*
+- After ***Sensors and Instrumentation***: a control loop starts with a measurement.
+
+**Fans**, row 3. Must be outside Ducts and Air Distribution (row 2). Source: item 3E.
+- After **Ducts and Air Distribution**: the ducts set the pressure the fan must supply.
+- After ***Pumps***: fan curves work like pump curves.
+
+**Heating and Cooling Coils**, row 4. Must be outside Air Conditioning Processes (row 3). Source: item 3F.
+- After **Air Conditioning Processes**: a coil moves air along a heating or cooling path.
+- After ***Heat Exchangers***: a coil is a heat exchanger with fins.
+
+**Air-to-Air Energy Recovery**, row 4. Must be outside Air Conditioning Processes (row 3). Source: item 3G.
+- After **Air Conditioning Processes**: both air streams change temperature and moisture.
+- After **Ventilation and Air Quality**: the fresh air rate sets how much heat can be saved.
+- After ***Heat Exchangers***: effectiveness tells how much heat is passed on.
+
+**HVAC Noise and Vibration Control**, row 4. Must be outside Fans (row 3). Source: item 4B.
+- After **Fans**: the fan is often the main source of noise.
+- After ***Vibrations***: springs under machines work by keeping resonance away.
+
+**Also on this exam, but covered elsewhere:** Boilers, Furnaces, and Waste Heat Recovery (Thermal and Fluid Systems); *Combustion*; Compressors (Thermal and Fluid Systems); *Public Safety*; *Engineering Economics*; *Motors and Generators*; *Three-Phase Power*.
+
+
+### Machine Design and Materials
+
+**Shafts and Keys**, row 1. It needs only the main tree. Source: item 4D.
+- After ***Bearings and Gears***: gear and bearing forces are the loads on the shaft.
+- After ***Tolerances and Fits***: hubs and bearings need the right fit.
+- After ***Beam Deflection***: too much bending ruins gears and bearings.
+- After ***Vibrations***: a shaft must not run at its natural frequency.
+
+**Hydraulic and Pneumatic Systems**, row 1. It needs only the main tree. Source: item 5B.
+- After ***Pumps***: a pump supplies the flow and pressure.
+- After ***Temperature and Gases***: compressed air shrinks and heats up as a gas.
+
+**Finite Element Analysis**, row 1. It needs only the main tree. Source: item 6D.
+- After ***Numerical Methods***: the computer solves a large set of equations.
+- After ***Combined Stress***: the results are stresses in several directions at once.
+- After ***Mechanics of Materials***: beam elements use deflection and strain energy. *(weak link)*
+
+**Material Testing and Inspection**, row 1. It needs only the main tree. Source: item 6E.
+- After ***Manufacturing Processes***: each process leaves its own kind of defect.
+- After ***Failure and Fatigue***: small cracks grow under repeated load.
+
+**Non-Threaded Fasteners**, row 2. It needs only the main tree. Source: item 3B.
+- After ***Joining Methods***: they fail by the same shear and bearing as bolts.
+
+**Belts and Chains**, row 2. It needs only the main tree. Source: item 4C.
+- After ***Mechanisms***: pulley sizes set the speed ratio, like gears. *(weak link)*
+- After ***Torsion***: the belt must carry the shaft's torque.
+
+**Clutches and Brakes**, row 2. It needs only the main tree. Source: item 4C.
+- After ***Dynamics***: the brake must absorb the energy of motion.
+- After ***Stress and Strain***: contact pressure limits the size of the pads.
+
+**Springs**, row 2. It needs only the main tree. Source: item 5D.
+- After ***Failure and Fatigue***: a spring is loaded millions of times.
+
+**Also on this exam, but covered elsewhere:** *Project Management*; *Project Scheduling*; *Engineering Economics*; *Engineering Design*; *Failure Analysis*; *Systems Engineering*; *Column Buckling*; *Pressure Vessels*; *Motors and Generators*; Internal Combustion Engines (Thermal and Fluid Systems); *Power Cycles*; *Trusses and Frames*; *Sensors and Instrumentation*; *DC Circuits*; *Feedback*; *Embedded Systems*; *Public Safety*; *Quality Engineering*; *Corrosion*.
+
+
+### Thermal and Fluid Systems
+
+**Steam and Gas Turbines**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: item 3A.
+- After ***Power Cycles***: the turbine is the work step of the cycle.
+- After ***Compressible Flow***: steam and gas speed up through nozzles.
+
+**Boilers, Furnaces, and Waste Heat Recovery**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: item 3B.
+- After ***Combustion***: the burning fuel supplies the heat.
+- After ***Heat Exchangers***: hot gas passes its heat to water through tubes.
+
+**Steam Condensers**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: item 3C.
+- After ***Power Cycles***: the condenser sets the lowest pressure in the cycle.
+- After ***Heat Exchangers***: steam and cooling water exchange heat through tubes.
+
+**Internal Combustion Engines**, row 1. It needs only the main tree. Source: item 3D.
+- After ***Power Cycles***: real engines are compared with the ideal cycles.
+- After ***Combustion***: burning speed and air-fuel ratio decide the result.
+
+**Valves, Fittings, and Pipe Joints**, row 2. It needs only the main tree. Source: item 2A.
+- After ***Pipe Flow***: each valve and fitting adds a pressure loss.
+- After ***Pressure Vessels***: the parts must hold the pressure inside.
+
+**Compressors**, row 2. It needs only the main tree, but must come before the topics that build on it. Source: item 2D.
+- After ***Compressible Flow***: gas density changes, and the flow can choke.
+
+**Steam Power Plants**, row 2. Must be outside Steam and Gas Turbines (row 1). Source: items 3D, 4A.
+- After **Steam and Gas Turbines**: the turbine's losses lower the plant's output.
+- After **Boilers, Furnaces, and Waste Heat Recovery**: the boiler's losses raise the fuel used.
+- After **Steam Condensers**: the condenser's vacuum changes the output.
+
+**Water and Wind Turbines**, row 3. It needs only the main tree. Source: items 2C, 3A.
+- After ***Pumps***: head, flow and specific speed also describe turbines.
+
+**Combined Cycles and Cogeneration**, row 3. Must be outside Steam Power Plants (row 2). Source: item 3D.
+- After **Steam Power Plants**: exhaust heat makes steam for a second cycle.
+- After **Compressors**: the gas turbine's compressor takes much of its power. *(weak link)*
+
+**Also on this exam, but covered elsewhere:** *Refrigeration and HVAC*; *Mass Balances*; Ducts and Air Distribution (HVAC and Refrigeration); HVAC Controls (HVAC and Refrigeration); Fans (HVAC and Refrigeration); Cooling Towers and Fluid Coolers (HVAC and Refrigeration); Refrigeration Systems (HVAC and Refrigeration); Chillers and Heat Pumps (HVAC and Refrigeration); *Engineering Economics*; *Time Value of Money*; *Energy and Environment*; *Project Scheduling*; *Project Management*; Resource Leveling and Time-Cost Trade-Off (Construction); *DC Circuits*; *Motors and Generators*; *Failure and Fatigue*; *Materials Science*; *Public Safety*.
 
 
 ## Civil specializations

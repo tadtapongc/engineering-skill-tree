@@ -78,9 +78,9 @@ export function createCamera(svg: SVGSVGElement, world: SVGGElement, onChange: (
     },
     toScreen: (wx: number, wy: number) => ({ x: wx * scale + x, y: wy * scale + y, scale }),
     zoomBy: (factor: number) => zoomAt(factor, svg.clientWidth / 2, svg.clientHeight / 2),
-    /** Shows a whole circle of the world, with a margin in pixels. */
-    frame(wx: number, wy: number, radius: number, margin = 0) {
-      scale = Math.max(MIN_SCALE, (Math.min(svg.clientWidth, svg.clientHeight) - 2 * margin) / (2 * radius));
+    /** Shows a whole circle of the world, with a margin in pixels. `across` is for a shape wider than the circle. */
+    frame(wx: number, wy: number, radius: number, margin = 0, across = radius) {
+      scale = Math.max(MIN_SCALE, Math.min((svg.clientWidth - 2 * margin) / (2 * across), (svg.clientHeight - 2 * margin) / (2 * radius)));
       x = svg.clientWidth / 2 - wx * scale;
       y = svg.clientHeight / 2 - wy * scale;
       apply();

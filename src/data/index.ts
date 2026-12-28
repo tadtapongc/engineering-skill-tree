@@ -1,13 +1,13 @@
 import type { MajorId, RegionId, SpecializationData, Topic } from "./types.ts";
 import chemical from "./chemical.ts";
 import civil from "./civil.ts";
-import civilSpecializations from "./civilSpecializations.ts";
 import ece from "./ece.ts";
 import environmental from "./environmental.ts";
 import foundation from "./foundation.ts";
 import industrial from "./industrial.ts";
 import mechanical from "./mechanical.ts";
 import software from "./software.ts";
+import specializationData from "./specializations.ts";
 
 /** Clockwise from the top. Neighbors share the most topics. */
 export const MAJORS: { id: MajorId; name: string }[] = [
@@ -56,7 +56,7 @@ for (const node of nodes.values()) {
 /** The main tree and every specialization topic. */
 export const topics = new Map<string, Node>(nodes);
 
-export const specializations: Specialization[] = civilSpecializations.map((data) => {
+export const specializations: Specialization[] = specializationData.map((data) => {
   const specialization: Specialization = { ...data, topics: [] };
   for (const topic of data.topics) {
     if (topics.has(topic.id)) throw new Error(`Duplicate topic id: ${topic.id}`);

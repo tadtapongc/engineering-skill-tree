@@ -1,0 +1,38 @@
+# hvac.txt HVAC and Refrigeration
+coolload|Heating and Cooling Loads|hvac|1A
+airproc|Air Conditioning Processes|hvac|1B 1C
+ducts|Ducts and Air Distribution|coolload pipeflow|2A
+ventilation|Ventilation and Air Quality|hvac massbalance|2B
+hydronic|Hydronic, Steam, and Fuel Piping|coolload pumps|2C
+hvaccontrol|HVAC Controls|ducts hydronic pid sensors|2D
+refrig|Refrigeration Systems|hvac|2E
+chillers|Chillers and Heat Pumps|refrig heatex|3D
+coolingtower|Cooling Towers and Fluid Coolers|hvac massbalance|3A
+fans|Fans|ducts pumps|3E
+coils|Heating and Cooling Coils|airproc heatex|3F
+recovery|Air-to-Air Energy Recovery|airproc ventilation heatex|3G
+acoustics|HVAC Noise and Vibration Control|fans vibrations|4B
+= 3B boilers combustion;3C heatex;3E pumps compressors;4A safety;4C econ;4D motors threephase
+
+# machine.txt Machine Design and Materials
+pins|Non-Threaded Fasteners|joining|3B
+belts|Belts and Chains|mechanisms torsion|4C
+brakes|Clutches and Brakes|dynamics stress|4C
+shafts|Shafts and Keys|gears gdt deflection vibrations|4D
+springs|Springs|fatigue|5D
+fluidpower|Hydraulic and Pneumatic Systems|pumps gases|5B
+fea|Finite Element Analysis|numerical mohr mom|6D
+ndt|Material Testing and Inspection|mfg fatigue|6E
+= 1A drawing gdt joining;1B projmgmt schedulingcpm econ;1C engdesign fmea systems;1D matprops;2A stress;2B bending;2C bending;2D buckling;2E torsion;2F mohr;2G fatigue;2H fatigue;2I stress vessels gdt;3A joining mfg;3C joining;4A gears mechanisms;4B gears;4C joining;4E motors engines powercycles;5A vessels pipeflow;5C bending trusses deflection;5E vibrations;5F mechanisms;5G sensors motors dc feedback embedded;6A mfg materials;6B gdt;6C safety;6D numerical;6E sensors quality;6F corrosion
+
+# thermal.txt Thermal and Fluid Systems
+valves|Valves, Fittings, and Pipe Joints|pipeflow vessels|2A
+compressors|Compressors|compressible|2D
+turbines|Steam and Gas Turbines|powercycles compressible|3A
+hydrowind|Water and Wind Turbines|pumps|2C 3A
+boilers|Boilers, Furnaces, and Waste Heat Recovery|combustion heatex|3B
+condensers|Steam Condensers|powercycles heatex|3C
+engines|Internal Combustion Engines|powercycles combustion|3D
+steamplant|Steam Power Plants|turbines boilers condensers|3D 4A
+combined|Combined Cycles and Cogeneration|steamplant compressors|3D
+= 1A heattransfer;1B thermo thermolaws hvac;1C fluids fluidstatics bernoulli pipeflow compressible massbalance;2A vessels;2B pipeflow ducts valves hvaccontrol;2C pumps fans;2D compressible;3D powercycles combustion;4A heatex;4B coolingtower;4C refrig chillers;5A econ tvm energyimpact;5B schedulingcpm projmgmt resources;5C dc motors;5D stress fatigue vessels materials;5E safety

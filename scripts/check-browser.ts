@@ -109,6 +109,28 @@ try {
   })()`);
   check("specialization buttons do not cover major names", covered.length === 0, covered);
 
+  const hidden = await tab.run(`[...document.querySelectorAll(".badge")].filter((badge) => {
+    badge.dispatchEvent(new KeyboardEvent("keydown", { key: "Enter", bubbles: true }));
+    const b = badge.getBoundingClientRect();
+    const covers = [...document.querySelectorAll(".specialization.open .node :is(.dot, text)")].map((part) => part.getBoundingClientRect())
+      .some((p) => p.width && p.left < b.right && p.right > b.left && p.top < b.bottom && p.bottom > b.top);
+    badge.dispatchEvent(new KeyboardEvent("keydown", { key: "Enter", bubbles: true }));
+    return covers;
+  }).map((badge) => badge.dataset.specialization)`);
+  check("no button covers its own small tree", hidden.length === 0, hidden);
+
+  await tab.size(390, 800);
+  await tab.run(press("#zoom-fit"));
+  await sleep(100);
+  const outside = await tab.run(`[...document.querySelectorAll(".badge")].filter((badge) => {
+    const box = badge.getBoundingClientRect();
+    return box.left < 0 || box.right > innerWidth;
+  }).map((badge) => badge.dataset.specialization)`);
+  check("Fit shows every button on a phone", outside.length === 0, outside);
+  await tab.size(1280, 720);
+  await tab.run(press("#zoom-fit"));
+  await sleep(100);
+
   const before = await tab.run(zoom);
   await tab.run(enter("[data-specialization=geotechnical]"));
   const after = await tab.run(zoom);

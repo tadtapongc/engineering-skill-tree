@@ -40,7 +40,7 @@ for (const topic of lists.flatMap((list) => list.topics)) {
   if (drafts.has(topic.id)) problems.push(`${topic.id}: id used twice`);
   drafts.set(topic.id, topic);
 }
-const nameOf = (id: string) => drafts.get(id)?.name ?? nodes.get(id)?.name;
+const nameOf = (id: string) => drafts.get(id)?.name ?? built.get(id)?.name;
 const isNew = new Set(lists.map((list) => list.name));
 const taken = new Map([...built.values()].filter((node) => !isNew.has(node.specialization?.name ?? "")).map((node) => [node.name.toLowerCase(), node.id]));
 
@@ -93,7 +93,7 @@ for (const list of lists) {
     if (!all.length) problems.push(`${list.name} ${item}: has no place`);
     const label = (id: string) => {
       const draft = drafts.get(id);
-      return !draft ? `*${nameOf(id)}*` : draft.list === list ? draft.name : `${draft.name} (${draft.list.name})`;
+      return !draft ? (nodes.has(id) ? `*${nameOf(id)}*` : `${nameOf(id)} (${built.get(id)!.specialization!.name})`) : draft.list === list ? draft.name : `${draft.name} (${draft.list.name})`;
     };
     page += `| ${item} | ${all.map(label).join("; ")} |\n`;
   }

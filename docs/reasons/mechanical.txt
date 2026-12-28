@@ -1,0 +1,30 @@
+coolload: heat flows through walls, glass and people; the unit must also remove moisture
+airproc: each process is a path on the psychrometric chart
+ducts: each room's load sets how much air it needs | duct pressure loss uses the friction factor
+ventilation: outside air must be heated, cooled or dried | indoor pollution is what enters minus what leaves
+hydronic: the load sets how much water must flow | the pump must overcome the pipe losses
+hvaccontrol: dampers and airflow are what the controls change | valves control the flow of hot and chilled water | most room and coil loops use PI or PID control ~ | a control loop starts with a measurement
+refrig: real systems build on the basic refrigeration cycle
+chillers: they are complete refrigeration systems | the evaporator and condenser are heat exchangers
+coolingtower: evaporation depends on the wet-bulb temperature | water lost must be replaced by fresh water
+fans: the ducts set the pressure the fan must supply | fan curves work like pump curves
+coils: a coil moves air along a heating or cooling path | a coil is a heat exchanger with fins
+recovery: both air streams change temperature and moisture | the fresh air rate sets how much heat can be saved | effectiveness tells how much heat is passed on
+acoustics: the fan is often the main source of noise | springs under machines work by keeping resonance away
+pins: they fail by the same shear and bearing as bolts
+belts: pulley sizes set the speed ratio, like gears ~ | the belt must carry the shaft's torque
+brakes: the brake must absorb the energy of motion | contact pressure limits the size of the pads
+shafts: gear and bearing forces are the loads on the shaft | hubs and bearings need the right fit | too much bending ruins gears and bearings | a shaft must not run at its natural frequency
+springs: a spring is loaded millions of times
+fluidpower: a pump supplies the flow and pressure | compressed air shrinks and heats up as a gas
+fea: the computer solves a large set of equations | the results are stresses in several directions at once | beam elements use deflection and strain energy ~
+ndt: each process leaves its own kind of defect | small cracks grow under repeated load
+valves: each valve and fitting adds a pressure loss | the parts must hold the pressure inside
+compressors: gas density changes, and the flow can choke
+turbines: the turbine is the work step of the cycle | steam and gas speed up through nozzles
+hydrowind: head, flow and specific speed also describe turbines
+boilers: the burning fuel supplies the heat | hot gas passes its heat to water through tubes
+condensers: the condenser sets the lowest pressure in the cycle | steam and cooling water exchange heat through tubes
+engines: real engines are compared with the ideal cycles | burning speed and air-fuel ratio decide the result
+steamplant: the turbine's losses lower the plant's output | the boiler's losses raise the fuel used | the condenser's vacuum changes the output
+combined: exhaust heat makes steam for a second cycle | the gas turbine's compressor takes much of its power ~

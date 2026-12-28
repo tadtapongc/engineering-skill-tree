@@ -39,6 +39,7 @@ const wedgeRadius = treeRadius + 200; // Room for the names below the outermost 
 const badgeRadius = wedgeRadius + 270;
 const badgeRoom = 130; // How far a badge may move outward to clear its neighbors.
 const worldRadius = badgeRadius + badgeRoom + 70;
+let worldAcross = worldRadius; // Wide badges at the sides reach further than the circle.
 let labelScale = 0;
 const world = draw("g", {}, svg);
 const camera = createCamera(svg, world, () => {
@@ -64,7 +65,10 @@ MAJORS.forEach((major, i) => {
     : `M${at(from, radius)} A${radius} ${radius} 0 0 1 ${at(to, radius)}`;
   draw("path", { id: `arc-${major.id}`, d: arc, class: "arc" }, group);
   const text = draw("text", { class: "region-name" }, group);
-  draw("textPath", { href: `#arc-${major.id}`, startOffset: "50%" }, text).textContent = major.name;
+  // At the sides, the wide button in the middle would cover the name, so the name goes between the first two buttons.
+  const count = specializations.filter((specialization) => specialization.major === major.id).length;
+  const beside = count % 2 === 1 && Math.abs(Math.cos(middle)) > 0.5 ? 100 / count : 50;
+  draw("textPath", { href: `#arc-${major.id}`, startOffset: `${flip ? 100 - beside : beside}%` }, text).textContent = major.name;
   wedges.set(major.id, group);
 });
 
@@ -78,7 +82,17 @@ for (const [i, major] of MAJORS.entries()) {
   own.forEach((specialization, k) => {
     const angle = i * sector - Math.PI / 2 + ((k + 0.5) / own.length - 0.5) * sector;
     const [ux, uy] = [Math.cos(angle), Math.sin(angle)];
-    const inner = badgeRadius + badgeRoom + 330;
+    const lines = wrap(specialization.name, 17);
+    const width = Math.max(...lines.map((line) => line.length)) * 42.5 + 70;
+    const height = lines.length * 80 + 40;
+    let out = badgeRadius;
+    const touches = (other: (typeof badges)[number]) =>
+      Math.abs(other.x - out * ux) < (other.width + width) / 2 + 20 && Math.abs(other.y - out * uy) < (other.height + height) / 2 + 20;
+    while (out < badgeRadius + badgeRoom && badges.some(touches)) out += 10;
+    badges.push({ x: out * ux, y: out * uy, width, height });
+    worldAcross = Math.max(worldAcross, Math.abs(out * ux) + width / 2 + 20);
+    // The small tree starts past its badge.
+    const inner = Math.max(badgeRadius + badgeRoom + 330, out + (Math.abs(ux) * width + Math.abs(uy) * height) / 2 + 150);
     let [halfWidth, depth] = [0, 0];
     for (const { id } of specialization.topics) {
       const [across, outward] = (specializationLayout as unknown as Record<string, [number, number]>)[id];
@@ -92,14 +106,6 @@ for (const [i, major] of MAJORS.entries()) {
     const corner = `translate(${(inner - 110) * ux} ${(inner - 110) * uy}) rotate(${(angle * 180) / Math.PI - 90})`;
     draw("rect", { class: "plate", x: -w, y: 0, width: 2 * w, height: h, rx: 40, transform: corner }, group);
 
-    const lines = wrap(specialization.name, 17);
-    const width = Math.max(...lines.map((line) => line.length)) * 42.5 + 70;
-    const height = lines.length * 80 + 40;
-    let out = badgeRadius;
-    const touches = (other: (typeof badges)[number]) =>
-      Math.abs(other.x - out * ux) < (other.width + width) / 2 + 20 && Math.abs(other.y - out * uy) < (other.height + height) / 2 + 20;
-    while (out < badgeRadius + badgeRoom && badges.some(touches)) out += 10;
-    badges.push({ x: out * ux, y: out * uy, width, height });
     const badge = draw("g", {
       class: "badge",
       transform: `translate(${out * ux} ${out * uy})`,
@@ -463,7 +469,7 @@ function toggleSpecialization(specialization: Specialization) {
 
 /** Shows everything: the main tree and, if one is open, the specialization beside it. */
 function fit() {
-  if (!activeSpecialization) return camera.frame(0, 0, worldRadius);
+  if (!activeSpecialization) return camera.frame(0, 0, worldRadius, 0, worldAcross);
   const { x, y, radius } = places.get(activeSpecialization)!;
   const distance = Math.hypot(x, y);
   const middle = (distance + radius - worldRadius) / 2 / distance;

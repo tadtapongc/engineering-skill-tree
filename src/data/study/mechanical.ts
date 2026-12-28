@@ -159,6 +159,7 @@ export default {
       ["Planetary gears", "gears that travel around another gear", "cmumech 7.7 Planetary gear trains"],
       ["Velocity in mechanisms", "how fast each link moves", "mech 7G Kinematics of mechanisms"],
       ["Intermittent motion", "ratchets and Geneva wheels that move in steps", "cmumech 8.4 The Geneva Wheel"],
+      ["Mechanical advantage", "how much a lever, pulley or screw multiplies the force", "machine-pe 5F Basic Machines"],
     ],
     goals: [
       "count the degrees of freedom of a linkage",

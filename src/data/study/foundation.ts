@@ -598,6 +598,8 @@ export default {
       ["Pourbaix diagram", "a map of when a metal corrodes, by voltage and pH", "tlp2 9 The Nernst Equation and Pourbaix Diagrams"],
       ["Coatings and cathodic protection", "covering metal, or making it the protected side of a cell", "tlp2 1.10 Corrosion Control"],
       ["Material compatibility", "choosing materials that do not harm each other", "chem 4B compatibilities"],
+      ["Oxidation at high temperature", "hot metal slowly turns into a layer of oxide", "machine-pe 6F oxidation"],
+      ["Embrittlement", "a metal turns brittle, for example after taking in hydrogen", "machine-pe 6F embrittlement"],
     ],
     goals: [
       "explain why a zinc coating protects steel even when scratched",
@@ -746,7 +748,7 @@ export default {
     what: "Thermodynamics uses property tables and energy balances to analyze turbines, compressors, boilers and other machines.",
     learn: [
       ["Pure substances and phases", "how liquid, vapor and mixtures of both behave", "yan 2.2 Pure substance"],
-      ["Property diagrams", "maps of pressure, temperature and volume", "yan 2.4 Phase diagrams"],
+      ["Property diagrams", "maps of pressure, temperature, volume, enthalpy and entropy, such as the Mollier diagram", "yan 2.4 Phase diagrams"],
       ["Steam tables", "looking up energy and volume for real substances", "yan 2.5 Thermodynamic tables"],
       ["Quality", "the share of vapor in a liquid-vapor mixture", "yan 2.5 Thermodynamic tables"],
       ["Compressibility factor", "a correction for gases that are not ideal", "yan 3.3 Real gas and compressibility factor"],

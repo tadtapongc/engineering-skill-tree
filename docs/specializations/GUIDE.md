@@ -31,6 +31,14 @@ A specialization must be named on a published list, and that list must break it 
 | Water Resources and Environmental | [NCEES PE Civil: Water Resources and Environmental](https://ncees.org/wp-content/uploads/2026/09/PE-Civil-WRE-2027-Specs-2.pdf) |
 | Construction | [NCEES PE Civil: Construction](https://ncees.org/wp-content/uploads/2026/10/PE-Civil-CON-2027-Specs40.pdf) |
 
+Mechanical was the second major. Its lists are shorter (72 items) but name many examples, so every example was sorted too.
+
+| Mechanical specialization | Source |
+|---|---|
+| HVAC and Refrigeration | [NCEES PE Mechanical: HVAC and Refrigeration](https://ncees.org/wp-content/uploads/2025/10/HVAC_Oct-2025_CBT11.pdf) |
+| Machine Design and Materials | [NCEES PE Mechanical: Machine Design and Materials](https://ncees.org/wp-content/uploads/2025/10/MDM_Oct-2025_CBT32.pdf) |
+| Thermal and Fluid Systems | [NCEES PE Mechanical: Thermal and Fluid Systems](https://ncees.org/wp-content/uploads/2025/10/TF_Oct-2025_CBT83.pdf) |
+
 ## 2. Sort every item
 
 Go through the list item by item:
@@ -101,9 +109,9 @@ Show the owner what was accepted, rejected and why. **Stop here until the owner 
 ## 6. Build
 
 1. Copy `src/data/civilSpecializations.ts` for the new major. Add a one-line description and a real-world use to each topic, and fill `alsoOnExam` from the `=` lines.
-2. The first time a second major is added, some code that knows only Civil must change:
-   - `src/data/index.ts`: join the lists that make up `specializations`
-   - `src/data/sources.ts`: the same list, and the text "NCEES PE Civil"
+2. Add the new file **at the end** of the list in `src/data/specializations.ts`, so the small trees that exist already stay where they are. Then update:
+   - `src/data/study/`: one file of "What to learn" for each specialization, added in `src/data/study.ts`
+   - `src/data/sources.ts`: new books, and `examOf` if the list is not an NCEES PE exam
    - `src/main.ts`: "Also on this exam", if the source is not an exam
    - `test/specializations.test.ts`: the number of specializations and the source format
    - `index.html`: the sources in the footer
@@ -111,7 +119,7 @@ Show the owner what was accepted, rejected and why. **Stop here until the owner 
 
 ## 7. Test
 
-- `npm test` and `npm run build`
+- `npm test`, `npm run build` and `npm run test:browser`
 - In a browser, at desktop and phone size: each badge opens and closes, no names overlap, a topic lights its path in both trees, search finds the new topics, "Also on this exam" and the learning path open, and marking a topic marks its path.
 - Look at screenshots as well. For Civil, badges that touched each other and unreadably small text were found this way.
 

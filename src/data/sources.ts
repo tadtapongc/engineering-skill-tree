@@ -1,4 +1,5 @@
-import civilSpecializations from "./civilSpecializations.ts";
+import specializations from "./specializations.ts";
+import type { MajorId } from "./types.ts";
 
 const FE = "https://ncees.org/wp-content/uploads/2022/09";
 
@@ -214,20 +215,40 @@ const BOOKS: Record<string, { name: string; url: string }> = {
   dym: { name: "Engineering Design: A Project-Based Introduction (Dym, Little and Orwin)", url: "https://www.wiley-vch.de/en/areas-interest/engineering/engineering-design-978-1-118-32458-5" },
   harvey: { name: "Analytical Chemistry (Harvey)", url: "https://chem.libretexts.org/Bookshelves/Analytical_Chemistry/Analytical_Chemistry_2.1_(Harvey)" },
   aima: { name: "Artificial Intelligence: A Modern Approach (Russell and Norvig)", url: "https://aima.cs.berkeley.edu/contents.html" },
+  mitbr: { name: "Principles of Heating, Ventilation, and Air Conditioning in Buildings (Mitchell and Braun)", url: "https://www.wiley-vch.de/en/areas-interest/engineering/heating-ventilation-and-air-conditioning-in-buildings-978-0-470-62457-9" },
+  epaiaq: { name: "Indoor Air Quality Design Tools for Schools: HVAC (EPA)", url: "https://www.epa.gov/iaq-schools/heating-ventilation-and-air-conditioning-systems-part-indoor-air-quality-design-tools" },
+  ufcnoise: { name: "Noise and Vibration Control (UFC 3-450-01)", url: "https://www.wbdg.org/FFC/DOD/UFC/ufc_3_450_01_2022.pdf" },
+  doesteam: { name: "Improving Steam System Performance (U.S. Department of Energy)", url: "https://www.energy.gov/sites/prod/files/2014/05/f15/steamsourcebook.pdf" },
+  doeair: { name: "Improving Compressed Air System Performance (U.S. Department of Energy)", url: "https://www.energy.gov/sites/prod/files/2016/03/f30/Improving%20Compressed%20Air%20Sourcebook%20version%203.pdf" },
+  doevalve: { name: "Mechanical Science Handbook: Valves (U.S. Department of Energy)", url: "https://engineeringlibrary.org/reference/valves-doe-handbook" },
+  navyfit: { name: "Fluid Power: Lines and Fittings (U.S. Navy)", url: "https://engineeringlibrary.org/reference/hydraulic-fluid-lines-and-fittings-navy" },
+  navyact: { name: "Fluid Power: Actuators (U.S. Navy)", url: "https://engineeringlibrary.org/reference/hydraulic-actuators-navy" },
+  navyair: { name: "Fluid Power: Pneumatics (U.S. Navy)", url: "https://engineeringlibrary.org/reference/pneumatics-navy" },
+  pytel: { name: "Hydraulics (Pytel)", url: "https://openoregon.pressbooks.pub/hydraulics/" },
+  nasafast: { name: "Fastener Design Manual (NASA)", url: "https://ntrs.nasa.gov/citations/19900009424" },
+  aflug: { name: "Stress Analysis Manual: Lugs (U.S. Air Force)", url: "https://engineeringlibrary.org/reference/lug-analysis-air-force-stress-manual" },
+  nde: { name: "Nondestructive Evaluation Techniques (Iowa State University)", url: "https://www.nde-ed.org/NDETechniques/index.xhtml" },
+  m2092: { name: "MIT 2.092 Finite Element Analysis of Solids and Fluids I", url: "https://ocw.mit.edu/courses/2-092-finite-element-analysis-of-solids-and-fluids-i-fall-2009/pages/lecture-notes/" },
+  m261: { name: "MIT 2.61 Internal Combustion Engines", url: "https://ocw.mit.edu/courses/2-61-internal-combustion-engines-spring-2017/pages/lecture-notes/" },
+  usbr: { name: "Hydroelectric Power (U.S. Bureau of Reclamation)", url: "https://www.usbr.gov/power/edu/pamphlet.pdf" },
+  epachp: { name: "What Is CHP? (EPA)", url: "https://www.epa.gov/chp/what-chp" },
   wai: { name: "Introduction to Web Accessibility (W3C)", url: "https://www.w3.org/WAI/fundamentals/accessibility-intro/" },
 };
+
+/** The license exam that a major's specializations come from. */
+const examOf = (major: MajorId) => `NCEES PE ${major[0].toUpperCase()}${major.slice(1)}`;
 
 /** The list, book or course that a study note's source, such as "calc1 4.1 Related Rates", starts with. */
 export function studySource(from: string): { name: string; url: string } | undefined {
   const key = from.split(" ")[0];
-  const exam = civilSpecializations.find(({ id }) => id === key);
-  return exam ? { name: `NCEES PE Civil: ${exam.name}`, url: exam.url } : LISTS[key] ?? BOOKS[key];
+  const exam = specializations.find(({ id }) => id === key);
+  return exam ? { name: `${examOf(exam.major)}: ${exam.name}`, url: exam.url } : LISTS[key] ?? BOOKS[key];
 }
 
 export function sourceOf(id: string): { text: string; url: string } | null {
-  for (const { name, url, topics } of civilSpecializations) {
+  for (const { name, major, url, topics } of specializations) {
     const topic = topics.find((candidate) => candidate.id === id);
-    if (topic) return { text: `NCEES PE Civil: ${name}, ${topic.items.length > 1 ? "items" : "item"} ${topic.items.join(", ")}`, url };
+    if (topic) return { text: `${examOf(major)}: ${name}, ${topic.items.length > 1 ? "items" : "item"} ${topic.items.join(", ")}`, url };
   }
   if (SOURCES[id] === "own") return null;
   const [key, place] = SOURCES[id].split(" ");

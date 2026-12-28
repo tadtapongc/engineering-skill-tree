@@ -11,6 +11,9 @@ import transportation from "./study/transportation.ts";
 import constructionPe from "./study/construction-pe.ts";
 import geotechnical from "./study/geotechnical.ts";
 import structuralPe from "./study/structural-pe.ts";
+import hvacPe from "./study/hvac-pe.ts";
+import machinePe from "./study/machine-pe.ts";
+import thermalPe from "./study/thermal-pe.ts";
 
 /**
  * What to learn in each topic. A thing is listed only when the exam list, a textbook or a university course names it,
@@ -25,5 +28,5 @@ export interface Study {
 }
 
 export const STUDY: Record<string, Study> = {
-  ...foundation, ...mechanical, ...ece, ...software, ...civil, ...environmental, ...chemical, ...industrial, ...water, ...transportation, ...constructionPe, ...geotechnical, ...structuralPe,
+  ...foundation, ...mechanical, ...ece, ...software, ...civil, ...environmental, ...chemical, ...industrial, ...water, ...transportation, ...constructionPe, ...geotechnical, ...structuralPe, ...hvacPe, ...machinePe, ...thermalPe,
 };
