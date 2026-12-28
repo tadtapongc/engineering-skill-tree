@@ -45,3 +45,72 @@ reldesign: targets are divided with a system model | parts are chosen with enoug
 riskpra: the calculation combines the chances of the parts | the main topic introduces fault trees
 maintopt: the best time depends on how the failure rate grows | it balances planned cost against failure cost
 warranty: return data contains many items that have not failed | repaired items can fail again
+scstrategy: the main topic introduces strategy | removing waste is one of the choices
+scmetrics: the main topic introduces performance measures
+custserv: the chain in the main topic is what keeps the service promise
+demandplan: it adds decisions across companies to the forecasting methods you already know
+invstoch: it calculates the reorder point and safety stock that the main topic introduces
+lotdyn: it relaxes the single item and steady demand of the basic order quantity
+availpost: the profit is calculated from expected sales, shortages and leftovers
+multiech: safety stock is set for each level | order timing is matched between levels | the main topic introduces the levels
+drp: it uses the logic of material requirements planning | the needs come from several levels of warehouses
+sccoord: it gives the cures for the bullwhip effect
+contractsc: a contract is one way to make separate companies act as one
+sourcing: it goes deeper into make or buy
+revmgmt: saving a seat for a later buyer uses the single-period model
+scnetwork: the main topic introduces the question, and this topic solves it with models
+distchan: it compares ways to pass through the distribution levels
+globalsc: it adds countries to the network decision
+scrisk: it goes deeper into supply chain risk
+freight: it goes deeper into the transportation modes
+logprov: you must know what freight services exist | hiring a provider is a buying decision
+whdesign: it applies layout and storage systems to one building | the space needed depends on stock levels
+orderpick: the walking distance depends on where goods are stored
+crossdock: a cross-dock is a warehouse with almost no storage, so it builds on warehouse design | its value comes from combining loads
+whsystems: the system gives orders to the picking process
+whperf: picking uses the most labor, so its data show where to improve
+scinfo: the data follow goods between companies | the systems connect with enterprise resource planning
+revlogist: it runs the chain in the other direction
+greensc: it goes deeper into the sustainable supply chain
+dfsc: modular parts make postponement possible | product size and weight change the transport and storage in the main topic
+scfinance: the cash conversion cycle is one of the metrics
+hfmethods: the main topic gives the questions to study | tests show whether a difference is real
+taskanalysis: you look for what the person must notice, decide and do
+hcdesign: requirements come from the tasks people must do
+usabeval: a user test is a small study with people | it tests the prototypes of the design process
+vispercep: seeing is the first step of information processing
+hearsense: these senses also start information processing
+sigdetect: it describes one decision step | signal and noise are two normal curves
+attention: it goes deeper into one limit of information processing
+memskill: it goes deeper into remembering
+hdecision: people often decide by comparing with remembered cases
+movecontrol: it goes deeper into the action step
+displaydes: the size and color must be easy to see | the layout must guide attention
+audiodisp: signals must be easy to hear or feel | they work because attention can move to another sense
+warnings: a warning must first be noticed | it must match what people already know
+controldes: size and distance follow movement laws | a control must match its display
+interactdes: it is a human-centered process | the screen is a visual display
+workload: workload comes from limited attention | measures need a fair test
+sitaware: you must first notice events | you then hold and combine them in memory
+automhf: automation changes workload | people who only watch can lose the picture | trust is a judgment under uncertainty
+teamperf: the main topic introduces how groups work | a team needs a shared picture
+trainsys: practice is planned from how skill grows | the content comes from the task
+hperfmodel: the model needs decision rules | it also needs movement times
+humerror: an error is a step that differs from the task | lapses come from memory | slips come from attention
+hreliab: you must first name the possible errors | the chances combine like those of parts
+accinvest: it traces errors back to the system
+resileng: it answers the limits of simple accident models
+anthrodes: the main topic introduces body measurements | sizes are chosen with percentiles
+divusers: designing for the average person or the usual percentiles leaves some people out
+biomechoc: it calculates the forces that the main topic introduces
+workphys: muscles need energy and oxygen to keep working
+manualhand: one limit is the force on the back | another is the energy used
+reptask: the damage depends on force, posture and repetition
+postwork: heights and reach come from body sizes | posture changes the load on the back
+circadian: sleep loss adds to the fatigue from work
+thermalenv: physical work makes body heat
+lightvis: the need for light depends on how the eye works | it goes deeper into workplace lighting
+noisexp: damage depends on how the ear works | it goes deeper into workplace noise
+vibexp: it goes deeper into workplace vibration
+sociotech: it goes deeper into macroergonomics | change depends on groups and culture
+ergoprog: risky lifting jobs are found this way | so are risky repeated tasks | a program needs managers and workers | the main topic explains how to compare costs

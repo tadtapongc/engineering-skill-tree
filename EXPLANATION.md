@@ -1,6 +1,6 @@
 # Why each topic is where it is
 
-This covers all 587 topics and all 1003 links: 252 topics and 400 links in the main tree, and 335 topics and 603 links in the specializations.
+This covers all 656 topics and all 1108 links: 252 topics and 400 links in the main tree, and 404 topics and 708 links in the specializations.
 
 ## How to read a position
 
@@ -2350,4 +2350,253 @@ A topic with no link inside its small tree can be on any row, so its row has no 
 **Physics of Failure**, row 5. It needs only the main tree. Source: Certified Reliability Engineer list (American Society for Quality), items IV.C.2 to 3; Reliability Engineering (Elsayed), chapter 7; Industrial and Systems Engineering Body of Knowledge (IISE), section 5.5.3; Risk-Based Engineering (Homi Bhabha National Institute), week 10.
 - After ***Failure Analysis***: it explains how each failure mode happens.
 - After ***Materials Science***: the damage happens inside the material.
+
+
+### Supply Chain
+
+**Supply Chain Metrics**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: Industrial and Systems Engineering Body of Knowledge (IISE), section 8.1.6; Supply Chain Management (Chopra), chapter 3; CPIM exam content manual (ASCM), item I.D; Modelling and Analytics for Supply Chain Management (IIT Kharagpur), week 1; Supply Chain Analytics (IIT Roorkee), week 7; Supply Chain Engineering course (Youngstown State University), week 1.
+- After ***Supply Chain***: the main topic introduces performance measures.
+
+**Demand Planning and Shaping**, row 1. It needs only the main tree. Source: Industrial and Systems Engineering Body of Knowledge (IISE), sections 8.2.4 to 8.2.6; CPIM exam content manual (ASCM), items III.B to III.E; MIT ESD.260J Logistics Systems, sessions 5 to 6; Supply Chain Management (Chopra), chapters 9, 11.
+- After ***Supply Chain***: it adds decisions across companies to the forecasting methods you already know.
+
+**Inventory Models with Uncertain Demand**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: Supply Chain Management (Chopra), chapter 12; MIT ESD.260J Logistics Systems, sessions 11 to 12; MIT ESD.273J Logistics and Supply Chain Management, sessions 15 to 16; Modelling and Analytics for Supply Chain Management (IIT Kharagpur), weeks 6 to 8; Industrial and systems engineering courses (Georgia Tech), ISYE 7205; NCEES PE Industrial and Systems, item 3F.
+- After ***Inventory Control***: it calculates the reorder point and safety stock that the main topic introduces.
+
+**Joint and Time-Varying Orders**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: Supply Chain Management (Chopra), chapter 11; MIT ESD.260J Logistics Systems, session 9; MIT ESD.273J Logistics and Supply Chain Management, sessions 4 to 5, 10 to 11.
+- After ***Inventory Control***: it relaxes the single item and steady demand of the basic order quantity.
+
+**Distribution Channels and Last-Mile Delivery**, row 1. It needs only the main tree. Source: Supply Chain Management (Chopra), chapter 4; Industrial and Systems Engineering Body of Knowledge (IISE), sections 8.2.8, 8.4.4.4; Modelling and Analytics for Supply Chain Management (IIT Kharagpur), week 1; Industrial and systems engineering courses (Georgia Tech), ISYE 6337; Operations and Supply Chain Management (IIT Madras), week 10.
+- After ***Supply Chain***: it compares ways to pass through the distribution levels.
+
+**Supply Chain Risk and Resilience**, row 1. It needs only the main tree. Source: Industrial and Systems Engineering Body of Knowledge (IISE), sections 8.1.5, 8.1.8, 8.6.11 to 8.6.12; CPIM exam content manual (ASCM), item I.E; Supply Chain Management (Chopra), chapter 6; Supply Management course (Duke University), class 10; Modelling and Analytics for Supply Chain Management (IIT Kharagpur), week 11; Global Supply Chain Management (IISc Bangalore), lectures 9 to 11; Industrial and systems engineering courses (Georgia Tech), ISYE 6610.
+- After ***Supply Chain***: it goes deeper into supply chain risk.
+
+**Lean and Agile Supply Chains**, row 2. It needs only the main tree. Source: Industrial and Systems Engineering Body of Knowledge (IISE), sections 8.1.4, 8.2.2 to 8.2.3; Supply Chain Management (Chopra), chapter 2; Supply Management course (Duke University), classs 2, 13; Modelling and Analytics for Supply Chain Management (IIT Kharagpur), week 1.
+- After ***Supply Chain***: the main topic introduces strategy.
+- After ***Lean Improvement***: removing waste is one of the choices.
+
+**Customer Segments and Service Levels**, row 2. It needs only the main tree. Source: Industrial and Systems Engineering Body of Knowledge (IISE), sections 8.6.1 to 8.6.3, 8.6.9; CPIM exam content manual (ASCM), items III.A, VII.B; Supply Chain Engineering course (Boston University).
+- After ***Supply Chain***: the chain in the main topic is what keeps the service promise.
+
+**Product Availability and Postponement**, row 2. Must be outside Inventory Models with Uncertain Demand (row 1). Source: Supply Chain Management (Chopra), chapter 13; Supply Management course (Duke University), classs 5 to 6; MIT 15.762J Supply Chain Planning, session 5; MIT ESD.260J Logistics Systems, session 14; Modelling and Analytics for Supply Chain Management (IIT Kharagpur), week 9.
+- After **Inventory Models with Uncertain Demand**: the profit is calculated from expected sales, shortages and leftovers.
+
+**Multi-Echelon Inventory**, row 2. Must be outside Inventory Models with Uncertain Demand (row 1). Source: Supply Chain Management (Chopra), chapters 11, 12; MIT ESD.273J Logistics and Supply Chain Management, sessions 6 to 8; MIT 15.762J Supply Chain Planning, sessions 4, 11.
+- After **Inventory Models with Uncertain Demand**: safety stock is set for each level.
+- After **Joint and Time-Varying Orders**: order timing is matched between levels.
+- After ***Supply Chain***: the main topic introduces the levels.
+
+**Supply Chain Network Design**, row 2. It needs only the main tree, but must come before the topics that build on it. Source: Supply Chain Management (Chopra), chapter 5; MIT ESD.260J Logistics Systems, session 17; Industrial and systems engineering courses (Georgia Tech), ISYE 3103, 4111; Modelling and Analytics for Supply Chain Management (IIT Kharagpur), weeks 4, 12; Industrial and Systems Engineering Body of Knowledge (IISE), section 8.2.10; Supply Chain Engineering course (Youngstown State University), weeks 2 to 3.
+- After ***Supply Chain***: the main topic introduces the question, and this topic solves it with models.
+
+**Supply Chain Finance**, row 2. Must be outside Supply Chain Metrics (row 1). Source: Supply Management course (Duke University), class 7; Industrial and systems engineering courses (Georgia Tech), ISYE 6332; CPIM exam content manual (ASCM), item I.D.
+- After **Supply Chain Metrics**: the cash conversion cycle is one of the metrics.
+
+**Distribution Requirements Planning**, row 3. It needs only the main tree. Source: CPIM exam content manual (ASCM), item VII.A; MIT ESD.260J Logistics Systems, session 15.
+- After ***Production Planning***: it uses the logic of material requirements planning.
+- After ***Supply Chain***: the needs come from several levels of warehouses.
+
+**Strategic Sourcing**, row 3. It needs only the main tree, but must come before the topics that build on it. Source: Supply Chain Management (Chopra), chapter 15; Industrial and Systems Engineering Body of Knowledge (IISE), sections 8.6.5 to 8.6.6, 8.4.3; CPIM exam content manual (ASCM), items IV.E to IV.F; MIT 15.762J Supply Chain Planning, session 7; MIT ESD.260J Logistics Systems, session 19; Supply Management course (Duke University), classs 9 to 10; Modelling and Analytics for Supply Chain Management (IIT Kharagpur), week 2; Industrial and systems engineering courses (Georgia Tech), ISYE 6337.
+- After ***Supply Chain***: it goes deeper into make or buy.
+
+**Global Supply Chains**, row 3. Must be outside Supply Chain Network Design (row 2). Source: Supply Chain Management (Chopra), chapter 6; Industrial and systems engineering courses (Georgia Tech), ISYE 6337; Supply Management course (Duke University), class 9; Modelling and Analytics for Supply Chain Management (IIT Kharagpur), weeks 4, 11 to 12; Global Supply Chain Management (IISc Bangalore), lectures 1 to 2.
+- After **Supply Chain Network Design**: it adds countries to the network decision.
+
+**Freight Transportation**, row 3. It needs only the main tree, but must come before the topics that build on it. Source: Supply Chain Management (Chopra), chapter 14; Industrial and systems engineering courses (Georgia Tech), ISYE 6336; MIT ESD.260J Logistics Systems, sessions 20 to 23, 25; Industrial and Systems Engineering Body of Knowledge (IISE), section 8.4.4; NCEES PE Industrial and Systems, item 3I.
+- After ***Supply Chain***: it goes deeper into the transportation modes.
+
+**Warehouse Design and Storage**, row 3. It needs only the main tree, but must come before the topics that build on it. Source: Warehouse and Distribution Science (Bartholdi and Hackman), chapters 6 to 9; Industrial and systems engineering courses (Georgia Tech), ISYE 6202; Modelling and Analytics for Supply Chain Management (IIT Kharagpur), week 4; NCEES PE Industrial and Systems, items 2C, 3H.
+- After ***Facility Layout***: it applies layout and storage systems to one building.
+- After ***Inventory Control***: the space needed depends on stock levels.
+
+**Product Design for the Supply Chain**, row 3. Must be outside Product Availability and Postponement (row 2). Source: Industrial and Systems Engineering Body of Knowledge (IISE), section 8.2.7; MIT 15.762J Supply Chain Planning, session 9; Supply Chain Engineering course (Boston University).
+- After **Product Availability and Postponement**: modular parts make postponement possible.
+- After ***Supply Chain***: product size and weight change the transport and storage in the main topic.
+
+**Supply Chain Coordination**, row 4. It needs only the main tree, but must come before the topics that build on it. Source: Supply Chain Management (Chopra), chapter 10; MIT ESD.273J Logistics and Supply Chain Management, sessions 20 to 21, 24; Supply Management course (Duke University), classs 3 to 4; Industrial and systems engineering courses (Georgia Tech), ISYE 4301; Modelling and Analytics for Supply Chain Management (IIT Kharagpur), week 10; Operations and Supply Chain Management (IIT Madras), week 7.
+- After ***Supply Chain***: it gives the cures for the bullwhip effect.
+
+**Logistics Service Providers**, row 4. Must be outside Freight Transportation (row 3). Source: Industrial and Systems Engineering Body of Knowledge (IISE), section 8.2.9; MIT ESD.260J Logistics Systems, sessions 23 to 24; CPIM exam content manual (ASCM), item IV.F.
+- After **Freight Transportation**: you must know what freight services exist.
+- After **Strategic Sourcing**: hiring a provider is a buying decision.
+
+**Order Picking and Sortation**, row 4. Must be outside Warehouse Design and Storage (row 3). Source: Industrial and Systems Engineering Body of Knowledge (IISE), sections 8.5.1, 8.5.3 to 8.5.4; Warehouse and Distribution Science (Bartholdi and Hackman), chapters 10 to 11; Industrial and systems engineering courses (Georgia Tech), ISYE 6335.
+- After **Warehouse Design and Storage**: the walking distance depends on where goods are stored.
+
+**Cross-Docking**, row 4. Must be outside Warehouse Design and Storage (row 3). Source: Industrial and Systems Engineering Body of Knowledge (IISE), section 8.5.2; Warehouse and Distribution Science (Bartholdi and Hackman), chapter 13; Supply Management course (Duke University), class 4; NCEES PE Industrial and Systems, item 3G.
+- After **Warehouse Design and Storage**: a cross-dock is a warehouse with almost no storage, so it builds on warehouse design.
+- After **Freight Transportation**: its value comes from combining loads.
+
+**Reverse Logistics and Circular Supply Chains**, row 4. It needs only the main tree. Source: Industrial and Systems Engineering Body of Knowledge (IISE), section 8.3; CPIM exam content manual (ASCM), items V.E, VII.C.
+- After ***Supply Chain***: it runs the chain in the other direction.
+
+**Sustainable Supply Chain Management**, row 4. It needs only the main tree. Source: Supply Chain Management (Chopra), chapter 17; MIT ESD.273J Logistics and Supply Chain Management, session 23; Supply Management course (Duke University), class 12; Global Supply Chain Management (IISc Bangalore), lectures 26 to 28; CPIM exam content manual (ASCM), item I.G; Industrial and Systems Engineering Body of Knowledge (IISE), section 8.1.7.
+- After ***Supply Chain***: it goes deeper into the sustainable supply chain.
+
+**Supply Contracts**, row 5. Must be outside Supply Chain Coordination (row 4). Source: Supply Chain Management (Chopra), chapter 15; MIT ESD.260J Logistics Systems, session 18; MIT ESD.273J Logistics and Supply Chain Management, sessions 13 to 14; MIT 15.762J Supply Chain Planning, session 6; Supply Chain Engineering course (Boston University); Industrial and Systems Engineering Body of Knowledge (IISE), section 8.6.8.2.
+- After **Supply Chain Coordination**: a contract is one way to make separate companies act as one.
+
+**Pricing and Revenue Management**, row 5. It needs only the main tree. Source: Supply Chain Management (Chopra), chapter 16; Industrial and systems engineering courses (Georgia Tech), ISYE 4301; MIT ESD.273J Logistics and Supply Chain Management, sessions 17 to 18; MIT ESD.260J Logistics Systems, session 25; Supply Chain Engineering course (Boston University).
+- After ***Inventory Control***: saving a seat for a later buyer uses the single-period model.
+
+**Warehouse Management Systems and Automation**, row 5. Must be outside Order Picking and Sortation (row 4). Source: Industrial and Systems Engineering Body of Knowledge (IISE), section 8.5.5; Warehouse and Distribution Science (Bartholdi and Hackman), chapters 4, 12; Industrial and systems engineering courses (Georgia Tech), ISYE 6202; CPIM exam content manual (ASCM), item V.D.
+- After **Order Picking and Sortation**: the system gives orders to the picking process.
+
+**Warehouse Profiling and Benchmarking**, row 5. Must be outside Order Picking and Sortation (row 4). Source: Warehouse and Distribution Science (Bartholdi and Hackman), chapters 14 to 15; Modelling and Analytics for Supply Chain Management (IIT Kharagpur), week 5.
+- After **Order Picking and Sortation**: picking uses the most labor, so its data show where to improve.
+
+**Supply Chain Information Systems**, row 5. It needs only the main tree. Source: Industrial and systems engineering courses (Georgia Tech), ISYE 6339; Industrial and Systems Engineering Body of Knowledge (IISE), section 8.1.9; Supply Chain Analytics (IIT Roorkee), week 8; Operations and Supply Chain Management (IIT Madras), week 11; CPIM exam content manual (ASCM), item VIII.C.
+- After ***Supply Chain***: the data follow goods between companies.
+- After ***Production Planning***: the systems connect with enterprise resource planning.
+
+
+### Human Factors and Ergonomics
+
+**Task Analysis**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: Handbook of Human Factors and Ergonomics, 5th edition (Salvendy and Karwowski), chapter 13; Human Factors in System Design course (University of Florida), week 2; Industrial and systems engineering courses (Georgia Tech), ISYE 4009; Core competencies in ergonomics (Board of Certification in Professional Ergonomics), item 1.4.
+- After ***Human Factors***: you look for what the person must notice, decide and do.
+
+**Hearing, Touch, and Balance**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: MIT 16.400 Human Factors Engineering, lectures 6, 14; Human Factors in System Design course (University of Florida), week 4; Human Factors in Engineering and Design course (University of Colorado Boulder), module 1; Human Factors in Engineering course (Purdue University); Handbook of Human Factors and Ergonomics, 5th edition (Salvendy and Karwowski), chapter 3.
+- After ***Human Factors***: these senses also start information processing.
+
+**Signal Detection and Vigilance**, row 1. It needs only the main tree. Source: Engineering Psychology and Human Performance (Wickens, Helton, Hollands and Banbury), chapter 3; Human Factors in System Design course (University of Florida), weeks 4 to 5; Human Factors in Engineering and Design course (University of Colorado Boulder), module 2; Human Factors in Engineering course (Purdue University).
+- After ***Human Factors***: it describes one decision step.
+- After ***Statistics***: signal and noise are two normal curves.
+
+**Memory and Skill Learning**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: Engineering Psychology and Human Performance (Wickens, Helton, Hollands and Banbury), chapter 8; Human Factors in Engineering and Design course (University of Colorado Boulder), module 2; Human Factors in Engineering course (Purdue University).
+- After ***Human Factors***: it goes deeper into remembering.
+
+**Whole-Body and Hand-Arm Vibration**, row 1. It needs only the main tree. Source: Industrial and Systems Engineering Body of Knowledge (IISE), section 6.10.8; Handbook of Human Factors and Ergonomics, 5th edition (Salvendy and Karwowski), chapter 19; Introduction to Human Factors and Ergonomics (Bridger), chapter 11; Human Factors Engineering (IIT Kharagpur), week 8; Human Factors in Engineering and Design course (University of Colorado Boulder), module 3.
+- After ***Ergonomics***: it goes deeper into workplace vibration.
+
+**Human Factors Research Methods**, row 2. It needs only the main tree, but must come before the topics that build on it. Source: Engineering Psychology and Human Performance (Wickens, Helton, Hollands and Banbury), chapter 2; MIT 16.400 Human Factors Engineering, lectures 4 to 5; Human Factors in System Design course (University of Florida), week 3; Human Factors in Engineering course (Purdue University); Core competencies in ergonomics (Board of Certification in Professional Ergonomics), item 1.1.
+- After ***Human Factors***: the main topic gives the questions to study.
+- After ***Hypothesis Testing***: tests show whether a difference is real.
+
+**Attention and Multitasking**, row 2. It needs only the main tree, but must come before the topics that build on it. Source: Engineering Psychology and Human Performance (Wickens, Helton, Hollands and Banbury), chapters 4, 11; MIT 16.400 Human Factors Engineering, lecture 18; Human Factors in Engineering and Design course (University of Colorado Boulder), module 2; Human Factors in Engineering course (Purdue University).
+- After ***Human Factors***: it goes deeper into one limit of information processing.
+
+**Human Decision Making**, row 2. Must be outside Memory and Skill Learning (row 1). Source: Engineering Psychology and Human Performance (Wickens, Helton, Hollands and Banbury), chapter 9; Handbook of Human Factors and Ergonomics, 5th edition (Salvendy and Karwowski), chapter 6; Industrial and systems engineering courses (Georgia Tech), ISYE 6223; Human Factors in System Design course (University of Florida), weeks 6 to 7; MIT 16.400 Human Factors Engineering, lecture 17; Human Factors in Engineering course (Purdue University).
+- After **Memory and Skill Learning**: people often decide by comparing with remembered cases.
+
+**Training System Design**, row 2. Must be outside Memory and Skill Learning (row 1). Source: Handbook of Human Factors and Ergonomics, 5th edition (Salvendy and Karwowski), chapter 16; Core competencies in ergonomics (Board of Certification in Professional Ergonomics), items 1.7, 2.8; Human factors course (University of Texas at Austin), week 8.
+- After **Memory and Skill Learning**: practice is planned from how skill grows.
+- After **Task Analysis**: the content comes from the task.
+
+**Work Physiology and Fatigue**, row 2. It needs only the main tree, but must come before the topics that build on it. Source: Industrial and Systems Engineering Body of Knowledge (IISE), section 6.4; Introduction to Human Factors and Ergonomics (Bridger), chapters 7 to 8; Human Factors Engineering (IIT Kharagpur), week 3; Ergonomics for Beginners (IIT Guwahati), lecture 7; NCEES PE Industrial and Systems, item 4I.
+- After ***Ergonomics***: muscles need energy and oxygen to keep working.
+
+**Noise Exposure and Hearing Protection**, row 2. Must be outside Hearing, Touch, and Balance (row 1). Source: Industrial and Systems Engineering Body of Knowledge (IISE), sections 6.10.2 to 6.10.7; Handbook of Human Factors and Ergonomics, 5th edition (Salvendy and Karwowski), chapter 18; Introduction to Human Factors and Ergonomics (Bridger), chapter 11; Human Factors Engineering (IIT Kharagpur), week 9; NCEES PE Industrial and Systems, item 4H.
+- After **Hearing, Touch, and Balance**: damage depends on how the ear works.
+- After ***Ergonomics***: it goes deeper into workplace noise.
+
+**Auditory and Tactile Displays**, row 3. Must be outside Attention and Multitasking (row 2). Source: Industrial and Systems Engineering Body of Knowledge (IISE), section 6.12.3; Human Factors in Engineering course (Purdue University); Human Factors in Simple and Complex Systems (Proctor and Van Zandt), chapter 8.
+- After **Hearing, Touch, and Balance**: signals must be easy to hear or feel.
+- After **Attention and Multitasking**: they work because attention can move to another sense.
+
+**Warnings and Hazard Communication**, row 3. Must be outside Attention and Multitasking (row 2). Source: Handbook of Human Factors and Ergonomics, 5th edition (Salvendy and Karwowski), chapter 24; Core competencies in ergonomics (Board of Certification in Professional Ergonomics), item 2.2; Introduction to Human Factors and Ergonomics for Engineers (Lehto and Landry), chapter 17.
+- After **Attention and Multitasking**: a warning must first be noticed.
+- After **Memory and Skill Learning**: it must match what people already know.
+
+**Mental Workload Assessment**, row 3. Must be outside Attention and Multitasking (row 2). Source: Industrial and Systems Engineering Body of Knowledge (IISE), section 6.13.2; Handbook of Human Factors and Ergonomics, 5th edition (Salvendy and Karwowski), chapter 7; Engineering Psychology and Human Performance (Wickens, Helton, Hollands and Banbury), chapter 12; Human Factors in Engineering and Design course (University of Colorado Boulder), module 3; MIT 16.400 Human Factors Engineering, lecture 18; Human Factors in Engineering course (Purdue University).
+- After **Attention and Multitasking**: workload comes from limited attention.
+- After **Human Factors Research Methods**: measures need a fair test.
+
+**Situation Awareness**, row 3. Must be outside Attention and Multitasking (row 2). Source: Handbook of Human Factors and Ergonomics, 5th edition (Salvendy and Karwowski), chapter 17; MIT 16.400 Human Factors Engineering, lecture 15; Human Factors in System Design course (University of Florida), week 6; Human Factors in Engineering course (Purdue University); Core competencies in ergonomics (Board of Certification in Professional Ergonomics), item 1.5.
+- After **Attention and Multitasking**: you must first notice events.
+- After **Memory and Skill Learning**: you then hold and combine them in memory.
+
+**Human Error**, row 3. Must be outside Attention and Multitasking (row 2). Source: Industrial and Systems Engineering Body of Knowledge (IISE), sections 6.13.3 to 6.13.4; Handbook of Human Factors and Ergonomics, 5th edition (Salvendy and Karwowski), chapter 20; Human Factors in System Design course (University of Florida), week 9; Cognitive Ergonomics (IIT Roorkee), week 3; Ergonomics for Beginners (IIT Guwahati), lecture 27; Human Reliability Analysis course (University of Maryland); Human Factors in Engineering course (Purdue University).
+- After **Task Analysis**: an error is a step that differs from the task.
+- After **Memory and Skill Learning**: lapses come from memory.
+- After **Attention and Multitasking**: slips come from attention.
+
+**Occupational Biomechanics**, row 3. It needs only the main tree, but must come before the topics that build on it. Source: Industrial and Systems Engineering Body of Knowledge (IISE), sections 6.4.2, 6.7.1; Handbook of Human Factors and Ergonomics, 5th edition (Salvendy and Karwowski), chapter 12; Introduction to Human Factors and Ergonomics (Bridger), chapter 2; Applied Ergonomics (IIT Kanpur), week 11; NCEES PE Industrial and Systems, item 4I.
+- After ***Ergonomics***: it calculates the forces that the main topic introduces.
+
+**Sleep and Shift Work**, row 3. Must be outside Work Physiology and Fatigue (row 2). Source: MIT 16.400 Human Factors Engineering, lecture 19; Human Factors Engineering (IIT Kharagpur), week 11; Core competencies in ergonomics (Board of Certification in Professional Ergonomics), items 1.3, 2.4.
+- After **Work Physiology and Fatigue**: sleep loss adds to the fatigue from work.
+
+**Working in Heat and Cold**, row 3. Must be outside Work Physiology and Fatigue (row 2). Source: Industrial and Systems Engineering Body of Knowledge (IISE), section 6.5; Introduction to Human Factors and Ergonomics (Bridger), chapter 9; Human Factors Engineering (IIT Kharagpur), week 8; Human Factors in Engineering and Design course (University of Colorado Boulder), module 3; Human Factors in Engineering course (Purdue University).
+- After **Work Physiology and Fatigue**: physical work makes body heat.
+
+**Human-Centered Systems Design**, row 4. Must be outside Task Analysis (row 1). Source: Industrial and Systems Engineering Body of Knowledge (IISE), section 6.12.1; Handbook of Human Factors and Ergonomics, 5th edition (Salvendy and Karwowski), chapter 2; Core competencies in ergonomics (Board of Certification in Professional Ergonomics), item 2.1; Applied Ergonomics (IIT Kanpur), week 2.
+- After **Task Analysis**: requirements come from the tasks people must do.
+
+**Visual Perception**, row 4. It needs only the main tree, but must come before the topics that build on it. Source: MIT 16.400 Human Factors Engineering, lectures 1 to 2; Human Factors in System Design course (University of Florida), week 3; Human Factors in Engineering and Design course (University of Colorado Boulder), module 1; Human Factors in Engineering course (Purdue University); Handbook of Human Factors and Ergonomics, 5th edition (Salvendy and Karwowski), chapter 3; Introduction to Human Factors and Ergonomics (Bridger), chapter 10.
+- After ***Human Factors***: seeing is the first step of information processing.
+
+**Movement and Manual Control**, row 4. It needs only the main tree, but must come before the topics that build on it. Source: MIT 16.400 Human Factors Engineering, lectures 9 to 10, 21; Handbook of Human Factors and Ergonomics, 5th edition (Salvendy and Karwowski), chapter 4; Engineering Psychology and Human Performance (Wickens, Helton, Hollands and Banbury), chapter 6; Human Factors in System Design course (University of Florida), week 8; Human Factors in Engineering course (Purdue University).
+- After ***Human Factors***: it goes deeper into the action step.
+
+**Team Performance**, row 4. Must be outside Situation Awareness (row 3). Source: Handbook of Human Factors and Ergonomics, 5th edition (Salvendy and Karwowski), chapter 15; Human Factors in System Design course (University of Florida), week 13; Human factors course (University of Texas at Austin), week 8.
+- After ***Organizational Behavior***: the main topic introduces how groups work.
+- After **Situation Awareness**: a team needs a shared picture.
+
+**Human Reliability Analysis**, row 4. Must be outside Human Error (row 3). Source: Handbook of Human Factors and Ergonomics, 5th edition (Salvendy and Karwowski), chapter 20; Human Reliability Analysis course (University of Maryland); Human factors course (University of Texas at Austin), week 9; Human Factors in Engineering course (Purdue University).
+- After **Human Error**: you must first name the possible errors.
+- After ***Reliability***: the chances combine like those of parts.
+
+**Manual Handling Assessment**, row 4. Must be outside Occupational Biomechanics (row 3). Source: Industrial and Systems Engineering Body of Knowledge (IISE), section 6.7; Handbook of Human Factors and Ergonomics, 5th edition (Salvendy and Karwowski), chapters 22 to 23; Introduction to Human Factors and Ergonomics (Bridger), chapter 6; Human Factors Engineering (IIT Kharagpur), week 4; NCEES PE Industrial and Systems, item 4H.
+- After **Occupational Biomechanics**: one limit is the force on the back.
+- After **Work Physiology and Fatigue**: another is the energy used.
+
+**Repetitive Work and Upper-Limb Disorders**, row 4. Must be outside Occupational Biomechanics (row 3). Source: Industrial and Systems Engineering Body of Knowledge (IISE), section 6.6; Introduction to Human Factors and Ergonomics (Bridger), chapter 5; Human Factors Engineering (IIT Kharagpur), week 6; NCEES PE Industrial and Systems, item 4H; Human Factors in Engineering course (Purdue University).
+- After **Occupational Biomechanics**: the damage depends on force, posture and repetition.
+
+**Sociotechnical and Participatory Design**, row 4. It needs only the main tree, but must come before the topics that build on it. Source: Industrial and Systems Engineering Body of Knowledge (IISE), sections 6.2.1 to 6.2.3; Handbook of Human Factors and Ergonomics, 5th edition (Salvendy and Karwowski), chapter 8; Core competencies in ergonomics (Board of Certification in Professional Ergonomics), item 1.2; Ergonomics for Beginners (IIT Guwahati); Human Factors in Engineering course (Purdue University).
+- After ***Ergonomics***: it goes deeper into macroergonomics.
+- After ***Organizational Behavior***: change depends on groups and culture.
+
+**Usability Evaluation**, row 5. Must be outside Human-Centered Systems Design (row 4). Source: Handbook of Human Factors and Ergonomics, 5th edition (Salvendy and Karwowski), chapters 37 to 38; Introduction to Human Factors and Ergonomics (Bridger), chapter 14; Industrial and systems engineering courses (Georgia Tech), ISYE 4009; Cognitive Ergonomics (IIT Roorkee), week 2; Core competencies in ergonomics (Board of Certification in Professional Ergonomics), item 3.1.
+- After **Human Factors Research Methods**: a user test is a small study with people.
+- After **Human-Centered Systems Design**: it tests the prototypes of the design process.
+
+**Visual Display Design**, row 5. Must be outside Visual Perception (row 4). Source: Industrial and Systems Engineering Body of Knowledge (IISE), section 6.12.2; Introduction to Human Factors and Ergonomics (Bridger), chapter 13; Engineering Psychology and Human Performance (Wickens, Helton, Hollands and Banbury), chapters 4 to 5; Human Factors in System Design course (University of Florida), weeks 7 to 8; MIT 16.400 Human Factors Engineering, lecture 7; Handbook of Human Factors and Ergonomics, 5th edition (Salvendy and Karwowski), chapters 35 to 36; Human factors course (University of Texas at Austin), week 12.
+- After **Visual Perception**: the size and color must be easy to see.
+- After **Attention and Multitasking**: the layout must guide attention.
+
+**Human-Automation Interaction**, row 5. Must be outside Mental Workload Assessment (row 3). Source: Handbook of Human Factors and Ergonomics, 5th edition (Salvendy and Karwowski), chapters 28, 52, 44; Engineering Psychology and Human Performance (Wickens, Helton, Hollands and Banbury), chapter 13; Human Factors in System Design course (University of Florida), weeks 10 to 11; MIT 16.400 Human Factors Engineering, lecture 15; Human factors course (University of Texas at Austin), week 9; Industrial and systems engineering courses (Georgia Tech), ISYE 6224.
+- After **Mental Workload Assessment**: automation changes workload.
+- After **Situation Awareness**: people who only watch can lose the picture.
+- After **Human Decision Making**: trust is a judgment under uncertainty.
+
+**Human Performance Models**, row 5. Must be outside Movement and Manual Control (row 4). Source: Handbook of Human Factors and Ergonomics, 5th edition (Salvendy and Karwowski), chapters 26 to 27; Industrial and systems engineering courses (Georgia Tech), ISYE 6215, 7790; Introduction to Human Factors and Ergonomics for Engineers (Lehto and Landry), chapters 8, 12.
+- After **Human Decision Making**: the model needs decision rules.
+- After **Movement and Manual Control**: it also needs movement times.
+
+**Accident Investigation**, row 5. Must be outside Human Error (row 3). Source: Handbook of Human Factors and Ergonomics, 5th edition (Salvendy and Karwowski), chapter 32; Introduction to Human Factors and Ergonomics (Bridger), chapter 15; Human factors course (University of Texas at Austin), week 13; Human Factors in System Design course (University of Florida), week 11; Making Sense of Accidents course (University of Toronto).
+- After **Human Error**: it traces errors back to the system.
+
+**Applied Anthropometry**, row 5. It needs only the main tree, but must come before the topics that build on it. Source: Industrial and Systems Engineering Body of Knowledge (IISE), sections 6.3.3 to 6.3.6; Handbook of Human Factors and Ergonomics, 5th edition (Salvendy and Karwowski), chapter 11; Introduction to Human Factors and Ergonomics (Bridger), chapter 3; MIT 16.400 Human Factors Engineering, lecture 20; Human Factors Engineering (IIT Kharagpur), week 2; Applied Ergonomics (IIT Kanpur), week 3; Ergonomics for Beginners (IIT Guwahati), lectures 8 to 14; NCEES PE Industrial and Systems, item 4L.
+- After ***Ergonomics***: the main topic introduces body measurements.
+- After ***Statistics***: sizes are chosen with percentiles.
+
+**Lighting and the Visual Environment**, row 5. Must be outside Visual Perception (row 4). Source: Industrial and Systems Engineering Body of Knowledge (IISE), sections 6.9.2 to 6.9.5; Introduction to Human Factors and Ergonomics (Bridger), chapter 10; Human Factors Engineering (IIT Kharagpur), week 7; Human Factors in Engineering and Design course (University of Colorado Boulder), module 3; Human Factors in Engineering course (Purdue University).
+- After **Visual Perception**: the need for light depends on how the eye works.
+- After ***Ergonomics***: it goes deeper into workplace lighting.
+
+**Ergonomics Programs and Audits**, row 5. Must be outside Manual Handling Assessment (row 4). Source: Industrial and Systems Engineering Body of Knowledge (IISE), sections 6.1.3 to 6.1.4; Handbook of Human Factors and Ergonomics, 5th edition (Salvendy and Karwowski), chapters 33 to 34; Human Factors in Engineering course (Purdue University).
+- After **Manual Handling Assessment**: risky lifting jobs are found this way.
+- After **Repetitive Work and Upper-Limb Disorders**: so are risky repeated tasks.
+- After **Sociotechnical and Participatory Design**: a program needs managers and workers.
+- After ***Types of Cost***: the main topic explains how to compare costs.
+
+**Controls and Compatibility**, row 6. Must be outside Visual Display Design (row 5). Source: Industrial and Systems Engineering Body of Knowledge (IISE), sections 6.12.4 to 6.12.5; Introduction to Human Factors and Ergonomics (Bridger), chapter 13; Engineering Psychology and Human Performance (Wickens, Helton, Hollands and Banbury), chapter 10; Human Factors in System Design course (University of Florida), week 8; Human Factors in Engineering and Design course (University of Colorado Boulder), module 4; Human Factors in Engineering course (Purdue University).
+- After **Movement and Manual Control**: size and distance follow movement laws.
+- After **Visual Display Design**: a control must match its display.
+
+**Interface and Interaction Design**, row 6. Must be outside Visual Display Design (row 5). Source: Industrial and systems engineering courses (Georgia Tech), ISYE 4009; Handbook of Human Factors and Ergonomics, 5th edition (Salvendy and Karwowski), chapter 36; Core competencies in ergonomics (Board of Certification in Professional Ergonomics), item 2.3; Cognitive Ergonomics (IIT Roorkee), week 2.
+- After **Human-Centered Systems Design**: it is a human-centered process.
+- After **Visual Display Design**: the screen is a visual display.
+
+**Resilience Engineering**, row 6. Must be outside Accident Investigation (row 5). Source: Human Factors in System Design course (University of Florida), weeks 12 to 14; Making Sense of Accidents course (University of Toronto).
+- After **Accident Investigation**: it answers the limits of simple accident models.
+
+**Design for Diverse Users**, row 6. Must be outside Applied Anthropometry (row 5). Source: Industrial and Systems Engineering Body of Knowledge (IISE), sections 6.3.7, 6.2.5; Handbook of Human Factors and Ergonomics, 5th edition (Salvendy and Karwowski), chapters 46 to 49; Core competencies in ergonomics (Board of Certification in Professional Ergonomics), item 1.1.
+- After **Applied Anthropometry**: designing for the average person or the usual percentiles leaves some people out.
+
+**Seated and Standing Work**, row 6. Must be outside Applied Anthropometry (row 5). Source: Industrial and Systems Engineering Body of Knowledge (IISE), section 6.8; Introduction to Human Factors and Ergonomics (Bridger), chapter 4; Human Factors Engineering (IIT Kharagpur), weeks 5 to 6; Ergonomics for Beginners (IIT Guwahati), lectures 15 to 18; Handbook of Human Factors and Ergonomics, 5th edition (Salvendy and Karwowski), chapter 14.
+- After **Applied Anthropometry**: heights and reach come from body sizes.
+- After **Occupational Biomechanics**: posture changes the load on the back.
 

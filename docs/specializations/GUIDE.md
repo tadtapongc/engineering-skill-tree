@@ -67,6 +67,8 @@ Industrial and Systems is the sixth major. NCEES has one Industrial and Systems 
 |---|---|
 | Operations Research | No exam. Sources for each topic are in [operations-research.txt](industrial/operations-research.txt) |
 | Quality and Reliability | No exam. Sources for each topic are in [quality-reliability.txt](industrial/quality-reliability.txt) |
+| Supply Chain | No exam. Sources for each topic are in [supply-chain.txt](industrial/supply-chain.txt) |
+| Human Factors and Ergonomics | No exam. Sources for each topic are in [human-factors.txt](industrial/human-factors.txt) |
 
 Without an exam, the coverage script cannot be used. Instead, leave out `url` and `alsoOnExam`'s topics in the data, and give each topic its sources. The app then shows "About the sources" in place of "Also on this exam", and a test checks that two publishers name each topic.
 

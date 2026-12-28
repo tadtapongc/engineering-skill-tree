@@ -7,7 +7,6 @@ import { specializations } from "../src/data/index.ts";
 
 const ACROSS = 170;
 const OUTWARD = 150;
-const STEPS = 60_000;
 
 let seed = 1;
 const random = () => {
@@ -22,8 +21,11 @@ for (const { name, topics } of specializations) {
   const links = topics.flatMap((topic, to) => topic.needs.flatMap((id) => (index.has(id) ? [[index.get(id)!, to]] : [])));
   const depth = topics.map(() => 0);
   for (let pass = 0; pass < count; pass++) for (const [from, to] of links) depth[to] = Math.max(depth[to], depth[from] + 1);
-  const columns = Math.ceil(Math.sqrt(count * 1.4));
-  const rows = Math.max(Math.max(...depth) + 1, Math.ceil(count / columns));
+  // A big specialization gets spare places and a longer search, or its links tangle.
+  const big = count > 30;
+  const steps = big ? 240_000 : 60_000;
+  const columns = Math.ceil(Math.sqrt(count * 1.4)) + (big ? 1 : 0);
+  const rows = Math.max(Math.max(...depth) + 1, Math.ceil(count / columns)) + (big ? 1 : 0);
   // Odd rows shift by half a column so links do not run straight through the row between.
   const slots = Array.from({ length: columns * rows }, (_, slot) => {
     const row = Math.floor(slot / columns);
@@ -63,8 +65,8 @@ for (const { name, topics } of specializations) {
     // Entries past `count` are the empty places.
     const at = slots.map((_, i) => i);
     let now = cost(at);
-    for (let step = 0; step < STEPS; step++) {
-      const heat = 20 * (1 - step / STEPS) ** 3 + 0.01;
+    for (let step = 0; step < steps; step++) {
+      const heat = 20 * (1 - step / steps) ** 3 + 0.01;
       const i = Math.floor(random() * count);
       const j = Math.floor(random() * at.length);
       [at[i], at[j]] = [at[j], at[i]];

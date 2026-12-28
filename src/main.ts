@@ -71,9 +71,7 @@ MAJORS.forEach((major, i) => {
   const wide = own.length % 2 === 1 && own[(own.length - 1) / 2].name.length > 8;
   // A very wide last button of two would cover the end of the name, so the name moves toward the first button.
   const crowded = own.length === 2 && own[1].name.length > 25;
-  // A long name between two buttons moves away from the first one, which covers more of the name's line.
-  const long = own.length === 2 && major.name.length > 20;
-  const beside = crowded ? 42 : long ? 55 : own.length % 2 === 0 || Math.abs(Math.cos(middle)) < 0.5 ? 50 : wide ? 100 / Math.max(own.length, 3) : 43;
+  const beside = crowded ? 42 : own.length % 2 === 0 || Math.abs(Math.cos(middle)) < 0.5 ? 50 : wide ? 100 / Math.max(own.length, 3) : 43;
   draw("textPath", { href: `#arc-${major.id}`, startOffset: `${flip ? 100 - beside : beside}%` }, text).textContent = major.name;
   wedges.set(major.id, group);
 });
@@ -85,13 +83,15 @@ const places = new Map<Specialization, Place>();
 for (const [i, major] of MAJORS.entries()) {
   const own = specializations.filter((specialization) => specialization.major === major.id);
   const badges: { x: number; y: number; width: number; height: number }[] = [];
+  // Four buttons leave no gap wide enough for a long name, so they all stand further out, clear of it.
+  const start = badgeRadius + (own.length === 4 && major.name.length > 20 ? badgeRoom : 0);
   own.forEach((specialization, k) => {
     const angle = i * sector - Math.PI / 2 + ((k + 0.5) / own.length - 0.5) * sector;
     const [ux, uy] = [Math.cos(angle), Math.sin(angle)];
     const lines = wrap(specialization.name, 17);
     const width = Math.max(...lines.map((line) => line.length)) * 42.5 + 70;
     const height = lines.length * 80 + 40;
-    let out = badgeRadius;
+    let out = start;
     const touches = (other: (typeof badges)[number]) =>
       Math.abs(other.x - out * ux) < (other.width + width) / 2 + 20 && Math.abs(other.y - out * uy) < (other.height + height) / 2 + 20;
     while (out < badgeRadius + badgeRoom && badges.some(touches)) out += 10;
