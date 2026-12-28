@@ -45,7 +45,7 @@ export default {
       ["ISO 9001", "the best-known international standard for a quality system", "peind 5D Quality systems; cqe II.C Domestic and International Standards and Specifications"],
       ["Types of audit", "checks of a product, a process or a whole system", "cqe II.D.1 Types and purpose of quality audits"],
       ["First-, second- and third-party audits", "checks by yourself, by a customer or by an independent body", "cqe II.D.1 Types and purpose of quality audits"],
-      ["Audit steps", "plan, prepare, look for evidence, report and follow up", "cqe II.D.3 Quality audit planning, preparation, and execution"],
+      ["Audit steps", "plan, prepare, look for evidence, report and follow up", "cqe II.D.3 Quality audit planning, preparation, and execution; II.D.4 Audit reporting and follow up"],
       ["Benchmarking", "comparing your work with the best you can find", "peind 5D benchmarking"],
     ],
     goals: [
@@ -132,7 +132,7 @@ export default {
       ["Principal components chart", "watching a few combined values instead of many", "nist 6.3.4.2 Principal Components Control Charts"],
       ["Multivariate EWMA chart", "finding small shifts in several values", "nist 6.3.4.3 Multivariate EWMA Charts"],
       ["Short-run chart", "charting the difference from target so that small batches can share a chart", "cqe VI.G.7 Short-run SPC"],
-      ["Linked samples", "data where each value depends on the one before, which causes false alarms", "montgomery Chapter 10 Other Univariate Statistical Process Monitoring and Control Techniques"],
+      ["Autocorrelation", "when each value depends on the ones before it, which causes false alarms", "montgomery Chapter 10 Other Univariate Statistical Process Monitoring and Control Techniques"],
     ],
     goals: [
       "explain how two values can each look normal but be wrong together",
@@ -145,8 +145,9 @@ export default {
     learn: [
       ["Producer's and consumer's risk", "the chance of rejecting a good batch, and of accepting a bad one", "cqe III.C.1 producer's and consumer's risk"],
       ["Acceptable quality level (AQL)", "the worst average quality that is still accepted most of the time", "cqe III.C.2 Definitions of AQL, LTPD, AOQ, AOQL"],
-      ["Tolerance percent defective (LTPD)", "a bad quality level that the plan should almost always reject", "cqe III.C.2 Definitions of AQL, LTPD, AOQ, AOQL"],
-      ["Average outgoing quality", "the quality after bad batches are fully checked", "cqe III.C.2 Definitions of AQL, LTPD, AOQ, AOQL"],
+      ["Lot tolerance percent defective (LTPD)", "a bad quality level that the plan should almost always reject", "cqe III.C.2 Definitions of AQL, LTPD, AOQ, AOQL"],
+      ["Average outgoing quality", "the average quality after rejected batches are fully checked and bad items replaced", "cqe III.C.2 Definitions of AQL, LTPD, AOQ, AOQL"],
+      ["Average outgoing quality limit (AOQL)", "the worst value that this average can reach under a plan", "cqe III.C.2 Definitions of AQL, LTPD, AOQ, AOQL"],
       ["Single sampling plan", "one sample and one decision", "nist 6.2.3 How do you Choose a Single Sampling Plan"],
       ["Double and multiple sampling", "taking another sample when the first is not clear", "nist 6.2.4 What is Double Sampling; 6.2.5 What is Multiple Sampling"],
       ["Sequential sampling", "deciding after each item", "nist 6.2.6 What is a Sequential Sampling Plan"],
@@ -196,7 +197,7 @@ export default {
   lifedist: {
     what: "Some parts fail early, some at random and some from age. The shape of the failure rate tells you which model of life to use.",
     learn: [
-      ["Hazard function", "the failure rate at each age, for items that still work", "nist 8.1.2.3 Failure (or hazard) rate"],
+      ["Hazard function", "the failure rate written as a function of age", "nist 8.1.2.3 Failure (or hazard) rate"],
       ["Links between life functions", "changing between the failure rate, the chance of survival and the spread of lifetimes", "elsayed Chapter 1 Reliability And Hazard Functions"],
       ["Constant failure rate model", "random failures with no effect of age", "iitrel Week 2 Constant Failure Rates Models"],
       ["Weibull shape and scale", "the shape shows early, random or wear-out failure; the scale shows typical life", "nist 8.1.6.2 Weibull"],
@@ -220,8 +221,8 @@ export default {
       ["Maximum likelihood", "choosing the values that make the data most likely", "nist 8.4.1.2 Maximum likelihood estimation"],
       ["Tests of the model", "checking that the chosen model fits", "nist 8.2.3 How can you test reliability model assumptions"],
       ["Confidence limits for life", "a range for the true life or for the chance of survival", "cre III.A.7 Confidence and tolerance intervals"],
-      ["Tolerance interval", "a range that holds a chosen share of all items", "cre III.A.7 Confidence and tolerance intervals; nist 7.2.6 What intervals contain a fixed percentage of the population values"],
-      ["Competing failure modes", "separating the data by cause before fitting", "nist 8.1.8.1 Competing risk model"],
+      ["Tolerance interval", "a range that holds a chosen share of all items, with a chosen confidence", "cre III.A.7 Confidence and tolerance intervals; nist 7.2.6 What intervals contain a fixed percentage of the population values"],
+      ["Competing failure modes", "fitting each cause alone, and counting items that failed from another cause as unfailed", "nist 8.1.8.1 Competing risk model"],
     ],
     goals: [
       "plot test data with unfailed items and read the model values",
@@ -254,7 +255,7 @@ export default {
       ["Homogeneous Poisson process", "repeated failures at a steady rate", "nist 8.1.7.1 Homogeneous Poisson Process (HPP)"],
       ["Power law process", "repeated failures at a rate that rises or falls with age", "nist 8.1.7.2 Non-Homogeneous Poisson Process (NHPP) - power law"],
       ["Expected number of failures", "how many failures to plan for in a period", "elsayed Chapter 9 Renewal Processes And Expected Number Of Failures"],
-      ["Good as new or bad as old", "whether a repair renews the item or only restarts it", "elsayed Chapter 9 Renewal Processes And Expected Number Of Failures"],
+      ["Good as new or bad as old", "whether a repair renews the item or leaves its age unchanged", "elsayed Chapter 9 Renewal Processes And Expected Number Of Failures"],
       ["Mean time to repair", "the average time to bring an item back", "cre I.B.1 mean time to repair [MTTR]"],
       ["Inherent, achieved and operational availability", "ready time counted without planned service, with it, and with all waiting", "cre I.B.1 operational availability, achieved availability, and inherent availability"],
       ["Trend test", "checking whether a machine is getting better or worse", "nist 8.2.3.4 Trend tests"],
@@ -286,7 +287,7 @@ export default {
       ["Failure mechanism", "the physical or chemical process that damages a part", "cre IV.C.2 Physics of failure and failure mechanisms"],
       ["Overstress and wear-out", "one load that is too high, or damage that builds up slowly", "elsayed Chapter 7 Physics Of Failures"],
       ["Corrosion damage", "metal lost to a reaction with its surroundings", "cre IV.C.2 corrosion"],
-      ["Damage from repeated loads", "small cracks that grow a little with every cycle", "cre IV.C.3 S-N curve"],
+      ["Fatigue and the S-N curve", "small cracks grow under repeated loads; the curve shows how many cycles a part survives at each load", "cre IV.C.3 S-N curve"],
       ["Creep and deformation", "slow change of shape under load and heat", "cre IV.C.2 excessive deformation, creep"],
       ["Delamination", "layers that come apart, as in chips and composites", "cre IV.C.2 delamination"],
       ["Coffin-Manson model", "life under repeated heating and cooling", "cre IV.C.3 Coffin-Manson model for temperature cyclic stress"],
@@ -354,11 +355,11 @@ export default {
     what: "First versions fail often. Each test finds faults, each fix removes some, and the improvement can be measured.",
     learn: [
       ["Test, analyze and fix", "a cycle that finds a fault and removes its cause", "cre IV.A.1 Test, Analyze, and Fix (TAAF)"],
-      ["Duane plot", "a graph where steady improvement makes a straight line", "nist 8.1.9.2 Duane plots"],
-      ["Crow-AMSAA model", "a power law model for failures during development", "cre I.A.9 Duane growth model, and Crow-AMSAA Model"],
+      ["Duane plot", "a graph with logarithmic scales where steady improvement makes a straight line", "nist 8.1.9.2 Duane plots"],
+      ["Crow-AMSAA model", "estimating from failure times how fast a design improves", "cre I.A.9 Duane growth model, and Crow-AMSAA Model"],
       ["Growth plan", "the reliability expected at each stage of testing", "cre IV.A.1 growth plan"],
       ["Test time needed", "how long to test before the target is reached", "nist 8.3.1.3 Reliability growth (Duane model)"],
-      ["Reliability at the end of the test", "the rate now, not the average over the whole test", "nist 8.4.5.2 Power law (Duane) model"],
+      ["Failure rate at the end of the test", "the rate now, not the average over the whole test", "nist 8.4.5.2 Power law (Duane) model"],
     ],
     goals: [
       "plot failures during development and read the trend",
@@ -393,7 +394,7 @@ export default {
       ["Event tree analysis", "branches for each safety step, with a chance on each branch", "hbni Week 4 Reliability Block Diagram, Fault Tree, Event Tree Analysis"],
       ["Calculating a fault tree", "turning gates and basic chances into the chance of the top event", "cre II.B.1 Fault tree analysis (FTA)"],
       ["Risk matrix", "a table of how likely and how serious each event is", "cre II.B.5 Risk matrix"],
-      ["Uncertainty of a risk", "a range for the result, often found by simulation", "hbni Week 9 Monte - Carlo Approach for uncertainty"],
+      ["Epistemic and aleatory uncertainty", "what we do not know yet, and what is truly random; simulation shows the effect of both", "hbni Week 9 Epistemic and Aleatory uncertainty"],
       ["As low as reasonably practicable (ALARP)", "reducing risk until more effort is out of proportion", "cre II.C As Low As Reasonably Practical (ALARP)"],
     ],
     goals: [
@@ -403,9 +404,9 @@ export default {
     ],
   },
   maintopt: {
-    what: "Service too often and you waste money. Service too rarely and the machine breaks, so there is a best time in between.",
+    what: "Service too often wastes money, and service too rarely lets worn parts fail. For parts that wear out, there is a best time in between.",
     learn: [
-      ["Corrective, preventive and predictive maintenance", "after a failure, on a plan, or when signs appear", "peind 5G Maintenance procedures (e.g., reactive, preventive, predictive)"],
+      ["Corrective, preventive and predictive maintenance", "after a failure, on a schedule, or when data predicts a failure", "peind 5G Maintenance procedures (e.g., reactive, preventive, predictive)"],
       ["Age replacement", "replacing an item at a set age or when it fails", "elsayed Chapter 10 Maintenance And Inspection"],
       ["Block replacement", "replacing all similar items on fixed dates", "iise 5.5.4.5 Group replacement"],
       ["Best service interval", "the time with the lowest cost per hour of use", "cre V.C.2 optimum PM intervals"],
@@ -424,8 +425,8 @@ export default {
     what: "A warranty is a promise that costs money later. Data from returned products shows how much, and which faults to fix first.",
     learn: [
       ["Types of warranty", "free replacement, or a refund that falls with age", "elsayed Chapter 11 Warranty Models"],
-      ["Warranty claims data", "returns by month of sale and month of failure", "cre III.B.1 Sources and uses of reliability data"],
-      ["Nevada chart", "a table that shows shipped and returned items by month", "cre III.B.2 Nevada chart analysis"],
+      ["Warranty claims data", "records of each return: sale date, failure date, fault and repair cost", "cre III.B.1 Sources and uses of reliability data"],
+      ["Nevada chart", "a table that shows how many items from each month of sale came back in each later month", "cre III.B.2 Nevada chart analysis"],
       ["Predicting claims", "using a life model to estimate future returns", "elsayed Chapter 11 Warranty Models"],
       ["Warranty cost", "expected claims multiplied by the cost of each one", "elsayed Chapter 11 Warranty Models"],
       ["Warranty period", "a length that customers like and the company can pay for", "elsayed Chapter 11 Warranty Models"],

@@ -24,9 +24,9 @@ export default {
     learn: [
       ["Matrix form of the simplex method", "writing each step with matrices", "hillier9 5.2 The Simplex Method in Matrix Form"],
       ["Revised simplex method", "keeping only the numbers that the next step needs", "hillier9 5.4 The Revised Simplex Method"],
-      ["Degeneracy", "steps that do not improve the answer, and rules that stop endless loops", "gtisye ISYE 6661 resolution of degeneracy"],
+      ["Degeneracy", "too many limits meet at one corner, so a step may change nothing or start a loop", "gtisye ISYE 6661 resolution of degeneracy"],
       ["Dual simplex method", "repairing an old answer quickly after a limit changes", "hillier9 7.1 The Dual Simplex Method"],
-      ["Upper bound technique", "handling simple maximum values without extra rows", "hillier9 7.3 The Upper Bound Technique"],
+      ["Upper bound technique", "handling the largest allowed value of each variable without adding extra limits", "hillier9 7.3 The Upper Bound Technique"],
       ["Parametric programming", "following the best plan while one number changes step by step", "hillier9 7.2 Parametric Linear Programming"],
       ["Complementary slackness", "a limit that is not used up has a price of zero", "iitdlp Module 5 Complementary slackness theorem"],
       ["Interior-point methods", "moving through the inside of the allowed region instead of along its edge", "hillier9 7.4 An Interior-Point Algorithm"],
@@ -77,7 +77,7 @@ export default {
       ["General integer variables", "whole numbers such as 3 trucks, not 3.4", "hillier9 11.1 Prototype Example"],
       ["Fixed-charge problem", "a cost you pay once if you use something at all", "iise 2.7 Fixed-charge problem"],
       ["Either-or and if-then rules", "turning a rule in words into limits", "iise 2.7 Either-or and if-then constraints"],
-      ["Set covering", "choosing the fewest places so that everyone is served", "iise 2.7 Set-covering and set-partitioning problems"],
+      ["Set covering and partitioning", "choosing the cheapest groups so that every item is covered, or covered exactly once", "iise 2.7 Set-covering and set-partitioning problems"],
       ["Facility location", "choosing which places to open and whom each one serves", "iitmlp Module 4 Location problems"],
       ["Bin packing", "fitting items into the fewest boxes", "iitmlp Module 6 Packing problems"],
     ],
@@ -111,13 +111,13 @@ export default {
       ["Subtour elimination", "limits that stop the answer from splitting into separate small loops", "iitmor Lecture 25 Branch and Bound Algorithms for TSP"],
       ["Nearest-neighbor tour", "a quick tour that always goes to the closest place next", "iitmor Lecture 26 Heuristics for TSP"],
       ["Improving a tour", "swapping links for as long as the tour gets shorter", "iitmor Lecture 27 Heuristics for TSP"],
-      ["Chinese postman problem", "the shortest walk that covers every street", "iitmor Lecture 28 Chinese Postman Problem"],
-      ["Vehicle routing problem", "sharing stops among trucks with limited room", "iitmor Lecture 29 Vehicle Routeing Problem"],
+      ["Chinese postman problem", "the shortest trip that covers every street and returns to the start", "iitmor Lecture 28 Chinese Postman Problem"],
+      ["Vehicle routing problem", "giving each stop to one of several trucks with limited room", "iitmor Lecture 29 Vehicle Routeing Problem"],
       ["School bus routing", "a real case with stops, seats and time limits", "iitmlp Module 11 School bus routeing and scheduling"],
     ],
     goals: [
       "build a tour of ten places and then improve it",
-      "split deliveries between two trucks with limited room",
+      "divide stops between two trucks with limited room",
       "tell a problem of visiting places from one of covering streets",
     ],
   },
@@ -138,7 +138,7 @@ export default {
     ],
   },
   metaheur: {
-    what: "A simple search stops at the first small hill it climbs. These methods accept some worse steps so that they can find a higher hill.",
+    what: "A simple search stops at the first small hill it climbs. These methods use memory, chance or groups of answers to keep searching for a higher one.",
     learn: [
       ["Local search", "making small changes and keeping the better ones", "hillier9 13.1 The Nature of Metaheuristics"],
       ["Local and global optimum", "the best nearby, and the best of all", "hillier9 13.1 The Nature of Metaheuristics"],
@@ -152,7 +152,7 @@ export default {
     goals: [
       "improve a job schedule with simulated annealing",
       "choose an escape rule for a search that gets stuck",
-      "compare two search methods fairly on the same problems",
+      "explain how simulated annealing decides to accept a worse answer",
     ],
   },
   dynprog: {
@@ -198,7 +198,7 @@ export default {
       ["Separable programming", "replacing each curve with short straight lines", "hillier9 12.8 Separable Programming"],
       ["Convex programming", "problems where a local best is always the global best", "hillier9 12.9 Convex Programming"],
       ["Barrier methods", "adding a cost near the limits to stay inside them", "mit093 Lecture 22 Interior point methods; gtisye ISYE 6663 interior point methods"],
-      ["Nonconvex problems", "problems with many local bests, solved from several starting points", "hillier9 12.10 Nonconvex Programming"],
+      ["Nonconvex problems", "problems with several local bests, so a solver is often restarted from different points", "hillier9 12.10 Nonconvex Programming"],
       ["Semidefinite optimization", "problems where a whole matrix is the variable", "mit093 Lecture 23 Semidefinite optimization I"],
     ],
     goals: [
@@ -212,13 +212,13 @@ export default {
     learn: [
       ["Transition matrix", "a table of the chances of moving from each state to each other one", "hillier9 16.2 Markov Chains"],
       ["Chapman-Kolmogorov equations", "finding the chances after many steps", "hillier9 16.3 Chapman-Kolmogorov Equations"],
-      ["Classes of states", "states you always return to, and states you leave forever", "hillier9 16.4 Classification of States of a Markov Chain"],
+      ["Classes of states", "groups of states that can reach each other; some you always return to, others you finally leave", "hillier9 16.4 Classification of States of a Markov Chain"],
       ["Long-run probabilities", "the share of time spent in each state after a long time", "hillier9 16.5 Long-Run Properties of Markov Chains"],
       ["First passage time", "how long it takes to reach a state", "hillier9 16.6 First Passage Times"],
       ["Absorbing states", "states you can never leave, such as a paid or lost debt", "hillier9 16.7 Absorbing States"],
       ["Continuous-time Markov chains", "changes that can happen at any moment", "hillier9 16.8 Continuous Time Markov Chains"],
       ["Poisson process", "random events that arrive one by one at a steady average rate", "gtisye ISYE 6761 Poisson and renewal processes"],
-      ["Renewal process", "events that start the same waiting time again each time", "gtisye ISYE 6761 Poisson and renewal processes"],
+      ["Renewal process", "events whose waiting times are independent and follow the same random pattern", "gtisye ISYE 6761 Poisson and renewal processes"],
     ],
     goals: [
       "build a transition matrix from a short story",
@@ -232,7 +232,7 @@ export default {
       ["Birth-and-death process", "a chain that goes up by one arrival or down by one departure", "hillier9 17.5 The Birth-and-Death Process"],
       ["Balance equations", "in the long run, the flow into a state equals the flow out", "hillier9 17.5 The Birth-and-Death Process"],
       ["Limited waiting room and limited customers", "queues where room or customers can run out", "hillier9 17.6 Queueing Models Based on the Birth-and-Death Process"],
-      ["Nonexponential service", "models for service times that are fixed or less random", "hillier9 17.7 Queueing Models Involving Nonexponential Distributions"],
+      ["Variation in service times", "for the same average, more variation in service means longer waits", "hillier9 17.7 Queueing Models Involving Nonexponential Distributions"],
       ["Priority queues", "some customers go before others, with or without stopping the current one", "hillier9 17.8 Priority-Discipline Queueing Models"],
       ["Queueing networks", "customers who move from one line to the next", "hillier9 17.9 Queueing Networks"],
       ["Jackson networks", "networks where each station can be studied almost alone", "gtisye ISYE 4232 Jackson Networks"],
@@ -251,7 +251,7 @@ export default {
       ["Multistage stochastic programming", "deciding and correcting again and again as news arrives", "iise 2.9 Two-stage and multi-stage stochastic programming"],
       ["Chance constraints", "limits that must hold with a high chance, such as 95 percent", "iise 2.9 Chance-constrained stochastic programming"],
       ["Robust optimization", "a plan that stays allowed for every value in a chosen range", "mit093 Lecture 8 Robust optimization"],
-      ["Price of robustness", "how much profit you give up to be protected", "mit093 Lecture 8 Robust optimization"],
+      ["Price of robustness", "how much worse the goal gets when you ask for more protection", "mit093 Lecture 8 Robust optimization"],
     ],
     goals: [
       "write a two-stage model for ordering before demand is known",
@@ -297,7 +297,7 @@ export default {
   gamemod: {
     what: "Your best choice can depend on what someone else does. Game theory finds choices that hold up even against a smart opponent.",
     learn: [
-      ["Two-person zero-sum game", "what one side wins, the other side loses", "hillier9 14.1 The Formulation of Two-Person, Zero-Sum Games"],
+      ["Zero-sum and constant-sum games", "what one side wins the other loses, or the two share a fixed total", "iise 2.11 Two-person zero-sum and constant-sum games"],
       ["Payoff table", "the result for every pair of choices", "hillier9 14.1 The Formulation of Two-Person, Zero-Sum Games"],
       ["Dominated strategies", "choices that are never better than another one", "iitdlp Module 10 Graphical solution and rule of dominance"],
       ["Saddle point", "a pair of choices that neither side wants to leave", "iitdlp Module 10 Matrix game and concept of saddle point"],
@@ -336,9 +336,9 @@ export default {
       ["Conceptual model", "deciding what to include before writing any code", "iise 2.14 Conceptual modeling"],
       ["Discrete-event simulation", "jumping from one event to the next instead of following every second", "iise 2.14 Discrete Event Simulation (DES)"],
       ["Continuous simulation", "following quantities that change smoothly", "iise 2.14 Continuous simulation"],
-      ["Input analysis", "choosing and testing the random patterns of arrivals and service", "iise 2.14 Input analysis"],
+      ["Input analysis", "testing whether a chosen random pattern really fits the measured arrivals and service times", "iise 2.14 Input analysis"],
       ["Verification", "checking that the program does what you meant", "iise 2.14 Verification"],
-      ["Validation", "checking that the model behaves like the real system", "iise 2.14 Validation"],
+      ["Validation", "comparing the results of the model with measurements from the real system", "iise 2.14 Validation"],
     ],
     goals: [
       "list what to include and leave out for a clinic model",

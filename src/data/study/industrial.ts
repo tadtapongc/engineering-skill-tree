@@ -15,7 +15,7 @@ export default {
       ["Screening design", "a quick test to find the few factors that matter", "nist Screening designs"],
       ["Center points", "extra middle runs that reveal curved effects", "nist Adding centerpoints"],
       ["Response surface", "a map of the result used to find the best settings", "nist Response surface designs"],
-      ["Nested and split-plot designs", "plans for batches, or for settings that are hard to change often", "iise 5.3.1.8 Nested and split-plot designs; nist 5.5.5 How can I account for nested variation (restricted randomization)"],
+      ["Nested and split-plot designs", "plans for factors inside other factors, such as samples in batches, or for settings that are hard to change often", "iise 5.3.1.8 Nested and split-plot designs; nist 5.5.5 How can I account for nested variation (restricted randomization)"],
     ],
     goals: [
       "plan a test with two or three factors",
