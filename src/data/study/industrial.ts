@@ -79,6 +79,7 @@ export default {
       ["Markov chains", "systems that jump between states by chance", "hillier Markov Chains"],
       ["Markov decision processes", "choosing the best action in each state", "hillier Markov Decision Processes"],
       ["Game theory", "choosing when others are choosing too", "hillier Game Theory"],
+      ["Data science techniques", "finding patterns in large sets of data and using them to predict", "ind 6A data science techniques"],
     ],
     goals: [
       "choose a model that fits a decision problem",

@@ -68,6 +68,7 @@ export default {
       ["Flow nets", "drawings that show paths and pressure", "mit172 Flow Nets"],
       ["Groundwater and streams", "water moving between rivers and aquifers", "mit172 Groundwater/Surface Water Interactions"],
       ["Drawdown", "how far pumping lowers the water level", "env 11C drawdown"],
+      ["Well equations", "Dupuit and Thiem for steady pumping, Theis and Jacob for levels that still change with time", "env 11C Dupuit, Jacob, Theis, Thiem"],
       ["Unsaturated zone", "damp soil above the water table", "chin 14.7 Flow in the Unsaturated Zone"],
     ],
     goals: [
@@ -138,6 +139,7 @@ export default {
       ["Water hardness", "calcium and magnesium that leave scale", "mihelcic 8.2.2 Major and Minor Inorganic"],
       ["Dissolved oxygen", "oxygen that fish need", "mihelcic 7.7.1 Dissolved Oxygen and BOD"],
       ["Biochemical oxygen demand", "oxygen that microbes use to break down waste", "mihelcic 5.4.1 Definition of BOD, CBOD, and"],
+      ["Oxygen drop after pollution", "oxygen in a river falls below a waste outlet, then recovers; the Streeter-Phelps equation estimates it", "env 10D Streeter-Phelps"],
       ["Nutrients", "nitrogen and phosphorus that feed algae", "env 12A nutrients"],
       ["Eutrophication", "too many nutrients, so algae grow and oxygen falls", "env 10D eutrophication"],
       ["Microbial indicators", "tests that suggest germs are present", "mihelcic 8.2.4 Microbial Constituents"],

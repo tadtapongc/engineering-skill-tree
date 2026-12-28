@@ -27,7 +27,7 @@ const specializations: SpecializationData[] = [
       t("unitcontrol", "Control Strategies for Plant Equipment", "2B", ["processcontrol", "rxneng", "separations", "drying", "heatex", "pumps"], "Choosing the control loops for columns, reactors, boilers and pumps.", "Keeping fuel quality steady in a refinery."),
       t("sequence", "Control Logic and Batch Sequences", "2B 2D", ["processcontrol", "statemachines"], "Programming the steps and conditions that run equipment.", "Making the same paint recipe every time."),
       t("hmi", "Operator Displays and Alarm Management", "2C", ["processcontrol", "humanfactors"], "Screens and alarms that help operators act in time.", "Showing one clear alarm instead of a hundred."),
-      t("ctrlarch", "Control System Architecture", "2E", ["processcontrol", "networks", "reliability"], "Choosing and arranging the computers that run a plant.", "Planning the control room of a new water plant."),
+      t("ctrlarch", "Control System Architecture", "2E", ["processcontrol", "networks", "reliability"], "Choosing and arranging the computers that run a plant.", "Planning the control system for a new water plant."),
       t("ctrlsec", "Control System Security", "2G", ["ctrlarch", "netsec"], "Protecting plant controls from attacks and mistakes.", "Keeping attackers away from a city's water pumps."),
       t("ctrlvalves", "Control Valve Selection and Installation", "3A 3B 3G", ["processcontrol", "pipeflow", "corrosion"], "Choosing the valve body, inner parts and position in the pipe.", "Picking a valve for acid."),
       t("valvesizing", "Control Valve Sizing", "3C 3E", ["ctrlvalves", "compressible"], "Finding the valve size that gives good control without damage.", "Stopping a valve from rattling and wearing out."),

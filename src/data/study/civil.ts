@@ -429,6 +429,7 @@ export default {
       ["Asphalt concrete", "stone held together with asphalt binder", "mamlouk 9.8 Asphalt Concrete"],
       ["Asphalt mix design", "choosing binder and stone for roads", "civil 7A asphalt"],
       ["Pavement damage", "cracks, ruts and roughness", "mannering 4.8 Measuring Pavement Quality and Performance"],
+      ["Pavement rehabilitation", "repairing or strengthening an old road so that it lasts longer", "civil 13B rehabilitation"],
       ["Mechanistic-empirical design", "a newer method based on stress and real data", "mannering 4.9 Mechanistic-Empirical Pavement Design"],
     ],
     goals: [
@@ -448,6 +449,7 @@ export default {
       ["Hydraulic jump", "fast flow that suddenly becomes deep", "mit1060 Application of Momentum Principle in Open Channel Flow"],
       ["Gradually varied flow", "depth that changes slowly along a channel", "mit1060 Gradually Varied Flow Profiles"],
       ["Weirs and flumes", "structures that measure flow", "env 8E weirs, flumes"],
+      ["Flow through culverts", "pipes or boxes that carry a stream under a road", "env 8C culverts"],
       ["Channel lining", "concrete, stone or grass that protects the bed", "chin 5.3 Design of Channels with Rigid Linings"],
     ],
     goals: [

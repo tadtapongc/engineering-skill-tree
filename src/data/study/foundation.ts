@@ -200,6 +200,8 @@ export default {
       ["Graph coloring", "giving neighbors different labels, as in timetables", "levin 4.3 Coloring"],
       ["Euler paths and circuits", "routes through a graph that use every line once", "levin 4.4 Euler Paths and Circuits"],
       ["Number theory", "divisors, remainders and primes, used in encryption", "levin 5.2 Introduction to Number Theory"],
+      ["Grammars", "rules that say which strings of symbols belong to a language", "swebok 17.6 Grammar"],
+      ["Groups and rings", "sets with one or two operations that follow fixed rules, as whole numbers do with adding", "swebok 17.11 Algebraic Structures"],
     ],
     goals: [
       "count the possible passwords for a given rule",
@@ -579,6 +581,7 @@ export default {
       ["Polymers", "long-chain materials such as plastics and rubber", "tlp2 16 Polymer Basics"],
       ["Ceramics", "hard, brittle materials that resist heat", "chem 4D ceramics"],
       ["Composites", "two materials combined, such as carbon fiber in plastic", "tlp2 6.1 Introduction to the Mechanics of Fibre-Reinforced Composites"],
+      ["Wood", "a natural material whose strength depends on grain direction and moisture", "civil 7C wood"],
       ["Material selection", "matching properties, price and shape to a job", "mech 9H materials selection"],
     ],
     goals: [
