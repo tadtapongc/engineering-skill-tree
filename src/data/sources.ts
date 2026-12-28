@@ -78,6 +78,31 @@ export const SOURCES: Record<string, string> = {
 };
 
 /** The published list a topic came from, or null when it was added for this tree. */
+/** Textbooks and university courses that name things to learn which the exam lists leave out. */
+const BOOKS: Record<string, { name: string; url: string }> = {
+  phys: { name: "OpenStax University Physics 1", url: "https://openstax.org/books/university-physics-volume-1/pages/1-introduction" },
+  calc1: { name: "OpenStax Calculus 1", url: "https://openstax.org/books/calculus-volume-1/pages/1-introduction" },
+  calc2: { name: "OpenStax Calculus 2", url: "https://openstax.org/books/calculus-volume-2/pages/1-introduction" },
+  iqbal: { name: "Introduction to Control Systems (Iqbal)", url: "https://eng.libretexts.org/Bookshelves/Industrial_and_Systems_Engineering/Introduction_to_Control_Systems_(Iqbal)" },
+  mit1606: { name: "MIT 16.06 Principles of Automatic Control", url: "https://ocw.mit.edu/courses/16-06-principles-of-automatic-control-fall-2012/pages/lecture-notes/" },
+  shigley: { name: "Shigley's Mechanical Engineering Design", url: "https://highered.mheducation.com/sites/dl/free/0073398209/1036702/TOC.pdf" },
+  mit311: { name: "MIT 3.11 Mechanics of Materials", url: "https://ocw.mit.edu/courses/3-11-mechanics-of-materials-fall-1999/pages/modules/" },
+  mit2002: { name: "MIT 2.002 Mechanics and Materials II", url: "https://ocw.mit.edu/courses/2-002-mechanics-and-materials-ii-spring-2004/pages/lecture-notes/" },
+  kouretzis: { name: "Fundamentals of Foundation Engineering (Kouretzis)", url: "https://eng.libretexts.org/Bookshelves/Civil_Engineering/Fundamentals_of_Foundation_Engineering_and_their_Applications_2e" },
+  verruijt: { name: "Soil Mechanics (Verruijt)", url: "https://ocw.tudelft.nl/wp-content/uploads/SoilMechBook.pdf" },
+  mit185: { name: "MIT 1.85 Water and Wastewater Treatment", url: "https://ocw.mit.edu/courses/1-85-water-and-wastewater-treatment-engineering-spring-2006/pages/lecture-notes/" },
+  isu: { name: "Chemical Engineering Separations (Iowa State)", url: "https://iastate.pressbooks.pub/chemicalengineeringseparations/chapter/distillation/" },
+  wankat: { name: "Separation Process Engineering (Wankat)", url: "https://www.informit.com/store/separation-process-engineering-includes-mass-transfer-9780133443653" },
+  adan: { name: "Queueing Systems (Adan and Resing)", url: "https://www.win.tue.nl/~iadan/queueing.pdf" },
+};
+
+/** The list, book or course that a study note's source, such as "calc1 4.1 Related Rates", starts with. */
+export function studySource(from: string): { name: string; url: string } | undefined {
+  const key = from.split(" ")[0];
+  const exam = civilSpecializations.find(({ id }) => id === key);
+  return exam ? { name: `NCEES PE Civil: ${exam.name}`, url: exam.url } : LISTS[key] ?? BOOKS[key];
+}
+
 export function sourceOf(id: string): { text: string; url: string } | null {
   for (const { name, url, topics } of civilSpecializations) {
     const topic = topics.find((candidate) => candidate.id === id);

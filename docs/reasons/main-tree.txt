@@ -71,7 +71,7 @@ signals: it describes a signal by its frequencies | it describes how a system re
 dsp: digital filters copy ideas from continuous signals
 feedback: loops are analyzed with transfer functions
 stability: feedback is what can make a system unstable
-controls: a controller is useless if the system is unstable
+controls: a controller is useless if the system is unstable | state-space models describe a system with matrices
 pid: it is a specific type of controller
 sensors: most sensors output a small electrical signal | every reading has a margin of error
 uncertainty: random error is described with averages and spread | precision depends on units and significant figures

@@ -1,6 +1,6 @@
 # Why each topic is where it is
 
-This covers all 325 topics and all 516 links: 239 topics and 374 links in the main tree, and 86 topics and 142 links in the specializations.
+This covers all 325 topics and all 517 links: 239 topics and 375 links in the main tree, and 86 topics and 142 links in the specializations.
 
 ## How to read a position
 
@@ -335,6 +335,7 @@ Check these first. They are the ones easiest to argue against:
 
 **Control Systems** (core), ring 10. Must be outside Stability (ring 8). Ring 9 was allowed; the layout moved it out to make room or shorten links.
 - After **Stability**: a controller is useless if the system is unstable.
+- After **Linear Algebra**: state-space models describe a system with matrices.
 
 **Diodes and Transistors**, ring 11. Must be outside Circuit Analysis (ring 10).
 - After **Semiconductors**: they are made from semiconductor junctions.

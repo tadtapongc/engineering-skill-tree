@@ -6,7 +6,7 @@ import { isReady, parse, serialize, toMark, toUnmark } from "../src/progress.ts"
 const complete = (learned: Set<string>) => [...learned].every((id) => topics.get(id)!.needs.every((need) => learned.has(need)));
 
 test("marking a topic marks its whole path", () => {
-  assert.equal(toMark(new Set(), "controls").length, 8);
+  assert.equal(toMark(new Set(), "controls").length, 10);
   const learned = new Set(toMark(new Set(), "ode"));
   assert.deepEqual(toMark(learned, "ode"), []);
   assert.ok(!toMark(learned, "controls").includes("calculus"));

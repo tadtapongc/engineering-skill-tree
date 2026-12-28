@@ -16,7 +16,7 @@ export default [
   t("dsp", "Digital Signal Processing", ["signals"], "Sampling signals and filtering them with a computer.", "Cleaning up speech in a phone call."),
   t("feedback", "Feedback", ["laplace"], "Measuring an output and using it to correct the input.", "Holding a car at a set speed.", ["mechanical", "chemical"]),
   t("stability", "Stability", ["feedback"], "Checking that a system settles instead of oscillating out of control.", "Keeping a drone level in wind.", ["mechanical", "chemical"]),
-  c("controls", "Control Systems", ["stability"], "Designing systems that automatically reach and hold a target.", "Guiding a rocket during landing.", ["mechanical", "chemical"]),
+  c("controls", "Control Systems", ["stability", "linalg"], "Designing systems that automatically reach and hold a target.", "Guiding a rocket during landing.", ["mechanical", "chemical"]),
   t("pid", "PID Control", ["controls"], "A common controller that reacts to present, past and predicted error.", "Keeping a 3D printer nozzle at a steady temperature.", ["mechanical", "chemical"]),
   t("sensors", "Sensors and Instrumentation", ["circuits", "uncertainty"], "Turning physical quantities into signals, and knowing how far to trust them.", "Measuring strain on a bridge.", ["mechanical", "chemical"]),
   t("threephase", "Three-Phase Power", ["circuits"], "Three offset AC supplies that deliver large amounts of power smoothly.", "Supplying a factory."),

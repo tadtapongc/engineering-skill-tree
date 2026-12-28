@@ -1,7 +1,8 @@
 import "./style.css";
 import { createCamera } from "./camera.ts";
 import { learningPath, MAJORS, nodes, requiredFor, specializations, topics, type Node, type Specialization } from "./data/index.ts";
-import { sourceOf } from "./data/sources.ts";
+import { sourceOf, studySource } from "./data/sources.ts";
+import { STUDY, type Study } from "./data/study.ts";
 import { isReady, parse, serialize, toMark, toUnmark } from "./progress.ts";
 import layout from "./data/layout.json";
 import specializationLayout from "./data/specialization-layout.json";
@@ -495,6 +496,13 @@ function topicList(title: string, ids: string[], empty: string) {
   return section;
 }
 
+/** Links every list, book and course that "What to learn" was taken from. */
+function basis({ learn }: Study) {
+  const sources = new Map(learn.map(([, , from]) => studySource(from)!).map(({ name, url }) => [name, url]));
+  return el("p", { className: "basis" }, "What to learn comes from: ",
+    ...[...sources].flatMap(([name, url], i) => [i ? "; " : "", el("a", { href: url, target: "_blank", rel: "noreferrer", textContent: name })]), ".");
+}
+
 function sourceLine(id: string) {
   const source = sourceOf(id);
   if (!source) return el("p", { className: "source", textContent: "Source: added for this tree. It is not an item on the published lists." });
@@ -507,6 +515,7 @@ function open(node: Node, moveCamera = false) {
   if (node.specialization && node.specialization !== activeSpecialization) setSpecialization(node.specialization);
   selected = node;
   const steps = learningPath([...requiredFor(node.id), node.id]);
+  const study = STUDY[node.id];
   const closeButton = el("button", { type: "button", className: "close", textContent: "×" });
   closeButton.setAttribute("aria-label", "Close");
   closeButton.addEventListener("click", () => close(true));
@@ -520,15 +529,24 @@ function open(node: Node, moveCamera = false) {
     closeButton,
     el("p", { className: "kind", textContent: node.specialization ? `${node.specialization.name} specialization` : node.core ? "Core subject" : "Topic" }),
     title,
-    el("p", { textContent: node.description }),
+    el("p", { textContent: study?.what ?? node.description }),
     el("p", { className: "use" }, el("strong", { textContent: "In practice: " }), node.use),
     markButton(node),
+    ...(study ? [
+      el("h3", { textContent: "What to learn" }),
+      el("ul", { className: "learn" }, ...study.learn.map(([term, meaning]) => el("li", {}, el("strong", { textContent: term }), `: ${meaning}`))),
+      el("h3", { textContent: "You know it when you can" }),
+      el("ul", { className: "learn" }, ...study.goals.map((goal) => el("li", { textContent: goal }))),
+    ] : []),
     topicList("Learn first", node.needs, "Nothing. You can start here."),
     topicList("Leads to", node.unlocks, node.specialization ? "Nothing further in this specialization." : "Nothing further on this tree."),
-    el("h3", { textContent: majors.length === MAJORS.length ? "Used in all seven majors" : "Used in" }),
-    ...(majors.length === MAJORS.length ? [] : [el("ul", { className: "used" }, ...majors)]),
     ...(steps.length > 1 ? [el("details", { ontoggle: placePopup }, el("summary", { textContent: `Learning path: ${steps.flat().length} topics in ${steps.length} steps` }), pathList(steps))] : []),
-    sourceLine(node.id),
+    el("details", { ontoggle: placePopup }, el("summary", { textContent: "More" }),
+      el("h3", { textContent: majors.length === MAJORS.length ? "Used in all seven majors" : "Used in" }),
+      ...(majors.length === MAJORS.length ? [] : [el("ul", { className: "used" }, ...majors)]),
+      ...(study ? [basis(study)] : []),
+      sourceLine(node.id),
+    ),
   );
   popup.dataset.region = node.region;
   popup.hidden = false;
@@ -646,14 +664,16 @@ function showResults() {
   const query = search.value.trim().toLowerCase();
   const rank = (node: Node) => {
     const name = node.name.toLowerCase();
-    return name.startsWith(query) ? 0 : name.includes(` ${query}`) ? 1 : 2;
+    return name.startsWith(query) ? 0 : name.includes(` ${query}`) ? 1 : name.includes(query) ? 2 : 3;
   };
-  matches = query ? all.filter((n) => n.name.toLowerCase().includes(query)).sort((a, b) => rank(a) - rank(b)).slice(0, 8) : [];
+  const termIn = (node: Node) => STUDY[node.id]?.learn.find(([term]) => term.toLowerCase().includes(query))?.[0];
+  matches = query ? all.filter((n) => n.name.toLowerCase().includes(query) || termIn(n)).sort((a, b) => rank(a) - rank(b)).slice(0, 8) : [];
   active = Math.min(active, Math.max(0, matches.length - 1));
   results.replaceChildren(
     ...matches.map((node, i) => {
       const item = el("li", { id: `result-${i}`, role: "option", textContent: node.name });
       if (node.specialization) item.append(el("small", { textContent: node.specialization.name }));
+      if (!node.name.toLowerCase().includes(query)) item.append(el("small", { textContent: `Includes: ${termIn(node)}` }));
       item.dataset.region = node.region;
       item.setAttribute("aria-selected", String(i === active));
       // Pointer down, not click: the input's blur would hide the list first.
