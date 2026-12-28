@@ -1,6 +1,6 @@
 import "./style.css";
 import { createCamera } from "./camera.ts";
-import { MAJORS, nodes, requiredFor, specializations, topics, type Node, type Specialization } from "./data/index.ts";
+import { learningPath, MAJORS, nodes, requiredFor, specializations, topics, type Node, type Specialization } from "./data/index.ts";
 import { sourceOf } from "./data/sources.ts";
 import layout from "./data/layout.json";
 import specializationLayout from "./data/specialization-layout.json";
@@ -15,7 +15,7 @@ const popup = byId<HTMLElement>("popup");
 const search = byId<HTMLInputElement>("search");
 const results = byId<HTMLUListElement>("results");
 const bar = byId<HTMLElement>("specializations");
-const also = byId<HTMLElement>("also");
+const panel = byId<HTMLElement>("panel");
 
 function el<K extends keyof HTMLElementTagNameMap>(tag: K, props: Partial<HTMLElementTagNameMap[K]> = {}, ...children: (Element | string)[]) {
   const element = Object.assign(document.createElement(tag), props);
@@ -170,7 +170,8 @@ for (const node of all) {
 let selected: Node | null = null;
 let activeMajor: MajorId | null = null;
 let activeSpecialization: Specialization | null = null;
-let alsoOpen = false;
+/** Which list is open under the bar. */
+let openPanel: "path" | "also" | null = null;
 /** The specialization the bar was last scrolled to. */
 let barShows: Specialization | null = null;
 /** The main tree, plus the open specialization. */
@@ -238,10 +239,9 @@ function refresh() {
   placeLabels();
 }
 
-/** Lists the highlighted major's specializations, and what the open one builds on. */
+/** Lists the highlighted major's specializations, its learning path, and what the open specialization builds on. */
 function drawBar(lit: Set<string> | null) {
   const own = specializations.filter((specialization) => specialization.major === activeMajor);
-  bar.hidden = own.length === 0;
   // Keep keyboard focus when a button in the bar was just used.
   const focused = bar.contains(document.activeElement) ? (document.activeElement as HTMLElement).dataset.key : undefined;
   const scrolled = bar.scrollLeft;
@@ -253,31 +253,49 @@ function drawBar(lit: Set<string> | null) {
     button.addEventListener("click", () => toggleSpecialization(specialization));
     return button;
   });
-  bar.replaceChildren(el("strong", { textContent: "Specializations" }), ...buttons);
+  bar.replaceChildren(...(own.length ? [el("strong", { textContent: "Specializations" }), ...buttons] : []));
+  const panelButton = (kind: "path" | "also", text: string) => {
+    const button = el("button", { type: "button", className: "show", textContent: text });
+    button.dataset.key = kind;
+    button.setAttribute("aria-expanded", String(openPanel === kind));
+    button.setAttribute("aria-controls", "panel");
+    button.addEventListener("click", () => {
+      openPanel = openPanel === kind ? null : kind;
+      refresh();
+    });
+    return button;
+  };
+  if (activeMajor && !selected) {
+    bar.append(panelButton("path", "Learning path"));
+    if (openPanel === "path") {
+      const major = activeMajor;
+      const ids = activeSpecialization && lit ? lit : [...nodes.values()].filter((node) => node.majors.has(major)).map((node) => node.id);
+      const steps = learningPath(ids);
+      const name = activeSpecialization?.name ?? MAJORS.find(({ id }) => id === major)!.name;
+      panel.setAttribute("aria-label", "Learning path");
+      panel.replaceChildren(el("h2", { textContent: `${name}: ${steps.flat().length} topics in ${steps.length} steps` }), pathList(steps));
+    }
+  }
   if (activeSpecialization && !selected && lit) {
     const count = [...lit].filter((id) => nodes.has(id)).length;
     const show = el("button", { type: "button", className: "show", textContent: `Show the ${count} main-tree topics to learn first` });
     show.dataset.key = "show";
     show.addEventListener("click", fit);
-    const button = el("button", { type: "button", className: "show", textContent: "Also on this exam" });
-    button.dataset.key = "also";
-    button.setAttribute("aria-expanded", String(alsoOpen));
-    button.setAttribute("aria-controls", "also");
-    button.addEventListener("click", () => {
-      alsoOpen = !alsoOpen;
-      refresh();
-    });
-    bar.append(show, button);
-    // Leave out what is already lit as something to learn first.
-    const others = activeSpecialization.alsoOnExam.filter((id) => !lit.has(id));
-    also.replaceChildren(
-      el("p", { textContent: "The exam also covers these topics. They are not lit, because nothing in this small tree needs them first." }),
-      topicList("In other specializations", others.filter((id) => !nodes.has(id)), "None."),
-      topicList("In the main tree", others.filter((id) => nodes.has(id)), "None."),
-    );
-    also.style.top = `${bar.offsetTop + bar.offsetHeight + 6}px`;
+    bar.append(show, panelButton("also", "Also on this exam"));
+    if (openPanel === "also") {
+      // Leave out what is already lit as something to learn first.
+      const others = activeSpecialization.alsoOnExam.filter((id) => !lit.has(id));
+      panel.setAttribute("aria-label", "Also on this exam");
+      panel.replaceChildren(
+        el("p", { textContent: "The exam also covers these topics. They are not lit, because nothing in this small tree needs them first." }),
+        topicList("In other specializations", others.filter((id) => !nodes.has(id)), "None."),
+        topicList("In the main tree", others.filter((id) => nodes.has(id)), "None."),
+      );
+    }
   }
-  also.hidden = !alsoOpen || !activeSpecialization || selected !== null;
+  bar.hidden = bar.childElementCount === 0;
+  panel.hidden = openPanel === null || selected !== null;
+  panel.style.top = `${bar.offsetTop + bar.offsetHeight + 6}px`;
   if (focused) bar.querySelector<HTMLElement>(`[data-key="${focused}"]`)?.focus({ preventScroll: true });
   // On phones the bar scrolls sideways, so bring the open specialization into view.
   const pressed = bar.querySelector<HTMLElement>('[aria-pressed="true"]');
@@ -323,16 +341,24 @@ for (const major of MAJORS) {
 
 // ---- Popup ----
 
+function topicButton(node: Node) {
+  const button = el("button", { type: "button", textContent: node.name });
+  button.dataset.region = node.region;
+  button.addEventListener("click", () => open(node, true));
+  return button;
+}
+
+function pathList(steps: Node[][]) {
+  return el("div", { className: "path topics" },
+    el("p", { textContent: "Learn one step at a time. Topics in the same step can be learned in any order." }),
+    el("ol", {}, ...steps.map((step, i) => el("li", {}, el("strong", { textContent: `Step ${i + 1}` }), ...step.map(topicButton)))),
+  );
+}
+
 function topicList(title: string, ids: string[], empty: string) {
   const section = el("div", { className: "topics" }, el("h3", { textContent: title }));
   if (ids.length === 0) section.append(el("p", { textContent: empty }));
-  for (const id of ids) {
-    const node = topics.get(id)!;
-    const button = el("button", { type: "button", textContent: node.name });
-    button.dataset.region = node.region;
-    button.addEventListener("click", () => open(node, true));
-    section.append(button);
-  }
+  section.append(...ids.map((id) => topicButton(topics.get(id)!)));
   return section;
 }
 
@@ -343,10 +369,10 @@ function sourceLine(id: string) {
 }
 
 function open(node: Node, moveCamera = false) {
-  alsoOpen = false;
+  openPanel = null;
   if (node.specialization && node.specialization !== activeSpecialization) setSpecialization(node.specialization);
   selected = node;
-  const count = requiredFor(node.id).size;
+  const steps = learningPath([...requiredFor(node.id), node.id]);
   const closeButton = el("button", { type: "button", className: "close", textContent: "×" });
   closeButton.setAttribute("aria-label", "Close");
   closeButton.addEventListener("click", () => close(true));
@@ -366,7 +392,7 @@ function open(node: Node, moveCamera = false) {
     topicList("Leads to", node.unlocks, node.specialization ? "Nothing further in this specialization." : "Nothing further on this tree."),
     el("h3", { textContent: majors.length === MAJORS.length ? "Used in all seven majors" : "Used in" }),
     ...(majors.length === MAJORS.length ? [] : [el("ul", { className: "used" }, ...majors)]),
-    ...(count > node.needs.length ? [el("p", { className: "count", textContent: `${count} topics lead here in total.` })] : []),
+    ...(steps.length > 1 ? [el("details", { ontoggle: placePopup }, el("summary", { textContent: `Learning path: ${steps.flat().length} topics in ${steps.length} steps` }), pathList(steps))] : []),
     sourceLine(node.id),
   );
   popup.dataset.region = node.region;
@@ -385,7 +411,7 @@ function open(node: Node, moveCamera = false) {
 function close(returnFocus = false) {
   const shape = selected && shapes.get(selected.id);
   selected = null;
-  alsoOpen = false;
+  openPanel = null;
   popup.hidden = true;
   refresh();
   if (returnFocus) shape?.focus({ preventScroll: true });
@@ -465,9 +491,10 @@ svg.addEventListener("keydown", (event) => {
 window.addEventListener("keydown", (event) => {
   if (event.key !== "Escape") return;
   if (!popup.hidden) close(true);
-  else if (alsoOpen) {
+  else if (openPanel) {
+    const key = openPanel;
     close();
-    bar.querySelector<HTMLElement>('[data-key="also"]')?.focus({ preventScroll: true });
+    bar.querySelector<HTMLElement>(`[data-key="${key}"]`)?.focus({ preventScroll: true });
   }
   else if (activeSpecialization) toggleSpecialization(activeSpecialization);
 });

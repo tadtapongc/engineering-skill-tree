@@ -89,6 +89,26 @@ export function requiredFor(id: string): Set<string> {
   return found;
 }
 
+/**
+ * Sorts topics into steps: each topic comes one step after the last topic it needs.
+ * The ids must include everything those topics need.
+ */
+export function learningPath(ids: Iterable<string>): Node[][] {
+  const steps: Node[][] = [];
+  const stepOf = new Map<string, number>();
+  const place = (id: string): number => {
+    const known = stepOf.get(id);
+    if (known !== undefined) return known;
+    const node = topics.get(id)!;
+    const step = Math.max(-1, ...node.needs.map(place)) + 1;
+    stepOf.set(id, step);
+    (steps[step] ??= []).push(node);
+    return step;
+  };
+  for (const id of ids) place(id);
+  return steps;
+}
+
 for (const node of nodes.values()) {
   const taughtBy = node.region === "foundation" ? node.also : [node.region, ...node.also];
   for (const id of [node.id, ...requiredFor(node.id)]) {
