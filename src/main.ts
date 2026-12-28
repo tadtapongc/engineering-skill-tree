@@ -2,6 +2,7 @@ import "./style.css";
 import { createCamera } from "./camera.ts";
 import { learningPath, MAJORS, nodes, requiredFor, specializations, topics, type Node, type Specialization } from "./data/index.ts";
 import { sourceOf } from "./data/sources.ts";
+import { isReady, parse, serialize, toMark, toUnmark } from "./progress.ts";
 import layout from "./data/layout.json";
 import specializationLayout from "./data/specialization-layout.json";
 import type { MajorId } from "./data/types.ts";
@@ -158,12 +159,127 @@ for (const node of all) {
   const radius = node.core ? 19 : 10;
   draw("circle", { class: "halo", r: radius + 7 }, group);
   draw("circle", { class: "dot", r: radius }, group);
+  const k = radius / 10;
+  draw("path", { class: "check", d: `M${-4.5 * k} ${0.5 * k} L${-1.5 * k} ${3.5 * k} L${4.5 * k} ${-3.5 * k}` }, group);
   const label = draw("text", { y: radius + 4 }, group);
   const lines = wrap(node.name);
   labels.set(node.id, { lines: lines.length, chars: Math.max(...lines.map((line) => line.length)) });
   for (const line of lines) draw("tspan", { x: 0, dy: "1.05em" }, label).textContent = line;
   shapes.set(node.id, group);
 }
+
+// ---- Progress ----
+
+const STORAGE_KEY = "engineering-skill-tree-progress";
+const message = byId<HTMLElement>("message");
+const progress = byId<HTMLElement>("progress");
+const progressToggle = byId<HTMLButtonElement>("progress-toggle");
+function load() {
+  try {
+    return parse(localStorage.getItem(STORAGE_KEY) ?? "") ?? new Set<string>();
+  } catch {
+    return new Set<string>(); // The browser blocks storage.
+  }
+}
+let learned = load();
+let messageTimer = 0;
+
+function say(text: string, undo?: () => void) {
+  message.replaceChildren(el("span", { textContent: text }));
+  if (undo) message.append(el("button", { type: "button", textContent: "Undo", onclick: undo }));
+  message.hidden = false;
+  clearTimeout(messageTimer);
+  messageTimer = window.setTimeout(() => (message.hidden = true), 10_000);
+}
+
+function setLearned(next: Set<string>, text: string, canUndo = true) {
+  const before = learned;
+  learned = next;
+  try {
+    localStorage.setItem(STORAGE_KEY, serialize(learned));
+  } catch {
+    text += " This browser could not save it, so export a file to keep it.";
+  }
+  say(text, canUndo ? () => setLearned(before, "Undone.", false) : undefined);
+  showProgress();
+}
+
+function showProgress() {
+  if (!selected) return refresh();
+  open(selected);
+  popup.querySelector<HTMLElement>(".mark button")!.focus({ preventScroll: true });
+}
+
+const plural = (count: number) => `${count} ${count === 1 ? "topic" : "topics"}`;
+const topicsOf = (major: MajorId) => [...nodes.values()].filter((node) => node.majors.has(major)).map((node) => node.id);
+const learnedIn = (ids: Iterable<string>) => [...ids].filter((id) => learned.has(id)).length;
+
+/** The popup's button for marking or unmarking its topic, with everything that has to change with it. */
+function markButton(node: Node) {
+  const done = learned.has(node.id);
+  const changed = done ? toUnmark(learned, node.id) : toMark(learned, node.id);
+  const others = changed.length - 1;
+  const button = el("button", { type: "button" });
+  if (done) button.textContent = others ? `Unmark with ${others} later ${others === 1 ? "topic" : "topics"}` : "Unmark";
+  else button.textContent = others ? `Mark as learned (${plural(changed.length)})` : "Mark as learned";
+  button.addEventListener("click", () => {
+    const next = new Set(learned);
+    for (const id of changed) done ? next.delete(id) : next.add(id);
+    const what = others ? plural(changed.length) : node.name;
+    setLearned(next, done ? `${what} unmarked.` : `${what} marked as learned.`);
+  });
+  const status = done ? "✓ Learned" : others ? `Not ready yet: ${plural(others)} to learn first` : "Ready to learn";
+  return el("div", { className: done ? "mark done" : "mark" }, el("span", { textContent: status }), button);
+}
+
+function drawProgress() {
+  progressToggle.textContent = `Progress: ${learnedIn(topics.keys())} of ${topics.size}`;
+  progressToggle.setAttribute("aria-expanded", String(!progress.hidden));
+  byId<HTMLElement>("progress-list").replaceChildren(...MAJORS.map((major) => {
+    const ids = topicsOf(major.id);
+    const count = learnedIn(ids);
+    const bar = el("progress", { max: ids.length, value: count });
+    bar.setAttribute("aria-label", major.name);
+    const item = el("li", {}, el("span", { textContent: major.name }), el("span", { textContent: `${count} of ${ids.length}` }), bar);
+    item.dataset.region = major.id;
+    return item;
+  }));
+}
+
+function toggleProgress(show = progress.hidden === true) {
+  progress.hidden = !show;
+  progressToggle.setAttribute("aria-expanded", String(show));
+}
+progressToggle.addEventListener("click", () => toggleProgress());
+
+byId<HTMLButtonElement>("export").addEventListener("click", () => {
+  const url = URL.createObjectURL(new Blob([serialize(learned)], { type: "application/json" }));
+  el("a", { href: url, download: "skill-tree-progress.json" }).click();
+  setTimeout(() => URL.revokeObjectURL(url), 1000);
+});
+
+const importFile = byId<HTMLInputElement>("import-file");
+byId<HTMLButtonElement>("import").addEventListener("click", () => importFile.click());
+importFile.addEventListener("change", async () => {
+  const file = importFile.files?.[0];
+  if (!file) return;
+  const next = parse(await file.text());
+  importFile.value = ""; // Lets the same file be chosen again.
+  if (next) setLearned(next, `Progress replaced with the file: ${plural([...next].filter((id) => topics.has(id)).length)} learned.`);
+  else say("That is not a progress file from this app. Nothing was changed.");
+});
+
+byId<HTMLButtonElement>("reset").addEventListener("click", () => {
+  if (learned.size && confirm("Unmark every learned topic?")) setLearned(new Set(), "Progress reset.");
+});
+
+// Keeps two open tabs from overwriting each other.
+window.addEventListener("storage", (event) => {
+  if (event.key !== STORAGE_KEY && event.key !== null) return;
+  learned = load();
+  if (selected) open(selected);
+  else refresh();
+});
 
 // ---- Selection and major filter ----
 
@@ -213,17 +329,25 @@ function refresh() {
     ? requiredFor(selected.id).add(selected.id)
     : activeSpecialization && new Set(activeSpecialization.topics.flatMap(({ id }) => [id, ...requiredFor(id)]));
   const visible = (node: Node) => (lit ? lit.has(node.id) : !activeMajor || node.majors.has(activeMajor));
+  const adds = new Set(selected ? toMark(learned, selected.id) : []);
   svg.classList.toggle("tracing", lit !== null);
   for (const node of all) {
     const shape = shapes.get(node.id)!;
     shape.classList.toggle("dim", !visible(node));
     shape.classList.toggle("lit", lit !== null && visible(node));
     shape.classList.toggle("selected", node === selected);
+    const done = learned.has(node.id);
+    const ready = isReady(learned, node.id);
+    shape.classList.toggle("learned", done);
+    shape.classList.toggle("ready", ready);
+    shape.classList.toggle("adds", learned.size > 0 && adds.has(node.id));
+    shape.setAttribute("aria-description", done ? "Learned" : ready ? "Ready to learn" : "Not ready yet");
   }
   for (const { from, to, reach, line } of links) {
     const on = visible(topics.get(from)!) && visible(topics.get(to)!) && (!reach || selected !== null);
     line.classList.toggle("dim", !on);
     line.classList.toggle("lit", lit !== null && on);
+    line.classList.toggle("learned", learned.has(from) && learned.has(to));
   }
   for (const [id, wedge] of wedges) wedge.classList.toggle("dim", activeMajor !== null && id !== activeMajor);
   for (const button of byId<HTMLElement>("majors").querySelectorAll("button")) {
@@ -236,6 +360,7 @@ function refresh() {
     badge.classList.toggle("dim", activeMajor !== null && specialization.major !== activeMajor);
   }
   drawBar(lit);
+  drawProgress();
   placeLabels();
 }
 
@@ -266,10 +391,10 @@ function drawBar(lit: Set<string> | null) {
     return button;
   };
   if (activeMajor && !selected) {
-    bar.append(panelButton("path", "Learning path"));
+    const major = activeMajor;
+    const ids = activeSpecialization && lit ? [...lit] : topicsOf(major);
+    bar.append(el("span", { className: "count", textContent: `${learnedIn(ids)} of ${ids.length} learned` }), panelButton("path", "Learning path"));
     if (openPanel === "path") {
-      const major = activeMajor;
-      const ids = activeSpecialization && lit ? lit : [...nodes.values()].filter((node) => node.majors.has(major)).map((node) => node.id);
       const steps = learningPath(ids);
       const name = activeSpecialization?.name ?? MAJORS.find(({ id }) => id === major)!.name;
       panel.setAttribute("aria-label", "Learning path");
@@ -344,14 +469,22 @@ for (const major of MAJORS) {
 function topicButton(node: Node) {
   const button = el("button", { type: "button", textContent: node.name });
   button.dataset.region = node.region;
+  if (learned.has(node.id)) {
+    button.classList.add("learned");
+    button.setAttribute("aria-label", `${node.name}, learned`);
+  }
   button.addEventListener("click", () => open(node, true));
   return button;
 }
 
 function pathList(steps: Node[][]) {
+  const title = (step: Node[], i: number) => {
+    const count = learnedIn(step.map((node) => node.id));
+    return `Step ${i + 1}${count === step.length ? " ✓" : count ? `: ${count} of ${step.length} learned` : ""}`;
+  };
   return el("div", { className: "path topics" },
     el("p", { textContent: "Learn one step at a time. Topics in the same step can be learned in any order." }),
-    el("ol", {}, ...steps.map((step, i) => el("li", {}, el("strong", { textContent: `Step ${i + 1}` }), ...step.map(topicButton)))),
+    el("ol", {}, ...steps.map((step, i) => el("li", {}, el("strong", { textContent: title(step, i) }), ...step.map(topicButton)))),
   );
 }
 
@@ -370,6 +503,7 @@ function sourceLine(id: string) {
 
 function open(node: Node, moveCamera = false) {
   openPanel = null;
+  toggleProgress(false);
   if (node.specialization && node.specialization !== activeSpecialization) setSpecialization(node.specialization);
   selected = node;
   const steps = learningPath([...requiredFor(node.id), node.id]);
@@ -388,6 +522,7 @@ function open(node: Node, moveCamera = false) {
     title,
     el("p", { textContent: node.description }),
     el("p", { className: "use" }, el("strong", { textContent: "In practice: " }), node.use),
+    markButton(node),
     topicList("Learn first", node.needs, "Nothing. You can start here."),
     topicList("Leads to", node.unlocks, node.specialization ? "Nothing further in this specialization." : "Nothing further on this tree."),
     el("h3", { textContent: majors.length === MAJORS.length ? "Used in all seven majors" : "Used in" }),
@@ -490,7 +625,10 @@ svg.addEventListener("keydown", (event) => {
 
 window.addEventListener("keydown", (event) => {
   if (event.key !== "Escape") return;
-  if (!popup.hidden) close(true);
+  if (!progress.hidden) {
+    toggleProgress(false);
+    progressToggle.focus();
+  } else if (!popup.hidden) close(true);
   else if (openPanel) {
     const key = openPanel;
     close();

@@ -23,8 +23,23 @@
       <ul class="legend">
         <li data-region="foundation"><i></i>Core subject</li>
         <li data-region="foundation"><i class="topic"></i>Topic</li>
+        <li data-region="foundation"><i class="learned">✓</i>Learned</li>
+        <li data-region="foundation"><i class="topic ready"></i>Ready to learn</li>
         <li>Gray: shared foundation</li>
       </ul>
+      <section id="progress" aria-labelledby="progress-title" hidden>
+        <h2 id="progress-title">Your progress</h2>
+        <ul id="progress-list"></ul>
+        <p>Saved only in this browser. Export a file to keep a copy or move it.</p>
+        <div class="actions">
+          <button type="button" id="export">Export</button>
+          <button type="button" id="import">Import</button>
+          <button type="button" id="reset">Reset</button>
+        </div>
+        <input type="file" id="import-file" accept=".json,application/json" aria-label="Progress file" hidden />
+      </section>
+      <button type="button" id="progress-toggle" aria-expanded="false" aria-controls="progress"></button>
+      <div id="message" role="status" hidden></div>
       <div class="zoom" role="group" aria-label="Zoom">
         <button type="button" id="zoom-in" aria-label="Zoom in">+</button>
         <button type="button" id="zoom-out" aria-label="Zoom out">−</button>

@@ -5,6 +5,8 @@
   --muted: #55606e;
   --line: #d8dee5;
   --region: #46525f;
+  --learned: #d99a00;
+  --ready: #1a9be0;
   color-scheme: light;
   font: 15px/1.5 "Segoe UI Variable Text", "Segoe UI", system-ui, sans-serif;
   color: var(--ink);
@@ -138,6 +140,7 @@ h1 { margin: 0; font-size: 17px; font-weight: 650; }
 #popup details { margin-top: 12px; }
 #popup summary { font-weight: 600; font-size: 14px; cursor: pointer; }
 
+#specializations .count { margin: 0 4px 0 6px; color: var(--muted); white-space: nowrap; }
 #specializations .show { border-color: transparent; text-decoration: underline; }
 
 main { position: relative; min-height: 0; overflow: hidden; }
@@ -190,6 +193,30 @@ main { position: relative; min-height: 0; overflow: hidden; }
 .node.hover text { opacity: 1; }
 .node.lit:not(.core) .dot { fill: var(--region); }
 
+.node .check { display: none; fill: none; stroke: #fff; stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round; }
+.node.learned .check { display: block; }
+.node.learned .dot { fill: var(--region); stroke: var(--learned); }
+.node.ready:not(.selected, .hover, :focus-visible) .halo { stroke: var(--ready); }
+.node.dim .halo { opacity: 0.25; }
+/* On a selected path, the topics that marking would add. */
+.node.adds:not(.selected) .halo { stroke: var(--ink); stroke-dasharray: max(5px, calc(3px / var(--scale))) max(4px, calc(2.5px / var(--scale))); }
+.node.dim .check { opacity: 0.3; }
+.link.learned { stroke: var(--learned); stroke-width: 3; stroke-opacity: 1; }
+
+#popup .mark { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; margin: 12px 0 4px; }
+.mark button {
+  padding: 6px 14px;
+  border: 1px solid var(--ink);
+  border-radius: 8px;
+  background: var(--ink);
+  color: #fff;
+  font-weight: 600;
+}
+.mark.done button { background: none; color: inherit; border-color: var(--line); font-weight: 400; }
+.mark.done button:hover { border-color: var(--ink); }
+.mark span { color: var(--muted); font-size: 14px; }
+.mark.done span { color: var(--ink); font-weight: 600; }
+
 #popup {
   position: absolute;
   z-index: 1;
@@ -232,8 +259,61 @@ main { position: relative; min-height: 0; overflow: hidden; }
   font-size: 14px;
   text-align: left;
 }
+.topics button.learned::before { content: "✓"; width: auto; height: auto; background: none; color: var(--region); font-weight: 700; }
 .topics button:hover { border-color: var(--region); }
 .used { display: flex; flex-wrap: wrap; gap: 2px 14px; margin: 0; padding: 0; list-style: none; font-size: 14px; }
+
+#progress-toggle, .actions button {
+  padding: 6px 12px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--panel);
+}
+#progress-toggle { position: absolute; right: 14px; bottom: 60px; }
+#progress-toggle:hover, .actions button:hover { border-color: var(--muted); }
+#progress {
+  position: absolute;
+  z-index: 2;
+  right: 14px;
+  bottom: 106px;
+  width: 340px;
+  max-width: calc(100% - 28px);
+  max-height: calc(100% - 120px);
+  overflow-y: auto;
+  padding: 14px 16px;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  box-shadow: 0 12px 36px rgb(24 34 47 / 0.18);
+}
+#progress h2 { margin: 0 0 8px; font-size: 16px; }
+#progress ul { margin: 0; padding: 0; list-style: none; font-size: 14px; }
+#progress li { display: grid; grid-template-columns: 1fr auto; margin-bottom: 8px; }
+#progress p { margin: 4px 0 10px; color: var(--muted); font-size: 13px; }
+progress { grid-column: 1 / -1; width: 100%; height: 6px; appearance: none; border: 0; border-radius: 3px; overflow: hidden; background: #e3e8ed; }
+progress::-webkit-progress-bar { background: #e3e8ed; }
+progress::-webkit-progress-value { background: var(--region); }
+progress::-moz-progress-bar { background: var(--region); }
+.actions { display: flex; gap: 6px; }
+
+#message {
+  position: absolute;
+  z-index: 3;
+  left: 50%;
+  bottom: 14px;
+  translate: -50% 0;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  width: max-content;
+  max-width: calc(100% - 28px);
+  padding: 8px 14px;
+  border-radius: 10px;
+  background: var(--ink);
+  color: #fff;
+}
+#message button { padding: 2px 8px; border: 0; background: none; color: #fff; font-weight: 650; text-decoration: underline; }
+#message :focus-visible { outline-color: #fff; }
 
 .zoom { position: absolute; right: 14px; bottom: 14px; display: flex; gap: 6px; }
 .zoom button {
@@ -261,7 +341,10 @@ main { position: relative; min-height: 0; overflow: hidden; }
 }
 .legend li { display: flex; align-items: center; gap: 8px; }
 .legend i { flex: none; width: 14px; height: 14px; border-radius: 50%; background: var(--region); }
+.legend .learned { display: grid; place-items: center; color: #fff; font: 700 10px/1 sans-serif; box-shadow: 0 0 0 2px var(--learned); }
 .legend .topic { width: 10px; height: 10px; margin: 2px; background: none; border: 2px solid var(--region); }
+
+.legend .ready { outline: 2px solid var(--ready); outline-offset: 2px; }
 
 footer { padding: 6px 16px; font-size: 13px; color: var(--muted); background: var(--panel); border-top: 1px solid var(--line); }
 footer a { color: inherit; }
