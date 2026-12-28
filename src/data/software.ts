@@ -27,4 +27,6 @@ export default [
   c("softsecurity", "Software Security", ["softdesign", "netsec", "databases"], "Designing and building software that resists misuse and attack.", "Protecting user passwords."),
   t("ml", "Machine Learning", ["regression", "linalg", "multivar", "controlflow"], "Programs that learn patterns from data instead of following fixed rules.", "Spotting defects in product photos."),
   t("ai", "Artificial Intelligence", ["algorithms", "ml"], "Programs that search, reason, plan, and work with language and images.", "Planning delivery routes that adapt to traffic."),
+  t("construct", "Software Construction", ["unittest"], "Turning a design into working code, and finding and fixing what is wrong or slow.", "Finding why an app freezes when a file is empty."),
+  t("theory", "Theory of Computation", ["complexity"], "What computers can and cannot do, shown with simple model machines.", "Knowing that no tool can find every endless loop."),
 ];

@@ -64,7 +64,7 @@ export default {
       ["Intact rock strength", "crushing a piece without cracks", "codutof Foundations in Rocks and Intermediate Geomaterials"],
       ["Core recovery", "how much of the drilled length came up", "geotechnical 1G recovery"],
       ["Rock quality designation", "the share of core in long pieces", "geotechnical 1G rock quality designation"],
-      ["Weathering", "how air and water have weakened the rock", "geotechnical 1G weathering"],
+      ["Weathering grade", "a rating of how far the rock has weakened", "geotechnical 1G weathering"],
       ["Discontinuities", "joints, faults and layers that split rock", "geotechnical 1G discontinuity"],
       ["Joint condition", "rough or smooth, open or filled, wet or dry", "geotechnical 1G discontinuity"],
       ["Rock mass rating", "adding scores into one class", "geotechnical 1G rock mass rating systems"],

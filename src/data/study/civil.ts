@@ -249,7 +249,6 @@ export default {
     what: "Every structure stands on the ground, and the ground is never the same twice. You explore it, test it and predict how it will behave.",
     learn: [
       ["Site exploration", "borings and tests that show the layers below", "coduto 3.5 Subsurface Exploration"],
-      ["Geologic features", "faults, folds and rock layers that affect a site", "coduto 2.4 Structural Geology"],
       ["Permeability", "how easily water moves through soil", "coduto 7.3 One-Dimensional Flow Through Soil"],
       ["Soil compaction", "packing fill to make it strong", "coduto 6.3 Soil Compaction Concepts"],
       ["Stress from loads", "how a building's weight spreads with depth", "coduto 9.6 Induced Stresses"],
@@ -334,6 +333,7 @@ export default {
       ["Satellite positioning", "finding position with GPS and similar systems", "ghilani 13.5 Fundamentals of Satellite Positioning"],
       ["Contour lines", "lines that join points of equal height", "ghilani 17.5 Contours"],
       ["Aerial surveys", "photos and laser scans from above", "ghilani 27.2 Uses of Photogrammetry"],
+      ["Geographic information systems", "maps in layers that a computer can search and compare", "uct APG1023S Surveying and Geographic Information Systems"],
       ["Property surveys", "describing the borders of land", "ghilani 21.4 Property Description by Metes and Bounds"],
     ],
     goals: [
@@ -551,6 +551,30 @@ export default {
       "plan the order of work for a small building",
       "explain what a change in design does to cost and time",
       "name the main dangers on a site and how to reduce them",
+    ],
+  },
+  geology: {
+    what: "Rock and soil are the oldest building materials, and every site has its own history. That history explains why the ground is strong, weak, wet or moving.",
+    learn: [
+      ["Minerals", "the natural crystals that rocks are made of", "earle 2.6 Mineral Properties"],
+      ["Clay minerals", "tiny flat minerals; some swell when wet", "uct clay minerals, their structure and properties"],
+      ["Igneous, sedimentary and metamorphic rocks", "rocks from melt, from layers, and from heat and pressure", "earle 1.4 Minerals and Rocks"],
+      ["Common rocks", "granite, basalt, limestone, sandstone, slate and marble", "uct Petrology of igneous, sedimentary and metamorphic rocks"],
+      ["Weathering", "how water, ice and chemicals break rock down", "earle 5.1 Mechanical Weathering; 5.2 Chemical Weathering"],
+      ["Layers of the Earth", "crust, mantle and core", "earle 9.1 Understanding Earth Through Seismology"],
+      ["Plate tectonics", "large plates that move slowly and shape the land", "earle 10.4 Plate, Plate Motions, and Plate Boundary Processes"],
+      ["Geological time", "the long history of the Earth, split into named periods", "earle 8.1 The Geological Time Scale"],
+      ["Relative dating", "working out which rock or event is older, from layers, cuts and fossils", "earle 8.2 Relative Dating Methods"],
+      ["Folds", "rock layers bent by pressure", "earle 12.2 Folding"],
+      ["Faults and joints", "breaks in rock: faults have moved, joints have not", "earle 12.3 Fracturing and Faulting"],
+      ["Strike and dip", "the compass direction of a level line on a layer, and how steeply the layer tilts", "earle 12.4 Measuring Geological Structures"],
+      ["Earthquake damage", "shaking, sliding ground and soil that acts like liquid", "earle 11.4 The Impacts of Earthquakes"],
+      ["Landslides and rockfalls", "rock and soil moving downhill, from slow slides to sudden falls", "earle 15.2 Classification of Mass Wasting"],
+    ],
+    goals: [
+      "name common rocks and say how each one formed",
+      "tell from a sketch of layers which rock is oldest",
+      "list the ground dangers at a site before building",
     ],
   },
 } satisfies Record<string, Study>;

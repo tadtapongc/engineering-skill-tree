@@ -253,17 +253,13 @@ export default {
   demandstore: {
     what: "Water use changes by the hour, but a treatment plant likes steady flow. Storage covers the difference and keeps water for fires.",
     learn: [
-      ["Per-person use", "average water used by one person each day", "chin 3.2 Water Demand"],
-      ["Population forecast", "how many people the system will serve later", "chin 3.2 Water Demand"],
-      ["Present and future demand", "planning for now and for many years", "water 10C Present, short-term, and long-term demands"],
-      ["Peak factors", "how much higher the busiest day and hour are", "mihelcic 7.5.3 Time-Varying Flows and Seasonal Cycles"],
+      ["Sizing for growth", "building now for the demand of later years", "water 10C Present, short-term, and long-term demands"],
       ["Water losses", "water that leaks or is not counted", "mihelcic 7.5.4 Fire Flow Demand and Unaccounted for Water"],
       ["Operating storage", "water that covers the daily peaks", "water 10D Storage"],
       ["Fire and emergency storage", "water kept for bad days", "mihelcic 7.5.4 Fire Flow Demand and Unaccounted for Water"],
       ["Tank height", "using height to give pressure", "chin 3.3 Components of Water-Distribution Systems"],
     ],
     goals: [
-      "estimate the average and peak demand of a town",
       "size a storage tank from an hourly table",
       "explain why a tank is placed on a hill",
     ],
@@ -341,7 +337,7 @@ export default {
   sewers: {
     what: "Wastewater should flow downhill by itself. Where it cannot, a lift station raises it so it can flow again.",
     learn: [
-      ["Wastewater quantity", "average flow and the daily peak", "chin 6.2 Quantity of Wastewater"],
+      ["Sewer design flow", "choosing the average and peak flow a pipe must carry", "chin 6.2 Quantity of Wastewater"],
       ["Infiltration and inflow", "groundwater and rain that enter the pipes", "water 11A infiltration, inflow"],
       ["Partly full pipe flow", "how flow and speed change with depth", "chin 6.3 Hydraulics of Sewers"],
       ["Self-cleaning speed", "fast enough to carry solids away", "chin 6.4 System Design Criteria"],

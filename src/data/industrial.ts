@@ -16,7 +16,7 @@ export default [
   t("methods", "Methods Analysis", [], "Studying how a task is done and finding a simpler way.", "Removing extra steps from packing orders."),
   t("timestudy", "Work Measurement", ["methods", "statistics"], "Finding how long a task should fairly take.", "Setting realistic staffing levels."),
   t("lean", "Lean Improvement", ["methods"], "Removing waste through small, continuous improvements.", "Cutting the wait between production steps."),
-  c("workdesign", "Work Design", ["timestudy", "ergonomics"], "Designing jobs that are productive, fair and safe.", "Setting up a comfortable assembly station."),
+  c("workdesign", "Work Design", ["timestudy", "ergonomics", "orgbehavior"], "Designing jobs that are productive, fair and safe.", "Setting up a comfortable assembly station."),
   t("ergonomics", "Ergonomics", ["forces"], "Fitting tools and tasks to the human body.", "Preventing back injuries from lifting."),
   c("humanfactors", "Human Factors", [], "Designing for how people see, think, move and make mistakes.", "Making cockpit controls hard to confuse."),
   t("controlcharts", "Control Charts", ["statistics"], "Telling normal variation apart from a real change in a process.", "Noticing a filling machine drifting.", ["chemical"]),
@@ -29,4 +29,6 @@ export default [
   t("reliability", "Reliability", ["statistics"], "Predicting how long things work before they fail.", "Setting a warranty period.", ["mechanical", "ece"]),
   t("fmea", "Failure Analysis", ["reliability", "safety"], "Listing how a system can fail, and which failures matter most.", "Finding weak points in a braking system.", ["mechanical"]),
   c("systems", "Systems Engineering", ["requirements"], "Making all the parts of a complex system work together over its whole life.", "Coordinating the design of a satellite."),
+  t("orgbehavior", "Organizational Behavior", ["communication"], "How people and groups act at work, and how a company is organized.", "Finding out why a new work method fails although it saves time."),
+  t("accounting", "Accounting", ["costs"], "Recording a company's money and reading the reports that show how it is doing.", "Checking whether a supplier is healthy enough for a long contract."),
 ];

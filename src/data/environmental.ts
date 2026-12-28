@@ -23,9 +23,10 @@ export default [
   t("solidwaste", "Solid Waste", [], "Collecting, sorting, recycling and disposing of waste.", "Planning a city's recycling routes."),
   t("landfill", "Landfill Design", ["solidwaste", "groundwater"], "Containing waste while managing its liquid and gas.", "Preventing leaks into groundwater."),
   t("hazwaste", "Hazardous Waste", ["chemistry"], "Identifying, storing and treating dangerous waste safely.", "Disposing of used laboratory solvents.", ["chemical"]),
-  c("waste", "Waste Management", ["landfill", "hazwaste"], "Managing waste from its source to final treatment while protecting people.", "Creating a waste plan for an industrial area."),
+  c("waste", "Waste Management", ["landfill", "hazwaste", "popdemand"], "Managing waste from its source to final treatment while protecting people.", "Creating a waste plan for an industrial area."),
   t("toxicology", "Toxicology", ["chemistry", "statistics", "biology"], "How the size of a dose changes its effect on health.", "Setting a safe limit for lead in water."),
   c("riskassess", "Health Risk Assessment", ["toxicology"], "Estimating harm from how people are exposed, and for how long.", "Deciding whether a site needs a cleanup.", ["chemical"]),
   t("envhealth", "Environmental Health and Regulations", ["toxicology", "safety"], "Protecting workers and the public from hazards, and the laws that set the limits.", "Checking that a factory's discharge meets its permit.", ["chemical", "industrial"]),
   t("energyimpact", "Energy and Environment", ["thermolaws", "airpollutants"], "Comparing energy sources and their effects on climate and nature.", "Comparing wind power with natural gas."),
+  t("popdemand", "Population and Demand Projections", ["algebra"], "Estimating how many people a system will serve, and how much they will use.", "Choosing the size of a water plant for a growing town.", ["civil"]),
 ];

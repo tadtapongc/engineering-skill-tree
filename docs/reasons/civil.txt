@@ -17,7 +17,7 @@ coag: added chemicals make the particles stick | the clumps are then removed by 
 membrane: it is a much finer form of filtering
 dbp: they form when disinfectants react with matter in the water
 advtreat: these steps are added after the usual treatment
-sewers: most sewers flow partly full, like channels | a lift station is a set of pumps
+sewers: most sewers flow partly full, like channels | a lift station is a set of pumps | the number of people decides the flow
 nutrient: microbes do most of the work
 los: the grades are based on speed, spacing and volume
 studies: you must know which traffic measures matter before counting

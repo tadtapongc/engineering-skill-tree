@@ -497,7 +497,7 @@ export default {
       ["Control valves", "the part that changes the flow", "chem 15C control valves"],
       ["Process sensors", "measuring temperature, pressure, level and flow", "woolf 3.1 Control Systems - Measurement Devices"],
       ["Alarms and interlocks", "warnings, and automatic stops", "chem 15C interlocks"],
-      ["Control computers", "systems that run a whole plant", "chem 15C DCS, PLC"],
+      ["Control computers", "a distributed control system (DCS) for a whole plant, or a programmable logic controller (PLC) for one machine", "chem 15C DCS, PLC"],
     ],
     goals: [
       "choose what to measure and what to adjust",

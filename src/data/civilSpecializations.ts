@@ -31,7 +31,7 @@ const specializations: SpecializationData[] = [
       t("membrane", "Membrane Filtration", "10G", ["phystreat"], "Filtering water through very fine barriers.", "Removing salt from seawater."),
       t("dbp", "Disinfection Byproducts", "10H", ["chemtreat"], "Unwanted chemicals that form while germs are being killed.", "Adjusting chlorine use to meet drinking water limits."),
       t("advtreat", "Advanced Treatment", "10J 11I", ["watertreat"], "Extra steps such as carbon, ozone and ultraviolet light.", "Removing traces of medicine from water."),
-      t("sewers", "Sewers and Lift Stations", "5C 11A", ["openchannel", "pumps"], "Collecting wastewater by gravity, and pumping it where gravity is not enough.", "Serving a neighborhood that lies below the treatment plant."),
+      t("sewers", "Sewers and Lift Stations", "5C 11A", ["openchannel", "pumps", "popdemand"], "Collecting wastewater by gravity, and pumping it where gravity is not enough.", "Serving a neighborhood that lies below the treatment plant."),
       t("nutrient", "Nutrient Removal", "11F", ["biotreat"], "Removing nitrogen and phosphorus from wastewater.", "Preventing algae in a lake."),
     ],
   },

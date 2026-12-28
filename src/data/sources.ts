@@ -50,13 +50,13 @@ export const SOURCES: Record<string, string> = {
   versioncontrol: "swebok 8", unittest: "swebok 5.2", testing: "swebok 5", requirements: "swebok 1",
   usability: "swebok 16.8", modeling: "swebok 11.1", patterns: "swebok 3.4", softdesign: "swebok 3",
   architecture: "swebok 2", codequality: "swebok 12", cicd: "swebok 7.4", operations: "swebok 6", maintenance: "swebok 7",
-  lifecycle: "swebok 10.2", softsecurity: "swebok 13", ml: "swebok 16.9", ai: "swebok 16.9",
+  lifecycle: "swebok 10.2", softsecurity: "swebok 13", construct: "swebok 4", theory: "swebok 17.5–17.6", ml: "swebok 16.9", ai: "swebok 16.9",
   // Civil
   trusses: "civil 4D", loads: "civil 11F", deflection: "civil 11B", buckling: "mech 8J", structural: "civil 11",
   indeterminate: "civil 11E", steel: "civil 11G", concretemix: "civil 7A", concrete: "civil 11H", soils: "civil 12A",
   effstress: "civil 12D", soilstrength: "civil 12F", consolidation: "civil 12I", geotech: "civil 12",
   foundations: "civil 12H", slopes: "civil 12J", leveling: "civil 9E", surveying: "civil 9", earthwork: "civil 9C",
-  roads: "civil 13A", traffic: "civil 13C", transport: "civil 13", pavement: "civil 13B", openchannel: "env 8C",
+  roads: "civil 13A", traffic: "civil 13C", transport: "civil 13", pavement: "civil 13B", geology: "own", openchannel: "env 8C",
   waterdist: "civil 10D", stormwater: "civil 10F", waterres: "civil 10", estimating: "civil 14D", construction: "civil 14",
   // Environmental
   watercycle: "env 10E", runoff: "env 10A", hydrology: "env 10", groundwater: "env 11B", partitioning: "env 6D",
@@ -64,7 +64,7 @@ export const SOURCES: Record<string, string> = {
   phystreat: "env 12C", chemtreat: "env 12D", biotreat: "env 12E", watertreat: "env 12", sludge: "env 12F",
   reuse: "env 12G", airpollutants: "env 13A", dispersion: "env 13D", aircontrol: "env 13E", airquality: "env 13",
   solidwaste: "env 14B", landfill: "env 14C", hazwaste: "env 14F", waste: "env 14", toxicology: "env 7A",
-  riskassess: "env 7", envhealth: "env 3C", energyimpact: "env 15B",
+  riskassess: "env 7", envhealth: "env 3C", energyimpact: "env 15B", popdemand: "env 5A",
   // Chemical
   massbalance: "chem 8A", recycle: "chem 8E", energybalance: "chem 8C", balances: "chem 8", phaseeq: "chem 7F",
   rxneq: "chem 7G", chemthermo: "chem 7", organic: "chem 5B", analytical: "chem 5C", biochem: "chem 5D", kinetics: "chem 12A",
@@ -78,7 +78,7 @@ export const SOURCES: Record<string, string> = {
   supplychain: "ind 9C", methods: "ind 11A", timestudy: "ind 11B", lean: "ind 8E", workdesign: "ind 11",
   ergonomics: "ind 10C", humanfactors: "ind 10A", controlcharts: "ind 12B", quality: "ind 12", sixsigma: "ind 12A",
   schedulingcpm: "ind 7B", projmgmt: "ind 7B", depreciation: "ind 4D", decisions: "ind 7D", reliability: "ind 13E", fmea: "ind 13C",
-  systems: "ind 13",
+  systems: "ind 13", orgbehavior: "ind 7A", accounting: "own",
 };
 
 /** The published list a topic came from, or null when it was added for this tree. */
@@ -349,6 +349,15 @@ const BOOKS: Record<string, { name: string; url: string }> = {
   itrccs: { name: "Contaminated Sediments Remediation (ITRC)", url: "https://clu-in.org/download/contaminantfocus/sediments/Sediment-ITRC-CS-2.pdf" },
   itrcsrr: { name: "Sustainable Resilient Remediation (ITRC)", url: "https://srr-1.itrcweb.org/" },
   surfuk: { name: "Sustainable remediation framework (CL:AIRE SuRF-UK)", url: "https://www.claire.co.uk/projects-and-initiatives/surf-uk" },
+  earle: { name: "Physical Geology (Earle)", url: "https://geo.libretexts.org/Bookshelves/Geology/Physical_Geology_(Earle)" },
+  uct: { name: "Civil engineering courses (University of Cape Town)", url: "https://www.uct.ac.za/sites/default/files/media/documents/2026-ebe-handbook-7a-final-web.pdf" },
+  iitkgp: { name: "Water and Wastewater Engineering (IIT Kharagpur)", url: "https://archive.nptel.ac.in/content/storage2/courses/105105048/M5L5.pdf" },
+  iitk: { name: "Water Quantity Estimation (IIT Kanpur)", url: "https://archive.nptel.ac.in/content/storage2/courses/105104102/Lecture%202.htm" },
+  kfupm: { name: "Water supply course CE 370 (KFUPM)", url: "https://faculty.kfupm.edu.sa/CE/abukhari/Courses/CE370/Lectures/Water%20Demand%20and%20Supply_Lecture%202.pdf" },
+  oxob: { name: "OpenStax Organizational Behavior", url: "https://openstax.org/books/organizational-behavior/pages/1-introduction" },
+  oxfa: { name: "OpenStax Financial Accounting", url: "https://openstax.org/books/principles-financial-accounting/pages/1-why-it-matters" },
+  oxma: { name: "OpenStax Managerial Accounting", url: "https://openstax.org/books/principles-managerial-accounting/pages/1-why-it-matters" },
+  carleton: { name: "Introduction to Theory of Computation (Maheshwari and Smid)", url: "https://cglab.ca/~michiel/TheoryOfComputation/TheoryOfComputation.pdf" },
 };
 
 /** The license exam that a specialization comes from. Control Systems is an exam of its own, not a part of the Chemical exam. */

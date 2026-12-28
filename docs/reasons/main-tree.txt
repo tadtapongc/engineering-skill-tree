@@ -74,7 +74,7 @@ uncertainty: random error is described with averages and spread | precision depe
 impulse: it is Newton's second law applied over a period of time
 vessels: the load is the pressure of the fluid inside | the wall is checked by its stress
 combustion: the heat released is tracked with energy and enthalpy | burning is a chemical reaction that must be balanced
-waterdist: pumps supply the pressure in the network
+waterdist: pumps supply the pressure in the network | demand decides the size of pipes and tanks
 stormwater: the design starts from how much rain runs off | the water is carried in channels and drains
 depreciation: it adjusts the cash flows used to compare options
 threephase: it is three AC circuits analyzed together
@@ -125,7 +125,7 @@ indeterminate: it extends ordinary analysis | the extra unknowns form a matrix
 steel: member forces come from the analysis | thin steel members often fail by buckling
 concretemix: a mix is chosen to reach a target strength
 concrete: member forces come from the analysis | concrete strength comes from the mix
-soils: soils are sorted by measured properties
+soils: soils are sorted by measured properties | soil is broken-down rock
 effstress: unit weight depends on the soil type | water pressure carries part of the load
 soilstrength: soil strength depends on stress between grains | sliding is studied with Mohr's circle
 consolidation: soil compresses as effective stress rises
@@ -164,7 +164,7 @@ aircontrol: the equipment depends on the pollutant | exhaust must flow through i
 airquality: it predicts where pollution goes | it reduces pollution at the source | a simple air model balances what enters and leaves
 landfill: a landfill holds solid waste | leaks travel in groundwater
 hazwaste: danger comes from chemical properties
-waste: most waste ends in disposal | dangerous waste needs its own route
+waste: most waste ends in disposal | dangerous waste needs its own route | the amount of future waste depends on population
 toxicology: effects depend on the chemical | dose and response are fitted to data | harm happens inside cells and organs
 riskassess: risk combines exposure with how toxic something is
 envhealth: legal limits are based on toxic effects | its aim is protecting the public
@@ -208,7 +208,7 @@ production: it decides what flows through the system | it decides how the work f
 supplychain: stock is held at each point in the chain | locations and routes are optimized
 timestudy: the method must be fixed before timing it | many timings are averaged
 lean: waste is found by studying the work
-workdesign: a fair pace needs measured times | the work must suit the body
+workdesign: a fair pace needs measured times | the work must suit the body | larger jobs, teams and pay incentives build on motivation
 ergonomics: loads on the back and joints are found with moments
 controlcharts: the limits come from normal variation
 quality: it detects when a process changes | tolerances define what is acceptable
@@ -225,3 +225,8 @@ analytical: most methods use solutions, reactions and electrochemistry | a line 
 ai: finding a plan is a search through a graph | modern language and image programs are trained models
 mixing: stirring power and flow patterns depend on the Reynolds number
 plantops: you must know why the plant was built this way | operators work through the control system | procedures and repairs must keep the protections working
+construct: a failing test shows where to start debugging
+popdemand: growth is calculated with formulas and powers
+orgbehavior: it explains why teams behave as they do
+accounting: accounting sorts and records these costs
+theory: it uses running time to group problems
