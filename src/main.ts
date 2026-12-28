@@ -71,7 +71,9 @@ MAJORS.forEach((major, i) => {
   const wide = own.length % 2 === 1 && own[(own.length - 1) / 2].name.length > 8;
   // A very wide last button of two would cover the end of the name, so the name moves toward the first button.
   const crowded = own.length === 2 && own[1].name.length > 25;
-  const beside = crowded ? 42 : own.length % 2 === 0 || Math.abs(Math.cos(middle)) < 0.5 ? 50 : wide ? 100 / Math.max(own.length, 3) : 43;
+  // A long name between two buttons moves away from the first one, which covers more of the name's line.
+  const long = own.length === 2 && major.name.length > 20;
+  const beside = crowded ? 42 : long ? 55 : own.length % 2 === 0 || Math.abs(Math.cos(middle)) < 0.5 ? 50 : wide ? 100 / Math.max(own.length, 3) : 43;
   draw("textPath", { href: `#arc-${major.id}`, startOffset: `${flip ? 100 - beside : beside}%` }, text).textContent = major.name;
   wedges.set(major.id, group);
 });

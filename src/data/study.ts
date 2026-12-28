@@ -21,6 +21,8 @@ import controlPe from "./study/control-pe.ts";
 import bioprocessEng from "./study/bioprocess-eng.ts";
 import airQuality from "./study/air-quality.ts";
 import siteRemediation from "./study/site-remediation.ts";
+import operationsResearch from "./study/operations-research.ts";
+import qualityReliability from "./study/quality-reliability.ts";
 
 /**
  * What to learn in each topic. A thing is listed only when the exam list, a textbook or a university course names it,
@@ -35,5 +37,5 @@ export interface Study {
 }
 
 export const STUDY: Record<string, Study> = {
-  ...foundation, ...mechanical, ...ece, ...software, ...civil, ...environmental, ...chemical, ...industrial, ...water, ...transportation, ...constructionPe, ...geotechnical, ...structuralPe, ...hvacPe, ...machinePe, ...thermalPe, ...powerPe, ...eccPe, ...computerPe, ...controlPe, ...bioprocessEng, ...airQuality, ...siteRemediation,
+  ...foundation, ...mechanical, ...ece, ...software, ...civil, ...environmental, ...chemical, ...industrial, ...water, ...transportation, ...constructionPe, ...geotechnical, ...structuralPe, ...hvacPe, ...machinePe, ...thermalPe, ...powerPe, ...eccPe, ...computerPe, ...controlPe, ...bioprocessEng, ...airQuality, ...siteRemediation, ...operationsResearch, ...qualityReliability,
 };

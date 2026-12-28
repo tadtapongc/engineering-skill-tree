@@ -15,6 +15,7 @@ export default {
       ["Screening design", "a quick test to find the few factors that matter", "nist Screening designs"],
       ["Center points", "extra middle runs that reveal curved effects", "nist Adding centerpoints"],
       ["Response surface", "a map of the result used to find the best settings", "nist Response surface designs"],
+      ["Nested and split-plot designs", "plans for batches, or for settings that are hard to change often", "iise 5.3.1.8 Nested and split-plot designs; nist 5.5.5 How can I account for nested variation (restricted randomization)"],
     ],
     goals: [
       "plan a test with two or three factors",
@@ -306,6 +307,7 @@ export default {
       ["Standard work", "the best known way, written down by the team", "heizer Processes and Standard Work Practice"],
       ["Continuous improvement", "many small changes that never stop", "heizer Continuous Improvement"],
       ["Autonomation", "machines that stop when something is wrong", "grooverauto 26.3 Autonomation"],
+      ["Mistake proofing (poka-yoke)", "making a mistake impossible, or easy to see at once", "cqe V.E error proofing, poka-yoke; iise 5.2.3.4 Mistake proofing"],
       ["Respect for people", "the people doing the work help improve it", "heizer Respect for People"],
       ["Value engineering", "keeping the function while lowering the cost", "ind 8E value engineering"],
     ],

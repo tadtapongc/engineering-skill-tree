@@ -61,6 +61,13 @@ Environmental was the fifth major. NCEES has one Environmental exam with no part
 | Air Quality | No exam. Sources for each topic are in [air-quality.txt](environmental/air-quality.txt) |
 | Site Assessment and Remediation | No exam. Sources for each topic are in [site-remediation.txt](environmental/site-remediation.txt) |
 
+Industrial and Systems is the sixth major. NCEES has one Industrial and Systems exam with no parts. The specializations follow areas of the [IISE Body of Knowledge](https://iise.org/uploadedFiles/IIE/Technical_Resources/Publications/ISE-BoK-Full-v1.pdf), checked against textbooks and courses.
+
+| Industrial and Systems specialization | Source |
+|---|---|
+| Operations Research | No exam. Sources for each topic are in [operations-research.txt](industrial/operations-research.txt) |
+| Quality and Reliability | No exam. Sources for each topic are in [quality-reliability.txt](industrial/quality-reliability.txt) |
+
 Without an exam, the coverage script cannot be used. Instead, leave out `url` and `alsoOnExam`'s topics in the data, and give each topic its sources. The app then shows "About the sources" in place of "Also on this exam", and a test checks that two publishers name each topic.
 
 ## 2. Sort every item

@@ -1,6 +1,6 @@
 # Why each topic is where it is
 
-This covers all 540 topics and all 940 links: 252 topics and 400 links in the main tree, and 288 topics and 540 links in the specializations.
+This covers all 587 topics and all 1003 links: 252 topics and 400 links in the main tree, and 335 topics and 603 links in the specializations.
 
 ## How to read a position
 
@@ -32,6 +32,7 @@ Check these first. They are the ones easiest to argue against:
 - **Reinforced Concrete Design → Masonry Design** (Structural): reinforced masonry is designed in a similar way, though plain masonry is not.
 - **Vibrations → Moving and Impact Loads** (Structural): it explains why a sudden load has a larger effect.
 - **Control Valve Selection and Installation → Self-Acting Regulators** (Control Systems): a regulator is a valve and a controller in one, so valve types come first.
+- **Process Simulation → System Dynamics Models** (Operations Research): you must first know what a simulation model is and when to use one.
 
 ## Shared foundation
 
@@ -2179,4 +2180,174 @@ A topic with no link inside its small tree can be on any row, so its row has no 
 - After **Good Manufacturing Practice and Validation**: the rules shape the building.
 - After **Bioreactor Scale-Up and Scale-Down**: tank size affects the cost.
 - After ***Process Design***: it uses normal process design and cost methods.
+
+
+## Industrial and Systems specializations
+
+Each one is a small tree outside the Industrial and Systems area. Its topics come from the sources named in each popup. Row 1 is nearest to the main tree. *Italic* marks a topic in the main tree.
+
+A topic with no link inside its small tree can be on any row, so its row has no meaning.
+
+
+### Operations Research
+
+**Optimization Modeling**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: Industrial and Systems Engineering Body of Knowledge (IISE), sections 2.1 to 2.2; Introduction to Operations Research, 9th edition (Hillier and Lieberman), sections 3.4 to 3.6; MIT 15.053 Optimization Methods in Management Science, lecture 2; MIT 15.093J Optimization Methods, lecture 1; Industrial and systems engineering courses (Georgia Tech), ISYE 3133; Linear and Integer Programming Applications (IIT Madras), module 1.
+- After ***Operations Research***: the main topic introduces the model types that you now build yourself.
+
+**Dynamic Programming Models**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: Industrial and Systems Engineering Body of Knowledge (IISE), section 2.6; Introduction to Operations Research, 9th edition (Hillier and Lieberman), sections 10.2 to 10.4; MIT 15.093J Optimization Methods, lecture 16; MIT 6.231 Dynamic Programming and Stochastic Control, lectures 1 to 3; Selected Topics in Decision Modeling (IIT Kharagpur), weeks 1 to 2.
+- After ***Operations Research***: the main topic introduces the idea of stages.
+
+**Markov Chain Analysis**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: Industrial and Systems Engineering Body of Knowledge (IISE), section 2.12; Introduction to Operations Research, 9th edition (Hillier and Lieberman), sections 16.1 to 16.8; Industrial and systems engineering courses (Georgia Tech), ISYE 6761, 6762, 6650.
+- After ***Operations Research***: the main topic introduces states and chance jumps.
+
+**Game Theory Models**, row 1. It needs only the main tree. Source: Industrial and Systems Engineering Body of Knowledge (IISE), section 2.11; Introduction to Operations Research, 9th edition (Hillier and Lieberman), sections 14.1 to 14.6; MIT 15.053 Optimization Methods in Management Science, lectures 7 to 8; Industrial and systems engineering courses (Georgia Tech), ISYE 6230; Linear Programming Problems (IIT Delhi), module 10; Advanced Operations Research (IIT Madras), lecture 33.
+- After ***Operations Research***: the main topic introduces games, and linear programming solves them.
+
+**Building and Validating Simulation Models**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: Industrial and Systems Engineering Body of Knowledge (IISE), section 2.14; Introduction to Operations Research, 9th edition (Hillier and Lieberman), section 20.5; Industrial and systems engineering courses (Georgia Tech), ISYE 3044, 4045.
+- After ***Process Simulation***: you need the parts of a simulation before a full study.
+- After ***Hypothesis Testing***: tests show whether an input pattern fits the data.
+
+**Integer Programming Models**, row 2. Must be outside Optimization Modeling (row 1). Source: Industrial and Systems Engineering Body of Knowledge (IISE), section 2.7; Introduction to Operations Research, 9th edition (Hillier and Lieberman), sections 11.1 to 11.4; MIT 15.053 Optimization Methods in Management Science, lectures 11, 14; MIT 15.093J Optimization Methods, lecture 12; Linear and Integer Programming Applications (IIT Madras), modules 4, 6; Advanced Operations Research (IIT Madras), lecture 12; Linear Programming Problems (IIT Delhi), module 8.
+- After **Optimization Modeling**: you must first be able to build a model with ordinary variables.
+
+**Advanced Queueing Models**, row 2. Must be outside Markov Chain Analysis (row 1). Source: Industrial and Systems Engineering Body of Knowledge (IISE), section 2.13; Introduction to Operations Research, 9th edition (Hillier and Lieberman), sections 17.5 to 17.9; Industrial and systems engineering courses (Georgia Tech), ISYE 6656, 4232.
+- After **Markov Chain Analysis**: a queue is a Markov chain that counts customers.
+
+**Stochastic and Robust Optimization**, row 2. Must be outside Optimization Modeling (row 1). Source: Industrial and Systems Engineering Body of Knowledge (IISE), section 2.9; Introduction to Operations Research, 11th edition (Hillier and Lieberman), chapter 7; MIT 15.093J Optimization Methods, lecture 8; Industrial and systems engineering concentrations (University of Florida), ESI 6341.
+- After **Optimization Modeling**: the uncertain values are the numbers of an ordinary model.
+
+**Policies for Markov Decision Processes**, row 2. Must be outside Markov Chain Analysis (row 1). Source: Industrial and Systems Engineering Body of Knowledge (IISE), section 2.9; Introduction to Operations Research, 9th edition (Hillier and Lieberman), sections 19.2 to 19.5; Industrial and systems engineering courses (Georgia Tech), ISYE 6664, 4232; MIT 6.231 Dynamic Programming and Stochastic Control, lectures 5, 10 to 12.
+- After **Markov Chain Analysis**: each action gives its own Markov chain.
+- After **Dynamic Programming Models**: the best policy is found with Bellman's equation.
+
+**Multi-Criteria Decision Making**, row 2. Must be outside Optimization Modeling (row 1). Source: Industrial and Systems Engineering Body of Knowledge (IISE), sections 2.2, 2.11; Introduction to Operations Research, 11th edition (Hillier and Lieberman), section 16.7; Advanced Operations Research (IIT Madras), lectures 9 to 10.
+- After ***Decision Analysis***: it extends factor rating from the main tree.
+- After **Optimization Modeling**: goal programming is a linear program with targets.
+
+**Simulation Output Analysis and Optimization**, row 2. Must be outside Building and Validating Simulation Models (row 1). Source: Industrial and Systems Engineering Body of Knowledge (IISE), section 2.14; Introduction to Operations Research, 11th edition (Hillier and Lieberman), section 20.5; Industrial and systems engineering courses (Georgia Tech), ISYE 3044, 4045, 6832.
+- After **Building and Validating Simulation Models**: only a checked model is worth analyzing.
+
+**Advanced Linear Programming Methods**, row 3. It needs only the main tree, but must come before the topics that build on it. Source: Industrial and Systems Engineering Body of Knowledge (IISE), section 2.2; Introduction to Operations Research, 9th edition (Hillier and Lieberman), sections 5.2 to 5.4, 7.1 to 7.4; MIT 15.093J Optimization Methods, lectures 21 to 22; Industrial and systems engineering courses (Georgia Tech), ISYE 6661; Linear Programming Problems (IIT Delhi), modules 5 to 7; Advanced Operations Research (IIT Madras), lectures 2 to 3.
+- After ***Linear Programming***: the revised and dual simplex methods improve the simplex method, and interior-point methods solve the same model in another way.
+
+**Network Flow Methods**, row 3. It needs only the main tree, but must come before the topics that build on it. Source: Industrial and Systems Engineering Body of Knowledge (IISE), section 2.5; Introduction to Operations Research, 9th edition (Hillier and Lieberman), sections 9.2 to 9.7; MIT 15.053 Optimization Methods in Management Science, lectures 15 to 16; MIT 15.093J Optimization Methods, lectures 10 to 11; Linear and Integer Programming Applications (IIT Madras), module 7; Advanced Operations Research (IIT Madras), lectures 19 to 23; Linear Programming Problems (IIT Delhi), module 10.
+- After ***Operations Research***: the main topic introduces network models.
+
+**Branch and Bound and Cutting Planes**, row 3. Must be outside Integer Programming Models (row 2). Source: Industrial and Systems Engineering Body of Knowledge (IISE), section 2.7; Introduction to Operations Research, 9th edition (Hillier and Lieberman), sections 11.5 to 11.9; MIT 15.053 Optimization Methods in Management Science, lectures 12 to 13; MIT 15.093J Optimization Methods, lecture 13; Selected Topics in Decision Modeling (IIT Kharagpur), weeks 3 to 4; Industrial and systems engineering courses (Georgia Tech), ISYE 7687; Advanced Operations Research (IIT Madras), lectures 13 to 16; Linear Programming Problems (IIT Delhi), module 8.
+- After **Integer Programming Models**: these methods solve the models built there.
+
+**Metaheuristic Search Methods**, row 3. Must be outside Integer Programming Models (row 2). Source: Industrial and Systems Engineering Body of Knowledge (IISE), section 2.10; Introduction to Operations Research, 9th edition (Hillier and Lieberman), sections 13.1 to 13.4; Selected Topics in Decision Modeling (IIT Kharagpur), weeks 7 to 8.
+- After **Integer Programming Models**: they are used when an integer model is too hard to solve exactly.
+
+**Unconstrained Optimization**, row 3. It needs only the main tree, but must come before the topics that build on it. Source: Industrial and Systems Engineering Body of Knowledge (IISE), section 2.8; Introduction to Operations Research, 9th edition (Hillier and Lieberman), sections 12.2 to 12.5; MIT 15.093J Optimization Methods, lectures 18 to 20; Selected Topics in Decision Modeling (IIT Kharagpur), weeks 5 to 6.
+- After ***Operations Research***: the main topic introduces nonlinear models.
+- After ***Multivariable Calculus***: the slopes are partial derivatives.
+
+**Approximate Dynamic Programming and Reinforcement Learning**, row 3. Must be outside Policies for Markov Decision Processes (row 2). Source: Industrial and Systems Engineering Body of Knowledge (IISE), section 2.9; MIT 6.231 Dynamic Programming and Stochastic Control, lectures 9, 19 to 22.
+- After **Policies for Markov Decision Processes**: it approximates the exact methods.
+
+**Transportation and Assignment Methods**, row 4. It needs only the main tree. Source: Industrial and Systems Engineering Body of Knowledge (IISE), sections 2.3 to 2.4; Introduction to Operations Research, 9th edition (Hillier and Lieberman), sections 8.1 to 8.4; Linear and Integer Programming Applications (IIT Madras), modules 2 to 3; Linear Programming Problems (IIT Delhi), module 9.
+- After ***Operations Research***: the main topic introduces both problems.
+
+**Traveling Salesman and Vehicle Routing**, row 4. Must be outside Branch and Bound and Cutting Planes (row 3). Source: Industrial and Systems Engineering Body of Knowledge (IISE), section 2.7; MIT 15.053 Optimization Methods in Management Science, lecture 17; Advanced Operations Research (IIT Madras), lectures 24 to 29; Linear and Integer Programming Applications (IIT Madras), modules 8, 11; Industrial and systems engineering courses (Georgia Tech), ISYE 6203.
+- After **Branch and Bound and Cutting Planes**: exact tours are found by branch and bound.
+- After **Network Flow Methods**: places and roads form a network.
+
+**Large-Scale Optimization**, row 4. Must be outside Advanced Linear Programming Methods (row 3). Source: MIT 15.093J Optimization Methods, lectures 9, 14; Industrial and systems engineering courses (Georgia Tech), ISYE 6662; Advanced Operations Research (IIT Madras), lectures 4 to 7.
+- After **Advanced Linear Programming Methods**: column generation extends the revised simplex method.
+- After **Branch and Bound and Cutting Planes**: Lagrangian relaxation gives bounds for integer programs.
+
+**Constrained Nonlinear Optimization**, row 4. Must be outside Unconstrained Optimization (row 3). Source: Industrial and Systems Engineering Body of Knowledge (IISE), section 2.8; Introduction to Operations Research, 9th edition (Hillier and Lieberman), sections 12.6 to 12.10; MIT 15.093J Optimization Methods, lectures 22 to 24; Industrial and systems engineering courses (Georgia Tech), ISYE 6663, 7683; Selected Topics in Decision Modeling (IIT Kharagpur), weeks 5 to 6; Advanced Operations Research (IIT Madras), lecture 35.
+- After **Unconstrained Optimization**: the conditions extend the zero-slope rule to problems with limits.
+
+**System Dynamics Models**, row 4. It needs only the main tree. Source: Industrial and Systems Engineering Body of Knowledge (IISE), section 2.15; MIT 15.871 Introduction to System Dynamics.
+- After ***Process Simulation***: you must first know what a simulation model is and when to use one. *(weak link)*
+
+
+### Quality and Reliability
+
+**Quality Planning Tools**, row 1. It needs only the main tree. Source: Certified Quality Engineer list, older version (American Society for Quality), item V.B; Six Sigma (IIT Kharagpur), lectures 12 to 13; NCEES PE Industrial and Systems, item 1A.
+- After ***Quality Engineering***: they add planning tools to the basic charts in the main topic.
+
+**Metrology and Calibration**, row 1. It needs only the main tree. Source: Certified Quality Engineer list, older version (American Society for Quality), item III.D; NIST/SEMATECH e-Handbook of Statistical Methods, section 2.3.
+- After ***Measurement Uncertainty***: calibration corrects the systematic errors that the main topic describes.
+
+**Multivariate and Short-Run Control Charts**, row 1. It needs only the main tree. Source: Statistical Quality Control (Montgomery), chapters 10, 11; NIST/SEMATECH e-Handbook of Statistical Methods, section 6.3.4; Industrial and Systems Engineering Body of Knowledge (IISE), section 5.2.1; Certified Quality Engineer list, older version (American Society for Quality), item VI.G.7.
+- After ***Control Charts***: they extend the basic charts.
+
+**Acceptance Sampling Plans**, row 1. It needs only the main tree. Source: Statistical Quality Control (Montgomery), chapters 15, 16; NIST/SEMATECH e-Handbook of Statistical Methods, section 6.2; Industrial and Systems Engineering Body of Knowledge (IISE), section 5.2.2; Certified Quality Engineer list, older version (American Society for Quality), item III.C; NCEES PE Industrial and Systems, item 5C; Quality Design and Control (IIT Kharagpur), weeks 7 to 8; Six Sigma (IIT Kharagpur), lectures 54 to 57; Industrial and systems engineering courses (Georgia Tech), ISYE 3039.
+- After ***Quality Engineering***: the main topic introduces sampling and its operating curve.
+
+**Response Surface and Robust Design Methods**, row 1. It needs only the main tree. Source: Statistical Quality Control (Montgomery), chapter 14; NIST/SEMATECH e-Handbook of Statistical Methods, sections 5.3.3.6, 5.5.3, 5.5.6; Industrial and Systems Engineering Body of Knowledge (IISE), section 5.3.3; Certified Quality Engineer list, older version (American Society for Quality), item VI.F.7; Quality Design and Control (IIT Kharagpur), week 12; Six Sigma (IIT Kharagpur), lectures 45 to 46; Industrial and systems engineering courses (Georgia Tech), ISYE 6413.
+- After ***Quality Engineering***: robust design starts from the idea of loss in the main topic.
+- After ***Design of Experiments***: the runs are a designed experiment.
+
+**Life Distributions and Hazard Functions**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: NIST/SEMATECH e-Handbook of Statistical Methods, section 8.1.6; Reliability Engineering (Elsayed), chapter 1; Industrial and Systems Engineering Body of Knowledge (IISE), section 5.5.1; Certified Reliability Engineer list (American Society for Quality), items III.A.3 to 4; Introduction to Reliability Engineering (IIT Kharagpur), weeks 2 to 3; Risk-Based Engineering (Homi Bhabha National Institute), week 2; Industrial and systems engineering courses (Georgia Tech), ISYE 6805.
+- After ***Reliability***: the main topic introduces failure rate and the Weibull model.
+
+**Root Cause Analysis and Corrective Action**, row 2. It needs only the main tree. Source: Certified Quality Engineer list, older version (American Society for Quality), item V.D; Certified Reliability Engineer list (American Society for Quality), items I.B.3 to 4, III.B.6; NCEES PE Industrial and Systems, item 5H.
+- After ***Quality Engineering***: it goes deeper than the fishbone diagram in the main topic.
+
+**Process Capability Studies**, row 2. It needs only the main tree. Source: Statistical Quality Control (Montgomery), chapter 8; NIST/SEMATECH e-Handbook of Statistical Methods, section 6.1.6; Industrial and Systems Engineering Body of Knowledge (IISE), section 5.4.1.3; Certified Quality Engineer list, older version (American Society for Quality), item VI.H; Certified Reliability Engineer list (American Society for Quality), item III.A.6; NCEES PE Industrial and Systems, item 5B; Quality Design and Control (IIT Kharagpur), week 6; Six Sigma (IIT Kharagpur), lectures 24 to 27; Industrial and systems engineering courses (Georgia Tech), ISYE 3039.
+- After ***Quality Engineering***: the main topic introduces capability.
+
+**Life Data Analysis**, row 2. Must be outside Life Distributions and Hazard Functions (row 1). Source: NIST/SEMATECH e-Handbook of Statistical Methods, sections 8.2, 8.4.1, 7.2.6; Reliability Engineering (Elsayed), chapter 4; Certified Reliability Engineer list (American Society for Quality), items III.A.7, III.B.2; Introduction to Reliability Engineering (IIT Kharagpur), weeks 6 to 7; Industrial and systems engineering courses (Georgia Tech), ISYE 6805.
+- After **Life Distributions and Hazard Functions**: you fit one of these models.
+- After ***Hypothesis Testing***: goodness-of-fit tests check the choice.
+
+**System Reliability Models**, row 2. It needs only the main tree, but must come before the topics that build on it. Source: NIST/SEMATECH e-Handbook of Statistical Methods, section 8.1.8; Reliability Engineering (Elsayed), chapter 2; Industrial and Systems Engineering Body of Knowledge (IISE), section 5.5.1.3; Certified Reliability Engineer list (American Society for Quality), item IV.C.1; Certified Quality Engineer list, older version (American Society for Quality), item IV.C; Introduction to Reliability Engineering (IIT Kharagpur), week 4; Risk-Based Engineering (Homi Bhabha National Institute), week 4.
+- After ***Reliability***: the main topic introduces series and parallel systems.
+
+**Stress-Strength Analysis and Derating**, row 2. Must be outside Life Distributions and Hazard Functions (row 1). Source: Certified Reliability Engineer list (American Society for Quality), items V.A.2, V.B.1; Risk-Based Engineering (Homi Bhabha National Institute), week 2.
+- After **Life Distributions and Hazard Functions**: load and strength are both described by distributions.
+
+**Repairable Systems and Availability**, row 3. Must be outside System Reliability Models (row 2). Source: NIST/SEMATECH e-Handbook of Statistical Methods, section 8.1.7; Reliability Engineering (Elsayed), chapters 3, 9; Certified Reliability Engineer list (American Society for Quality), item I.B.1; Introduction to Reliability Engineering (IIT Kharagpur), weeks 5, 8; Risk-Based Engineering (Homi Bhabha National Institute), week 5.
+- After **System Reliability Models**: a system is up or down depending on its parts.
+- After **Life Distributions and Hazard Functions**: repeated failures need the failure rate over time.
+
+**Accelerated Life Testing**, row 3. Must be outside Life Data Analysis (row 2). Source: NIST/SEMATECH e-Handbook of Statistical Methods, sections 8.1.4 to 8.1.5, 8.3.1.4, 8.4.2 to 8.4.3; Reliability Engineering (Elsayed), chapter 6; Industrial and Systems Engineering Body of Knowledge (IISE), section 5.5.2.4; Certified Reliability Engineer list (American Society for Quality), item IV.B.1; Risk-Based Engineering (Homi Bhabha National Institute), week 3; Industrial and systems engineering courses (Georgia Tech), ISYE 6805.
+- After **Life Data Analysis**: the results are life data that must be carried back to normal conditions.
+
+**Reliability Demonstration and Burn-In**, row 3. Must be outside Life Data Analysis (row 2). Source: NIST/SEMATECH e-Handbook of Statistical Methods, section 8.3.1; Industrial and Systems Engineering Body of Knowledge (IISE), sections 5.5.2.1 to 3; Certified Reliability Engineer list (American Society for Quality), items IV.B.2 to 3.
+- After **Life Data Analysis**: the number of items and hours comes from a life model.
+
+**Design for Reliability**, row 3. Must be outside System Reliability Models (row 2). Source: Quality Design and Control (IIT Kharagpur), weeks 9 to 10; Certified Reliability Engineer list (American Society for Quality), items V.A.4, V.A.7, IV.C.4.
+- After **System Reliability Models**: targets are divided with a system model.
+- After **Stress-Strength Analysis and Derating**: parts are chosen with enough margin.
+- After ***Failure Analysis***: the worst failure modes are designed out.
+
+**Quantitative Risk Assessment**, row 3. Must be outside System Reliability Models (row 2). Source: Industrial and Systems Engineering Body of Knowledge (IISE), section 5.5.3.3; Certified Reliability Engineer list (American Society for Quality), items II.A to II.C; Certified Quality Engineer list, older version (American Society for Quality), item IV.F; Risk-Based Engineering (Homi Bhabha National Institute), weeks 4, 6, 9.
+- After **System Reliability Models**: the calculation combines the chances of the parts.
+- After ***Failure Analysis***: the main topic introduces fault trees.
+
+**Quality Management Systems and Audits**, row 4. It needs only the main tree, but must come before the topics that build on it. Source: Certified Quality Engineer list, older version (American Society for Quality), item II.A-D; NCEES PE Industrial and Systems, item 5D; Quality Design and Control (IIT Kharagpur), weeks 2 to 3.
+- After ***Quality Engineering***: the main topic introduces quality standards.
+
+**Degradation and Remaining Life**, row 4. Must be outside Accelerated Life Testing (row 3). Source: NIST/SEMATECH e-Handbook of Statistical Methods, section 8.4.2.3; Industrial and Systems Engineering Body of Knowledge (IISE), section 5.5.2.5; Certified Reliability Engineer list (American Society for Quality), item IV.B.4; Industrial and systems engineering courses (Georgia Tech), ISYE 6810; Risk-Based Engineering (Homi Bhabha National Institute), week 11.
+- After **Accelerated Life Testing**: it predicts life with the same acceleration models, but from slow changes instead of failures.
+
+**Reliability Growth**, row 4. Must be outside Repairable Systems and Availability (row 3). Source: NIST/SEMATECH e-Handbook of Statistical Methods, sections 8.1.9, 8.3.1.3, 8.4.5.2; Certified Reliability Engineer list (American Society for Quality), items I.A.9, IV.A.1.
+- After **Repairable Systems and Availability**: it uses the models of repeated failures, now with a rate that falls because faults are fixed for good.
+
+**Maintenance Planning and Replacement**, row 4. Must be outside Repairable Systems and Availability (row 3). Source: Industrial and Systems Engineering Body of Knowledge (IISE), section 5.5.4; Reliability Engineering (Elsayed), chapter 10; Certified Reliability Engineer list (American Society for Quality), item V.C; Certified Quality Engineer list, older version (American Society for Quality), item IV.D.3; NCEES PE Industrial and Systems, item 5G; Industrial and systems engineering courses (Georgia Tech), ISYE 6805.
+- After **Repairable Systems and Availability**: the best time depends on how the failure rate grows.
+- After ***Types of Cost***: it balances planned cost against failure cost.
+
+**Warranty Analysis**, row 4. Must be outside Repairable Systems and Availability (row 3). Source: Industrial and Systems Engineering Body of Knowledge (IISE), section 5.5.4.6; Reliability Engineering (Elsayed), chapter 11; Certified Reliability Engineer list (American Society for Quality), items III.B.1 to 2, V.C.1.
+- After **Life Data Analysis**: return data contains many items that have not failed.
+- After **Repairable Systems and Availability**: repaired items can fail again.
+
+**Supplier Quality**, row 5. Must be outside Quality Management Systems and Audits (row 4). Source: Industrial and Systems Engineering Body of Knowledge (IISE), sections 8.6.4 to 8.6.8; Certified Quality Engineer list, older version (American Society for Quality), items I.I, III.B; Certified Reliability Engineer list (American Society for Quality), item I.A.8.
+- After **Quality Management Systems and Audits**: a supplier is judged by its own quality system.
+
+**Measurement System Analysis**, row 5. It needs only the main tree. Source: NIST/SEMATECH e-Handbook of Statistical Methods, section 2.4; Statistical Quality Control (Montgomery), chapter 8; Industrial and Systems Engineering Body of Knowledge (IISE), section 5.2.3.5; Certified Quality Engineer list, older version (American Society for Quality), item III.D.4; Six Sigma (IIT Kharagpur), lectures 20 to 21; Industrial and systems engineering courses (Georgia Tech), ISYE 3039.
+- After ***Measurement Uncertainty***: it separates kinds of measurement error.
+- After ***Hypothesis Testing***: the usual method is an analysis of variance.
+
+**Design for Six Sigma**, row 5. It needs only the main tree. Source: Industrial and Systems Engineering Body of Knowledge (IISE), section 5.4.1.9; Six Sigma (IIT Kharagpur), lectures 59 to 60.
+- After ***Six Sigma***: it applies the same thinking before the process exists.
+
+**Physics of Failure**, row 5. It needs only the main tree. Source: Certified Reliability Engineer list (American Society for Quality), items IV.C.2 to 3; Reliability Engineering (Elsayed), chapter 7; Industrial and Systems Engineering Body of Knowledge (IISE), section 5.5.3; Risk-Based Engineering (Homi Bhabha National Institute), week 10.
+- After ***Failure Analysis***: it explains how each failure mode happens.
+- After ***Materials Science***: the damage happens inside the material.
 

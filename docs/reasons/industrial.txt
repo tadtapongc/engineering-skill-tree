@@ -1,0 +1,47 @@
+lpmodel: the main topic introduces the model types that you now build yourself
+lpadv: the revised and dual simplex methods improve the simplex method, and interior-point methods solve the same model in another way
+transassign: the main topic introduces both problems
+netflow: the main topic introduces network models
+ipmodel: you must first be able to build a model with ordinary variables
+ipsolve: these methods solve the models built there
+routing: exact tours are found by branch and bound | places and roads form a network
+decomp: column generation extends the revised simplex method | Lagrangian relaxation gives bounds for integer programs
+metaheur: they are used when an integer model is too hard to solve exactly
+dynprog: the main topic introduces the idea of stages
+uncopt: the main topic introduces nonlinear models | the slopes are partial derivatives
+conopt: the conditions extend the zero-slope rule to problems with limits
+markovch: the main topic introduces states and chance jumps
+queuemod: a queue is a Markov chain that counts customers
+stochopt: the uncertain values are the numbers of an ordinary model
+mdp: each action gives its own Markov chain | the best policy is found with Bellman's equation
+adp: it approximates the exact methods
+gamemod: the main topic introduces games, and linear programming solves them
+mcda: it extends factor rating from the main tree | goal programming is a linear program with targets
+simbuild: you need the parts of a simulation before a full study | tests show whether an input pattern fits the data
+simout: only a checked model is worth analyzing
+sysdyn: you must first know what a simulation model is and when to use one ~
+qtools: they add planning tools to the basic charts in the main topic
+rootcause: it goes deeper than the fishbone diagram in the main topic
+qms: the main topic introduces quality standards
+supplierq: a supplier is judged by its own quality system
+measlab: calibration corrects the systematic errors that the main topic describes
+msa: it separates kinds of measurement error | the usual method is an analysis of variance
+capab: the main topic introduces capability
+spcadv: they extend the basic charts
+samplans: the main topic introduces sampling and its operating curve
+robustdoe: robust design starts from the idea of loss in the main topic | the runs are a designed experiment
+dfss: it applies the same thinking before the process exists
+lifedist: the main topic introduces failure rate and the Weibull model
+lifedata: you fit one of these models | goodness-of-fit tests check the choice
+sysrel: the main topic introduces series and parallel systems
+repairsys: a system is up or down depending on its parts | repeated failures need the failure rate over time
+stressstr: load and strength are both described by distributions
+physfail: it explains how each failure mode happens | the damage happens inside the material
+accel: the results are life data that must be carried back to normal conditions
+reltest: the number of items and hours comes from a life model
+degrad: it predicts life with the same acceleration models, but from slow changes instead of failures
+relgrow: it uses the models of repeated failures, now with a rate that falls because faults are fixed for good
+reldesign: targets are divided with a system model | parts are chosen with enough margin | the worst failure modes are designed out
+riskpra: the calculation combines the chances of the parts | the main topic introduces fault trees
+maintopt: the best time depends on how the failure rate grows | it balances planned cost against failure cost
+warranty: return data contains many items that have not failed | repaired items can fail again
