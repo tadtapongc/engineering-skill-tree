@@ -15,6 +15,7 @@ const popup = byId<HTMLElement>("popup");
 const search = byId<HTMLInputElement>("search");
 const results = byId<HTMLUListElement>("results");
 const bar = byId<HTMLElement>("specializations");
+const also = byId<HTMLElement>("also");
 
 function el<K extends keyof HTMLElementTagNameMap>(tag: K, props: Partial<HTMLElementTagNameMap[K]> = {}, ...children: (Element | string)[]) {
   const element = Object.assign(document.createElement(tag), props);
@@ -169,6 +170,9 @@ for (const node of all) {
 let selected: Node | null = null;
 let activeMajor: MajorId | null = null;
 let activeSpecialization: Specialization | null = null;
+let alsoOpen = false;
+/** The specialization the bar was last scrolled to. */
+let barShows: Specialization | null = null;
 /** The main tree, plus the open specialization. */
 let shown = [...nodes.values()];
 
@@ -240,6 +244,7 @@ function drawBar(lit: Set<string> | null) {
   bar.hidden = own.length === 0;
   // Keep keyboard focus when a button in the bar was just used.
   const focused = bar.contains(document.activeElement) ? (document.activeElement as HTMLElement).dataset.key : undefined;
+  const scrolled = bar.scrollLeft;
   const buttons = own.map((specialization) => {
     const button = el("button", { type: "button", textContent: specialization.name });
     button.dataset.key = specialization.id;
@@ -254,11 +259,30 @@ function drawBar(lit: Set<string> | null) {
     const show = el("button", { type: "button", className: "show", textContent: `Show the ${count} main-tree topics to learn first` });
     show.dataset.key = "show";
     show.addEventListener("click", fit);
-    bar.append(show);
+    const button = el("button", { type: "button", className: "show", textContent: "Also on this exam" });
+    button.dataset.key = "also";
+    button.setAttribute("aria-expanded", String(alsoOpen));
+    button.setAttribute("aria-controls", "also");
+    button.addEventListener("click", () => {
+      alsoOpen = !alsoOpen;
+      refresh();
+    });
+    bar.append(show, button);
+    // Leave out what is already lit as something to learn first.
+    const others = activeSpecialization.alsoOnExam.filter((id) => !lit.has(id));
+    also.replaceChildren(
+      el("p", { textContent: "The exam also covers these topics. They are not lit, because nothing in this small tree needs them first." }),
+      topicList("In other specializations", others.filter((id) => !nodes.has(id)), "None."),
+      topicList("In the main tree", others.filter((id) => nodes.has(id)), "None."),
+    );
+    also.style.top = `${bar.offsetTop + bar.offsetHeight + 6}px`;
   }
+  also.hidden = !alsoOpen || !activeSpecialization || selected !== null;
   if (focused) bar.querySelector<HTMLElement>(`[data-key="${focused}"]`)?.focus({ preventScroll: true });
   // On phones the bar scrolls sideways, so bring the open specialization into view.
-  bar.scrollLeft = (bar.querySelector<HTMLElement>('[aria-pressed="true"]')?.offsetLeft ?? 0) - 8;
+  const pressed = bar.querySelector<HTMLElement>('[aria-pressed="true"]');
+  bar.scrollLeft = activeSpecialization === barShows ? scrolled : (pressed?.offsetLeft ?? 0) - 8;
+  barShows = activeSpecialization;
 }
 
 function setSpecialization(specialization: Specialization | null) {
@@ -319,6 +343,7 @@ function sourceLine(id: string) {
 }
 
 function open(node: Node, moveCamera = false) {
+  alsoOpen = false;
   if (node.specialization && node.specialization !== activeSpecialization) setSpecialization(node.specialization);
   selected = node;
   const count = requiredFor(node.id).size;
@@ -360,6 +385,7 @@ function open(node: Node, moveCamera = false) {
 function close(returnFocus = false) {
   const shape = selected && shapes.get(selected.id);
   selected = null;
+  alsoOpen = false;
   popup.hidden = true;
   refresh();
   if (returnFocus) shape?.focus({ preventScroll: true });
@@ -439,6 +465,10 @@ svg.addEventListener("keydown", (event) => {
 window.addEventListener("keydown", (event) => {
   if (event.key !== "Escape") return;
   if (!popup.hidden) close(true);
+  else if (alsoOpen) {
+    close();
+    bar.querySelector<HTMLElement>('[data-key="also"]')?.focus({ preventScroll: true });
+  }
   else if (activeSpecialization) toggleSpecialization(activeSpecialization);
 });
 

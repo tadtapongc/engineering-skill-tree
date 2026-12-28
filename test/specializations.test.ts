@@ -34,6 +34,14 @@ test("every topic has text, a new name and a source", () => {
   }
 });
 
+test("the exam list names real topics outside the specialization", () => {
+  for (const { id, topics: own, alsoOnExam } of specializations) {
+    assert.ok(alsoOnExam.length > 0, id);
+    assert.equal(new Set(alsoOnExam).size, alsoOnExam.length, `${id} repeats a topic`);
+    for (const other of alsoOnExam) assert.ok(topics.has(other) && !own.some((node) => node.id === other), `${id}: ${other}`);
+  }
+});
+
 test("each small tree grows outward and nothing overlaps", () => {
   assert.deepEqual(Object.keys(positions).sort(), all.map((node) => node.id).sort(), "run `npm run layout:specializations`");
   for (const { topics: own } of specializations) {

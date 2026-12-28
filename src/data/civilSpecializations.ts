@@ -10,6 +10,7 @@ const t = (id: string, name: string, items: string, needs: string[], description
 const specializations: SpecializationData[] = [
   {
     id: "water", name: "Water Resources and Environmental", major: "civil", url: `${PE}/09/PE-Civil-WRE-2027-Specs-2.pdf`,
+    alsoOnExam: ["estimating", "schedulingcpm", "econ", "slopes", "consolidation", "compaction", "foundations", "soils", "drilling", "soilstrength", "groundwater", "concretemix", "concrete", "mattest", "massbalance", "bernoulli", "fluids", "pipeflow", "pumps", "waterdist", "openchannel", "stormwater", "runoff", "watercycle", "waterquality", "watertreat", "phystreat", "chemtreat", "biotreat", "sludge", "reuse", "earthwork", "sitelayout", "underpin", "sitesafety", "workzone", "roads", "construction"],
     topics: [
       t("pipemat", "Pipe Materials", "3D", ["waterdist", "corrosion"], "Choosing plastic, iron, steel or concrete pipe.", "Replacing old iron water mains with plastic ones."),
       t("loading", "Hydraulic and Solids Loading", "4B 4C", ["phystreat", "massbalance"], "How much water and solids a treatment tank can take.", "Sizing a settling tank for a growing town."),
@@ -36,6 +37,7 @@ const specializations: SpecializationData[] = [
   },
   {
     id: "transportation", name: "Transportation", major: "civil", url: `${PE}/04/PE-Civil-TRN-2027-Specs63.pdf`,
+    alsoOnExam: ["estimating", "schedulingcpm", "econ", "roads", "soils", "slopes", "improve", "soilstrength", "consolidation", "groundwater", "earthwork", "compaction", "pavement", "runoff", "greenstorm", "stormwater", "openchannel", "culverts", "dissip"],
     topics: [
       t("los", "Highway Capacity and Level of Service", "2A 2B", ["traffic"], "How much traffic a road can carry, and how well it flows.", "Deciding whether a highway needs another lane."),
       t("studies", "Traffic Studies", "2D", ["traffic"], "Counting vehicles and measuring their speeds.", "Checking how a new shopping center will affect nearby streets."),
@@ -59,6 +61,7 @@ const specializations: SpecializationData[] = [
   },
   {
     id: "construction-pe", name: "Construction", major: "civil", url: `${PE}/10/PE-Civil-CON-2027-Specs40.pdf`,
+    alsoOnExam: ["slopes", "consolidation", "effstress", "foundations", "roads", "siteplan", "soils", "soilstrength", "groundwater", "drilling", "concretemix", "steel", "concrete", "prestress", "timber", "estimating", "econ", "schedulingcpm", "compaction", "loads", "statics", "bending", "stress", "mohr", "deflection", "trusses", "structural", "stormwater", "openchannel", "culverts", "runoff", "storms", "hydrograph", "erosion", "seepage", "pumps", "pileinstall", "earthwork", "excsupport", "workzone"],
     topics: [
       t("sitesafety", "Construction Site Safety", "11A", ["construction", "safety"], "Preventing falls, cave-ins and other accidents on site.", "Planning fall protection for roof work."),
       t("sitelayout", "Construction Layout", "2A", ["surveying"], "Marking on the ground where things will be built.", "Setting stakes for the corners of a building."),
@@ -78,6 +81,7 @@ const specializations: SpecializationData[] = [
   },
   {
     id: "geotechnical", name: "Geotechnical", major: "civil", url: `${PE}/04/PE-Civil-GEO-2027-Specs.pdf`,
+    alsoOnExam: ["soils", "effstress", "soilstrength", "earthwork", "sitesafety", "erosion", "windseis", "slopes", "landfill", "pavement", "groundwater", "foundations", "consolidation"],
     topics: [
       t("siteplan", "Site Investigation Planning", "1A 1B", ["geotech"], "Using maps and records to decide where to explore the ground.", "Choosing where to drill before a hospital is built."),
       t("drilling", "Drilling and Sampling", "1C 1D 1H", ["siteplan", "groundwater"], "Taking samples of soil, rock and groundwater.", "Collecting soil from 20 meters below a future tower."),
@@ -105,6 +109,7 @@ const specializations: SpecializationData[] = [
   },
   {
     id: "structural-pe", name: "Structural", major: "civil", url: `${PE}/10/PE-Civil-STR-2027-Specs47.pdf`,
+    alsoOnExam: ["loads", "slopes", "bending", "stress", "mohr", "deflection", "torsion", "buckling", "fatigue", "steel", "concrete", "formwork", "falsework", "erection", "underpin", "sitesafety", "workzone", "soils", "soilstrength", "consolidation", "groundwater", "mattest", "trusses", "joining", "foundations", "deepfound"],
     topics: [
       t("windseis", "Wind and Earthquake Loads", "1D 1E", ["loads", "vibrations"], "The sideways forces that wind and earthquakes put on a structure.", "Finding the wind force on a tall building."),
       t("combos", "Load Combinations", "1K", ["windseis"], "Deciding which loads to assume act at the same time.", "Checking a roof for snow and wind together."),

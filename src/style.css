@@ -114,6 +114,23 @@ h1 { margin: 0; font-size: 17px; font-weight: 650; }
 #specializations button { padding: 3px 10px; border: 1px solid var(--line); border-radius: 8px; background: var(--panel); white-space: nowrap; }
 #specializations button:hover { border-color: var(--region); }
 #specializations button[aria-pressed="true"] { background: var(--region); border-color: var(--region); color: #fff; }
+#also {
+  position: absolute;
+  z-index: 1;
+  left: 14px;
+  width: 420px;
+  max-width: calc(100% - 28px);
+  max-height: calc(100% - 80px);
+  overflow-y: auto;
+  padding: 14px 16px 8px;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  box-shadow: 0 12px 36px rgb(24 34 47 / 0.18);
+}
+#also h3 { margin: 12px 0 6px; font-size: 13px; font-weight: 650; }
+#also p { margin: 0; color: var(--muted); font-size: 14px; }
+
 #specializations .show { border-color: transparent; text-decoration: underline; }
 
 main { position: relative; min-height: 0; overflow: hidden; }
@@ -248,5 +265,6 @@ footer a { color: inherit; }
   .search { flex: 1; min-width: 150px; }
   #majors { width: 100%; flex-wrap: nowrap; overflow-x: auto; padding-bottom: 2px; }
   #specializations { left: 8px; max-width: calc(100% - 16px); flex-wrap: nowrap; overflow-x: auto; }
+  #also { left: 8px; max-width: calc(100% - 16px); max-height: 60%; }
   #popup { left: 8px !important; right: 8px; top: auto !important; bottom: 8px; width: auto; max-height: 55%; }
 }
