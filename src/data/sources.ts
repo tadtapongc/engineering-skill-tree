@@ -216,6 +216,7 @@ const BOOKS: Record<string, { name: string; url: string }> = {
   harvey: { name: "Analytical Chemistry (Harvey)", url: "https://chem.libretexts.org/Bookshelves/Analytical_Chemistry/Analytical_Chemistry_2.1_(Harvey)" },
   aima: { name: "Artificial Intelligence: A Modern Approach (Russell and Norvig)", url: "https://aima.cs.berkeley.edu/contents.html" },
   mitbr: { name: "Principles of Heating, Ventilation, and Air Conditioning in Buildings (Mitchell and Braun)", url: "https://www.wiley-vch.de/en/areas-interest/engineering/heating-ventilation-and-air-conditioning-in-buildings-978-0-470-62457-9" },
+  psuheat: { name: "EGEE 102: Air Source Heat Pumps (Penn State)", url: "https://courses.ems.psu.edu/egee102/node/2487" },
   epaiaq: { name: "Indoor Air Quality Design Tools for Schools: HVAC (EPA)", url: "https://www.epa.gov/iaq-schools/heating-ventilation-and-air-conditioning-systems-part-indoor-air-quality-design-tools" },
   ufcnoise: { name: "Noise and Vibration Control (UFC 3-450-01)", url: "https://www.wbdg.org/FFC/DOD/UFC/ufc_3_450_01_2022.pdf" },
   doesteam: { name: "Improving Steam System Performance (U.S. Department of Energy)", url: "https://www.energy.gov/sites/prod/files/2014/05/f15/steamsourcebook.pdf" },

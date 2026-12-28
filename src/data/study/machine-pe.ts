@@ -24,7 +24,7 @@ export default {
     ],
   },
   belts: {
-    what: "Belts and chains carry power between shafts that are far apart. Belts are quiet and can slip; chains hold their timing but need oil.",
+    what: "Belts and chains carry power between shafts that are far apart. Belts are quiet and can slip; chains do not slip, but need oil.",
     learn: [
       ["Flat and round belts", "simple belts for long distances and high speeds", "shigley 17-2 Flat- and Round-Belt Drives"],
       ["V-belts", "belts that wedge into a groove for more grip", "shigley 17-3 V Belts"],
@@ -32,8 +32,6 @@ export default {
       ["Tight and slack sides", "their difference in pull drives the pulley", "shigley 17-2 Flat- and Round-Belt Drives"],
       ["Belt length and wrap", "how far the belt goes, and how much of the pulley it touches", "shigley 17-1 Belts"],
       ["Roller chain", "metal links on toothed wheels", "shigley 17-5 Roller Chain"],
-      ["Wire rope", "many thin wires twisted together for lifting", "shigley 17-6 Wire Rope"],
-      ["Flexible shafts", "shafts that bend around corners", "shigley 17-7 Flexible Shafts"],
     ],
     goals: [
       "find the speed and torque of the driven shaft",
@@ -107,10 +105,9 @@ export default {
     ],
   },
   fluidpower: {
-    what: "A small pump can lift tons when oil pushes on a large piston. Air does the same with less force, but it is fast and clean.",
+    what: "A small pump can lift tons when oil pushes on a large piston. Air is fast and clean, but gives less force from the same size of cylinder.",
     learn: [
-      ["Pascal's law", "pressure pushes equally in all directions, so force grows with area", "pytel Pascal's Law"],
-      ["Cylinders", "pistons that push or pull in a line", "navyact Cylinders"],
+      ["Cylinders", "pistons that push or pull; a larger area gives more force", "navyact Cylinders"],
       ["Hydraulic motors", "oil flow that turns a shaft", "navyact Motors"],
       ["Flow and actuator speed", "more flow moves the piston faster", "pytel Flow Rate and Actuator Speed"],
       ["Gear, vane and piston pumps", "three ways to push oil", "pytel Gear Pumps; Vane Pumps; Piston Pumps"],
@@ -121,6 +118,7 @@ export default {
       ["Hydraulic schematics", "drawing a circuit with standard symbols", "pytel Hydraulic Schematics"],
       ["Keeping the oil clean", "filters protect small gaps from dirt", "pytel Filtration and Conditioning"],
       ["Compressed air systems", "supplying clean, dry air", "navyair Compressed Air; Contamination Control"],
+      ["Springy air", "air shrinks under load, so movement is less steady than with oil", "navyair Compressibility and Expansion of Gases"],
     ],
     goals: [
       "find the force and speed of a cylinder",
@@ -135,7 +133,7 @@ export default {
       ["Element types", "bars, beams, shells and solids for different shapes", "shigley 19-2 Element Geometries"],
       ["Stiffness matrix", "how force and movement are linked at every joint of the mesh", "shigley 19-3 The Finite-Element Solution Process"],
       ["Finite element solution steps", "from the model to movements, then to stresses", "m2092 The finite element analysis process; Finite element solution process"],
-      ["Finite element equations", "where the method comes from", "m2092 The finite element formulation"],
+      ["Finite element equations", "how the equations for each piece are built", "m2092 The finite element formulation"],
       ["Mesh", "small pieces where stress changes quickly", "shigley 19-4 Mesh Generation"],
       ["Applying loads", "turning real forces into forces on the mesh", "shigley 19-5 Load Application"],
       ["Boundary conditions", "fixing the model as the real part is held", "shigley 19-6 Boundary Conditions"],
@@ -157,7 +155,7 @@ export default {
       ["Destructive and nondestructive tests", "breaking a sample, or checking the real part", "nde Nondestructive Evaluation Techniques"],
       ["Visual inspection", "looking carefully, sometimes with a camera or mirror", "machine-pe 6E Inspection"],
       ["Dye penetrant testing", "colored liquid that shows cracks open to the surface", "nde Penetrant Testing"],
-      ["Magnetic particle testing", "iron powder that gathers at cracks in steel", "nde Magnetic Particle Inspection"],
+      ["Magnetic particle testing", "iron powder that gathers at cracks, only in magnetic metals such as steel", "nde Magnetic Particle Inspection"],
       ["Ultrasonic testing", "sound echoes that show hidden defects", "nde Ultrasonic Testing"],
       ["Radiographic testing", "X-ray or gamma images of the inside", "nde Radiography"],
       ["Eddy current testing", "coils that sense cracks near the surface of metals", "nde Eddy Current Testing"],
