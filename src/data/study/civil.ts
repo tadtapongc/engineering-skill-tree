@@ -77,9 +77,7 @@ export default {
       ["Determinate and indeterminate structures", "whether balance equations are enough", "udoeyo 1.3 Equilibrium Structures, Support Reactions, Determinacy and Stability of Beams and Frames"],
       ["Structural stability", "supports arranged so that nothing can slide or fold", "civil 11D stability"],
       ["Reactions in beams and frames", "the forces at each support", "udoeyo 1.3 Equilibrium Structures, Support Reactions, Determinacy and Stability of Beams and Frames"],
-      ["Combined diagrams for frames", "axial, shear and moment along every member", "udoeyo 1.4 Internal Forces in Beams and Frames"],
       ["Moving load analysis", "the worst position for traffic", "civil 11F moving loads"],
-      ["Work-energy methods", "movement in beams, trusses and frames", "udoeyo 1.8 Deflections of Structures- Work-Energy Methods"],
     ],
     goals: [
       "turn a drawing of a building into a simple model",
@@ -140,8 +138,7 @@ export default {
       ["Air content", "tiny bubbles that protect against frost", "mamlouk 7.2.7 Measuring Air Content in Fresh Concrete"],
       ["Curing", "keeping concrete wet while it gains strength", "mamlouk 7.3 Curing Concrete"],
       ["Compressive strength test", "crushing samples to measure strength", "mamlouk 7.5.1 Compressive Strength Test"],
-      ["Shrinkage and creep of concrete", "slow changes in size over time", "mamlouk 7.4.2 Creep Properties"],
-      ["Asphalt mix design", "choosing binder and stone for roads", "civil 7A asphalt"],
+      ["Shrinkage and creep of concrete", "slow changes in size over time", "mamlouk 7.4.1 Early Volume Change; 7.4.2 Creep Properties"],
     ],
     goals: [
       "design a simple concrete mix for a needed strength",
@@ -269,7 +266,7 @@ export default {
   foundations: {
     what: "A foundation spreads a building's weight so the soil can carry it. It must not break through the soil or sink too much.",
     learn: [
-      ["Shallow and deep foundations", "footings near the surface, piles that go deeper", "coduto 14.1 Shallow Foundations"],
+      ["Shallow and deep foundations", "footings near the surface, piles that go deeper", "coduto 14.1 Shallow Foundations; 14.2 Deep Foundations"],
       ["Bearing capacity", "the most pressure soil can take", "civil 12G bearing capacity"],
       ["Bearing pressure", "the pressure under a footing", "coduto 15.1 Bearing Pressure"],
       ["Eccentric loading of footings", "loads that press harder on one side", "coduto 15.1 Bearing Pressure"],
@@ -295,8 +292,8 @@ export default {
       ["Active, passive and at-rest pressure", "how wall movement changes soil pressure", "civil 12E active/passive/at-rest pressure"],
       ["Rankine and Coulomb theories", "two ways to find wall pressure", "coduto 17.2 Classical Lateral Earth Pressure Theories"],
       ["Water behind walls", "why drainage is so important", "coduto 17.4 Groundwater Effects"],
-      ["Wall types", "gravity, cantilever, sheet pile and reinforced soil", "coduto 16.1 Externally Stabilized Systems"],
-      ["Wall stability checks", "sliding, overturning and bearing", "coduto 16.3 Design of Earth Retaining Structures"],
+      ["Wall types", "gravity, cantilever, sheet pile and reinforced soil", "coduto 16.1 Externally Stabilized Systems; 16.2 Internally Stabilized Systems"],
+      ["Wall stability checks", "whether the wall slides, tips over or presses too hard on the soil", "coduto 16.3 Design of Earth Retaining Structures"],
     ],
     goals: [
       "find the safety factor of a simple slope",
@@ -369,7 +366,7 @@ export default {
       ["Design speed", "the speed that sets every other choice", "mannering 3.2 Principles of Highway Alignment"],
       ["Stopping sight distance", "the road length needed to see and stop", "mannering 3.3.2 Stopping Sight Distance"],
       ["Passing sight distance", "the length needed to overtake safely", "mannering 3.3.5 Passing Sight Distance and Crest Vertical Curve Design"],
-      ["Driver reaction time", "distance traveled before braking starts", "mannering 2.9.6 Distance Traveled During Driver Perception/Reaction"],
+      ["Reaction distance", "how far a car travels before the driver starts to brake", "mannering 2.9.6 Distance Traveled During Driver Perception/Reaction"],
       ["Horizontal curves", "circular curves, their radius and length", "mannering 3.4.2 Horizontal Curve Fundamentals"],
       ["Friction and tilt on curves", "what keeps a car on a curve", "mannering 3.4.1 Vehicle Cornering"],
       ["Vertical curves", "smooth curves over hills and through valleys", "mannering 3.3.1 Vertical Curve Fundamentals"],
@@ -430,6 +427,7 @@ export default {
       ["Rigid pavement design", "slab thickness, joints and support", "mannering 4.6 Traditional AASHTO Rigid-Pavement Design Procedure"],
       ["Drainage of pavement", "keeping water out of the layers", "civil 13B drainage"],
       ["Asphalt concrete", "stone held together with asphalt binder", "mamlouk 9.8 Asphalt Concrete"],
+      ["Asphalt mix design", "choosing binder and stone for roads", "civil 7A asphalt"],
       ["Pavement damage", "cracks, ruts and roughness", "mannering 4.8 Measuring Pavement Quality and Performance"],
       ["Mechanistic-empirical design", "a newer method based on stress and real data", "mannering 4.9 Mechanistic-Empirical Pavement Design"],
     ],
@@ -466,7 +464,7 @@ export default {
       ["Pipe networks", "flow that divides among loops", "chin 2.4 Pipe Networks"],
       ["Demand patterns", "how use changes through the day", "mihelcic 7.5.3 Time-Varying Flows and Seasonal Cycles"],
       ["Fire flow", "extra water kept for fighting fires", "mihelcic 7.5.4 Fire Flow Demand and Unaccounted for Water"],
-      ["Storage tanks", "water stored for busy hours", "mihelcic 7.6.4 Pumping Stations and Groundwater"],
+      ["Storage tanks", "water stored for busy hours", "mihelcic 7.6.4 Pumping Stations and Storage"],
       ["Water hammer", "a pressure wave when flow stops suddenly", "chin 2.3 Water Hammer"],
       ["Pipe sizing", "balancing pipe cost and pumping cost", "mihelcic 7.6.3 Design Flow Velocities and Pipe"],
     ],
@@ -479,7 +477,7 @@ export default {
   stormwater: {
     what: "Roofs and roads stop rain from soaking in, so it runs off fast. Drains, ponds and dams keep that water from causing floods.",
     learn: [
-      ["Street gutters and inlets", "moving rain off the road", "chin 11.3 Inlets"],
+      ["Street gutters and inlets", "moving rain off the road", "chin 11.2 Street Gutters; 11.3 Inlets"],
       ["Storm sewers", "pipes that carry rainwater", "chin 11.5 Storm Sewers"],
       ["Detention and retention", "ponds that hold water for a while, or for good", "civil 10F detention"],
       ["Flood routing", "how a flood changes as it passes a pond or river", "chin 10.6 Routing Models"],
@@ -505,7 +503,7 @@ export default {
       ["Flood control", "dams, levees and warning", "civil 10E Flood control"],
       ["Collection systems", "sewers for wastewater and rain", "civil 10G Collection systems"],
       ["Water planning", "goals, choices and cost", "chin 17.2 Planning Process"],
-      ["Water scarcity", "what to do when there is not enough", "mihelcic 7.4.5 Water Scarcity and Water IN B7.8.3 Nutrient Limitation and Trophic Conflict"],
+      ["Water scarcity", "what to do when there is not enough", "mihelcic 7.4.5 Water Scarcity and Water Conflict"],
     ],
     goals: [
       "estimate how much storage a town needs",
@@ -521,7 +519,7 @@ export default {
       ["Unit prices", "cost for each piece, area or volume", "halpin Estimating Process"],
       ["Labor, material and equipment costs", "the three main parts of a price", "halpin Construction Labor"],
       ["Productivity rates", "how much work a crew does in a day", "civil 14B productivity analysis"],
-      ["Overhead, profit and contingency", "costs beyond the direct work, and money for surprises", "mech 4C overhead"],
+      ["Profit and contingency", "a fair gain, and money for surprises", "construction-pe 4B Cost estimating"],
       ["Estimating civil works", "pricing roads, pipes and soil", "cmf Estimating Heavy/Civil Projects"],
       ["Estimating buildings", "pricing walls, floors and finishes", "cmf Estimating Building Projects"],
       ["Reading drawings and specifications", "finding what must be built", "civil 14E drawings"],

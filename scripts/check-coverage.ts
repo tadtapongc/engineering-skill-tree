@@ -74,6 +74,7 @@ for (const list of lists) {
   if (!items.length) problems.push(`${list.file}: no items found`);
   for (const topic of list.topics) {
     if (nodes.has(topic.id) || taken.has(topic.name.toLowerCase())) problems.push(`${topic.id}: already in the app`);
+    if (new Set(topic.needs).size !== topic.needs.length) problems.push(`${topic.id}: the same link twice`);
     for (const need of topic.needs) {
       if (!nodes.has(need) && drafts.get(need)?.list !== list) problems.push(`${topic.id}: may not need ${need}`);
       if (topic.needs.some((other) => other !== need && path(other).has(need))) problems.push(`${topic.id}: ${need} is already implied`);

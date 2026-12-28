@@ -225,6 +225,7 @@ export default {
       ["Group technology", "making similar parts together as a family", "grooverauto 18.1 Part Families and Machine Groups"],
       ["Flexible manufacturing system", "linked machines that switch between parts quickly", "grooverauto Analysis of Flexible Manufacturing Systems"],
       ["Preventive maintenance", "servicing machines before they fail", "heizer Implementing Preventive Maintenance"],
+      ["Energy management", "using less energy for the same output", "ind 8B energy management"],
     ],
     goals: [
       "find the bottleneck and calculate the output",
@@ -418,9 +419,9 @@ export default {
       ["Six Sigma level", "how rare defects are at a given quality", "ind 12A Six Sigma"],
       ["Define, measure, analyze, improve, control", "the five steps of a project", "woolf 13.3 Six Sigma- What is it and what does it mean?"],
       ["Defects per million", "counting errors in a way you can compare", "grooverauto 20.5 Six Sigma"],
-      ["Measurement system study", "checking the gauge before trusting the data", "nist Gauge R"],
+      ["Measurement system study", "checking the gauge before trusting the data", "nist Gauge R & R studies"],
       ["Process improvement by experiment", "testing changes before you adopt them", "nist What are the uses of DOE?"],
-      ["Control plan", "keeping the gain after the project ends", "nist What to do if \"In Control\" but Unacceptable?"],
+      ["Keeping the gain", "checks that stop the old problem from coming back", "woolf 13.3 Six Sigma- What is it and what does it mean?"],
       ["Employee involvement", "training people to lead improvement projects", "heizer Employee Empowerment"],
     ],
     goals: [
@@ -460,6 +461,8 @@ export default {
       ["Risk plan", "finding problems early and preparing for them", "ind 7D risk"],
       ["Motivation and teamwork", "helping people do good work together", "ind 7A motivational theory"],
       ["Key performance indicators", "a few numbers that show progress", "ind 7C KPIs"],
+      ["Balanced scorecard", "judging results by more than money, such as customers and learning", "ind 7C balance scorecard"],
+      ["Customer satisfaction", "whether the result meets what customers expected", "ind 7C customer satisfaction"],
       ["Productivity", "output compared with the resources used", "ind 7C productivity"],
     ],
     goals: [
@@ -503,7 +506,7 @@ export default {
     ],
     goals: [
       "draw and solve a decision tree",
-      "decide whether a test or a survey is worth its price",
+      "find the most you should pay for more information",
       "show how the best choice changes when the chances change",
     ],
   },
@@ -514,7 +517,7 @@ export default {
       ["Failure rate", "how often working items fail", "nist Failure (or hazard) rate"],
       ["Bathtub curve", "early failures, a steady period, then wear-out", "nist \"Bathtub\" curve"],
       ["Mean time to failure", "the average life of an item you do not repair", "ind 13E MTTF"],
-      ["Mean time between failures", "the average time between repairs", "ind 13E MTBR"],
+      ["Mean time between failures", "the average time an item runs from one failure to the next", "ind 13E MTBR"],
       ["Availability", "the share of time a system is ready to use", "ind 13E availability"],
       ["Series and parallel systems", "when one failure stops all, and when a backup helps", "ind 13E parallel and series failure"],
       ["Redundancy", "adding a spare to keep working", "heizer Providing Redundancy"],
@@ -533,7 +536,7 @@ export default {
     learn: [
       ["Failure mode", "the way a part can stop doing its job", "ind 13C FMEA"],
       ["Failure effect", "what the user or the system will notice", "ind 13C FMEA"],
-      ["Risk ranking", "combining how bad, how often and how hard to notice", "niebel 8.3 Probability Methods"],
+      ["Risk ranking", "combining how bad, how often and how hard to notice", "ind 13C FMEA"],
       ["Fault tree", "working down from an accident to its causes", "ind 13C fault trees"],
       ["And-gates and or-gates", "whether all causes or just one are needed", "niebel 8.5 Fault Tree Analysis"],
       ["Accident prevention process", "finding hazards, choosing fixes and checking them", "niebel 8.2 Accident Prevention Process"],

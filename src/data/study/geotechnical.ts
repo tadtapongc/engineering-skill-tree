@@ -30,6 +30,7 @@ export default {
       ["Undisturbed sample", "a thin tube that keeps soft soil whole", "geotechnical 1D thin-walled tube sampling"],
       ["Handling and storage", "keeping samples wet, still and labeled", "geotechnical 1D handling and storage"],
       ["Observation well", "watching the groundwater level over time", "geotechnical 1H Groundwater exploration"],
+      ["Groundwater sampling", "taking clean water from a well to test it", "geotechnical 1H Groundwater exploration, sampling"],
       ["Boring log", "the written record of layers and tests", "construction-pe 3A boring log interpretation"],
       ["Geophysical survey", "using waves or electricity to see between borings", "geotechnical 1C geophysics"],
     ],
@@ -133,6 +134,8 @@ export default {
     what: "Water moving through soil can flood a hole or carry soil away. You control where it goes and how fast.",
     learn: [
       ["Seepage quantity", "finding the flow from a flow net", "coduto 8.2 Flow Net Solution for Two-Dimensional Flow"],
+      ["Permeability tests", "measuring flow through a sample under a constant or a falling water level", "geotechnical 2E falling head test, constant head test"],
+      ["Permeability from grain size", "a quick estimate from how coarse the soil is", "geotechnical 2E grain-size correlations"],
       ["Uplift pressure", "water pushing up under a structure", "geotechnical 6A seepage analysis"],
       ["Critical gradient", "the flow that makes sand float", "coduto 9.9 Effective Stress Under Steady State Flow"],
       ["Piping", "water that slowly digs a tunnel through soil", "coduto 8.7 Soil Migration and Filtration"],
@@ -145,7 +148,7 @@ export default {
     goals: [
       "calculate flow and uplift under a structure",
       "check whether the bottom of a hole is safe",
-      "choose a dewatering method for sand and for clay",
+      "explain how lowering the water can harm the buildings nearby",
     ],
   },
   instrument: {
@@ -216,8 +219,7 @@ export default {
     ],
     goals: [
       "choose a method for soft clay and one for loose sand",
-      "estimate the time saved by wick drains",
-      "say how you would check that it worked",
+      "explain how wick drains save time",
     ],
   },
   geosyn: {
@@ -367,7 +369,7 @@ export default {
       ["Pile driving effects", "how hammering a pile changes the soil around it", "kouretzis 6.6 Pile driving effects"],
       ["Lateral capacity", "how much sideways load a pile can take", "geotechnical 10B lateral capacity"],
       ["Lateral deformation", "how far a pile bends under a sideways load", "geotechnical 10B deformation"],
-      ["Pile groups", "piles close together, which may hold less than the same number apart", "kouretzis 6.18 Pile group effects on ultimate geotechnical strength"],
+      ["Pile groups", "piles close together, which may hold less and sink more than separate piles", "codutof Group Effects. Settlement"],
     ],
     goals: [
       "calculate how much load one pile can carry in layered soil",

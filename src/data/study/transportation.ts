@@ -139,7 +139,7 @@ export default {
       ["Shoulders", "space beside the lanes for stopping and recovery", "transportation 3C shoulders"],
       ["Cross slope", "a small tilt that drains water", "roess An Overview of Geometric Design of Roadways"],
       ["Medians", "the space between opposite directions", "roess An Overview of Geometric Design of Roadways"],
-      ["Curbs, gutters and side ditches", "the edges that guide water", "transportation 10B roadside"],
+      ["Curbs, gutters and side ditches", "the edges that guide water", "transportation 10B stormwater collection system design"],
       ["Sidewalks and bike lanes", "space for people who are not driving", "transportation 3C bike lane, sidewalks"],
       ["Side slopes and retaining walls", "joining the road to the ground beside it", "transportation 3C retaining walls"],
       ["Complete street", "one street that works for every kind of user", "roess Complete Streets"],

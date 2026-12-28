@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
-import { MAJORS, nodes, requiredFor } from "../src/data/index.ts";
+import { MAJORS, nodes, requiredFor, topics } from "../src/data/index.ts";
 import { SOURCES, sourceOf } from "../src/data/sources.ts";
 
 test("learning order never loops", () => {
@@ -15,6 +15,10 @@ test("no link repeats what another link already implies", () => {
     }
   }
   assert.deepEqual(redundant, []);
+});
+
+test("no topic lists the same link twice", () => {
+  for (const { id, needs } of topics.values()) assert.equal(new Set(needs).size, needs.length, id);
 });
 
 test("every topic has text and at least one major", () => {

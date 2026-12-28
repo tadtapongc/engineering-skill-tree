@@ -36,7 +36,7 @@ function draw<K extends keyof SVGElementTagNameMap>(tag: K, attributes: Record<s
 
 const treeRadius = Math.max(...[...nodes.keys()].map((id) => Math.hypot(...positions[id])));
 const wedgeRadius = treeRadius + 200; // Room for the names below the outermost topics.
-const badgeRadius = wedgeRadius + 200;
+const badgeRadius = wedgeRadius + 270;
 const badgeRoom = 130; // How far a badge may move outward to clear its neighbors.
 const worldRadius = badgeRadius + badgeRoom + 70;
 let labelScale = 0;
@@ -93,8 +93,8 @@ for (const [i, major] of MAJORS.entries()) {
     draw("rect", { class: "plate", x: -w, y: 0, width: 2 * w, height: h, rx: 40, transform: corner }, group);
 
     const lines = wrap(specialization.name, 17);
-    const width = Math.max(...lines.map((line) => line.length)) * 34 + 60;
-    const height = lines.length * 64 + 34;
+    const width = Math.max(...lines.map((line) => line.length)) * 42.5 + 70;
+    const height = lines.length * 80 + 40;
     let out = badgeRadius;
     const touches = (other: (typeof badges)[number]) =>
       Math.abs(other.x - out * ux) < (other.width + width) / 2 + 20 && Math.abs(other.y - out * uy) < (other.height + height) / 2 + 20;
@@ -111,8 +111,8 @@ for (const [i, major] of MAJORS.entries()) {
       "aria-label": `${specialization.name} specialization`,
     }, world);
     draw("rect", { x: -width / 2, y: -height / 2, width, height, rx: 32 }, badge);
-    const text = draw("text", { y: -height / 2 + 5 }, badge);
-    for (const line of lines) draw("tspan", { x: 0, dy: 64 }, text).textContent = line;
+    const text = draw("text", { y: -height / 2 + 4 }, badge);
+    for (const line of lines) draw("tspan", { x: 0, dy: 80 }, text).textContent = line;
 
     const middle = inner - 110 + h / 2;
     places.set(specialization, { group, badge, x: middle * ux, y: middle * uy, radius: Math.max(w, h / 2 + 60) });
@@ -278,6 +278,7 @@ byId<HTMLButtonElement>("reset").addEventListener("click", () => {
 window.addEventListener("storage", (event) => {
   if (event.key !== STORAGE_KEY && event.key !== null) return;
   learned = load();
+  message.hidden = true; // Its Undo would also remove what the other tab just changed.
   if (selected) open(selected);
   else refresh();
 });
@@ -294,6 +295,9 @@ let barShows: Specialization | null = null;
 /** The main tree, plus the open specialization. */
 let shown = [...nodes.values()];
 
+/** Where each visible name is, in world units. */
+const nameBoxes = new Map<Node, { x: number; y: number; w: number; h: number }>();
+
 /**
  * Shows as many names as fit at the current zoom: the selected topic first, then lit topics, then core subjects.
  * Names never overlap, and a name may not cover another dot, except that core names may cover small ones.
@@ -305,12 +309,12 @@ function placeLabels() {
     const shape = shapes.get(node.id)!.classList;
     return (node === selected ? 8 : 0) + (shape.contains("lit") ? 4 : 0) + (shape.contains("dim") ? 0 : 2) + (node.core ? 1 : 0);
   };
-  const placed: { x: number; y: number; w: number; h: number }[] = [];
+  nameBoxes.clear();
   for (const node of [...shown].sort((a, b) => rank(b) - rank(a))) {
     const { lines, chars } = labels.get(node.id)!;
     const [x, y] = positions[node.id];
     const w = chars * size * (node.core ? 0.6 : 0.55);
-    const box = { x: x - w / 2, y: y + (node.core ? 23 : 14), w, h: lines * size * 1.05 };
+    const box = { x: x - w / 2, y: y + (node.core ? 23 : 14), w, h: (lines * 1.05 + 0.25) * size };
     const covers = (other: Node) => {
       const [ox, oy] = positions[other.id];
       const r = other.core ? 19 : 10;
@@ -319,8 +323,8 @@ function placeLabels() {
     const dim = shapes.get(node.id)!.classList.contains("dim");
     const important = node === selected || shapes.get(node.id)!.classList.contains("lit");
     const clear = important || !shown.some((other) => other !== node && (other.core || !node.core) && covers(other));
-    const free = !(dim && labelScale < 0.6) && clear && placed.every((p) => box.x > p.x + p.w || p.x > box.x + box.w || box.y > p.y + p.h || p.y > box.y + box.h);
-    if (free) placed.push(box);
+    const free = !(dim && labelScale < 0.6) && clear && [...nameBoxes.values()].every((p) => box.x > p.x + p.w || p.x > box.x + box.w || box.y > p.y + p.h || p.y > box.y + box.h);
+    if (free) nameBoxes.set(node, box);
     shapes.get(node.id)!.classList.toggle("named", free);
   }
 }
@@ -335,6 +339,7 @@ function refresh() {
   for (const node of all) {
     const shape = shapes.get(node.id)!;
     shape.classList.toggle("dim", !visible(node));
+    shape.setAttribute("tabindex", visible(node) ? "0" : "-1");
     shape.classList.toggle("lit", lit !== null && visible(node));
     shape.classList.toggle("selected", node === selected);
     const done = learned.has(node.id);
@@ -358,7 +363,9 @@ function refresh() {
     const open = specialization === activeSpecialization;
     group.classList.toggle("open", open);
     badge.setAttribute("aria-pressed", String(open));
-    badge.classList.toggle("dim", activeMajor !== null && specialization.major !== activeMajor);
+    const faded = activeMajor !== null && specialization.major !== activeMajor;
+    badge.classList.toggle("dim", faded);
+    badge.setAttribute("tabindex", faded ? "-1" : "0");
   }
   drawBar(lit);
   drawProgress();
@@ -421,12 +428,19 @@ function drawBar(lit: Set<string> | null) {
   }
   bar.hidden = bar.childElementCount === 0;
   panel.hidden = openPanel === null || selected !== null;
-  panel.style.top = `${bar.offsetTop + bar.offsetHeight + 6}px`;
+  placePanel();
   if (focused) bar.querySelector<HTMLElement>(`[data-key="${focused}"]`)?.focus({ preventScroll: true });
   // On phones the bar scrolls sideways, so bring the open specialization into view.
   const pressed = bar.querySelector<HTMLElement>('[aria-pressed="true"]');
   bar.scrollLeft = activeSpecialization === barShows ? scrolled : (pressed?.offsetLeft ?? 0) - 8;
   barShows = activeSpecialization;
+}
+
+/** Keeps the open list below the bar and inside the window. */
+function placePanel() {
+  const top = bar.offsetTop + bar.offsetHeight + 6;
+  panel.style.top = `${top}px`;
+  panel.style.maxHeight = `calc(100% - ${top + 14}px)`;
 }
 
 function setSpecialization(specialization: Specialization | null) {
@@ -436,8 +450,11 @@ function setSpecialization(specialization: Specialization | null) {
 }
 
 function toggleSpecialization(specialization: Specialization) {
+  const { group, badge } = places.get(specialization)!;
+  const hidesFocus = specialization === activeSpecialization && group.contains(document.activeElement);
   setSpecialization(specialization === activeSpecialization ? null : specialization);
   close();
+  if (hidesFocus) badge.focus({ preventScroll: true });
   if (!activeSpecialization) return camera.reveal(0, 0, worldRadius);
   const { x, y, radius } = places.get(specialization)!;
   camera.reveal(x, y, radius + 100); // Leaves room for names, which look bigger when zoomed out.
@@ -449,7 +466,7 @@ function fit() {
   const { x, y, radius } = places.get(activeSpecialization)!;
   const distance = Math.hypot(x, y);
   const middle = (distance + radius - worldRadius) / 2 / distance;
-  camera.frame(x * middle, y * middle, (distance + radius + worldRadius) / 2);
+  camera.frame(x * middle, y * middle, (distance + radius + worldRadius) / 2, 30); // The outermost names reach past the circle.
 }
 
 for (const major of MAJORS) {
@@ -588,8 +605,8 @@ function placePopup() {
   popup.style.top = `${Math.max(8, Math.min(H - h - 8, at.y - h / 3))}px`;
 }
 
-/** The closest topic to the pointer, so dots stay easy to hit when zoomed out. */
-function nearestTo(event: MouseEvent): Node | null {
+/** The topic whose dot or name is under the pointer, or else the closest one, so dots stay easy to hit when zoomed out. */
+function pointedAt(event: MouseEvent): Node | null {
   const at = camera.toWorld(event);
   let best: Node | null = null;
   let reach = Math.max(28, 16 / at.scale);
@@ -597,6 +614,10 @@ function nearestTo(event: MouseEvent): Node | null {
     const [x, y] = positions[node.id];
     const distance = Math.hypot(x - at.x, y - at.y);
     if (distance < reach) [best, reach] = [node, distance];
+  }
+  if (best && reach <= (best.core ? 19 : 10)) return best;
+  for (const [node, { x, y, w, h }] of nameBoxes) {
+    if (at.x >= x && at.x <= x + w && at.y >= y && at.y <= y + h) return node;
   }
   return best;
 }
@@ -609,7 +630,7 @@ function hover(node: Node | null) {
   svg.classList.toggle("over-topic", node !== null);
   hovered = node;
 }
-svg.addEventListener("pointermove", (event) => hover(event.pointerType === "mouse" && event.buttons === 0 ? nearestTo(event) : null));
+svg.addEventListener("pointermove", (event) => hover(event.pointerType === "mouse" && event.buttons === 0 ? pointedAt(event) : null));
 svg.addEventListener("pointerleave", () => hover(null));
 
 const nodeAt = (target: EventTarget | null) => {
@@ -626,7 +647,7 @@ svg.addEventListener("click", (event) => {
   if (camera.wasDragged()) return;
   const specialization = badgeAt(event.target);
   if (specialization) return toggleSpecialization(specialization);
-  const node = nearestTo(event);
+  const node = pointedAt(event);
   if (node && node !== selected) open(node);
   else close();
 });
@@ -726,7 +747,10 @@ search.addEventListener("keydown", (event) => {
 byId<HTMLButtonElement>("zoom-in").addEventListener("click", () => camera.zoomBy(1.4));
 byId<HTMLButtonElement>("zoom-out").addEventListener("click", () => camera.zoomBy(1 / 1.4));
 byId<HTMLButtonElement>("zoom-fit").addEventListener("click", fit);
-window.addEventListener("resize", () => placePopup());
+window.addEventListener("resize", () => {
+  placePopup();
+  placePanel();
+});
 
 fit();
 refresh();

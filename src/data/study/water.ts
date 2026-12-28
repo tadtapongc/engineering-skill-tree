@@ -8,7 +8,7 @@ export default {
       ["Metal pipes", "strong, but they need protection against rust", "groover 5.1 Metals and Their Alloys"],
       ["Plastic pipes", "light and rust-free, but weaker when hot", "groover 5.3 Polymers"],
       ["Concrete pipes", "heavy, stiff pipes for large flows", "water 3C reinforced"],
-      ["Pressure rating", "the pressure a pipe can safely carry", "water 5B Pressure conduit"],
+      ["Pressure rating", "the pressure a pipe can safely carry", "water 3D Piping materials"],
       ["Load from the soil", "weight of soil and traffic on a buried pipe", "geotechnical 5G utility design"],
       ["Material standards", "tests a pipe must pass before use", "water 3E specification conformance"],
     ],
@@ -24,10 +24,10 @@ export default {
       ["Hydraulic loading", "the flow for each area of tank or filter", "water 4B hydraulic loading"],
       ["Solids loading", "the mass of solids for each area each day", "water 4C solids loading"],
       ["Sediment loading", "mud and sand carried in by raw water", "water 4C sediment loading"],
-      ["Particle settling types", "single, joined and crowded particles settle differently", "mihelcic 8.7.1 Discrete Particle Settling"],
+      ["Particle settling types", "single, joined and crowded particles settle differently", "mihelcic 8.7.1 Discrete Particle Settling; 8.7.3 Other Types of Settling"],
       ["Zone settling", "thick sludge sinks as one layer", "mihelcic 8.7.3 Other Types of Settling"],
       ["Peak flow", "the highest flow the tank must handle", "chin 6.2 Quantity of Wastewater"],
-      ["Tank size and number", "keeping one tank working while another is cleaned", "chin 6.4 System Design Criteria"],
+      ["Tank size and number", "keeping one tank working while another is cleaned", "mihelcic 8.7 Sedimentation"],
     ],
     goals: [
       "calculate both loadings for a settling tank",
@@ -172,7 +172,7 @@ export default {
     goals: [
       "choose a system for a small site",
       "size a rain garden for a given rain",
-      "explain what maintenance each system needs",
+      "compare a pond with a rain garden for the same street",
     ],
   },
   erosion: {
@@ -200,7 +200,7 @@ export default {
       ["Cone of depression", "the shape of the lowered water around a well", "water 8C drawdown"],
       ["Steady flow to a well", "when the water level stops changing", "chin 15.2 Steady-State Solutions"],
       ["Unsteady flow to a well", "how the level falls with time", "chin 15.3 Unsteady-State Solutions"],
-      ["Transmissivity and storage", "how easily an aquifer gives water", "mit172 Transient Systems and Groundwater Storage"],
+      ["Transmissivity and storage", "how easily water moves through an aquifer, and how much it releases", "mit172 Transient Systems and Groundwater Storage"],
       ["Pumping test", "finding aquifer properties by pumping a well", "mit172 Pump Test Analysis"],
       ["Superposition", "adding the effects of several wells", "chin 15.4 Principle of Superposition"],
       ["Image wells", "copying the effect of a river or a wall", "chin 15.5 Method of Images"],
@@ -288,13 +288,13 @@ export default {
   membrane: {
     what: "A membrane lets water pass and stops other things. Smaller openings remove more, but they need more pressure.",
     learn: [
-      ["Membrane types", "from microfiltration to reverse osmosis", "mihelcic 8.10.1 Classification of Membrane"],
+      ["Membrane types", "from microfiltration to reverse osmosis", "mihelcic 8.10.1 Classification of Membrane Processes"],
       ["Membrane materials", "plastics and ceramics with different strengths", "mihelcic 8.10.2 Membrane Materials"],
       ["Flux", "the flow through each area of membrane", "mihelcic 8.10.5 Membrane Performance"],
       ["Rejection and recovery", "how much is stopped, and how much water you keep", "mihelcic 8.10.5 Membrane Performance"],
       ["Osmotic pressure", "the pressure that salt water pushes back with", "oxchem 11.4 Colligative Properties"],
-      ["Fouling", "dirt that blocks the membrane", "mihelcic Membrane Selection and"],
-      ["Membrane arrangement", "pressure tubes or tanks, in one or more stages", "mihelcic 8.10.3 Membrane Process Types and"],
+      ["Fouling", "dirt that blocks the membrane", "mihelcic 8.10.4 Membrane Selection and Operation"],
+      ["Membrane arrangement", "pressure tubes or tanks, in one or more stages", "mihelcic 8.10.3 Membrane Process Types and Configurations"],
       ["Concentrate disposal", "getting rid of the salty water left behind", "water 10G Membrane processes"],
     ],
     goals: [
@@ -336,7 +336,6 @@ export default {
     goals: [
       "choose an extra step for a given pollutant",
       "estimate how long a carbon bed will last",
-      "compare the cost and waste of two options",
     ],
   },
   sewers: {

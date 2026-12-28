@@ -7,7 +7,7 @@ export default [
   t("groundwater", "Groundwater Flow", ["fluids", "soils"], "How water moves through soil and rock.", "Predicting how a well lowers the water table.", ["civil"]),
   t("partitioning", "Chemical Partitioning", ["chemistry"], "How a chemical divides itself between air, water, soil and living things.", "Predicting where a spilled solvent ends up."),
   t("transportcontam", "Contaminant Transport", ["groundwater", "partitioning", "kinetics"], "How pollution spreads and changes as it travels.", "Tracking a leak from a fuel tank."),
-  t("remediation", "Site Remediation", ["transportcontam"], "Cleaning polluted soil and groundwater.", "Restoring an old factory site for housing."),
+  t("remediation", "Site Remediation", ["transportcontam", "riskassess"], "Cleaning polluted soil and groundwater.", "Restoring an old factory site for housing."),
   t("waterquality", "Water Quality", ["chemistry"], "Measuring what is in water and what that means for people and nature.", "Testing whether a lake is safe for swimming.", ["civil"]),
   t("microbiology", "Environmental Microbiology", ["chemistry", "biology"], "How microbes grow, clean water and cause disease.", "Using bacteria to break down sewage."),
   t("phystreat", "Physical Treatment", ["waterquality", "fluids"], "Removing particles by settling and filtering.", "Clearing muddy river water."),

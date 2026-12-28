@@ -92,7 +92,6 @@ const BOOKS: Record<string, { name: string; url: string }> = {
   kouretzis: { name: "Fundamentals of Foundation Engineering (Kouretzis)", url: "https://eng.libretexts.org/Bookshelves/Civil_Engineering/Fundamentals_of_Foundation_Engineering_and_their_Applications_2e" },
   verruijt: { name: "Soil Mechanics (Verruijt)", url: "https://ocw.tudelft.nl/wp-content/uploads/SoilMechBook.pdf" },
   mit185: { name: "MIT 1.85 Water and Wastewater Treatment", url: "https://ocw.mit.edu/courses/1-85-water-and-wastewater-treatment-engineering-spring-2006/pages/lecture-notes/" },
-  isu: { name: "Chemical Engineering Separations (Iowa State)", url: "https://iastate.pressbooks.pub/chemicalengineeringseparations/chapter/distillation/" },
   wankat: { name: "Separation Process Engineering (Wankat)", url: "https://www.informit.com/store/separation-process-engineering-includes-mass-transfer-9780133443653" },
   adan: { name: "Queueing Systems (Adan and Resing)", url: "https://www.win.tue.nl/~iadan/queueing.pdf" },
   himmelblau: { name: "Basic Principles and Calculations in Chemical Engineering (Himmelblau)", url: "https://www.informit.com/store/basic-principles-and-calculations-in-chemical-engineering-9780137327171" },
@@ -215,6 +214,7 @@ const BOOKS: Record<string, { name: string; url: string }> = {
   dym: { name: "Engineering Design: A Project-Based Introduction (Dym, Little and Orwin)", url: "https://www.wiley-vch.de/en/areas-interest/engineering/engineering-design-978-1-118-32458-5" },
   harvey: { name: "Analytical Chemistry (Harvey)", url: "https://chem.libretexts.org/Bookshelves/Analytical_Chemistry/Analytical_Chemistry_2.1_(Harvey)" },
   aima: { name: "Artificial Intelligence: A Modern Approach (Russell and Norvig)", url: "https://aima.cs.berkeley.edu/contents.html" },
+  wai: { name: "Introduction to Web Accessibility (W3C)", url: "https://www.w3.org/WAI/fundamentals/accessibility-intro/" },
 };
 
 /** The list, book or course that a study note's source, such as "calc1 4.1 Related Rates", starts with. */

@@ -11,7 +11,7 @@ export default {
       ["Soil moisture", "water held between soil grains", "env 10E soil moisture"],
       ["Water storage", "water kept in lakes, soil, snow and rock", "env 10E storage"],
       ["Baseflow", "groundwater that keeps rivers flowing in dry weather", "chin 9.4 Baseflow"],
-      ["Watershed", "all the land that drains to one point", "mihelcic 7.2.2 Watersheds"],
+      ["Watershed", "all the land that drains to one point, found from the hills on a map", "mihelcic 7.2.2 Watersheds"],
     ],
     goals: [
       "write a water balance for a lake or a field",
@@ -102,7 +102,7 @@ export default {
       ["Decay in transport", "loss through reactions or microbes", "env 6B decay"],
       ["Plume", "the shape of the polluted zone", "mihelcic 7.10.2 Groundwater Flow and Pollutant Transport"],
       ["Sources of groundwater pollution", "tanks, landfills, farms and factories", "mihelcic 7.10.1 Sources of Groundwater Pollution"],
-      ["Transport models", "equations or programs that predict spreading", "mit172 Numerical Modeling of Groundwater Flow"],
+      ["Transport models", "equations or programs that predict spreading", "mit172 Solute Transport in Groundwater"],
     ],
     goals: [
       "estimate when a pollutant will reach a well",
@@ -133,7 +133,8 @@ export default {
     learn: [
       ["Physical properties of water", "color, taste, temperature and cloudiness", "mihelcic 8.2.1 Physical Characteristics"],
       ["Solids in water", "dissolved and suspended matter", "env 12A physical"],
-      ["Alkalinity", "the power of water to resist acid", "mihelcic 3.7.3 Carbonate System, Alkalinity, and Impact of Greenhouse Gas Buffering Capacity"],
+      ["Alkalinity", "the power of water to resist acid", "mihelcic 3.7.3 Carbonate System, Alkalinity, and Buffering Capacity"],
+      ["pC-pH diagram", "a graph of the forms an acid or base takes at each pH", "env 6A pC-pH"],
       ["Water hardness", "calcium and magnesium that leave scale", "mihelcic 8.2.2 Major and Minor Inorganic"],
       ["Dissolved oxygen", "oxygen that fish need", "mihelcic 7.7.1 Dissolved Oxygen and BOD"],
       ["Biochemical oxygen demand", "oxygen that microbes use to break down waste", "mihelcic 5.4.1 Definition of BOD, CBOD, and"],
@@ -154,7 +155,7 @@ export default {
       ["Bacteria, viruses, protozoa and algae", "the main groups of tiny life", "mihelcic 5.1.1 Major Organism Groups"],
       ["Microbial metabolism", "how microbes get energy and carbon", "oxmicro 8.2 Catabolism of Carbohydrates"],
       ["Growth curve", "slow start, fast growth, steady state and decline", "oxmicro 9.1 How Microbes Grow"],
-      ["What microbes need", "oxygen, temperature, pH and food", "oxmicro 9.2 Oxygen Requirements for Microbial Growth"],
+      ["What microbes need", "oxygen, temperature, pH and food", "oxmicro 9.2 Oxygen Requirements for Microbial Growth; 9.3 The Effects of pH on Microbial Growth; 9.4 Temperature and Microbial Growth"],
       ["Enzymes", "proteins that speed up reactions in cells", "oxmicro 8.1 Energy, Matter, and Enzymes"],
       ["Pathogens", "microbes that cause disease", "oxmicro 15.2 How Pathogens Cause Disease"],
       ["Waterborne disease", "illness spread by unsafe water", "oxmicro 16.3 Modes of Disease Transmission"],
@@ -198,6 +199,7 @@ export default {
       ["Ion exchange", "swapping unwanted ions for harmless ones", "env 12D ion exchange"],
       ["Disinfection", "killing germs with chlorine or other methods", "env 12D disinfection"],
       ["Contact time", "how strong a dose is and how long it must act", "mihelcic 8.9.2 Disinfection Kinetics"],
+      ["Harmful byproducts of chlorine", "chemicals that form when chlorine meets natural matter in water", "epadbp Disinfection Byproducts"],
       ["Chemical dose", "finding how much to add with jar tests", "mihelcic 8.5.3 Other Considerations"],
       ["Oxidation of pollutants", "using strong chemicals to break them down", "mihelcic 3.8 Oxidation-Reduction"],
     ],
@@ -247,7 +249,7 @@ export default {
       ["Removal efficiency", "the share of pollution taken out", "env 12B removal efficiencies"],
       ["Natural treatment", "ponds and wetlands that clean slowly", "mihelcic 9.12 Natural Treatment Systems"],
       ["Discharge permits", "legal limits for water that leaves the plant", "env 3C CWA"],
-      ["Energy use at treatment plants", "where power goes, mostly to blowing air", "mihelcic 9.13 Energy Usage during WastewaterFOR Transport"],
+      ["Energy use at treatment plants", "where power goes, mostly to blowing air", "mihelcic 9.13 Energy Usage during Wastewater Treatment"],
     ],
     goals: [
       "choose treatment steps for a river and for a well",
@@ -277,7 +279,7 @@ export default {
     what: "Water used once can be used again for farms, factories or even drinking. The use decides how clean it must be.",
     learn: [
       ["Water conservation", "using less before looking for more", "env 12G Water conservation"],
-      ["Reclaimed water", "treated wastewater ready for a new use", "mihelcic 9.14 Wastewater Reclamation and VIEW 10.3.2 Recycling and Materials Reuse"],
+      ["Reclaimed water", "treated wastewater ready for a new use", "mihelcic 9.14 Wastewater Reclamation and Reuse"],
       ["Fit-for-purpose quality", "matching treatment to the use", "mihelcic 7.4.4 Water Reclamation and"],
       ["Potable reuse", "making drinking water from wastewater", "mihelcic 7.4.4 Water Reclamation and"],
       ["Reverse osmosis", "pushing water through a very fine membrane", "mihelcic 8.10.1 Classification of Membrane"],
@@ -286,7 +288,6 @@ export default {
     goals: [
       "choose a safe use for a given water quality",
       "list extra steps needed for drinking use",
-      "explain why the public may worry, and how to answer",
     ],
   },
   airpollutants: {
@@ -295,6 +296,7 @@ export default {
       ["Criteria pollutants", "common pollutants with legal limits", "env 13A criteria"],
       ["Toxic air pollutants", "chemicals that are harmful in small amounts", "env 13A toxic and hazardous air"],
       ["Particulate matter", "tiny solids and drops that enter the lungs", "mihelcic 11.4.2 Human Health Impacts and"],
+      ["Sources of air pollution", "engines, factories, homes and nature", "mihelcic 11.4.3 Major Sources of Air Pollutants"],
       ["Ground-level ozone", "smog made by sunlight", "mihelcic 11.4.7 Ground-Level and Stratospheric"],
       ["Acid rain", "rain made sour by burning fuel", "envsci 6.6 Acid Rain"],
       ["Air quality index", "one number that tells the public the risk", "mihelcic 11.4.5 Air Quality Index"],
@@ -311,7 +313,7 @@ export default {
   dispersion: {
     what: "The same smoke can vanish or stay all day, depending on the weather. Wind and temperature decide how it spreads.",
     learn: [
-      ["Wind and turbulence", "what carries and mixes pollution", "mihelcic 11.7.2 Winds: Direction, Speed, and Atmosphere"],
+      ["Wind and turbulence", "what carries and mixes pollution", "mihelcic 11.7.2 Winds: Direction, Speed, and Turbulence"],
       ["Lapse rate", "how air temperature changes with height", "env 13D lapse rates"],
       ["Atmospheric stability", "whether air rises and mixes, or stays still", "env 13D stability classes"],
       ["Temperature inversion", "warm air above that traps pollution below", "mihelcic 11.3.1 Atmospheric Temperature"],
@@ -367,7 +369,7 @@ export default {
   solidwaste: {
     what: "Every person makes waste each day. Good systems reduce it first, then reuse, recycle, recover energy and bury only what is left.",
     learn: [
-      ["Waste generation", "how much waste people make, and from what", "mihelcic 10.2.1 Sources of Solid Waste"],
+      ["Waste generation", "how much waste people make, and from what", "mihelcic 10.2.1 Sources of Solid Waste; 10.2.2 Quantities of Municipal Solid Waste"],
       ["Waste composition", "paper, food, plastic, metal and more", "mihelcic 10.2.3 Materials in Municipal Solid Waste"],
       ["Collection and transport", "trucks, routes and transfer stations", "env 14B collection, transportation"],
       ["Waste reduction and reuse", "making less waste to begin with", "masters Solid Waste Management and Resource Recovery"],
@@ -375,7 +377,7 @@ export default {
       ["Composting", "turning food and garden waste into soil", "env 14B composting"],
       ["Waste to energy", "burning waste to make power", "env 14B waste to energy"],
       ["Mass and energy balance of waste", "weight, moisture and heat value", "env 14A mass"],
-      ["Costs and policy", "who pays, and how rules change habits", "mihelcic 10.4.2 Policy Options"],
+      ["Costs and policy", "who pays, and how rules change habits", "mihelcic 10.4.2 Policy Options; 10.4.3 Cost Estimation"],
     ],
     goals: [
       "estimate the waste a town makes and the trucks it needs",
@@ -392,7 +394,7 @@ export default {
       ["Landfill gas", "methane that must be collected", "env 14C gas collection"],
       ["Daily cover and final cap", "layers that keep out rain, smell and animals", "geotechnical 5E caps"],
       ["Cell design", "filling and packing waste in steps", "mihelcic 10.3.5 Landfill"],
-      ["Settlement and slope stability of waste", "waste that sinks and can slide", "geotechnical 5E settlements"],
+      ["Settlement and slope stability of waste", "waste sinks as it rots, and steep sides can slide", "geotechnical 5E settlements"],
       ["Groundwater monitoring", "wells that find leaks early", "env 14E monitoring"],
     ],
     goals: [
@@ -443,7 +445,7 @@ export default {
       ["Acute and chronic effects", "quick harm, or harm after years", "mihelcic 6.3.2 toxicity"],
       ["Threshold", "a dose below which no effect is seen", "env 7A noncarcinogen"],
       ["Cancer-causing substances", "risk that may exist at any dose", "env 7A carcinogen"],
-      ["Lethal dose", "the dose that kills half of test animals", "mihelcic 6.3.2 toxicity"],
+      ["Median lethal dose", "the dose that kills half of test animals", "mihelcic 6.3.2 toxicity"],
       ["Uncertainty factors", "extra safety when moving from animals to people", "mihelcic 6.5.2 Dose-Response Assessment"],
       ["Harm to ecosystems", "poisons that affect wildlife", "mihelcic 5.6.1 Toxic Substances and Ecosystem"],
     ],
@@ -496,7 +498,7 @@ export default {
       ["Fossil fuels", "coal, oil and gas", "envsci 4.2 Fossil Fuels"],
       ["Nuclear energy", "power from splitting atoms, and its waste", "envsci 4.7 Nuclear Energy"],
       ["Solar and wind power", "clean sources that change with the weather", "env 15A alternative"],
-      ["Hydropower and biomass", "power from water and plants", "envsci 5.6 Hydroelectric Power (Hydropower)"],
+      ["Hydropower and biomass", "power from water and plants", "envsci 5.3 Biomass Energy; 5.6 Hydroelectric Power (Hydropower)"],
       ["Greenhouse gas emissions", "gases from making and using energy", "env 15B greenhouse"],
       ["Carbon footprint", "total emissions of a product or activity", "env 15B carbon footprint"],
       ["Thermal pollution", "warm water that harms rivers", "env 15B thermal"],

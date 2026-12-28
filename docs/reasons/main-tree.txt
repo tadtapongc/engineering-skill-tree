@@ -13,7 +13,7 @@ hypothesis: the test compares a result with a statistical distribution
 newton: you must be able to describe motion before explaining what changes it
 energy: work is force acting over a distance
 em: voltage is energy per unit of charge, and charges exert forces
-gases: temperature must be absolute and units must match | the gas law is rearranged to find an unknown
+gases: temperature must be absolute and units must match | amounts of gas are counted in moles and turned into mass
 reactions: a reaction rearranges atoms and bonds | balancing is solving for unknown amounts
 chemistry: acids, equilibrium and batteries are all kinds of reactions
 matprops: strength and stiffness are measured quantities
@@ -38,9 +38,7 @@ algorithms: most algorithms depend on how data is stored | you need a way to com
 databases: indexes and tables are large data structures
 os: it manages the processor and memory directly | the system keeps its tasks and memory in queues, lists and tables
 concurrency: threads and processes are provided by the operating system
-networks: programs are what send and receive data over a network
 netsec: you must know how traffic flows before protecting it
-versioncontrol: it is used to track code you have written
 unittest: a unit test checks one function
 testing: larger tests build on small automatic checks
 modeling: the model describes the system the requirements ask for | patterns are drawn and discussed as models
@@ -118,7 +116,7 @@ heatex: they combine convection and conduction in one device
 powercycles: a cycle is a chain of thermodynamic processes
 hvac: refrigeration is a cycle run in reverse | rooms gain and lose heat
 compressible: density and temperature change with speed | it extends ordinary flow
-trusses: each bar is sized by the stress in it
+trusses: frame members carry shear and bending as well as push and pull
 loads: loads are traced by balancing each member
 deflection: bending stress and stiffness set the curve
 buckling: it depends on stiffness and cross-section shape
@@ -132,7 +130,7 @@ effstress: unit weight depends on the soil type | water pressure carries part of
 soilstrength: soil strength depends on stress between grains | sliding is studied with Mohr's circle
 consolidation: soil compresses as effective stress rises
 geotech: ground must not slide | ground must not sink too far
-foundations: the footing is sized from soil strength and settlement
+foundations: the footing is sized from soil strength and settlement | a footing is a reinforced concrete slab
 slopes: a slope fails when the soil's strength is passed
 leveling: angles are turned into distances | precision matters in every reading
 surveying: maps are built from these measurements
@@ -142,7 +140,7 @@ traffic: vehicle arrivals are random
 transport: safe geometry is one half | capacity is the other half
 pavement: the soil below carries the load | the surface is concrete or asphalt
 openchannel: it is fluid flow with a free surface
-waterres: supplying water is one half | managing excess water is the other half
+waterres: supplying water is one half | managing excess water is the other half | wells are one of the main water supplies
 estimating: quantities are measured from drawings | quantities are multiplied by the right costs
 construction: a job starts with an estimate | the work is run as a project | builders and owners are bound by contracts
 watercycle: it is a balance of volumes, needing only consistent units ~
@@ -151,7 +149,7 @@ hydrology: rivers respond to the runoff they collect
 groundwater: water in soil still obeys fluid laws | flow depends on the soil type
 partitioning: it depends on solubility and equilibrium
 transportcontam: pollution moves with the groundwater | it also sticks to soil or evaporates | pollution also breaks down at a certain rate
-remediation: a cleanup depends on where the pollution went
+remediation: a cleanup depends on where the pollution went | cleanup levels are set from the risk to people
 waterquality: most measurements are chemical
 microbiology: microbes live on chemical reactions | you need to know how cells work
 phystreat: you must know which particles to remove | settling depends on fluid drag

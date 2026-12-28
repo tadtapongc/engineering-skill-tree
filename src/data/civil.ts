@@ -1,7 +1,7 @@
 import { c, t } from "./types.ts";
 
 export default [
-  t("trusses", "Trusses and Frames", ["stress"], "Finding the force in each member of a connected structure.", "Checking a roof truss.", ["mechanical"]),
+  t("trusses", "Trusses and Frames", ["bending"], "Finding the force in each member of a connected structure.", "Checking a roof truss.", ["mechanical"]),
   t("loads", "Loads and Load Paths", ["statics"], "Identifying the loads on a structure and following them down to the ground.", "Accounting for people, wind and earthquakes in a school."),
   t("deflection", "Beam Deflection", ["mom"], "Calculating how far beams bend under load.", "Keeping a floor from feeling bouncy.", ["mechanical"]),
   t("buckling", "Column Buckling", ["mom"], "Why slender columns suddenly bow sideways under compression.", "Sizing scaffold poles.", ["mechanical"]),
@@ -15,7 +15,7 @@ export default [
   t("soilstrength", "Soil Strength", ["effstress", "mohr"], "How much shear a soil can take before it slides.", "Checking the ground under a crane."),
   t("consolidation", "Settlement", ["effstress"], "How ground slowly compresses as water is squeezed out.", "Predicting how far a building will sink."),
   c("geotech", "Geotechnical Engineering", ["soilstrength", "consolidation"], "Using soil and rock behavior to build safely on and in the ground.", "Planning a subway tunnel."),
-  t("foundations", "Foundation Design", ["geotech"], "Transferring a structure's load into the ground.", "Choosing between piles and a shallow footing."),
+  t("foundations", "Foundation Design", ["geotech", "concrete"], "Transferring a structure's load into the ground.", "Choosing between piles and a shallow footing."),
   t("slopes", "Slopes and Retaining Walls", ["soilstrength"], "Keeping soil from sliding, and designing walls that resist its push.", "Holding back a hillside beside a highway."),
   t("leveling", "Distances and Leveling", ["algebra", "units"], "Measuring positions and heights accurately in the field.", "Setting the slope of a drain."),
   c("surveying", "Surveying", ["leveling"], "Mapping land with angles, distances and coordinate systems.", "Marking where a building's corners go."),
@@ -27,7 +27,7 @@ export default [
   t("openchannel", "Open Channel Flow", ["fluids"], "Water flowing with a free surface, as in rivers and drains.", "Sizing a storm drain.", ["environmental"]),
   t("waterdist", "Water Distribution", ["pumps"], "Networks of pipes, pumps and tanks that deliver water at enough pressure.", "Keeping taps running on the top floors of a city.", ["environmental"]),
   t("stormwater", "Stormwater and Flood Control", ["hydrology", "openchannel"], "Collecting, storing and safely releasing heavy rain.", "Sizing a detention basin for a new neighborhood.", ["environmental"]),
-  c("waterres", "Water Resources", ["waterdist", "stormwater"], "Supplying water and managing floods with channels, pipes, dams and reservoirs.", "Designing flood protection for a town.", ["environmental"]),
+  c("waterres", "Water Resources", ["waterdist", "stormwater", "groundwater"], "Supplying water and managing floods with channels, pipes, dams and reservoirs.", "Designing flood protection for a town.", ["environmental"]),
   t("estimating", "Construction Estimating", ["drawing", "costs"], "Working out quantities and prices from drawings.", "Preparing a bid for a new clinic."),
   c("construction", "Construction Engineering", ["estimating", "projmgmt", "contracts"], "Organizing people, equipment and methods to build safely and on time.", "Coordinating the construction of a high-rise."),
 ];

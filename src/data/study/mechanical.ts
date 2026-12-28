@@ -194,7 +194,6 @@ export default {
       ["Bending stress", "largest at the outside surfaces", "shigley 3-10 Normal Stresses for Beams in Bending"],
       ["Section modulus", "one number for the bending strength of a shape", "roylance 4.2 Stresses in Beams"],
       ["Shear stress in beams", "largest near the middle of the section", "shigley 3-11 Shear Stresses for Beams in Bending"],
-      ["Composite sections", "beams made of two materials", "roylance 4.4 Laminated Composite Plates"],
     ],
     goals: [
       "draw shear and moment diagrams for common loads",
@@ -517,7 +516,7 @@ export default {
       ["Coefficient of performance", "heat moved for each unit of work", "unif 3.4 Refrigerators and Heat Pumps"],
       ["Refrigerants", "the working fluids, and how to choose one", "moran 10.3 Selecting Refrigerants"],
       ["Heat pumps", "using the same cycle to heat a building", "moran 10.6 Heat Pump Systems"],
-      ["Humidity", "how much water vapor the air holds", "moran 12.5 Moist Air"],
+      ["Humidity", "how much water vapor the air holds", "moran 12.5.1 Moist Air"],
       ["Dew point", "the temperature at which water starts to form", "moran 12.5.4 Dew Point Temperature"],
       ["Psychrometric chart", "a graph with all the properties of moist air", "mech 11I psychrometrics"],
       ["Heating, cooling and drying air", "the basic air-conditioning steps", "moran 12.8 Analyzing Air-Conditioning Processes"],

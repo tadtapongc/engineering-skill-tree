@@ -32,7 +32,7 @@ export default {
     goals: [
       "solve a process with a recycle loop",
       "explain why a purge is needed",
-      "show how recycling changes the size of equipment",
+      "explain why recycling raises the flow through a reactor",
     ],
   },
   energybalance: {
@@ -66,7 +66,7 @@ export default {
     ],
     goals: [
       "solve mass and energy balances for a small process",
-      "build a simple model in a spreadsheet",
+      "set up the equations so that a computer can solve them",
       "find a mistake from a balance that does not close",
     ],
   },
@@ -74,14 +74,14 @@ export default {
     what: "Warm soda goes flat because gas and liquid find a new balance. Separating mixtures depends on predicting this balance.",
     learn: [
       ["Vapor pressure of mixtures", "how each part adds to the pressure", "cbe 3.8 Multicomponent Equilibrium"],
-      ["T-x-y and P-x-y diagrams", "graphs of boiling mixtures", "cbe 3.9 Txy Diagram"],
+      ["T-x-y and P-x-y diagrams", "graphs of boiling mixtures", "cbe 3.9 Txy Diagram; 3.10 Pxy Diagram"],
       ["Raoult's law", "a simple rule for ideal mixtures", "chem 7F Raoult's law"],
       ["Bubble point and dew point", "where boiling starts, and where condensing starts", "himmelblau 7.6 Multicomponent Vapor-Liquid Equilibrium"],
       ["Fugacity", "a corrected pressure for real substances", "chem 7F fugacity"],
       ["Activity coefficient", "how far a liquid is from ideal", "chem 7F activity coefficient"],
       ["Chemical potential", "what drives a substance from one phase to another", "matsoukas 10.2 Chemical Potential"],
       ["Gas solubility", "how much gas dissolves in a liquid", "matsoukas 13.5 Solubility of Gases in Liquids"],
-      ["Liquids that do not mix", "two liquid layers in balance", "matsoukas 13.1 Equilibrium between Partially Miscible Liquids"],
+      ["Liquids that only partly mix", "two liquid layers in balance", "matsoukas 13.1 Equilibrium between Partially Miscible Liquids"],
     ],
     goals: [
       "read a boiling diagram for a mixture",
@@ -103,7 +103,7 @@ export default {
     goals: [
       "find the highest possible conversion",
       "choose temperature and pressure that give more product",
-      "explain why a catalyst does not change equilibrium",
+      "explain why some reactions stop before everything is used",
     ],
   },
   chemthermo: {
@@ -128,18 +128,19 @@ export default {
   organic: {
     what: "Fuels, plastics and medicines are built from carbon. Small groups of atoms decide how each molecule behaves.",
     learn: [
-      ["Bonding in carbon", "single, double and triple bonds", "oxorg 1.6 sp3 Hybrid Orbitals and the Structure of Methane"],
+      ["Bonding in carbon", "single, double and triple bonds", "oxorg 1.6 sp3 Hybrid Orbitals and the Structure of Methane; 1.8 sp2 Hybrid Orbitals and the Structure of Ethylene; 1.9 sp Hybrid Orbitals and the Structure of Acetylene"],
       ["Functional groups", "parts of a molecule that decide its reactions", "oxorg 3.1 Functional Groups"],
       ["Naming molecules", "rules that give each compound one name", "chem 5B nomenclature"],
       ["Isomers", "same atoms, joined in a different way", "oxorg 5.9 A Review of Isomerism"],
       ["Chirality", "molecules that are mirror images", "oxorg 5.2 The Reason for Handedness in Molecules: Chirality"],
       ["Reaction mechanisms", "how electrons move, step by step", "oxorg 6.2 How Organic Reactions Occur: Mechanisms"],
+      ["Planning a synthesis", "working backward from a product to simple starting materials", "oxorg 9.9 An Introduction to Organic Synthesis"],
       ["Addition reactions", "adding atoms across a double bond", "oxorg 7.7 Electrophilic Addition Reactions of Alkenes"],
       ["Substitution and elimination", "swapping or removing a group", "oxorg 11.12 A Summary of Reactivity: SN1, SN2, E1, E1cB, and E2"],
       ["Aromatic compounds", "ring molecules such as benzene", "oxorg 15.2 Structure and Stability of Benzene"],
-      ["Alcohols, acids and esters", "common families that contain oxygen", "oxorg 21.6 Chemistry of Esters"],
+      ["Alcohols, acids and esters", "common families that contain oxygen", "oxorg 17 Alcohols and Phenols; 20 Carboxylic Acids and Nitriles; 21.6 Chemistry of Esters"],
       ["Making polymers", "small molecules joined into long chains", "oxorg 31.1 Chain-Growth Polymers"],
-      ["Identifying compounds", "infrared, mass and magnetic methods", "oxorg 12.6 Infrared Spectroscopy"],
+      ["Identifying compounds", "infrared, mass and magnetic methods", "oxorg 12.1 Mass Spectrometry of Small Molecules; 12.6 Infrared Spectroscopy; 13.1 Nuclear Magnetic Resonance Spectroscopy"],
     ],
     goals: [
       "name a simple molecule from its drawing",
@@ -157,7 +158,7 @@ export default {
       ["Detection limit", "the smallest amount a method can find with confidence", "harvey 4.7 Detection Limits"],
       ["Interferents", "other substances that disturb the result", "harvey 7.4 Separating the Analyte From Interferents"],
       ["Gravimetric analysis", "finding an amount by weighing a solid", "harvey 8.1 Overview of Gravimetric Methods"],
-      ["Redox and complexation titrations", "titrations that do not depend on acids", "harvey 9.3 Complexation Titrations"],
+      ["Redox and complexation titrations", "titrations that do not depend on acids", "harvey 9.3 Complexation Titrations; 9.4 Redox Titrations"],
       ["Spectroscopy", "using light to identify or measure a substance", "harvey 10.1 Overview of Spectroscopy"],
       ["Beer's law", "more substance absorbs more light", "harvey 10.2 Spectroscopy Based on Absorption"],
       ["Atomic absorption", "measuring metals by the light their atoms absorb", "harvey 10.4 Atomic Absorption Spectroscopy"],
@@ -176,7 +177,7 @@ export default {
     learn: [
       ["Amino acids and proteins", "building blocks and the shapes they fold into", "oxorg 26.9 Protein Structure"],
       ["Carbohydrate structure", "sugars, starch and cellulose", "oxorg 25.1 Classification of Carbohydrates"],
-      ["Lipids", "fats, oils and membranes", "oxorg 27.1 Waxes, Fats, and Oils"],
+      ["Lipids", "fats, oils and membranes", "oxorg 27.1 Waxes, Fats, and Oils; 27.3 Phospholipids"],
       ["Nucleic acids", "how DNA and RNA are built", "oxorg 28.1 Nucleotides and Nucleic Acids"],
       ["Enzyme action", "how proteins speed up one reaction", "shuler 3.1 How Enzymes Work"],
       ["Enzyme kinetics", "speed that depends on how much food is present", "shuler 3.2 Enzyme Kinetics"],
@@ -226,6 +227,7 @@ export default {
     ],
     goals: [
       "explain why catalysts have so much surface",
+      "explain why a catalyst does not change the final balance of a reaction",
       "say which step limits a reaction",
       "suggest why a catalyst stopped working",
     ],
@@ -252,7 +254,7 @@ export default {
     what: "Real reactors heat up, mix badly and make unwanted products. You design them to be safe and give what you want.",
     learn: [
       ["Selectivity and yield", "wanted product compared with waste", "chem 12C yield, selectivity"],
-      ["Parallel and series reactions", "side reactions, and products that react again", "fogler 8.3 Parallel Reactions"],
+      ["Parallel and series reactions", "side reactions, and products that react again", "fogler 8.3 Parallel Reactions; 8.4 Reactions in Series"],
       ["Energy balance on reactors", "how temperature changes with conversion", "fogler 11.2 The Energy Balance"],
       ["Adiabatic operation", "a reactor with no heating or cooling", "fogler 11.4 Adiabatic Operation"],
       ["Heat exchange in reactors", "jackets and coils that control temperature", "fogler 12.1 Steady-State Tubular Reactor with Heat Exchange"],
@@ -288,7 +290,7 @@ export default {
     ],
   },
   diffusion: {
-    what: "Perfume crosses a room even without wind. Molecules spread from where there are many to where there are few.",
+    what: "A balloon slowly goes soft because gas passes through its skin. Molecules move from where there are many to where there are few.",
     learn: [
       ["Concentration gradient", "the difference that drives movement", "chem 10A Molecular diffusion"],
       ["Fick's law", "flow depends on the gradient", "ahtt 11.3 Fick’s law of diffusion in binary mixtures"],
@@ -324,15 +326,15 @@ export default {
   distillation: {
     what: "Different liquids boil at different temperatures. A tall column boils and cools a mixture again and again. The liquid that boils more easily leaves at the top, and the other leaves at the bottom.",
     learn: [
-      ["Relative volatility", "how much more easily one liquid evaporates than another", "isu relative volatility"],
+      ["Relative volatility", "how much more easily one liquid evaporates than another", "lamm relative volatility"],
       ["Azeotrope", "a mixture that boils without changing its makeup, so normal distillation stops working", "wankat 8.1 Breaking Azeotropes"],
       ["Azeotropic distillation", "ways to separate an azeotrope, such as adding another liquid", "wankat 8.7 Azeotropic Distillation with Added Solvent"],
       ["Flash distillation", "separating a mixture in one step by partly boiling it", "wankat 2.1 Basic Method of Flash Distillation"],
       ["Batch distillation", "separating one load at a time instead of a steady flow", "wankat 9.1 Introduction to Batch Distillation"],
       ["Column parts", "the trays or packing, the reboiler that heats and the condenser that cools", "wankat 3.2 Distillation Equipment"],
       ["Equilibrium stage", "one ideal step where liquid and vapor reach balance", "chem 10D equilibrium stage"],
-      ["Reflux ratio", "how much liquid returns to the column compared with how much leaves as product", "isu reflux ratio"],
-      ["Operating lines", "lines on a graph that show the material balance in each part of the column", "isu operating line"],
+      ["Reflux ratio", "how much liquid returns to the column compared with how much leaves as product", "lamm reflux ratio"],
+      ["Operating lines", "lines on a graph that show the material balance in each part of the column", "lamm operating line"],
       ["Feed line", "a line that shows whether the feed enters as liquid, vapor or both", "wankat 4.4 Feed Line"],
       ["McCabe-Thiele method", "counting the stages needed by drawing steps on a graph", "chem 10D McCabe-Thiele"],
       ["Minimum reflux and minimum stages", "the two limits that every real design must stay above", "wankat 7.2 Minimum Reflux"],
@@ -376,7 +378,6 @@ export default {
       ["Adsorption columns", "solids that hold one part of a mixture", "chem 10C adsorption"],
       ["Chromatography", "separating by how strongly parts stick", "lamm Sorption and Chromatography"],
       ["Membrane separation", "thin layers that let some parts pass", "chem 10C membrane"],
-      ["Crystallization", "growing solid crystals from a solution", "chem 11B crystallization"],
       ["Order of separations", "which part to remove first", "turton Separations"],
       ["Separation simulation", "testing columns on a computer", "turton Advanced Topics Using Steady-State Simulators"],
     ],
@@ -399,7 +400,6 @@ export default {
     goals: [
       "find the water removed and the air needed",
       "explain why drying slows down near the end",
-      "choose a gentle method for food or medicine",
     ],
   },
   solids: {
@@ -442,6 +442,7 @@ export default {
     what: "Turning an idea into a plant means choosing steps, sizing equipment and checking cost and safety. Every choice affects the others.",
     learn: [
       ["Process synthesis", "building a process from reaction to final product", "turton Synthesis of the PFD"],
+      ["Product design", "choosing what to make so that it meets a real need", "turton 4. Chemical Product Design"],
       ["Equipment sizing", "finding how large each unit must be", "chem 14B sizing"],
       ["Scale-up from pilot plant", "moving from small tests to full size", "chem 14B scale-up"],
       ["Capital cost", "the money to buy and build", "cbe 6.1 Plant Capital Cost"],
@@ -477,7 +478,7 @@ export default {
     goals: [
       "choose what to measure and what to adjust",
       "pick a control strategy for a heater or reactor",
-      "say how a valve should act when power fails",
+      "choose the alarms and automatic stops that a tank needs",
     ],
   },
   hazop: {
@@ -509,6 +510,7 @@ export default {
       ["Runaway reactions", "heat made faster than it can be removed", "chem 16F runaway reactions"],
       ["Pressure relief", "valves that open before a tank bursts", "chem 16D relief"],
       ["Relief sizing", "making the opening large enough", "crowl Relief Sizing"],
+      ["Vacuum protection", "stopping a tank from being crushed when its pressure falls", "chem 16D underpressure protection"],
       ["Risk of a process", "chance and effect together", "crowl Risk Assessment"],
       ["Lessons from accidents", "what past disasters teach", "crowl Case Histories"],
     ],

@@ -21,7 +21,7 @@ export default [
   t("energy", "Work and Energy", ["newton"], "Tracking energy as it moves between motion, height, heat and other forms.", "Estimating the power a lift motor needs."),
   c("em", "Electricity and Magnetism", ["energy"], "Charge, current, voltage and fields, and how electricity and magnetism affect each other.", "Explaining how a wireless charger moves energy."),
   t("waves", "Waves and Quantum Basics", ["em"], "How light and electrons behave both as waves and as particles.", "Explaining why each LED material gives its own color.", ["ece"]),
-  t("gases", "Temperature and Gases", ["units", "algebra"], "How pressure, volume and temperature are related in a gas.", "Predicting tire pressure on a cold morning."),
+  t("gases", "Temperature and Gases", ["units", "reactions"], "How pressure, volume and temperature are related in a gas.", "Predicting tire pressure on a cold morning."),
   t("atoms", "Atoms and Bonding", [], "How atoms are built and how they join together to form substances.", "Explaining why metals conduct and plastics usually don't."),
   t("reactions", "Chemical Reactions", ["atoms", "algebra"], "Balancing reactions and calculating how much of each substance is used or made.", "Finding how much air a burner needs."),
   c("chemistry", "General Chemistry", ["reactions"], "Solutions, acids and bases, equilibrium and electrochemistry, built on balanced reactions.", "Adjusting the pH of drinking water."),

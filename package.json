@@ -8,6 +8,7 @@
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview",
     "test": "node --test",
+    "test:browser": "node scripts/check-browser.ts",
     "layout": "node scripts/layout.ts",
     "layout:specializations": "node scripts/specialization-layout.ts",
     "explain": "node scripts/explain.mjs"

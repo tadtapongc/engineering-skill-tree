@@ -1,0 +1,165 @@
+// Opens the app in an installed Edge or Chrome and checks what unit tests cannot see: clicks, focus and sizes.
+// Run with: npm run test:browser   (set BROWSER to the program's path if it is not found)
+import { spawn } from "node:child_process";
+import { existsSync, mkdtempSync, readFileSync, rmSync } from "node:fs";
+import { tmpdir } from "node:os";
+import { join } from "node:path";
+import { createServer } from "vite";
+
+const program = [
+  process.env.BROWSER,
+  "C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe",
+  "C:/Program Files/Google/Chrome/Application/chrome.exe",
+  "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
+  "/usr/bin/google-chrome",
+  "/usr/bin/chromium",
+].find((path) => path && existsSync(path));
+if (!program) throw new Error("No Edge or Chrome found. Set BROWSER to its path.");
+
+const sleep = (ms: number) => new Promise((done) => setTimeout(done, ms));
+async function until<T>(what: string, look: () => T | Promise<T>): Promise<NonNullable<T>> {
+  for (let i = 0; i < 100; i++) {
+    const found = await look();
+    if (found) return found;
+    await sleep(100);
+  }
+  throw new Error(`Timed out waiting for ${what}`);
+}
+
+const server = await createServer({ logLevel: "error", server: { port: 0 } });
+await server.listen();
+const url = server.resolvedUrls!.local[0];
+const profile = mkdtempSync(join(tmpdir(), "skill-tree-"));
+const browser = spawn(program, ["--headless=new", "--remote-debugging-port=0", `--user-data-dir=${profile}`, "--no-first-run", "about:blank"]);
+const portFile = join(profile, "DevToolsActivePort");
+const port = (await until("the browser", () => (existsSync(portFile) ? readFileSync(portFile, "utf8") : ""))).split("\n")[0];
+
+/** Opens one more tab; all tabs share the same storage. */
+async function openTab() {
+  const { webSocketDebuggerUrl } = await (await fetch(`http://127.0.0.1:${port}/json/new?${url}`, { method: "PUT" })).json();
+  const socket = new WebSocket(webSocketDebuggerUrl);
+  await new Promise((done) => (socket.onopen = done));
+  const waiting = new Map<number, (answer: any) => void>();
+  socket.onmessage = ({ data }) => {
+    const answer = JSON.parse(data);
+    waiting.get(answer.id)?.(answer);
+  };
+  let count = 0;
+  const send = (method: string, params = {}) =>
+    new Promise<any>((done) => {
+      waiting.set(++count, done);
+      socket.send(JSON.stringify({ id: count, method, params }));
+    });
+  const run = async (expression: string) => {
+    const { result } = await send("Runtime.evaluate", { expression, returnByValue: true });
+    if (result.exceptionDetails) throw new Error(result.exceptionDetails.exception?.description ?? expression);
+    return result.result.value;
+  };
+  const size = async (width: number, height: number) => {
+    await send("Emulation.setDeviceMetricsOverride", { width, height, deviceScaleFactor: 1, mobile: false });
+    await sleep(200);
+  };
+  const escape = async () => {
+    for (const type of ["keyDown", "keyUp"]) await send("Input.dispatchKeyEvent", { type, key: "Escape", code: "Escape", windowsVirtualKeyCode: 27 });
+  };
+  await size(1280, 720);
+  await until("the app", () => run(`document.querySelectorAll(".node").length > 0`));
+  return { run, size, escape };
+}
+
+const enter = (selector: string) =>
+  `document.querySelector('${selector}').dispatchEvent(new KeyboardEvent("keydown", { key: "Enter", bubbles: true }))`;
+const press = (selector: string) => `document.querySelector('${selector}').click()`;
+const zoom = `document.querySelector(".node").getScreenCTM().a`;
+
+let failed = 0;
+function check(name: string, passed: boolean, found: unknown) {
+  if (!passed) failed++;
+  console.log(passed ? "PASS" : "FAIL", name, passed ? "" : JSON.stringify(found));
+}
+
+try {
+  const tab = await openTab();
+
+  const wrong = await tab.run(`[...document.querySelectorAll(".node.named")].flatMap((node) => {
+    const box = node.querySelector("text").getBoundingClientRect();
+    if (!box.width) return [];
+    const spots = [box.left + 3, box.left + box.width / 2, box.right - 3].map((x) => [x, box.top + box.height / 2]);
+    return spots.flatMap(([x, y]) => {
+      const target = document.elementFromPoint(x, y);
+      if (target?.closest(".node") !== node) return []; // Another shape or a control is on top here.
+      target.dispatchEvent(new MouseEvent("click", { bubbles: true, clientX: x, clientY: y }));
+      const popup = document.querySelector("#popup");
+      const opened = popup.hidden ? null : document.querySelector("#popup-title").textContent;
+      if (opened) document.querySelector(".close").click();
+      return node.getAttribute("aria-label").startsWith(opened) ? [] : [[node.dataset.id, opened]];
+    });
+  })`);
+  check("clicking a name opens that topic", wrong.length === 0, wrong);
+
+  const covered = await tab.run(`(() => {
+    const boxes = [...document.querySelectorAll(".badge")].map((badge) => badge.getBoundingClientRect());
+    return [...document.querySelectorAll(".region-name")].filter((name) => {
+      const matrix = name.getScreenCTM();
+      return Array.from({ length: name.getNumberOfChars() }, (_, i) => {
+        const letter = name.getExtentOfChar(i);
+        return new DOMPoint(letter.x + letter.width / 2, letter.y + letter.height / 2).matrixTransform(matrix);
+      }).some((p) => boxes.some((b) => p.x > b.left && p.x < b.right && p.y > b.top && p.y < b.bottom));
+    }).map((name) => name.textContent);
+  })()`);
+  check("specialization buttons do not cover major names", covered.length === 0, covered);
+
+  const before = await tab.run(zoom);
+  await tab.run(enter("[data-specialization=geotechnical]"));
+  const after = await tab.run(zoom);
+  check("opening a specialization keeps the zoom", Math.abs(before - after) < 1e-6, [before, after]);
+
+  await tab.run(press("#zoom-fit"));
+  await sleep(100);
+  const cut = await tab.run(`(() => {
+    const area = document.querySelector("main").getBoundingClientRect();
+    return [...document.querySelectorAll(".specialization.open .node text")]
+      .filter((name) => { const box = name.getBoundingClientRect(); return box.width && (box.bottom > area.bottom || box.top < area.top); })
+      .map((name) => name.textContent);
+  })()`);
+  check("Fit shows every name of the specialization", cut.length === 0, cut);
+
+  await tab.run(`document.querySelector(".specialization.open .node").focus()`);
+  await tab.escape();
+  const focus = await tab.run(`document.activeElement.dataset.specialization ?? document.activeElement.tagName`);
+  check("Escape moves focus to the specialization button", focus === "geotechnical", focus);
+
+  await tab.run(enter("[data-specialization=water]"));
+  await tab.run(press("[data-key=also]"));
+  for (const [width, height] of [[1280, 720], [760, 800]]) {
+    await tab.size(width, height);
+    const [bar, top, bottom, end] = await tab.run(`(() => {
+      const box = (id) => document.querySelector(id).getBoundingClientRect();
+      return [box("#specializations").bottom, box("#panel").top, box("#panel").bottom, box("main").bottom];
+    })()`);
+    check(`the list stays between the bar and the edge at ${width} px`, top >= bar && bottom <= end, { bar, top, bottom, end });
+  }
+  await tab.size(1280, 720);
+
+  await tab.run(enter("[data-id=algebra]"));
+  await tab.run(press(".mark button"));
+  const other = await openTab();
+  await other.run(enter("[data-id=units]"));
+  await other.run(press(".mark button"));
+  // The browser tells the other tab a moment later. The message leaves by itself only after 10 seconds.
+  let undo = true;
+  for (let i = 0; i < 30 && undo; i++) {
+    await sleep(100);
+    undo = await tab.run(`!document.querySelector("#message").hidden`);
+  }
+  check("a change in another tab removes the old Undo", !undo, undo);
+  const marks = await other.run(`Object.values(localStorage).join()`);
+  check("marks from both tabs are kept", marks.includes('"algebra"') && marks.includes('"units"'), marks);
+} finally {
+  const closed = new Promise((done) => browser.once("exit", done));
+  browser.kill();
+  await closed;
+  await server.close();
+  rmSync(profile, { recursive: true, force: true, maxRetries: 20, retryDelay: 100 });
+}
+process.exit(failed ? 1 : 0);
