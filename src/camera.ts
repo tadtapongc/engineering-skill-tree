@@ -85,15 +85,15 @@ export function createCamera(svg: SVGSVGElement, world: SVGGElement, onChange: (
       y = svg.clientHeight / 2 - wy * scale;
       apply();
     },
-    /** Moves a whole circle of the world into view without zooming, and no further than needed. */
-    reveal(wx: number, wy: number, radius: number) {
+    /** Moves a whole circle of the world into view without zooming, and no further than needed. `top` pixels of the view are covered. */
+    reveal(wx: number, wy: number, radius: number, top = 0) {
       // A circle larger than the view is centered instead.
       const start = (at: number, view: number) => {
         const room = view - 2 * radius * scale;
         return room < 0 ? room / 2 : Math.max(0, Math.min(room, at));
       };
       x = start((wx - radius) * scale + x, svg.clientWidth) - (wx - radius) * scale;
-      y = start((wy - radius) * scale + y, svg.clientHeight) - (wy - radius) * scale;
+      y = top + start((wy - radius) * scale + y - top, svg.clientHeight - top) - (wy - radius) * scale;
       apply();
     },
     /** Centers a point, at the given fraction of the way down the view. */

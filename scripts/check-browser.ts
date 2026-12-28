@@ -119,6 +119,18 @@ try {
   }).map((badge) => badge.dataset.specialization)`);
   check("no button covers its own small tree", hidden.length === 0, hidden);
 
+  await tab.size(1440, 900);
+  const behindBar = await tab.run(`[...document.querySelectorAll(".badge")].filter((badge) => {
+    document.querySelector("#zoom-fit").click();
+    badge.dispatchEvent(new KeyboardEvent("keydown", { key: "Enter", bubbles: true }));
+    const b = document.querySelector("#specializations").getBoundingClientRect();
+    const covered = [...document.querySelectorAll(".specialization.open .node .dot")].map((dot) => dot.getBoundingClientRect())
+      .some((d) => d.left < b.right && d.right > b.left && d.top < b.bottom && d.bottom > b.top);
+    badge.dispatchEvent(new KeyboardEvent("keydown", { key: "Enter", bubbles: true }));
+    return covered;
+  }).map((badge) => badge.dataset.specialization)`);
+  check("the bar does not cover a small tree that opens", behindBar.length === 0, behindBar);
+
   await tab.size(390, 800);
   await tab.run(press("#zoom-fit"));
   await sleep(100);

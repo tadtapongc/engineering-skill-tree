@@ -65,9 +65,11 @@ MAJORS.forEach((major, i) => {
     : `M${at(from, radius)} A${radius} ${radius} 0 0 1 ${at(to, radius)}`;
   draw("path", { id: `arc-${major.id}`, d: arc, class: "arc" }, group);
   const text = draw("text", { class: "region-name" }, group);
-  // At the sides, the wide button in the middle would cover the name, so the name goes between the first two buttons.
-  const count = specializations.filter((specialization) => specialization.major === major.id).length;
-  const beside = count % 2 === 1 && Math.abs(Math.cos(middle)) > 0.5 ? 100 / count : 50;
+  // At the sides, a wide button in the middle would cover the name, so the name goes between the first two buttons.
+  // A long name with a short button in the middle starts a little earlier, to clear the wide last button.
+  const own = specializations.filter((specialization) => specialization.major === major.id);
+  const wide = own.length % 2 === 1 && own[(own.length - 1) / 2].name.length > 8;
+  const beside = own.length % 2 === 0 || Math.abs(Math.cos(middle)) < 0.5 ? 50 : wide ? 100 / own.length : 43;
   draw("textPath", { href: `#arc-${major.id}`, startOffset: `${flip ? 100 - beside : beside}%` }, text).textContent = major.name;
   wedges.set(major.id, group);
 });
@@ -92,7 +94,7 @@ for (const [i, major] of MAJORS.entries()) {
     badges.push({ x: out * ux, y: out * uy, width, height });
     worldAcross = Math.max(worldAcross, Math.abs(out * ux) + width / 2 + 20);
     // The small tree starts past its badge.
-    const inner = Math.max(badgeRadius + badgeRoom + 330, out + (Math.abs(ux) * width + Math.abs(uy) * height) / 2 + 150);
+    const inner = Math.max(badgeRadius + badgeRoom + 330, out + (Math.abs(ux) * width + Math.abs(uy) * height) / 2 + 380);
     let [halfWidth, depth] = [0, 0];
     for (const { id } of specialization.topics) {
       const [across, outward] = (specializationLayout as unknown as Record<string, [number, number]>)[id];
@@ -464,7 +466,7 @@ function toggleSpecialization(specialization: Specialization) {
   if (hidesFocus) badge.focus({ preventScroll: true });
   if (!activeSpecialization) return camera.reveal(0, 0, worldRadius);
   const { x, y, radius } = places.get(specialization)!;
-  camera.reveal(x, y, radius + 100); // Leaves room for names, which look bigger when zoomed out.
+  camera.reveal(x, y, radius + 100, bar.offsetTop + bar.offsetHeight); // Leaves room for names, which look bigger when zoomed out.
 }
 
 /** Shows everything: the main tree and, if one is open, the specialization beside it. */

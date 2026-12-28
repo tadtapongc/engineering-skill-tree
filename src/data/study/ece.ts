@@ -262,6 +262,7 @@ export default {
       ["Open-loop and closed-loop control", "acting blindly, or acting on a measurement", "mit1606 the effect of feedback"],
       ["Block diagrams", "drawings that show how signals flow", "ece 12A block diagrams"],
       ["Simplifying block diagrams", "joining blocks into one formula", "mit1606 Block diagram manipulations"],
+      ["Signal flow graphs", "points and arrows that show the same loop as a block diagram", "ecc-pe 9A Block diagrams and signal flow graphs"],
       ["Target, error and controller", "what you want, how far off you are, and what corrects it", "iqbal Static Feedback Controller"],
       ["Feedforward", "acting on a known change before it causes an error", "ece 12A feedforward"],
       ["Effect of gain", "more correction reduces error but can cause swings", "iqbal Static Feedback Controller"],

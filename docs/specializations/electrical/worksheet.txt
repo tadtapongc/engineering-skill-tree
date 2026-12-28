@@ -1,0 +1,71 @@
+# power.txt Power
+elecdemand|Electrical Demand and Energy Management|threephase|2D
+lighting|Lighting Design|dc|2C
+wiring|Wiring and Conductor Sizing|elecdemand safety|3A
+hazloc|Wiring in Hazardous Areas|wiring|3B
+grounding|Electrical Grounding (Earthing)|threephase safety|1C 2E
+specialplaces|Wiring for Special Places and Systems|wiring grounding|3C
+surge|Lightning and Surge Protection|grounding|2A 2B
+metering|Instrument Transformers and Metering|transformers|1A
+equiptest|Insulation and Equipment Testing|transformers motors|1B 7E
+ladder|Relays, Ladder Logic, and PLCs|logic|5B
+motorstart|Motor Starting|motors ladder|6B
+drives|Variable Frequency Drives|powerelec motors|5A
+renewables|Solar and Wind Generation|powerelec motors|5A 7D
+gridstorage|Electrical Energy Storage|powerelec|7C
+xfmrconn|Three-Phase Transformer Connections|transformers|8F
+voltreg|Voltage Regulation and Support|power|7B 8B
+powerquality|Power Quality|powerelec power|8D
+powerflow|Power Flow|power numerical|8G
+faults|Power System Fault Analysis|power xfmrconn|4B 4C 8E
+powerstab|Power System Stability|powerflow faults|8H
+overcurrent|Overcurrent Protection|wiring faults|9A 9C
+relaying|Protective Relaying|overcurrent metering|9B
+coordination|Protection Coordination|overcurrent|9D
+arcflash|Electric Shock and Arc Flash|overcurrent|3D
+= 4A threephase;4B power;4C power;4D phasors;4E circuits;4F dc;5A powerelec;5B logic;6A motors;7A transformers;7B threephase em;8A power;8C threephase
+
+# ecc.txt Electronics, Controls, and Communications
+batteries|Battery Characteristics and Uses|dc|1E
+circuitlimits|Component Limits and Circuit Protection|electronics|3A 8F
+filterdesign|Analog Filter Design|electronics signals|4D 8B
+digfilter|Digital Filter Design|dsp filterdesign|4D 4E
+digicontrol|Digital Control Systems|controls dsp|9F
+waveguides|Waveguides and Microwave Circuits|txlines|6D
+antennas|Antennas and Link Budgets|txlines|6E
+emexposure|Electromagnetic Field Exposure|antennas safety|3B
+fiber|Optical Fibers|waveguides semiconductors|6F
+emc|Electromagnetic Compatibility|txlines electronics|6C 11B
+anamod|Analog Modulation and Receivers|comms|10A
+digimod|Digital Modulation|comms|10B
+commnoise|Noise in Communication Systems|comms electronics dsp|11A
+chancoding|Channel Coding|comms|11C
+wired|Wired Communication|digimod txlines|12A
+wireless|Wireless Communication|antennas digimod commnoise|12B
+multaccess|Multiple Access|digimod networks|12C
+trafficcap|Communication Traffic Capacity|multaccess queues|12D
+= 1A circuits transistors;1B dc;1C phasors circuits;1D circuits;1E dc;2A sensors;2B opamps;2C sensors;3C safety grounding arcflash;3D reliability uncertainty;4A dsp;4B fourier laplace dsp;4C dsp electronics;4E dsp signals;5A digital logic;5B digital statemachines;5C digital cmos;5D fpga embedded ladder;6A maxwell matprops;6B maxwell;6D txlines;7A semiconductors transistors;7B powerelec electronics;7C electronics;8A electronics transistors;8C transistors opamps;8D electronics;8E circuits;8F electronics;9A feedback;9B stability;9C controls;9D controls;9E stability controls;10A comms;12A networks
+
+# computer.txt Computer Engineering
+dataformats|Number and Character Formats|logic programming|1A 1B
+errorcodes|Encoding and Error Correction|dataformats|1C 1D
+compression|Data Compression|dataformats algorithms probability|1E
+compperf|Computer Performance|computerarch|2E
+processor|Processor Design|compperf|2A
+cmos|CMOS and Logic Families|transistors digital|6B 6D
+memdevices|Memory Devices|cmos|5A
+memsystems|Memory and Storage Systems|memdevices os|2D
+interfaces|Embedded Interfaces|embedded|2B 6D
+parallel|Parallel, Cloud, and Distributed Systems|compperf concurrency networks|2C
+rtos|Real-Time Operating Systems|concurrency embedded|3B
+virtualization|Virtual Machines and Containers|os|3C
+firmware|Firmware and Exception Handling|embedded os|3D 3E
+debugtools|Debugging and Trace Tools|computerarch|4D
+safetycritical|Safety-Critical Systems|softdesign fmea testing|4A
+timing|Digital Timing and Clocks|cmos|5E 6E
+signaling|High-Speed Digital Signals|cmos txlines|6B 6D
+chipdesign|Chip Design|fpga timing|5C 5G
+dft|Design for Testability|chipdesign|5F
+hdlverify|Hardware Verification|fpga unittest|8C
+netdesign|Network Design and Testing|networks|7A
+= 2A computerarch interfaces safetycritical;2B embedded reliability softdesign;2C architecture reliability;3A os;3D computerarch embedded;4A softdesign modeling requirements controlflow systems operations softsecurity;4B testing codequality;4C datastruct algorithms concurrency controlflow;4D versioncontrol codequality;4E ml ai;5B digital statemachines computerarch;5C fpga ladder;5D digital cmos;5E statemachines digital;5G fpga digital;6A semiconductors transistors;6B emc;6C sensors opamps electronics dsp embedded;7A networks;7B netsec softsecurity;8A requirements projmgmt;8B testing lifecycle quality;8C testing systems unittest

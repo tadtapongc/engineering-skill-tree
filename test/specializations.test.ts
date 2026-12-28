@@ -8,7 +8,7 @@ const positions = layout as unknown as Record<string, [number, number]>;
 const all = specializations.flatMap((specialization) => specialization.topics);
 
 test("specializations add to the main tree without changing it", () => {
-  assert.equal(specializations.length, 8);
+  assert.equal(specializations.length, 11);
   assert.equal(topics.size, nodes.size + all.length);
   for (const node of nodes.values()) for (const id of [...node.needs, ...node.unlocks]) assert.ok(nodes.has(id), `${node.id} -> ${id}`);
 });
@@ -30,7 +30,7 @@ test("every topic has text, a new name and a source", () => {
     assert.ok(node.needs.length && node.description && node.use, node.id);
     assert.ok(!names.has(node.name), `duplicate name ${node.name}`);
     names.add(node.name);
-    assert.match(sourceOf(node.id)!.text, /^NCEES PE (Civil|Mechanical): .+, items? \d+[A-L](, \d+[A-L])*$/);
+    assert.match(sourceOf(node.id)!.text, /^NCEES PE (Civil|Mechanical|Electrical and Computer): .+, items? \d+[A-L](, \d+[A-L])*$/);
   }
 });
 

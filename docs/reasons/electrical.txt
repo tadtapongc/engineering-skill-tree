@@ -1,0 +1,63 @@
+elecdemand: the bill depends on real power, reactive power and power factor
+lighting: lamps are compared by light per watt, and the lamps are a load on the circuit
+wiring: the expected load sets the wire size | wiring follows safety codes
+hazloc: it adds stricter rules to normal wiring methods
+grounding: the ground usually connects to the neutral point of a three-phase supply | grounding exists to protect people
+specialplaces: it changes the normal wiring rules for places such as hospitals and pools | these places need extra grounding
+surge: a surge must have a safe path to ground
+metering: current and voltage transformers are transformers made for measuring
+equiptest: transformer tests check the windings, ratio and insulation | motor tests check the windings and insulation
+ladder: ladder diagrams show AND, OR and NOT with contacts
+motorstart: starting current and torque come from how a motor works | starter circuits are drawn as ladder diagrams
+drives: a drive is a rectifier and an inverter | changing the frequency changes the motor speed
+renewables: solar panels and many wind turbines connect through inverters | a wind turbine turns a generator
+gridstorage: a converter charges and discharges the battery
+xfmrconn: each connection joins several transformer windings
+voltreg: the voltage falls along the lines of a power system
+powerquality: converters create harmonics | the grid's impedance decides how much the voltage is disturbed
+powerflow: it finds voltages and power across the whole system | the equations are solved by repeated steps
+faults: it uses the per-unit system and symmetrical components | the connection decides whether ground current can flow
+powerstab: it starts from the normal power flow | a fault is the usual disturbance to survive
+overcurrent: a fuse or breaker must protect the wire | it must safely stop the largest fault current
+relaying: overcurrent is the simplest type of relay protection | relays read current and voltage through instrument transformers
+coordination: you compare the time curves of fuses, breakers and relays
+arcflash: the burn energy depends on fault current and how fast the breaker opens
+batteries: battery life, current and voltage follow DC circuit laws
+circuitlimits: you must know the parts and their heat before you protect them
+filterdesign: active filters are built with op amps | a filter is chosen by its frequency response
+digfilter: digital filters work on sampled signals | many digital filters copy an analog design
+digicontrol: it is a control loop run by a computer | sampling changes how the loop behaves
+waveguides: they extend reflection and matching to higher frequencies
+antennas: the antenna must match the line that feeds it
+emexposure: the field strength depends on antenna power, gain and distance | exposure limits are safety rules
+fiber: light travels in modes, as waves do in a waveguide | lasers and light detectors are semiconductor devices
+emc: cables and traces can act as unwanted antennas | electronic circuits create and pick up interference, and filters reduce it
+anamod: it goes deeper into AM and FM from basic communications
+digimod: it builds on carriers, bandwidth and digital data
+commnoise: noise limits how well a message is received | the first amplifier adds most of the noise | rounding samples adds quantization noise
+chancoding: codes repair the bit errors that channel noise causes
+wired: data is sent over copper as digital symbols | cable loss and reflections limit the speed
+wireless: antenna gain and distance set the received power | phones and Wi-Fi use digital modulation | the signal must be stronger than the noise
+multaccess: users share a channel by time, frequency or code | Ethernet and Wi-Fi show how devices take turns
+trafficcap: you must know how the channels are shared | calls arrive and wait like a queue
+dataformats: numbers are stored in binary | programs choose the data type
+errorcodes: codes add extra bits to stored numbers and text
+compression: you must know how the original data is stored | methods such as Huffman coding are greedy algorithms | common symbols get shorter codes
+compperf: speed depends on the instructions, pipeline and cache
+processor: designs are judged by cycles per instruction and speed-up
+cmos: CMOS gates are made from MOSFET switches | the gates carry out digital logic
+memdevices: memory cells are made from CMOS transistors
+memsystems: cache, main memory and disks use different memory devices | virtual memory is managed by the operating system
+interfaces: they connect a microcontroller to sensors and other chips
+parallel: speed-up shows what more processors can gain | tasks running together need locks and messages | separate machines work through a network
+rtos: it schedules tasks and protects shared data | most run on small controllers with deadlines
+virtualization: it shares one computer between several systems
+firmware: it starts and controls the hardware of a device | it prepares the computer and loads the operating system
+debugtools: they show the instructions, registers and memory of a running program
+safetycritical: fault tolerance must be designed into the software | you must know what can fail and how serious it is | tests must prove that each safety requirement is met
+timing: gate delay decides how fast the clock can run
+signaling: the driver and receiver circuits set the voltage levels | fast signals reflect on circuit traces
+chipdesign: both start from a hardware description language | a chip must meet its timing before it is made
+dft: test circuits are added while the chip is designed
+hdlverify: you test a design written in a hardware description language | it uses test cases, assertions and coverage
+netdesign: you must know addresses, switching and routing before you plan a network

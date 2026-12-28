@@ -39,6 +39,14 @@ Mechanical was the second major. Its lists are shorter (72 items) but name many 
 | Machine Design and Materials | [NCEES PE Mechanical: Machine Design and Materials](https://ncees.org/wp-content/uploads/2025/10/MDM_Oct-2025_CBT32.pdf) |
 | Thermal and Fluid Systems | [NCEES PE Mechanical: Thermal and Fluid Systems](https://ncees.org/wp-content/uploads/2025/10/TF_Oct-2025_CBT83.pdf) |
 
+Electrical and Computer was the third major, with 127 items on three lists. NCEES also has a Control Systems exam, which is shared with other majors, so it was left out for now.
+
+| Electrical and Computer specialization | Source |
+|---|---|
+| Power | [NCEES PE Electrical and Computer: Power](https://ncees.org/wp-content/uploads/2025/04/PE-Electrical_Power_Oct_2025.pdf) |
+| Electronics, Controls, and Communications | [NCEES PE Electrical and Computer: Electronics, Controls, and Communications](https://ncees.org/wp-content/uploads/2025/10/PE-Electrical_ECC_April_2026.pdf) |
+| Computer Engineering | [NCEES PE Electrical and Computer: Computer Engineering](https://ncees.org/wp-content/uploads/2025/01/FINAL_PE-Electrical_Computer_Oct_2025.pdf) |
+
 ## 2. Sort every item
 
 Go through the list item by item:
@@ -64,6 +72,7 @@ combos|Load Combinations|windseis|1K
 = 1A loads;4F mattest
 ```
 
+- A new id and name must not be used by any topic already in the app, also not in another specialization. The coverage script checks names against the main tree only.
 - `#` starts a specialization: the text file of its list, then its name.
 - A topic line is `id|name|learn first|items`.
 - `=` lists items covered elsewhere, each with the topics that cover it.

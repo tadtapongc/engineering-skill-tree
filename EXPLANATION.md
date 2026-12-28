@@ -1,6 +1,6 @@
 # Why each topic is where it is
 
-This covers all 360 topics and all 592 links: 244 topics and 387 links in the main tree, and 116 topics and 205 links in the specializations.
+This covers all 423 topics and all 695 links: 244 topics and 387 links in the main tree, and 179 topics and 308 links in the specializations.
 
 ## How to read a position
 
@@ -929,6 +929,257 @@ Check these first. They are the ones easiest to argue against:
 **Production Systems** (core), ring 11. Must be outside Production Planning (ring 10).
 - After **Production Planning**: it decides what flows through the system.
 - After **Facility Layout**: it decides how the work flows.
+
+
+## Electrical and Computer specializations
+
+Each one is a small tree outside the Electrical and Computer area. Its topics come from the published list named in each popup. Row 1 is nearest to the main tree. *Italic* marks a topic in the main tree.
+
+A topic with no link inside its small tree can be on any row, so its row has no meaning.
+
+
+### Computer Engineering
+
+**Number and Character Formats**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: items 1A, 1B.
+- After ***Boolean Logic***: numbers are stored in binary.
+- After ***Programming Basics***: programs choose the data type.
+
+**CMOS and Logic Families**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: items 6B, 6D.
+- After ***Diodes and Transistors***: CMOS gates are made from MOSFET switches.
+- After ***Digital Systems***: the gates carry out digital logic.
+
+**Real-Time Operating Systems**, row 1. It needs only the main tree. Source: item 3B.
+- After ***Concurrency***: it schedules tasks and protects shared data.
+- After ***Embedded Systems***: most run on small controllers with deadlines.
+
+**Virtual Machines and Containers**, row 1. It needs only the main tree. Source: item 3C.
+- After ***Operating Systems***: it shares one computer between several systems.
+
+**Safety-Critical Systems**, row 1. It needs only the main tree. Source: item 4A.
+- After ***Software Design***: fault tolerance must be designed into the software.
+- After ***Failure Analysis***: you must know what can fail and how serious it is.
+- After ***Software Testing***: tests must prove that each safety requirement is met.
+
+**Network Design and Testing**, row 1. It needs only the main tree. Source: item 7A.
+- After ***Computer Networks***: you must know addresses, switching and routing before you plan a network.
+
+**Encoding and Error Correction**, row 2. Must be outside Number and Character Formats (row 1). Source: items 1C, 1D.
+- After **Number and Character Formats**: codes add extra bits to stored numbers and text.
+
+**Data Compression**, row 2. Must be outside Number and Character Formats (row 1). Source: item 1E.
+- After **Number and Character Formats**: you must know how the original data is stored.
+- After ***Algorithms***: methods such as Huffman coding are greedy algorithms.
+- After ***Probability***: common symbols get shorter codes.
+
+**Memory Devices**, row 2. Must be outside CMOS and Logic Families (row 1). Source: item 5A.
+- After **CMOS and Logic Families**: memory cells are made from CMOS transistors.
+
+**Digital Timing and Clocks**, row 2. Must be outside CMOS and Logic Families (row 1). Source: items 5E, 6E.
+- After **CMOS and Logic Families**: gate delay decides how fast the clock can run.
+
+**High-Speed Digital Signals**, row 2. Must be outside CMOS and Logic Families (row 1). Source: items 6B, 6D.
+- After **CMOS and Logic Families**: the driver and receiver circuits set the voltage levels.
+- After ***Transmission Lines***: fast signals reflect on circuit traces.
+
+**Computer Performance**, row 3. It needs only the main tree, but must come before the topics that build on it. Source: item 2E.
+- After ***Computer Architecture***: speed depends on the instructions, pipeline and cache.
+
+**Memory and Storage Systems**, row 3. Must be outside Memory Devices (row 2). Source: item 2D.
+- After **Memory Devices**: cache, main memory and disks use different memory devices.
+- After ***Operating Systems***: virtual memory is managed by the operating system.
+
+**Embedded Interfaces**, row 3. It needs only the main tree. Source: items 2B, 6D.
+- After ***Embedded Systems***: they connect a microcontroller to sensors and other chips.
+
+**Debugging and Trace Tools**, row 3. It needs only the main tree. Source: item 4D.
+- After ***Computer Architecture***: they show the instructions, registers and memory of a running program.
+
+**Chip Design**, row 3. Must be outside Digital Timing and Clocks (row 2). Source: items 5C, 5G.
+- After ***Programmable Logic***: both start from a hardware description language.
+- After **Digital Timing and Clocks**: a chip must meet its timing before it is made.
+
+**Processor Design**, row 4. Must be outside Computer Performance (row 3). Source: item 2A.
+- After **Computer Performance**: designs are judged by cycles per instruction and speed-up.
+
+**Parallel, Cloud, and Distributed Systems**, row 4. Must be outside Computer Performance (row 3). Source: item 2C.
+- After **Computer Performance**: speed-up shows what more processors can gain.
+- After ***Concurrency***: tasks running together need locks and messages.
+- After ***Computer Networks***: separate machines work through a network.
+
+**Firmware and Exception Handling**, row 4. It needs only the main tree. Source: items 3D, 3E.
+- After ***Embedded Systems***: it starts and controls the hardware of a device.
+- After ***Operating Systems***: it prepares the computer and loads the operating system.
+
+**Design for Testability**, row 4. Must be outside Chip Design (row 3). Source: item 5F.
+- After **Chip Design**: test circuits are added while the chip is designed.
+
+**Hardware Verification**, row 4. It needs only the main tree. Source: item 8C.
+- After ***Programmable Logic***: you test a design written in a hardware description language.
+- After ***Unit Testing***: it uses test cases, assertions and coverage.
+
+**Also on this exam, but covered elsewhere:** *Software Architecture*; *Systems Engineering*; *Deployment and Operations*; *Software Security*; *Code Quality and Review*; *Version Control*; *Machine Learning*; *Artificial Intelligence*; Relays, Ladder Logic, and PLCs (Power); Electromagnetic Compatibility (Electronics, Controls, and Communications); *Amplifiers*; *Electronics*; *Digital Signal Processing*; *Network Security*; *Project Management*; *Development Processes*; *Quality Engineering*.
+
+
+### Power
+
+**Electrical Demand and Energy Management**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: item 2D.
+- After ***Three-Phase Power***: the bill depends on real power, reactive power and power factor.
+
+**Lighting Design**, row 1. It needs only the main tree. Source: item 2C.
+- After ***DC Circuits***: lamps are compared by light per watt, and the lamps are a load on the circuit.
+
+**Relays, Ladder Logic, and PLCs**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: item 5B.
+- After ***Boolean Logic***: ladder diagrams show AND, OR and NOT with contacts.
+
+**Three-Phase Transformer Connections**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: item 8F.
+- After ***Transformers***: each connection joins several transformer windings.
+
+**Voltage Regulation and Support**, row 1. It needs only the main tree. Source: items 7B, 8B.
+- After ***Power Systems***: the voltage falls along the lines of a power system.
+
+**Power Quality**, row 1. It needs only the main tree. Source: item 8D.
+- After ***Power Electronics***: converters create harmonics.
+- After ***Power Systems***: the grid's impedance decides how much the voltage is disturbed.
+
+**Wiring and Conductor Sizing**, row 2. Must be outside Electrical Demand and Energy Management (row 1). Source: item 3A.
+- After **Electrical Demand and Energy Management**: the expected load sets the wire size.
+- After ***Public Safety***: wiring follows safety codes.
+
+**Electrical Grounding (Earthing)**, row 2. It needs only the main tree, but must come before the topics that build on it. Source: items 1C, 2E.
+- After ***Three-Phase Power***: the ground usually connects to the neutral point of a three-phase supply.
+- After ***Public Safety***: grounding exists to protect people.
+
+**Motor Starting**, row 2. Must be outside Relays, Ladder Logic, and PLCs (row 1). Source: item 6B.
+- After ***Motors and Generators***: starting current and torque come from how a motor works.
+- After **Relays, Ladder Logic, and PLCs**: starter circuits are drawn as ladder diagrams.
+
+**Variable Frequency Drives**, row 2. It needs only the main tree. Source: item 5A.
+- After ***Power Electronics***: a drive is a rectifier and an inverter.
+- After ***Motors and Generators***: changing the frequency changes the motor speed.
+
+**Power Flow**, row 2. It needs only the main tree, but must come before the topics that build on it. Source: item 8G.
+- After ***Power Systems***: it finds voltages and power across the whole system.
+- After ***Numerical Methods***: the equations are solved by repeated steps.
+
+**Power System Fault Analysis**, row 2. Must be outside Three-Phase Transformer Connections (row 1). Source: items 4B, 4C, 8E.
+- After ***Power Systems***: it uses the per-unit system and symmetrical components.
+- After **Three-Phase Transformer Connections**: the connection decides whether ground current can flow.
+
+**Wiring in Hazardous Areas**, row 3. Must be outside Wiring and Conductor Sizing (row 2). Source: item 3B.
+- After **Wiring and Conductor Sizing**: it adds stricter rules to normal wiring methods.
+
+**Wiring for Special Places and Systems**, row 3. Must be outside Wiring and Conductor Sizing (row 2). Source: item 3C.
+- After **Wiring and Conductor Sizing**: it changes the normal wiring rules for places such as hospitals and pools.
+- After **Electrical Grounding (Earthing)**: these places need extra grounding.
+
+**Lightning and Surge Protection**, row 3. Must be outside Electrical Grounding (Earthing) (row 2). Source: items 2A, 2B.
+- After **Electrical Grounding (Earthing)**: a surge must have a safe path to ground.
+
+**Instrument Transformers and Metering**, row 3. It needs only the main tree, but must come before the topics that build on it. Source: item 1A.
+- After ***Transformers***: current and voltage transformers are transformers made for measuring.
+
+**Power System Stability**, row 3. Must be outside Power Flow (row 2). Source: item 8H.
+- After **Power Flow**: it starts from the normal power flow.
+- After **Power System Fault Analysis**: a fault is the usual disturbance to survive.
+
+**Overcurrent Protection**, row 3. Must be outside Wiring and Conductor Sizing (row 2). Source: items 9A, 9C.
+- After **Wiring and Conductor Sizing**: a fuse or breaker must protect the wire.
+- After **Power System Fault Analysis**: it must safely stop the largest fault current.
+
+**Insulation and Equipment Testing**, row 4. It needs only the main tree. Source: items 1B, 7E.
+- After ***Transformers***: transformer tests check the windings, ratio and insulation.
+- After ***Motors and Generators***: motor tests check the windings and insulation.
+
+**Solar and Wind Generation**, row 4. It needs only the main tree. Source: items 5A, 7D.
+- After ***Power Electronics***: solar panels and many wind turbines connect through inverters.
+- After ***Motors and Generators***: a wind turbine turns a generator.
+
+**Electrical Energy Storage**, row 4. It needs only the main tree. Source: item 7C.
+- After ***Power Electronics***: a converter charges and discharges the battery.
+
+**Protective Relaying**, row 4. Must be outside Overcurrent Protection (row 3). Source: item 9B.
+- After **Overcurrent Protection**: overcurrent is the simplest type of relay protection.
+- After **Instrument Transformers and Metering**: relays read current and voltage through instrument transformers.
+
+**Protection Coordination**, row 4. Must be outside Overcurrent Protection (row 3). Source: item 9D.
+- After **Overcurrent Protection**: you compare the time curves of fuses, breakers and relays.
+
+**Electric Shock and Arc Flash**, row 4. Must be outside Overcurrent Protection (row 3). Source: item 3D.
+- After **Overcurrent Protection**: the burn energy depends on fault current and how fast the breaker opens.
+
+**Also on this exam, but covered elsewhere:** .
+
+
+### Electronics, Controls, and Communications
+
+**Battery Characteristics and Uses**, row 1. It needs only the main tree. Source: item 1E.
+- After ***DC Circuits***: battery life, current and voltage follow DC circuit laws.
+
+**Component Limits and Circuit Protection**, row 1. It needs only the main tree. Source: items 3A, 8F.
+- After ***Electronics***: you must know the parts and their heat before you protect them.
+
+**Waveguides and Microwave Circuits**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: item 6D.
+- After ***Transmission Lines***: they extend reflection and matching to higher frequencies.
+
+**Antennas and Link Budgets**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: item 6E.
+- After ***Transmission Lines***: the antenna must match the line that feeds it.
+
+**Digital Modulation**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: item 10B.
+- After ***Communications***: it builds on carriers, bandwidth and digital data.
+
+**Noise in Communication Systems**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: item 11A.
+- After ***Communications***: noise limits how well a message is received.
+- After ***Electronics***: the first amplifier adds most of the noise.
+- After ***Digital Signal Processing***: rounding samples adds quantization noise.
+
+**Analog Filter Design**, row 2. It needs only the main tree, but must come before the topics that build on it. Source: items 4D, 8B.
+- After ***Electronics***: active filters are built with op amps.
+- After ***Signals and Systems***: a filter is chosen by its frequency response.
+
+**Electromagnetic Field Exposure**, row 2. Must be outside Antennas and Link Budgets (row 1). Source: item 3B.
+- After **Antennas and Link Budgets**: the field strength depends on antenna power, gain and distance.
+- After ***Public Safety***: exposure limits are safety rules.
+
+**Optical Fibers**, row 2. Must be outside Waveguides and Microwave Circuits (row 1). Source: item 6F.
+- After **Waveguides and Microwave Circuits**: light travels in modes, as waves do in a waveguide.
+- After ***Semiconductors***: lasers and light detectors are semiconductor devices.
+
+**Wired Communication**, row 2. Must be outside Digital Modulation (row 1). Source: item 12A.
+- After **Digital Modulation**: data is sent over copper as digital symbols.
+- After ***Transmission Lines***: cable loss and reflections limit the speed.
+
+**Wireless Communication**, row 2. Must be outside Antennas and Link Budgets (row 1). Source: item 12B.
+- After **Antennas and Link Budgets**: antenna gain and distance set the received power.
+- After **Digital Modulation**: phones and Wi-Fi use digital modulation.
+- After **Noise in Communication Systems**: the signal must be stronger than the noise.
+
+**Multiple Access**, row 2. Must be outside Digital Modulation (row 1). Source: item 12C.
+- After **Digital Modulation**: users share a channel by time, frequency or code.
+- After ***Computer Networks***: Ethernet and Wi-Fi show how devices take turns.
+
+**Digital Filter Design**, row 3. Must be outside Analog Filter Design (row 2). Source: items 4D, 4E.
+- After ***Digital Signal Processing***: digital filters work on sampled signals.
+- After **Analog Filter Design**: many digital filters copy an analog design.
+
+**Digital Control Systems**, row 3. It needs only the main tree. Source: item 9F.
+- After ***Control Systems***: it is a control loop run by a computer.
+- After ***Digital Signal Processing***: sampling changes how the loop behaves.
+
+**Electromagnetic Compatibility**, row 3. It needs only the main tree. Source: items 6C, 11B.
+- After ***Transmission Lines***: cables and traces can act as unwanted antennas.
+- After ***Electronics***: electronic circuits create and pick up interference, and filters reduce it.
+
+**Analog Modulation and Receivers**, row 3. It needs only the main tree. Source: item 10A.
+- After ***Communications***: it goes deeper into AM and FM from basic communications.
+
+**Channel Coding**, row 3. It needs only the main tree. Source: item 11C.
+- After ***Communications***: codes repair the bit errors that channel noise causes.
+
+**Communication Traffic Capacity**, row 3. Must be outside Multiple Access (row 2). Source: item 12D.
+- After **Multiple Access**: you must know how the channels are shared.
+- After ***Queues and Waiting Lines***: calls arrive and wait like a queue.
+
+**Also on this exam, but covered elsewhere:** *Sensors and Instrumentation*; Electrical Grounding (Earthing) (Power); Electric Shock and Arc Flash (Power); *Reliability*; *Measurement Uncertainty*; *Digital Systems*; *Boolean Logic*; *State Machines*; CMOS and Logic Families (Computer Engineering); *Programmable Logic*; *Embedded Systems*; Relays, Ladder Logic, and PLCs (Power); *Material Properties*; *Power Electronics*.
 
 
 ## Mechanical specializations
