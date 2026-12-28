@@ -81,7 +81,7 @@ export default {
       ["Cycle service level", "the chance of no shortage in one order cycle", "ysuscm Service level in (q, r) policy"],
       ["Fill rate", "the share of demand served directly from stock", "iitscm Week 7 Fill Rate"],
       ["Backorder cost", "the price of making a customer wait", "mit260 Session 12 Backorder costs"],
-      ["Uncertain lead time", "extra stock needed when suppliers are late", "chopscm 12 Impact of Supply Uncertainty on Safety Inventory"],
+      ["Uncertain lead time", "extra stock needed because delivery times change from order to order", "chopscm 12 Impact of Supply Uncertainty on Safety Inventory"],
       ["Slow-moving items", "products sold so rarely that the normal curve does not fit", "chopscm 12 Evaluating Safety Inventory For SlowMoving Items"],
     ],
     goals: [
@@ -135,7 +135,7 @@ export default {
       ["Safety stock placement", "choosing which stages hold extra stock", "mit762 Session 11 safety stock placement"],
       ["Guaranteed service time", "the delivery time each stage promises to the next one", "mit762 Session 11 safety stock placement"],
       ["Inventory positioning", "deciding which items are made to stock and which to order at each place", "mit762 Session 4 Inventory Positioning and Logistics Coordination"],
-      ["Central or local stock", "sharing one stock against being close to customers", "cpim V.A.1 centralized versus decentralized inventory management strategies"],
+      ["Square-root law", "for similar, independent places, one shared safety stock grows only with the square root of the number of places", "mit260 Session 26 Risk pooling strategies and approaches"],
     ],
     goals: [
       "draw the levels of a chain and the stock at each one",
@@ -149,9 +149,8 @@ export default {
       ["Location forecast", "expected demand at each warehouse", "cpim VII.A.2 forecast"],
       ["Time-phased order point", "planned stock for each week, which shows when to order", "cpim VII.A.2 distribution requirements planning"],
       ["DRP logic", "needs at the branches become orders at the central warehouse", "mit260 Session 15 MRP and DRP systems"],
-      ["Fair-share allocation", "dividing short supply among branches by need", "cpim VII.A.4 inventory levels and locations required within the distribution network"],
-      ["Push and pull distribution", "the center sends goods, or each branch asks for them", "cpim VII.A.1 network configuration trade-offs"],
-      ["Deployment", "sending finished goods to the places that need them first", "cpim VII.A.2 Develop the distribution plan"],
+      ["Push and pull distribution", "sending goods before demand comes, or only when a branch needs them", "mit260 Session 15 MRP and DRP systems"],
+      ["Deployment", "deciding which branches get the goods, above all when there is too little", "mit260 Session 15 MRP and DRP systems"],
       ["Link to the master schedule", "total branch needs tell the factory what to make", "cpim VII.A.3 distribution plans and master schedules"],
     ],
     goals: [
@@ -163,7 +162,7 @@ export default {
   sccoord: {
     what: "Each company sees only its own orders, so small changes grow along the chain. Sharing data and decisions makes the whole chain calmer.",
     learn: [
-      ["Demand signal processing", "reacting too strongly to each new order", "dukescm Class 3 Information Distortion"],
+      ["Demand signal processing", "planning from the orders you receive, not from real sales to end customers", "dukescm Class 3 Information Distortion"],
       ["Order batching", "large, rare orders that hide real demand", "chopscm 10 Obstacles to Coordination in a Supply Chain"],
       ["Information sharing", "letting every partner see real sales and stock", "mit762 Session 5 The Value of Information"],
       ["Vendor-managed inventory (VMI)", "the supplier watches the customer's stock and refills it", "cpim VI.D.2 vendor-managed inventory"],
@@ -185,9 +184,8 @@ export default {
       ["Wholesale price contract", "a simple price per unit, where the buyer takes all the risk", "chopscm 15 Sharing Risk and Reward in the Supply Chain"],
       ["Buyback contract", "the supplier pays for part of the unsold goods", "chopscm 15 Sharing Risk and Reward in the Supply Chain"],
       ["Revenue-sharing contract", "a lower price in return for a share of the sales", "chopscm 15 Sharing Risk and Reward in the Supply Chain"],
-      ["Quantity flexibility contract", "the buyer may change the order after seeing more demand", "chopscm 15 Sharing Risk and Reward in the Supply Chain"],
+      ["Quantity flexibility contract", "the buyer may raise or lower the order, within limits, after seeing demand", "chopscm 15 Sharing Risk and Reward in the Supply Chain"],
       ["Contract portfolio", "mixing fixed contracts with spot buying", "chopscm 16 Constructing a Portfolio of Bulk Contracts and Spot Buying"],
-      ["Incentive problems", "rewards that lead a partner to act against you", "chopscm 15 The Impact of Incentives on ThirdParty Behavior"],
     ],
     goals: [
       "show with numbers why two separate companies order too little",
@@ -201,12 +199,11 @@ export default {
       ["Total cost of ownership", "price plus transport, quality, delay and disposal", "chopscm 15 Total Cost of Ownership"],
       ["Outsourcing", "giving work to another company, with its gains and risks", "dukescm Class 10 Outsourcing"],
       ["Sourcing portfolio", "different suppliers for steady and for uncertain demand", "chopscm 15 Designing a Sourcing Portfolio"],
-      ["Single and multiple sourcing", "close work with one supplier, or safety with several", "cpim IV.E.2 multisourcing"],
+      ["Single and multiple sourcing", "buying an item from one supplier, or sharing the orders among several", "cpim IV.E.2 multisourcing"],
       ["Supplier relationship types", "from one-time buying to partnership or joint venture", "cpim IV.E.3 strategic alliance, joint venture"],
       ["Supplier scoring methods", "weighing cost, quality and time with a clear method", "iitscm Week 2 Supplier Selection Analytics"],
       ["Purchasing methods", "contracts, blanket orders and other ways to buy", "cpim IV.F.1 Apply methods of procuring"],
       ["Procurement auction", "suppliers bid against each other for the order", "mit260 Session 19 Auctions in supply chain management"],
-      ["Work sourcing", "deciding who does each piece of work, inside or outside", "iise 8.4.3 Work sourcing management"],
     ],
     goals: [
       "compare a near and a far supplier by total cost",
@@ -218,7 +215,8 @@ export default {
     what: "A seat on a flight is worth nothing after takeoff. Revenue management sells limited or perishable supply to the right customer at the right price and time.",
     learn: [
       ["Differential pricing", "different prices for groups that value the product differently", "chopscm 16 Differential Pricing for Multiple Customer Segments"],
-      ["Protection level", "seats kept for customers who book late and pay more", "chopscm 16 Dynamic Pricing and Overbooking for Perishable Assets"],
+      ["Protection level", "seats kept for customers who book late and pay more", "chopscm 16 Differential Pricing for Multiple Customer Segments"],
+      ["Booking limit", "the most low-price seats you will sell", "chopscm 16 Differential Pricing for Multiple Customer Segments"],
       ["Dynamic pricing", "changing the price as stock and time run down", "chopscm 16 Dynamic Pricing"],
       ["Overbooking", "selling more than you have, because some people do not come", "chopscm 16 Overbooking for Perishable Assets"],
       ["Price elasticity", "how strongly sales react to a price change", "mit273 Session 17-18 Pricing models"],
@@ -258,7 +256,7 @@ export default {
       ["Omnichannel retailing", "shops and online sales that share stock and orders", "chopscm 4 Online Sales and OmniChannel Retailing"],
       ["Last-mile delivery", "the final and often most expensive step to the door", "iise 8.4.4 Last-mile problem"],
       ["Wholesale and retail channels", "the companies between the maker and the buyer", "gtisye ISYE 6337 wholesale and retail channels"],
-      ["Response time and variety", "what customers gain or lose with each option", "chopscm 4 Factors Affecting Distribution Network Design in the Supply Chain"],
+      ["Response time and variety", "how fast customers get their goods, and how many products they can choose from", "chopscm 4 Factors Affecting Distribution Network Design in the Supply Chain"],
       ["E-commerce demand", "small orders to many homes, often with returns", "cpim III.C.1 e-commerce"],
     ],
     goals: [
@@ -350,8 +348,9 @@ export default {
       ["Product placement", "putting busy products in the most convenient places", "gtware 6.2.2 Reducing labor by careful product placement"],
       ["Dual-cycle operation", "storing one pallet and taking another on the same trip", "gtware 6.2.1 Reducing labor by dual-cycle operations"],
       ["Aisle configuration", "the direction and number of aisles", "gtware 6.2.4 Aisle configuration"],
-      ["Fast-pick area", "a small zone where the most popular items are easy to reach", "gtware 8.1 What is a fast-pick area"],
-      ["Slotting", "giving each product the right size and place on the shelf", "gtware 9 Detailed slotting"],
+      ["Fast-pick area", "a small zone that holds small amounts of popular items and is refilled from the main storage", "gtware 8.1 What is a fast-pick area"],
+      ["Restock cost", "an item belongs in the fast-pick area only if the picking time saved is more than the refilling work", "gtware 8.2 Estimating restocks"],
+      ["Slotting", "choosing the exact shelf place for each case, to save space and make picking easy", "gtware 9 Detailed slotting"],
     ],
     goals: [
       "place ten products by how often they are picked",
@@ -387,7 +386,7 @@ export default {
       ["Door assignment", "placing busy destinations close to the arriving goods", "gtware 13.3 Freight flow"],
       ["Dock congestion", "crossing traffic that slows every worker", "gtware 13.3.1 Congestion"],
       ["Size and shape of the dock", "how many doors, and why long narrow buildings work well", "gtware 13.4 Design"],
-      ["Trailer management", "the order in which trucks are unloaded and loaded", "gtware 13.5 Trailer management"],
+      ["Trailer management", "parking trailers at the right doors, so that goods travel a short way across the dock", "gtware 13.5 Trailer management"],
     ],
     goals: [
       "decide which products suit cross-docking",
@@ -404,7 +403,7 @@ export default {
       ["Pallet rack and flow rack", "storage that suits full pallets, or cartons that roll forward", "gtware 5.1 Storage equipment"],
       ["Carousel", "turning shelves that bring goods to the worker", "gtware 12.1 Carousels"],
       ["A-frame", "a machine that drops small items onto a belt", "gtware 12.2 A-frames"],
-      ["Storage and retrieval machine (AS/RS)", "a crane that stores and takes loads in a narrow aisle", "gtware 12.3 In-aisle cranes, AS/RS, and their relatives"],
+      ["Automated storage and retrieval (AS/RS)", "a system of cranes that store and fetch loads in very narrow aisles", "gtware 12.3 In-aisle cranes, AS/RS, and their relatives"],
       ["Machine throughput", "how many loads or picks a machine can do in an hour", "gtware 12.3.1 Throughput"],
     ],
     goals: [
@@ -422,7 +421,7 @@ export default {
       ["Warehouse benchmarking", "comparing one building with others", "gtware 15.2 Benchmarking"],
       ["Ratio measures", "simple numbers such as picks per worker-hour, and their limits", "gtware 15.1 Performance measurement"],
       ["Data envelopment analysis (DEA)", "comparing sites with several inputs and outputs at once", "iitscm Week 5 Data Envelopment Analysis"],
-      ["Efficient frontier", "the best results that similar sites have reached", "iitscm Week 5 Stochastic Frontier Analysis"],
+      ["Efficient frontier", "the best results possible, found by scaling and blending the best real sites", "gtware 15.2.2 Aggregate benchmarking"],
     ],
     goals: [
       "profile a month of order data and find the busiest products",
@@ -491,7 +490,6 @@ export default {
       ["Packaging design", "protecting goods with little space and material", "iise 8.2.7 Packaging"],
       ["Product modularity", "building many versions from a few standard parts", "bume420 Product and Process Modularity"],
       ["Part commonality", "using the same part in many products", "mit762 Session 9 Coordinated Product and Supply Chain Design"],
-      ["Late customization", "adding the special part near the customer", "mit762 Session 9 Coordinated Product and Supply Chain Design"],
       ["Supplier involvement in design", "asking suppliers before the drawing is final", "cpim IV.F.3 supplier participation"],
       ["Footprint in product design", "choosing materials and shapes that cause less harm", "iise 8.2.7 Environmental footprint in product design"],
       ["Product life cycle plan", "planning launch, change and the end of sales with the chain", "cpim IV.I Conduct product life cycle management"],
@@ -505,7 +503,7 @@ export default {
   scfinance: {
     what: "Stock is money that is waiting. Supply chain finance shortens the wait and helps suppliers get cash at a fair price.",
     learn: [
-      ["Working capital", "money tied up in stock and unpaid bills", "gtisye ISYE 6332 Investment and analysis of operating capital"],
+      ["Working capital", "money tied up in stock and unpaid customer bills, minus what you owe suppliers", "gtisye ISYE 6332 Investment and analysis of operating capital"],
       ["Payment terms", "how many days a buyer has to pay", "dukescm Class 7 invoicing terms"],
       ["Trade financing", "credit that lets goods move before they are paid for", "dukescm Class 7 trade"],
       ["Cash flow and income", "a company can make a profit and still run out of cash", "dukescm Class 7 difference between income and cash flow"],

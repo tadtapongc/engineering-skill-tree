@@ -61,7 +61,7 @@ export default {
       ["Effectiveness, efficiency and satisfaction", "can people finish, how fast, and how do they feel", "hfe 38 Usability and User Experience: Design and Evaluation"],
       ["Think-aloud test", "users say what they think while they work", "lehto 15 Usability Analysis & Testing"],
       ["Heuristic evaluation", "experts check a design against known rules", "uthf Week 6 Heuristics & Error Prevention"],
-      ["Inspection methods", "walking through each step as a new user would", "bcpe inspection methods"],
+      ["Inspection methods", "experts check a design without users, by known rules or by walking through each step", "bcpe inspection methods"],
       ["Task success rate", "the share of users who finish correctly", "bcpe performance metrics"],
       ["Rating scales for usability", "short standard forms, such as the SUS", "bcpe psychometric approaches"],
       ["Number of test users", "a few users find many problems, but numbers need more", "lehto 15 Usability Analysis & Testing"],
@@ -77,6 +77,7 @@ export default {
     what: "We do not see the world as a camera does. The eye and brain have limits that decide what people can read, find and judge.",
     learn: [
       ["Visual acuity", "the smallest detail that a person can see", "proctorvz 5 Visual Perception"],
+      ["Visual angle", "how large a thing looks from where you stand; letters 6 mm high per meter of distance are easy to read", "bridger 10 Fundamentals of Vision and Lighting"],
       ["Rods and cones", "cells for dim light and for color", "mit400 Lecture 1-2 vision"],
       ["Dark adaptation", "the eye needs many minutes to see well in the dark", "cuhf Module 1 Sight"],
       ["Contrast sensitivity", "how much light and dark must differ to be seen", "bridger 10 Fundamentals of Vision and Lighting"],
@@ -113,11 +114,11 @@ export default {
   sigdetect: {
     what: "A quiet signal and random noise can look the same. This theory separates how well people sense from how willing they are to say yes.",
     learn: [
-      ["Signal and noise", "the thing to find, and everything that looks like it", "ksuhf Concept of noise"],
+      ["Signal and noise", "the thing to find, and the background activity that can hide it or look like it", "ksuhf Concept of noise"],
       ["Four outcomes", "hit, miss, false alarm and correct rejection", "ksuhf Possible outcomes"],
       ["Response criterion (beta)", "how sure a person must be before saying yes", "ksuhf Concept of response criterion"],
       ["Costs and expectations", "why the criterion moves when misses are serious or signals are rare", "ksuhf Influencing the response criterion"],
-      ["Sensitivity (d')", "how far apart signal and noise are for this person", "ksuhf Concept of sensitivity"],
+      ["Sensitivity (d')", "how far apart signal and noise are: the z-score of the hit rate minus that of the false alarm rate", "ksuhf Concept of sensitivity"],
       ["ROC curve", "a graph of hits against false alarms", "ufhf Week 5 ROC Curves"],
       ["Vigilance decrement", "people miss more signals the longer they watch", "cuhf Module 2 Vigilance"],
       ["Human inspection", "using the theory to improve checks for defects", "lehto 16 Human Inspection"],
@@ -188,8 +189,8 @@ export default {
     what: "Choosing and moving both take time. A few simple laws predict that time well enough to compare designs.",
     learn: [
       ["Reaction time", "the delay between a signal and the start of the action", "purduehf Chronometric Methods"],
-      ["Hick-Hyman law", "more choices make the answer slower", "ufhf Week 8 Hick-Hyman law"],
-      ["Fitts's law", "small and distant targets take longer to reach", "ufhf Week 8 Fitts's Law"],
+      ["Hick-Hyman law", "reaction time rises by a fixed step each time the number of equally likely choices doubles", "ufhf Week 8 Hick-Hyman law"],
+      ["Fitts's law", "movement time rises by a fixed step each time distance divided by target width doubles", "ufhf Week 8 Fitts's Law"],
       ["Speed-accuracy trade-off", "going faster brings more errors", "wickens 10 Selection of Action"],
       ["Open- and closed-loop movement", "fast movements run without feedback, slow ones use it", "ufhf Week 8 Open and closed loop systems"],
       ["Tracking task", "following a moving target, as in steering", "mit400 Lecture 9-10 Manual control"],
@@ -282,7 +283,7 @@ export default {
     learn: [
       ["Information architecture", "grouping and naming content so that people find it", "bcpe Information architecture"],
       ["Menu depth and width", "many short menus, or fewer long ones", "hfe 39 Website Design and Evaluation"],
-      ["Affordances and signifiers", "features that show what you can do", "uthf The Design of Everyday Things"],
+      ["Affordances and signifiers", "the actions that a thing allows, and the signs that show them", "uthf The Design of Everyday Things"],
       ["Direct manipulation", "moving objects on the screen instead of typing commands", "bcpe interaction design"],
       ["Form design", "short fields, clear labels and early error checks", "hfe 39 Website Design and Evaluation"],
       ["Input methods", "touch, keyboard, voice or gesture, each with limits", "bcpe Input/output modalities"],
@@ -301,7 +302,7 @@ export default {
       ["Workload and performance curve", "performance falls when demand is very high or very low", "wickens 12 Mental Workload and Stress"],
       ["Primary task measures", "how well the main job is done", "purduehf Mental Workload Assessment"],
       ["Secondary task measures", "how much capacity is left for a small extra task", "hfe 7 Mental Workload"],
-      ["NASA-TLX", "a rating of demand, effort and frustration on six scales", "cuhf Module 3 Workload Measurement"],
+      ["NASA-TLX", "a rating on six scales: mental, physical and time demand, performance, effort and frustration", "cuhf Module 3 Workload Measurement"],
       ["Physiological measures", "heart rate, eye movement or brain signals that change with load", "bcpe physiological"],
       ["Cognitive load map", "showing which steps of a task are the heaviest", "uthf Week 11 Cognitive Load Mapping"],
       ["Stress and arousal", "how pressure, noise and fear change thinking", "purduehf Psychological Stress"],
@@ -357,12 +358,11 @@ export default {
       ["Closed-loop communication", "repeating a message back to confirm it", "purduehf Communication"],
       ["Crew resource management", "training crews to use everyone's knowledge", "lehto 13 DESIGN FOR CREW-TEAM OPERATIONS"],
       ["Backup behavior", "noticing that a teammate needs help, and giving it", "hfe 15 Job and Team Design"],
-      ["Handover", "passing work and information to the next shift", "bcpe communication processes"],
       ["Team training", "practicing hard situations together", "uthf Week 8 Team Training"],
     ],
     goals: [
       "watch a team and note where messages get lost",
-      "write a one-page handover form",
+      "write a message and its repeated-back answer for a risky step",
       "plan a practice session for a rare emergency",
     ],
   },
@@ -423,10 +423,11 @@ export default {
   hreliab: {
     what: "Risk studies of complex plants must count people as well as parts. These methods estimate how likely a person is to act wrongly.",
     learn: [
-      ["Human error probability", "errors divided by the number of chances to make one", "umdhra distribution of human performance and uncertainty bounds"],
+      ["Human error probability", "errors divided by chances to make one, given as a range because people and data vary", "umdhra distribution of human performance and uncertainty bounds"],
       ["Error identification", "listing what could go wrong at each step", "umdhra error classification"],
       ["THERP", "an event tree of steps with table values for each error", "hfe 20 Human Errors and Human Reliability"],
       ["HEART", "a basic error rate that is raised by bad conditions", "umdhra Existing generalized HRA tools"],
+      ["Second-generation methods", "newer methods, such as CREAM, that look at the whole situation and how people think", "umdhra HRA Methods Part 2, second generation"],
       ["Dependence between actions", "one error makes the next one more likely", "hfe 20 Human Errors and Human Reliability"],
       ["Expert elicitation", "using careful expert judgment when data is missing", "umdhra expert elicitation"],
       ["Error recovery", "the chance that someone notices and corrects the error in time", "hfe 20 Human Errors and Human Reliability"],
@@ -479,7 +480,7 @@ export default {
     what: "No one is average in every size. Designers choose which people must fit, then add adjustment for the rest.",
     learn: [
       ["Static and dynamic body measurements", "sizes when standing still, and reach while moving", "iitgerg Lecture 10 Static and dynamic anthropometry"],
-      ["Percentiles", "the share of people who are smaller than a given size", "iitgerg Lecture 14 percentile calculations"],
+      ["Percentiles", "the 95th percentile is the size that 95 of 100 people do not exceed", "iitgerg Lecture 14 percentile calculations"],
       ["Design for extremes", "doors for the tallest, reach for the shortest", "iise 6.3.5 Principles of applied anthropometry in ergonomics"],
       ["Design for an adjustable range", "seats and desks that move to fit most people", "iise 6.3.3 Designing for a population of users"],
       ["Clearance and reach", "enough space for the large, and close enough for the small", "cuhf Module 4 Reach Zones"],
@@ -534,12 +535,12 @@ export default {
   workphys: {
     what: "Muscles need oxygen, and the heart must deliver it. Work physiology finds how hard a person can work for a whole day.",
     learn: [
-      ["Energy use of work", "how much energy each task needs", "peind 4I metabolic energy"],
-      ["Oxygen uptake", "a measure of how hard the whole body works", "iise 6.4.4 Respiratory system"],
+      ["Energy use of work", "the energy that each task needs, in kilocalories per minute", "peind 4I metabolic energy"],
+      ["Oxygen uptake", "the oxygen used per minute; each liter gives about 5 kilocalories of energy", "iise 6.4.4 Respiratory system"],
       ["Heart rate", "an easy sign of physical load, also raised by heat and stress", "iise 6.4.3 Cardiovascular system"],
       ["Aerobic and anaerobic work", "with enough oxygen, or without it for a short time", "csuerg Module 6 Work Physiology"],
-      ["Physical work capacity", "the highest rate a person can keep up", "iise 6.4.5 Physical work capacity"],
-      ["Work-rest schedule", "breaks that let the body recover", "bridger 7 Work and Recovery"],
+      ["Physical work capacity", "the hardest work a person can do, often given as the highest oxygen uptake (VO2 max)", "iise 6.4.5 Physical work capacity"],
+      ["Work-rest schedule", "share of rest = (work rate - acceptable average rate) / (work rate - resting rate)", "bridger 7 Work and Recovery"],
       ["Muscle fatigue", "falling strength after long or repeated effort", "iitkhf Week 3 Physiology, Workload, and Physical Work Capacity"],
       ["Perceived exertion", "asking people how hard the work feels", "bcpe psychophysical/subjective measures"],
       ["Fitness for work", "matching a person's health to the job, or returning after illness", "iise 6.4.7 Fitness for work"],
@@ -554,8 +555,8 @@ export default {
     what: "Lifting injuries are common and often preventable. These tools show which part of a lift makes it risky.",
     learn: [
       ["Work-related back disorders", "pain and injury linked with loads, bending and twisting", "hfe 22 Managing low-Back Disorder Risk in the Workplace"],
-      ["NIOSH lifting equation", "a recommended weight for a given lift", "csuerg Module 15 The NIOSH Lifting Equation"],
-      ["Lifting multipliers", "distance, height, twist, grip and pace that lower the safe weight", "csuerg Module 15 The NIOSH Lifting Equation"],
+      ["NIOSH lifting equation", "starts from 23 kg and multiplies it by six factors to give a recommended weight limit", "csuerg Module 15 The NIOSH Lifting Equation"],
+      ["Lifting multipliers", "factors for reach, start height, lifting distance, twist, grip and pace that lower the limit", "csuerg Module 15 The NIOSH Lifting Equation"],
       ["Lifting index", "the real weight divided by the recommended one", "utaherg multi-task NIOSH Revised Lifting Equation"],
       ["Acceptable load tables", "weights that most people judge acceptable for a day", "hfe 23 Manual Materials Handling: Evaluation and Practical Considerations"],
       ["Pushing, pulling and carrying", "limits for starting, moving and holding a load", "iise 6.7.4 Lifting, carrying, and pushing"],
@@ -625,11 +626,11 @@ export default {
   thermalenv: {
     what: "Heat can kill, and cold makes hands slow. Limits depend on the air, the work and the clothes together.",
     learn: [
-      ["Body heat balance", "heat made by work must leave through air, sweat and radiation", "iise 6.5.1 Fundamentals of human thermoregulation"],
+      ["Body heat balance", "heat from work and hot surroundings must leave through air, sweat and radiation", "iise 6.5.1 Fundamentals of human thermoregulation"],
       ["Sweating and blood flow", "how the body cools itself or keeps warm", "iise 6.5.2 Thermoregulatory mechanisms"],
-      ["WBGT index", "one number for air temperature, humidity, sun and wind", "iise 6.5.3 Measuring the thermal environment"],
-      ["Heat illness", "from cramps to heat stroke, which is an emergency", "bridger 9 Working in hot and cold climates"],
-      ["Heat acclimatization", "the body adapts over one or two weeks", "iise 6.5.4 Work in hot climates"],
+      ["WBGT index", "one number for air temperature, humidity, sun and wind; tables turn it and the work level into rest time", "iise 6.5.3 Measuring the thermal environment"],
+      ["Heat illness", "from cramps to heat stroke; confusion or fainting means call for emergency help and cool the person at once", "bridger 9 Working in hot and cold climates"],
+      ["Heat acclimatization", "the body adapts over one or two weeks, so new workers start with short times in the heat", "iise 6.5.4 Work in hot climates"],
       ["Cold stress and wind chill", "losing heat and hand skill, faster in wind", "iise 6.5.5 Work in cold climates"],
       ["Clothing insulation", "layers that keep heat in, or protective suits that trap it", "lehto 4 Temperature and Humidity"],
       ["Thermal comfort", "conditions that most people find neither warm nor cool", "iitkhf Week 8 Thermal Environment"],
@@ -643,8 +644,8 @@ export default {
   lightvis: {
     what: "More light is not always better. The place, direction and contrast of light decide whether people see well and stay comfortable.",
     learn: [
-      ["Luminous flux and illuminance", "light that leaves a lamp, and light that lands on the work", "iise 6.9.2 Measurement of light"],
-      ["Luminance", "how bright a surface looks from the eye", "iise 6.9.2 Measurement of light"],
+      ["Luminous flux and illuminance", "light that leaves a lamp (lumens), and light that lands on each square meter (lux)", "iise 6.9.2 Measurement of light"],
+      ["Luminance", "the light that a surface sends toward the eye, in candela per square meter", "iise 6.9.2 Measurement of light"],
       ["Reflectance", "the share of light that a surface sends back", "niebel 6.1 Illumination"],
       ["Direct and reflected glare", "bright light in the eyes, or mirrored on a screen", "iitkhf Week 7 Visual Environment"],
       ["Task and general lighting", "a lamp for the work, and light for the room", "iise 6.9.3 Lighting design considerations"],
@@ -663,7 +664,7 @@ export default {
     learn: [
       ["Decibel scale", "a few more decibels mean much more sound energy", "iise 6.10.2 Measurement of sound"],
       ["A-weighting", "a filter that makes the meter hear as the ear does", "iise 6.10.2 Measurement of sound"],
-      ["Noise dose", "sound level and time counted together over a shift", "peind 4H OSHA limits"],
+      ["Noise dose", "OSHA allows 8 hours at 90 dBA and half the time per 5 dB more; add each time divided by its limit", "peind 4H OSHA limits"],
       ["Noise-induced hearing loss", "damage that starts at high pitches", "hfe 18 Sound and Noise: Measurement and Design Guidance"],
       ["Hearing test program", "yearly tests that find a loss early", "iise 6.10.3 Hearing protection"],
       ["Noise control at source, path and ear", "quiet the machine, block the way, then protect the person", "iise 6.10.5 Noise control"],
@@ -721,7 +722,7 @@ export default {
       ["Priority list", "fixing the highest risk for the most people first", "csuerg 5-step ergonomics problem-solving process"],
       ["Engineering and administrative controls", "changing the job, or changing hours and training", "lehto 17 Hazards and Control Measures"],
       ["Cost-benefit case", "injury, quality and output savings against the cost of the change", "hfe 34 Cost/Benefit Analysis for Human Systems Investments"],
-      ["Return on investment (ROI)", "how fast a change pays for itself", "csuerg return on investment (ROI)"],
+      ["Return on investment (ROI)", "savings minus cost, divided by cost, usually as a percent", "csuerg return on investment (ROI)"],
       ["Follow-up", "measuring again after the change", "iise 6.1.4 Effectiveness and cost-effectiveness of ergonomics"],
     ],
     goals: [
