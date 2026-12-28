@@ -8,7 +8,8 @@
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview",
     "test": "node --test",
-    "layout": "node scripts/layout.ts"
+    "layout": "node scripts/layout.ts",
+    "layout:specializations": "node scripts/specialization-layout.ts"
   },
   "devDependencies": {
     "@types/node": "^26.6.12",

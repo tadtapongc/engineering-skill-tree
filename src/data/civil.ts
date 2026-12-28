@@ -16,7 +16,7 @@ export default [
   t("consolidation", "Settlement", ["effstress"], "How ground slowly compresses as water is squeezed out.", "Predicting how far a building will sink."),
   c("geotech", "Geotechnical Engineering", ["soilstrength", "consolidation"], "Using soil and rock behavior to build safely on and in the ground.", "Planning a subway tunnel."),
   t("foundations", "Foundation Design", ["geotech"], "Transferring a structure's load into the ground.", "Choosing between piles and a shallow footing."),
-  t("slopes", "Slopes and Retaining Walls", ["geotech"], "Keeping soil from sliding.", "Holding back a hillside beside a highway."),
+  t("slopes", "Slopes and Retaining Walls", ["geotech"], "Keeping soil from sliding, and designing walls that resist its push.", "Holding back a hillside beside a highway."),
   t("leveling", "Distances and Leveling", ["algebra", "units"], "Measuring positions and heights accurately in the field.", "Setting the slope of a drain."),
   c("surveying", "Surveying", ["leveling"], "Mapping land with angles, distances and coordinate systems.", "Marking where a building's corners go."),
   t("earthwork", "Earthwork", ["surveying"], "Calculating how much soil to cut, fill and move.", "Balancing cut and fill on a road project."),

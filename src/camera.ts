@@ -1,8 +1,8 @@
-const MIN_SCALE = 0.08;
+const MIN_SCALE = 0.06;
 const MAX_SCALE = 2.5;
 
 /** Pan and zoom for the tree. Screen = world * scale + offset. */
-export function createCamera(svg: SVGSVGElement, world: SVGGElement, worldRadius: number, onChange: () => void) {
+export function createCamera(svg: SVGSVGElement, world: SVGGElement, onChange: () => void) {
   let scale = 1;
   let x = 0;
   let y = 0;
@@ -78,10 +78,11 @@ export function createCamera(svg: SVGSVGElement, world: SVGGElement, worldRadius
     },
     toScreen: (wx: number, wy: number) => ({ x: wx * scale + x, y: wy * scale + y, scale }),
     zoomBy: (factor: number) => zoomAt(factor, svg.clientWidth / 2, svg.clientHeight / 2),
-    fit() {
-      scale = Math.max(MIN_SCALE, Math.min(svg.clientWidth, svg.clientHeight) / (2 * worldRadius));
-      x = svg.clientWidth / 2;
-      y = svg.clientHeight / 2;
+    /** Shows a whole circle of the world. */
+    frame(wx: number, wy: number, radius: number) {
+      scale = Math.max(MIN_SCALE, Math.min(svg.clientWidth, svg.clientHeight) / (2 * radius));
+      x = svg.clientWidth / 2 - wx * scale;
+      y = svg.clientHeight / 2 - wy * scale;
       apply();
     },
     /** Centers a point, at the given fraction of the way down the view. */

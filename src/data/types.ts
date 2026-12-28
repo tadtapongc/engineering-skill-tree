@@ -14,6 +14,21 @@ export interface Topic {
   also: MajorId[];
 }
 
+export interface SpecializationTopic extends Topic {
+  /** Lettered items of the exam list, such as "1D". */
+  items: string[];
+}
+
+/** A small extra tree that continues from one major. Its topics may need main-tree topics or each other. */
+export interface SpecializationData {
+  id: string;
+  name: string;
+  major: MajorId;
+  /** The official exam list the topics come from. */
+  url: string;
+  topics: SpecializationTopic[];
+}
+
 type Make = (id: string, name: string, needs: string[], description: string, use: string, also?: MajorId[]) => Topic;
 
 /** A single topic. */

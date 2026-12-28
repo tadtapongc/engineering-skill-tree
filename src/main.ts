@@ -1,18 +1,20 @@
 import "./style.css";
 import { createCamera } from "./camera.ts";
-import { MAJORS, nodes, requiredFor, type Node } from "./data/index.ts";
+import { MAJORS, nodes, requiredFor, specializations, topics, type Node, type Specialization } from "./data/index.ts";
 import { sourceOf } from "./data/sources.ts";
 import layout from "./data/layout.json";
+import specializationLayout from "./data/specialization-layout.json";
 import type { MajorId } from "./data/types.ts";
 
-const positions = layout as unknown as Record<string, [number, number]>;
-const all = [...nodes.values()];
+const positions = { ...layout } as unknown as Record<string, [number, number]>;
+const all = [...topics.values()];
 const byId = <T extends Element>(id: string) => document.getElementById(id) as unknown as T;
 
 const svg = byId<SVGSVGElement>("tree");
 const popup = byId<HTMLElement>("popup");
 const search = byId<HTMLInputElement>("search");
 const results = byId<HTMLUListElement>("results");
+const bar = byId<HTMLElement>("specializations");
 
 function el<K extends keyof HTMLElementTagNameMap>(tag: K, props: Partial<HTMLElementTagNameMap[K]> = {}, ...children: (Element | string)[]) {
   const element = Object.assign(document.createElement(tag), props);
@@ -29,11 +31,14 @@ function draw<K extends keyof SVGElementTagNameMap>(tag: K, attributes: Record<s
 
 // ---- Draw the tree ----
 
-const treeRadius = Math.max(...Object.values(positions).map(([x, y]) => Math.hypot(x, y)));
+const treeRadius = Math.max(...[...nodes.keys()].map((id) => Math.hypot(...positions[id])));
 const wedgeRadius = treeRadius + 200; // Room for the names below the outermost topics.
+const badgeRadius = wedgeRadius + 200;
+const badgeRoom = 130; // How far a badge may move outward to clear its neighbors.
+const worldRadius = badgeRadius + badgeRoom + 70;
 let labelScale = 0;
 const world = draw("g", {}, svg);
-const camera = createCamera(svg, world, wedgeRadius + 150, () => {
+const camera = createCamera(svg, world, () => {
   placePopup();
   if (camera.toScreen(0, 0).scale !== labelScale) placeLabels();
 });
@@ -60,22 +65,77 @@ MAJORS.forEach((major, i) => {
   wedges.set(major.id, group);
 });
 
+// ---- Specializations: a badge outside each major, and a small tree further out that stays hidden until opened ----
+
+interface Place { group: SVGGElement; badge: SVGGElement; x: number; y: number; radius: number }
+const places = new Map<Specialization, Place>();
+for (const [i, major] of MAJORS.entries()) {
+  const own = specializations.filter((specialization) => specialization.major === major.id);
+  const badges: { x: number; y: number; width: number; height: number }[] = [];
+  own.forEach((specialization, k) => {
+    const angle = i * sector - Math.PI / 2 + ((k + 0.5) / own.length - 0.5) * sector;
+    const [ux, uy] = [Math.cos(angle), Math.sin(angle)];
+    const inner = badgeRadius + badgeRoom + 330;
+    let [halfWidth, depth] = [0, 0];
+    for (const { id } of specialization.topics) {
+      const [across, outward] = (specializationLayout as unknown as Record<string, [number, number]>)[id];
+      halfWidth = Math.max(halfWidth, Math.abs(across));
+      depth = Math.max(depth, outward);
+      const r = inner + outward;
+      positions[id] = [r * ux - across * uy, r * uy + across * ux];
+    }
+    const group = draw("g", { class: "specialization", "data-region": major.id }, world);
+    const [w, h] = [halfWidth + 110, depth + 230];
+    const corner = `translate(${(inner - 110) * ux} ${(inner - 110) * uy}) rotate(${(angle * 180) / Math.PI - 90})`;
+    draw("rect", { class: "plate", x: -w, y: 0, width: 2 * w, height: h, rx: 40, transform: corner }, group);
+
+    const lines = wrap(specialization.name, 17);
+    const width = Math.max(...lines.map((line) => line.length)) * 34 + 60;
+    const height = lines.length * 64 + 34;
+    let out = badgeRadius;
+    const touches = (other: (typeof badges)[number]) =>
+      Math.abs(other.x - out * ux) < (other.width + width) / 2 + 20 && Math.abs(other.y - out * uy) < (other.height + height) / 2 + 20;
+    while (out < badgeRadius + badgeRoom && badges.some(touches)) out += 10;
+    badges.push({ x: out * ux, y: out * uy, width, height });
+    const badge = draw("g", {
+      class: "badge",
+      transform: `translate(${out * ux} ${out * uy})`,
+      "data-region": major.id,
+      "data-specialization": specialization.id,
+      role: "button",
+      tabindex: 0,
+      "aria-pressed": "false",
+      "aria-label": `${specialization.name} specialization`,
+    }, world);
+    draw("rect", { x: -width / 2, y: -height / 2, width, height, rx: 32 }, badge);
+    const text = draw("text", { y: -height / 2 + 5 }, badge);
+    for (const line of lines) draw("tspan", { x: 0, dy: 64 }, text).textContent = line;
+
+    const middle = inner - 110 + h / 2;
+    places.set(specialization, { group, badge, x: middle * ux, y: middle * uy, radius: Math.max(w, h / 2 + 60) });
+  });
+}
+
 const links = all.flatMap((node) =>
   node.needs.map((need) => {
+    const home = node.specialization;
+    // Links from the main tree out to a specialization are long, so they show only for a selected topic.
+    const reach = home !== undefined && topics.get(need)!.specialization === undefined;
+    const parent = home && !reach ? places.get(home)!.group : world;
     const [x1, y1] = positions[need];
     const [x2, y2] = positions[node.id];
     // Long links fade so they do not hide the local structure; selecting a topic brings its links back.
     const strength = Math.max(0.22, Math.min(1, 240 / Math.hypot(x2 - x1, y2 - y1))).toFixed(2);
-    return { from: need, to: node.id, line: draw("line", { class: "link", x1, y1, x2, y2, "stroke-opacity": strength }, world) };
+    return { from: need, to: node.id, reach, line: draw("line", { class: reach ? "link reach" : "link", x1, y1, x2, y2, "stroke-opacity": strength }, parent) };
   }),
 );
 
 /** Splits a name into short lines so labels do not run into their neighbors. */
-function wrap(name: string): string[] {
+function wrap(name: string, width = 15): string[] {
   const lines: string[] = [];
   for (const word of name.split(" ")) {
     const last = lines.at(-1);
-    if (last !== undefined && `${last} ${word}`.length <= 15) lines[lines.length - 1] = `${last} ${word}`;
+    if (last !== undefined && `${last} ${word}`.length <= width) lines[lines.length - 1] = `${last} ${word}`;
     else lines.push(word);
   }
   return lines;
@@ -93,7 +153,7 @@ for (const node of all) {
     role: "button",
     tabindex: 0,
     "aria-label": node.name,
-  }, world);
+  }, node.specialization ? places.get(node.specialization)!.group : world);
   const radius = node.core ? 19 : 10;
   draw("circle", { class: "halo", r: radius + 7 }, group);
   draw("circle", { class: "dot", r: radius }, group);
@@ -108,6 +168,9 @@ for (const node of all) {
 
 let selected: Node | null = null;
 let activeMajor: MajorId | null = null;
+let activeSpecialization: Specialization | null = null;
+/** The main tree, plus the open specialization. */
+let shown = [...nodes.values()];
 
 /**
  * Shows as many names as fit at the current zoom: the selected topic first, then lit topics, then core subjects.
@@ -121,7 +184,7 @@ function placeLabels() {
     return (node === selected ? 8 : 0) + (shape.contains("lit") ? 4 : 0) + (shape.contains("dim") ? 0 : 2) + (node.core ? 1 : 0);
   };
   const placed: { x: number; y: number; w: number; h: number }[] = [];
-  for (const node of [...all].sort((a, b) => rank(b) - rank(a))) {
+  for (const node of [...shown].sort((a, b) => rank(b) - rank(a))) {
     const { lines, chars } = labels.get(node.id)!;
     const [x, y] = positions[node.id];
     const w = chars * size * (node.core ? 0.6 : 0.55);
@@ -133,7 +196,7 @@ function placeLabels() {
     };
     const dim = shapes.get(node.id)!.classList.contains("dim");
     const important = node === selected || shapes.get(node.id)!.classList.contains("lit");
-    const clear = important || !all.some((other) => other !== node && (other.core || !node.core) && covers(other));
+    const clear = important || !shown.some((other) => other !== node && (other.core || !node.core) && covers(other));
     const free = !(dim && labelScale < 0.6) && clear && placed.every((p) => box.x > p.x + p.w || p.x > box.x + box.w || box.y > p.y + p.h || p.y > box.y + box.h);
     if (free) placed.push(box);
     shapes.get(node.id)!.classList.toggle("named", free);
@@ -141,7 +204,9 @@ function placeLabels() {
 }
 
 function refresh() {
-  const lit = selected ? requiredFor(selected.id).add(selected.id) : null;
+  const lit = selected
+    ? requiredFor(selected.id).add(selected.id)
+    : activeSpecialization && new Set(activeSpecialization.topics.flatMap(({ id }) => [id, ...requiredFor(id)]));
   const visible = (node: Node) => (lit ? lit.has(node.id) : !activeMajor || node.majors.has(activeMajor));
   svg.classList.toggle("tracing", lit !== null);
   for (const node of all) {
@@ -150,8 +215,8 @@ function refresh() {
     shape.classList.toggle("lit", lit !== null && visible(node));
     shape.classList.toggle("selected", node === selected);
   }
-  for (const { from, to, line } of links) {
-    const on = visible(nodes.get(from)!) && visible(nodes.get(to)!);
+  for (const { from, to, reach, line } of links) {
+    const on = visible(topics.get(from)!) && visible(topics.get(to)!) && (!reach || selected !== null);
     line.classList.toggle("dim", !on);
     line.classList.toggle("lit", lit !== null && on);
   }
@@ -159,15 +224,75 @@ function refresh() {
   for (const button of byId<HTMLElement>("majors").querySelectorAll("button")) {
     button.setAttribute("aria-pressed", String(button.dataset.region === activeMajor));
   }
+  for (const [specialization, { group, badge }] of places) {
+    const open = specialization === activeSpecialization;
+    group.classList.toggle("open", open);
+    badge.setAttribute("aria-pressed", String(open));
+    badge.classList.toggle("dim", activeMajor !== null && specialization.major !== activeMajor);
+  }
+  drawBar(lit);
   placeLabels();
+}
+
+/** Lists the highlighted major's specializations, and what the open one builds on. */
+function drawBar(lit: Set<string> | null) {
+  const own = specializations.filter((specialization) => specialization.major === activeMajor);
+  bar.hidden = own.length === 0;
+  // Keep keyboard focus when a button in the bar was just used.
+  const focused = bar.contains(document.activeElement) ? (document.activeElement as HTMLElement).dataset.key : undefined;
+  const buttons = own.map((specialization) => {
+    const button = el("button", { type: "button", textContent: specialization.name });
+    button.dataset.key = specialization.id;
+    button.dataset.region = specialization.major;
+    button.setAttribute("aria-pressed", String(specialization === activeSpecialization));
+    button.addEventListener("click", () => toggleSpecialization(specialization));
+    return button;
+  });
+  bar.replaceChildren(el("strong", { textContent: "Specializations" }), ...buttons);
+  if (activeSpecialization && !selected && lit) {
+    const count = [...lit].filter((id) => nodes.has(id)).length;
+    const show = el("button", { type: "button", className: "show", textContent: `Show the ${count} main-tree topics to learn first` });
+    show.dataset.key = "show";
+    show.addEventListener("click", fit);
+    bar.append(show);
+  }
+  if (focused) bar.querySelector<HTMLElement>(`[data-key="${focused}"]`)?.focus({ preventScroll: true });
+  // On phones the bar scrolls sideways, so bring the open specialization into view.
+  bar.scrollLeft = (bar.querySelector<HTMLElement>('[aria-pressed="true"]')?.offsetLeft ?? 0) - 8;
+}
+
+function setSpecialization(specialization: Specialization | null) {
+  activeSpecialization = specialization;
+  if (specialization) activeMajor = specialization.major;
+  shown = [...nodes.values(), ...(specialization?.topics ?? [])];
+}
+
+function toggleSpecialization(specialization: Specialization) {
+  setSpecialization(specialization === activeSpecialization ? null : specialization);
+  close();
+  if (!activeSpecialization) return fit();
+  const { x, y, radius } = places.get(specialization)!;
+  camera.frame(x, y, radius);
+}
+
+/** Shows everything: the main tree and, if one is open, the specialization beside it. */
+function fit() {
+  if (!activeSpecialization) return camera.frame(0, 0, worldRadius);
+  const { x, y, radius } = places.get(activeSpecialization)!;
+  const distance = Math.hypot(x, y);
+  const middle = (distance + radius - worldRadius) / 2 / distance;
+  camera.frame(x * middle, y * middle, (distance + radius + worldRadius) / 2);
 }
 
 for (const major of MAJORS) {
   const button = el("button", { type: "button", textContent: major.name });
   button.dataset.region = major.id;
   button.addEventListener("click", () => {
+    const wasOpen = activeSpecialization !== null;
+    setSpecialization(null);
     activeMajor = activeMajor === major.id ? null : major.id;
     close();
+    if (wasOpen) fit(); // The view was outside the main tree.
   });
   byId<HTMLElement>("majors").append(button);
 }
@@ -178,7 +303,7 @@ function topicList(title: string, ids: string[], empty: string) {
   const section = el("div", { className: "topics" }, el("h3", { textContent: title }));
   if (ids.length === 0) section.append(el("p", { textContent: empty }));
   for (const id of ids) {
-    const node = nodes.get(id)!;
+    const node = topics.get(id)!;
     const button = el("button", { type: "button", textContent: node.name });
     button.dataset.region = node.region;
     button.addEventListener("click", () => open(node, true));
@@ -194,6 +319,7 @@ function sourceLine(id: string) {
 }
 
 function open(node: Node, moveCamera = false) {
+  if (node.specialization && node.specialization !== activeSpecialization) setSpecialization(node.specialization);
   selected = node;
   const count = requiredFor(node.id).size;
   const closeButton = el("button", { type: "button", className: "close", textContent: "×" });
@@ -207,12 +333,12 @@ function open(node: Node, moveCamera = false) {
   });
   popup.replaceChildren(
     closeButton,
-    el("p", { className: "kind", textContent: node.core ? "Core subject" : "Topic" }),
+    el("p", { className: "kind", textContent: node.specialization ? `${node.specialization.name} specialization` : node.core ? "Core subject" : "Topic" }),
     title,
     el("p", { textContent: node.description }),
     el("p", { className: "use" }, el("strong", { textContent: "In practice: " }), node.use),
     topicList("Learn first", node.needs, "Nothing. You can start here."),
-    topicList("Leads to", node.unlocks, "Nothing further on this tree."),
+    topicList("Leads to", node.unlocks, node.specialization ? "Nothing further in this specialization." : "Nothing further on this tree."),
     el("h3", { textContent: majors.length === MAJORS.length ? "Used in all seven majors" : "Used in" }),
     ...(majors.length === MAJORS.length ? [] : [el("ul", { className: "used" }, ...majors)]),
     ...(count > node.needs.length ? [el("p", { className: "count", textContent: `${count} topics lead here in total.` })] : []),
@@ -262,7 +388,7 @@ function nearestTo(event: MouseEvent): Node | null {
   const at = camera.toWorld(event);
   let best: Node | null = null;
   let reach = Math.max(28, 16 / at.scale);
-  for (const node of all) {
+  for (const node of shown) {
     const [x, y] = positions[node.id];
     const distance = Math.hypot(x - at.x, y - at.y);
     if (distance < reach) [best, reach] = [node, distance];
@@ -283,25 +409,37 @@ svg.addEventListener("pointerleave", () => hover(null));
 
 const nodeAt = (target: EventTarget | null) => {
   const id = (target as Element | null)?.closest<SVGGElement>(".node")?.dataset.id;
-  return id ? nodes.get(id)! : null;
+  return id ? topics.get(id)! : null;
+};
+
+const badgeAt = (target: EventTarget | null) => {
+  const badge = (target as Element | null)?.closest(".badge");
+  return [...places].find(([, place]) => place.badge === badge)?.[0];
 };
 
 svg.addEventListener("click", (event) => {
   if (camera.wasDragged()) return;
+  const specialization = badgeAt(event.target);
+  if (specialization) return toggleSpecialization(specialization);
   const node = nearestTo(event);
   if (node && node !== selected) open(node);
   else close();
 });
 
 svg.addEventListener("keydown", (event) => {
+  if (event.key !== "Enter" && event.key !== " ") return;
   const node = nodeAt(event.target);
-  if (!node || (event.key !== "Enter" && event.key !== " ")) return;
+  const specialization = badgeAt(event.target);
+  if (!node && !specialization) return;
   event.preventDefault();
-  open(node, true);
+  if (node) open(node, true);
+  else toggleSpecialization(specialization!);
 });
 
 window.addEventListener("keydown", (event) => {
-  if (event.key === "Escape" && !popup.hidden) close(true);
+  if (event.key !== "Escape") return;
+  if (!popup.hidden) close(true);
+  else if (activeSpecialization) toggleSpecialization(activeSpecialization);
 });
 
 // ---- Search ----
@@ -320,6 +458,7 @@ function showResults() {
   results.replaceChildren(
     ...matches.map((node, i) => {
       const item = el("li", { id: `result-${i}`, role: "option", textContent: node.name });
+      if (node.specialization) item.append(el("small", { textContent: node.specialization.name }));
       item.dataset.region = node.region;
       item.setAttribute("aria-selected", String(i === active));
       // Pointer down, not click: the input's blur would hide the list first.
@@ -371,10 +510,10 @@ search.addEventListener("keydown", (event) => {
 
 byId<HTMLButtonElement>("zoom-in").addEventListener("click", () => camera.zoomBy(1.4));
 byId<HTMLButtonElement>("zoom-out").addEventListener("click", () => camera.zoomBy(1 / 1.4));
-byId<HTMLButtonElement>("zoom-fit").addEventListener("click", () => camera.fit());
+byId<HTMLButtonElement>("zoom-fit").addEventListener("click", fit);
 window.addEventListener("resize", () => placePopup());
 
-camera.fit();
+fit();
 refresh();
 // The whole tree is too small to read on a phone, so start closer in.
 if (window.matchMedia("(max-width: 700px)").matches) camera.zoomBy(0.42 / labelScale);

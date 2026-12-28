@@ -1,6 +1,7 @@
-import type { MajorId, RegionId, Topic } from "./types.ts";
+import type { MajorId, RegionId, SpecializationData, Topic } from "./types.ts";
 import chemical from "./chemical.ts";
 import civil from "./civil.ts";
+import civilSpecializations from "./civilSpecializations.ts";
 import ece from "./ece.ts";
 import environmental from "./environmental.ts";
 import foundation from "./foundation.ts";
@@ -25,10 +26,17 @@ export interface Node extends Topic {
   unlocks: string[];
   /** Every major that teaches this topic or needs it for something it teaches. */
   majors: Set<MajorId>;
+  /** Set for topics outside the main tree. */
+  specialization?: Specialization;
+}
+
+export interface Specialization extends Omit<SpecializationData, "topics"> {
+  topics: Node[];
 }
 
 const regions: Record<RegionId, Topic[]> = { foundation, software, ece, mechanical, civil, environmental, chemical, industrial };
 
+/** The main tree. */
 export const nodes = new Map<string, Node>();
 for (const [region, topics] of Object.entries(regions) as [RegionId, Topic[]][]) {
   for (const topic of topics) {
@@ -45,11 +53,33 @@ for (const node of nodes.values()) {
   }
 }
 
+/** The main tree and every specialization topic. */
+export const topics = new Map<string, Node>(nodes);
+
+export const specializations: Specialization[] = civilSpecializations.map((data) => {
+  const specialization: Specialization = { ...data, topics: [] };
+  for (const topic of data.topics) {
+    if (topics.has(topic.id)) throw new Error(`Duplicate topic id: ${topic.id}`);
+    const node: Node = { ...topic, region: data.major, unlocks: [], majors: new Set([data.major]), specialization };
+    specialization.topics.push(node);
+    topics.set(node.id, node);
+  }
+  for (const node of specialization.topics) {
+    for (const id of node.needs) {
+      const needed = topics.get(id);
+      if (!needed) throw new Error(`${node.id} needs unknown topic: ${id}`);
+      // Main-tree popups list only main-tree topics under "Leads to".
+      if (needed.specialization) needed.unlocks.push(node.id);
+    }
+  }
+  return specialization;
+});
+
 /** Every topic required before the given one, not including itself. */
 export function requiredFor(id: string): Set<string> {
   const found = new Set<string>();
   const visit = (current: string) => {
-    for (const need of nodes.get(current)!.needs) {
+    for (const need of topics.get(current)!.needs) {
       if (found.has(need)) continue;
       found.add(need);
       visit(need);

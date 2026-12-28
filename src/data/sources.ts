@@ -1,3 +1,5 @@
+import civilSpecializations from "./civilSpecializations.ts";
+
 const FE = "https://ncees.org/wp-content/uploads/2022/09";
 
 /** The published lists the topics were chosen from, with the title of each numbered section used. */
@@ -77,6 +79,10 @@ export const SOURCES: Record<string, string> = {
 
 /** The published list a topic came from, or null when it was added for this tree. */
 export function sourceOf(id: string): { text: string; url: string } | null {
+  for (const { name, url, topics } of civilSpecializations) {
+    const topic = topics.find((candidate) => candidate.id === id);
+    if (topic) return { text: `NCEES PE Civil: ${name}, ${topic.items.length > 1 ? "items" : "item"} ${topic.items.join(", ")}`, url };
+  }
   if (SOURCES[id] === "own") return null;
   const [key, place] = SOURCES[id].split(" ");
   const list = LISTS[key];
