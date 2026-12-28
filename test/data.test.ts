@@ -1,0 +1,34 @@
+import assert from "node:assert/strict";
+import { test } from "node:test";
+import { MAJORS, nodes, requiredFor } from "../src/data/index.ts";
+
+test("learning order never loops", () => {
+  for (const id of nodes.keys()) assert.ok(!requiredFor(id).has(id), `${id} requires itself`);
+});
+
+test("no link repeats what another link already implies", () => {
+  const redundant: string[] = [];
+  for (const node of nodes.values()) {
+    for (const need of node.needs) {
+      if (node.needs.some((other) => other !== need && requiredFor(other).has(need))) redundant.push(`${need} -> ${node.id}`);
+    }
+  }
+  assert.deepEqual(redundant, []);
+});
+
+test("every topic has text and at least one major", () => {
+  const names = new Set<string>();
+  for (const node of nodes.values()) {
+    assert.ok(node.name && node.description && node.use, node.id);
+    assert.ok(node.majors.size > 0, `${node.id} belongs to no major`);
+    assert.ok(!names.has(node.name), `duplicate name ${node.name}`);
+    names.add(node.name);
+  }
+});
+
+test("every major has core subjects of its own", () => {
+  for (const major of MAJORS) {
+    const own = [...nodes.values()].filter((n) => n.region === major.id);
+    assert.ok(own.filter((n) => n.core).length >= 3, major.id);
+  }
+});
