@@ -438,9 +438,9 @@ function setSpecialization(specialization: Specialization | null) {
 function toggleSpecialization(specialization: Specialization) {
   setSpecialization(specialization === activeSpecialization ? null : specialization);
   close();
-  if (!activeSpecialization) return fit();
+  if (!activeSpecialization) return camera.reveal(0, 0, worldRadius);
   const { x, y, radius } = places.get(specialization)!;
-  camera.frame(x, y, radius);
+  camera.reveal(x, y, radius + 100); // Leaves room for names, which look bigger when zoomed out.
 }
 
 /** Shows everything: the main tree and, if one is open, the specialization beside it. */
@@ -460,7 +460,7 @@ for (const major of MAJORS) {
     setSpecialization(null);
     activeMajor = activeMajor === major.id ? null : major.id;
     close();
-    if (wasOpen) fit(); // The view was outside the main tree.
+    if (wasOpen) camera.reveal(0, 0, worldRadius); // The view was outside the main tree.
   });
   byId<HTMLElement>("majors").append(button);
 }
