@@ -1,0 +1,86 @@
+pipemat: a pipe must withstand the pressure in the network | metal pipes fail when they corrode
+loading: the limits are set for settling and filtering tanks | loads are flow times concentration, in and out
+flowmeas: weirs and flumes turn water depth into flow
+critical: both are kinds of flow with a free surface
+dissip: water loses energy when it jumps from fast to slow flow
+storms: storm size and frequency come from rainfall records
+hydrograph: a storm is the input that produces the flow curve
+gauging: a stream gauge turns water depth into flow | rainfall and streamflow are the parts being measured
+culverts: the storm sets how much water must pass | the type of flow decides what limits the culvert
+greenstorm: these features also store and release runoff | the aim is to remove pollutants, so you must know what they are
+erosion: runoff is what carries the soil | the speed of water in a channel decides whether it erodes | grain size decides how easily soil moves
+wells: pumping makes groundwater flow toward the well
+stream: oxygen level is a basic measure of water quality | oxygen used and oxygen gained must be balanced | waste decays and oxygen returns at known rates
+tmdl: the limit comes from a water quality standard | the allowed load is shared between all sources
+demandstore: tanks exist to keep the network supplied at peak use
+coag: added chemicals make the particles stick | the clumps are then removed by settling and filtering
+membrane: it is a much finer form of filtering
+dbp: they form when disinfectants react with matter in the water
+advtreat: these steps are added after the usual treatment
+sewers: most sewers flow partly full, like channels | a lift station is a set of pumps
+nutrient: microbes do most of the work
+los: the grades are based on speed, spacing and volume
+studies: you must know which traffic measures matter before counting
+demand: forecasts start from counted trips | trip numbers are fitted to things like population
+roadsafety: a crash rate divides crashes by the traffic counted
+intcap: it applies the same capacity and service ideas to a junction | vehicles waiting at a junction form a queue
+signaltime: green time is shared according to each approach's capacity
+signaldesign: the design includes a timing plan | the case for a signal rests on traffic counts
+crosssec: widths are added to a road whose line is already set
+roadside: the clear area begins at the edge of the lanes and shoulders | crash data shows where protection is needed
+walkbike: paths and bike lanes share the road's width | paths can be graded for service in a similar way ~
+superelev: the tilt depends on curve radius and speed
+curves: the tilt must change smoothly from one curve to the next
+intdesign: the lanes and sidewalks of each road meet here | capacity decides how many lanes are needed
+interchange: ramps often end in ordinary intersections | curved ramps need banking
+signs: markings divide the width into lanes, though signs depend on it less ~
+workzone: it uses the same signs and markings for a short time
+subgrade: many tests measure or estimate the soil's strength
+rehab: you compare the damaged pavement with how it was designed to work
+sitesafety: the hazards come from how the work is done | rules exist to protect workers and the public
+sitelayout: it uses survey measurements to mark the plan on the ground
+equipment: machines are chosen to suit the building method | the volume of soil sets how much work there is
+earned: the planned cost comes from the estimate | the planned progress comes from the schedule
+linear: it is another way to draw a schedule, for work that repeats
+resources: tasks are moved within the slack in the schedule | finishing sooner trades one cost for another
+mattest: concrete tests check what the mix was designed to do | soil tests start from the type of soil
+qaqc: test results show whether work passes | the checks are built into the construction steps
+weldbolt: the design says which joints are needed | you must know how welds and bolts carry load
+placement: the mix controls how concrete flows and hardens
+formwork: pouring speed sets the pressure on the mold | the mold must carry the concrete, workers and equipment
+falsework: it holds up the formwork | thin posts can buckle | people work on it and under it
+cranes: lifting is one of the main dangers on a site | a crane tips when its loads are out of balance
+erection: cranes put the parts in place | parts without bracing can buckle | the unfinished structure must be analyzed at each stage
+siteplan: you must know which soil behavior matters before deciding where to look
+drilling: the plan says where and how deep to drill | water levels are recorded while drilling, though little theory is needed ~
+insitu: many tests are done in or beside drilled holes
+rock: ratings are based on the rock cores recovered
+corrosive: soil type and water content control these properties | it explains why buried metal is attacked
+problem: they are exceptions to normal soil behavior
+compaction: how well a soil compacts depends on its type
+seepage: it is groundwater flow around a structure | water pressure reduces the strength of soil
+instrument: you must know which movements and pressures are warnings
+quakesite: test results show how stiff the ground is | shaking grows when it matches the ground's own rhythm
+liquefaction: the check needs the shaking expected at the site | earthquake forces are added to a normal slope check
+improve: the aim is to change strength and settlement | several methods work by making soil denser | others work by draining water
+geosyn: the sheets and grids hold back soil that would slide | they are placed between compacted layers
+dams: the sides must not slide | water must not carry soil out from inside | they are built in compacted layers
+rockslopes: cracks in the rock decide how it fails | the idea of driving and resisting forces is the same
+excsupport: the wall resists the push of the soil | water pressure and leaks must be controlled
+anchors: many of them hold back excavation walls | some are fixed in rock, but not all ~
+underpin: the digging is what puts nearby buildings at risk | you must know how the existing foundation carries its load
+utilities: the pipe carries the weight of soil and can settle | the backfill must be compacted
+deepfound: they are used when shallow foundations are not enough | pile strength is often estimated from field tests
+pileinstall: you must know the types before choosing how to install them
+piletest: results are compared with the strength used in design
+windseis: they are followed down to the ground like other loads | a building's shaking depends on its natural rhythm
+combos: wind and earthquake loads are main parts of the combinations
+moving: long bridges are often continuous over several supports | it explains why a sudden load has a larger effect ~
+prestress: it adds steel tension to ordinary reinforced concrete
+timber: you need the force in each member | wood columns can buckle
+masonry: reinforced masonry is designed in a similar way, though plain masonry is not ~
+composite: the steel beam carries tension | the slab carries compression
+concanchor: the steel bolt or plate can fail | the concrete around the bolt can break out
+lateral: the walls and frames are sized for combined loads | braced frames are usually steel | shear walls and floors are often concrete
+collapse: a damaged building is checked with its own load combinations | extra supports give loads another path
+inspections: the checks happen at set stages of construction

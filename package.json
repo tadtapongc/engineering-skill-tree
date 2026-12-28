@@ -9,7 +9,8 @@
     "preview": "vite preview",
     "test": "node --test",
     "layout": "node scripts/layout.ts",
-    "layout:specializations": "node scripts/specialization-layout.ts"
+    "layout:specializations": "node scripts/specialization-layout.ts",
+    "explain": "node scripts/explain.mjs"
   },
   "devDependencies": {
     "@types/node": "^26.6.12",

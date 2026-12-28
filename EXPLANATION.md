@@ -1,6 +1,6 @@
 # Why each topic is where it is
 
-This covers all 325 topics and all 516 links: 239 topics and 374 links in the main tree, and 86 topics and 142 links in the five Civil specializations.
+This covers all 325 topics and all 516 links: 239 topics and 374 links in the main tree, and 86 topics and 142 links in the specializations.
 
 ## How to read a position
 
@@ -909,85 +909,85 @@ Check these first. They are the ones easiest to argue against:
 
 ## Civil specializations
 
-Each one is a small tree outside the Civil area. Its topics come from the NCEES PE Civil exam list named in each popup. Row 1 is nearest to the main tree. *Italic* marks a topic in the main tree.
+Each one is a small tree outside the Civil area. Its topics come from the published list named in each popup. Row 1 is nearest to the main tree. *Italic* marks a topic in the main tree.
 
 A topic with no link inside its small tree can be on any row, so its row has no meaning.
 
 
 ### Water Resources and Environmental
 
-**Subcritical and Supercritical Flow**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: PE 6D.
+**Subcritical and Supercritical Flow**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: item 6D.
 - After ***Open Channel Flow***: both are kinds of flow with a free surface.
 
-**Design Storms**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: PE 7A, 7D.
+**Design Storms**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: items 7A, 7D.
 - After ***Hydrology***: storm size and frequency come from rainfall records.
 
-**Erosion and Sediment Control**, row 1. It needs only the main tree. Source: PE 12C.
+**Erosion and Sediment Control**, row 1. It needs only the main tree. Source: item 12C.
 - After ***Rainfall and Runoff***: runoff is what carries the soil.
 - After ***Open Channel Flow***: the speed of water in a channel decides whether it erodes.
 - After ***Soil Classification***: grain size decides how easily soil moves.
 
-**Water Demand and Storage**, row 1. It needs only the main tree. Source: PE 10C, 10D.
+**Water Demand and Storage**, row 1. It needs only the main tree. Source: items 10C, 10D.
 - After ***Water Distribution***: tanks exist to keep the network supplied at peak use.
 
-**Coagulation and Flocculation**, row 1. It needs only the main tree. Source: PE 10F.
+**Coagulation and Flocculation**, row 1. It needs only the main tree. Source: item 10F.
 - After ***Chemical Treatment***: added chemicals make the particles stick.
 - After ***Physical Treatment***: the clumps are then removed by settling and filtering.
 
-**Disinfection Byproducts**, row 1. It needs only the main tree. Source: PE 10H.
+**Disinfection Byproducts**, row 1. It needs only the main tree. Source: item 10H.
 - After ***Chemical Treatment***: they form when disinfectants react with matter in the water.
 
-**Energy Dissipation**, row 2. Must be outside Subcritical and Supercritical Flow (row 1). Source: PE 6B.
+**Energy Dissipation**, row 2. Must be outside Subcritical and Supercritical Flow (row 1). Source: item 6B.
 - After **Subcritical and Supercritical Flow**: water loses energy when it jumps from fast to slow flow.
 
-**Hydrographs**, row 2. Must be outside Design Storms (row 1). Source: PE 7C.
+**Hydrographs**, row 2. Must be outside Design Storms (row 1). Source: item 7C.
 - After **Design Storms**: a storm is the input that produces the flow curve.
 
-**Storm Drains and Culverts**, row 2. Must be outside Design Storms (row 1). Source: PE 6C.
+**Storm Drains and Culverts**, row 2. Must be outside Design Storms (row 1). Source: item 6C.
 - After **Design Storms**: the storm sets how much water must pass.
 - After **Subcritical and Supercritical Flow**: the type of flow decides what limits the culvert.
 
-**Total Maximum Daily Load (TMDL)**, row 2. It needs only the main tree. Source: PE 9B.
+**Total Maximum Daily Load (TMDL)**, row 2. It needs only the main tree. Source: item 9B.
 - After ***Water Quality***: the limit comes from a water quality standard.
 - After ***Mass Balances***: the allowed load is shared between all sources.
 
-**Membrane Filtration**, row 2. It needs only the main tree. Source: PE 10G.
+**Membrane Filtration**, row 2. It needs only the main tree. Source: item 10G.
 - After ***Physical Treatment***: it is a much finer form of filtering.
 
-**Hydraulic and Solids Loading**, row 3. It needs only the main tree. Source: PE 4B, 4C.
+**Hydraulic and Solids Loading**, row 3. It needs only the main tree. Source: items 4B, 4C.
 - After ***Physical Treatment***: the limits are set for settling and filtering tanks.
 - After ***Mass Balances***: loads are flow times concentration, in and out.
 
-**Flow Measurement**, row 3. It needs only the main tree, but must come before the topics that build on it. Source: PE 4D.
+**Flow Measurement**, row 3. It needs only the main tree, but must come before the topics that build on it. Source: item 4D.
 - After ***Open Channel Flow***: weirs and flumes turn water depth into flow.
 
-**Well Hydraulics**, row 3. It needs only the main tree. Source: PE 8C.
+**Well Hydraulics**, row 3. It needs only the main tree. Source: item 8C.
 - After ***Groundwater Flow***: pumping makes groundwater flow toward the well.
 
-**Stream Dissolved Oxygen**, row 3. It needs only the main tree. Source: PE 9A.
+**Stream Dissolved Oxygen**, row 3. It needs only the main tree. Source: item 9A.
 - After ***Water Quality***: oxygen level is a basic measure of water quality.
 - After ***Mass Balances***: oxygen used and oxygen gained must be balanced.
 - After ***Reaction Rates***: waste decays and oxygen returns at known rates.
 
-**Nutrient Removal**, row 3. It needs only the main tree. Source: PE 11F.
+**Nutrient Removal**, row 3. It needs only the main tree. Source: item 11F.
 - After ***Biological Treatment***: microbes do most of the work.
 
-**Pipe Materials**, row 4. It needs only the main tree. Source: PE 3D.
+**Pipe Materials**, row 4. It needs only the main tree. Source: item 3D.
 - After ***Water Distribution***: a pipe must withstand the pressure in the network.
 - After ***Corrosion***: metal pipes fail when they corrode.
 
-**Rain and Stream Gauging**, row 4. Must be outside Flow Measurement (row 3). Source: PE 7F.
+**Rain and Stream Gauging**, row 4. Must be outside Flow Measurement (row 3). Source: item 7F.
 - After **Flow Measurement**: a stream gauge turns water depth into flow.
 - After ***Water Cycle***: rainfall and streamflow are the parts being measured.
 
-**Green Stormwater Treatment**, row 4. It needs only the main tree. Source: PE 7H.
+**Green Stormwater Treatment**, row 4. It needs only the main tree. Source: item 7H.
 - After ***Stormwater and Flood Control***: these features also store and release runoff.
 - After ***Water Quality***: the aim is to remove pollutants, so you must know what they are.
 
-**Advanced Treatment**, row 4. It needs only the main tree. Source: PE 10J, 11I.
+**Advanced Treatment**, row 4. It needs only the main tree. Source: items 10J, 11I.
 - After ***Water and Wastewater Treatment***: these steps are added after the usual treatment.
 
-**Sewers and Lift Stations**, row 4. It needs only the main tree. Source: PE 5C, 11A.
+**Sewers and Lift Stations**, row 4. It needs only the main tree. Source: items 5C, 11A.
 - After ***Open Channel Flow***: most sewers flow partly full, like channels.
 - After ***Pumps***: a lift station is a set of pumps.
 
@@ -996,65 +996,65 @@ A topic with no link inside its small tree can be on any row, so its row has no 
 
 ### Transportation
 
-**Highway Capacity and Level of Service**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: PE 2A, 2B.
+**Highway Capacity and Level of Service**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: items 2A, 2B.
 - After ***Traffic Flow***: the grades are based on speed, spacing and volume.
 
-**Road Cross-Sections**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: PE 3C.
+**Road Cross-Sections**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: item 3C.
 - After ***Road Geometry***: widths are added to a road whose line is already set.
 
-**Subgrade Testing**, row 1. It needs only the main tree. Source: PE 9A.
+**Subgrade Testing**, row 1. It needs only the main tree. Source: item 9A.
 - After ***Soil Strength***: many tests measure or estimate the soil's strength.
 
-**Traffic Studies**, row 2. It needs only the main tree, but must come before the topics that build on it. Source: PE 2D.
+**Traffic Studies**, row 2. It needs only the main tree, but must come before the topics that build on it. Source: item 2D.
 - After ***Traffic Flow***: you must know which traffic measures matter before counting.
 
-**Intersection Capacity**, row 2. Must be outside Highway Capacity and Level of Service (row 1). Source: PE 2C.
+**Intersection Capacity**, row 2. Must be outside Highway Capacity and Level of Service (row 1). Source: item 2C.
 - After **Highway Capacity and Level of Service**: it applies the same capacity and service ideas to a junction.
 - After ***Queues and Waiting Lines***: vehicles waiting at a junction form a queue.
 
-**Walking and Cycling Design**, row 2. Must be outside Road Cross-Sections (row 1). Source: PE 2F, 3D.
+**Walking and Cycling Design**, row 2. Must be outside Road Cross-Sections (row 1). Source: items 2F, 3D.
 - After **Road Cross-Sections**: paths and bike lanes share the road's width.
 - After **Highway Capacity and Level of Service**: paths can be graded for service in a similar way. *(weak link)*
 
-**Superelevation**, row 2. It needs only the main tree, but must come before the topics that build on it. Source: PE 4C.
+**Superelevation**, row 2. It needs only the main tree, but must come before the topics that build on it. Source: item 4C.
 - After ***Road Geometry***: the tilt depends on curve radius and speed.
 
-**Signs and Pavement Markings**, row 2. Must be outside Road Cross-Sections (row 1). Source: PE 8A.
+**Signs and Pavement Markings**, row 2. Must be outside Road Cross-Sections (row 1). Source: item 8A.
 - After **Road Cross-Sections**: markings divide the width into lanes, though signs depend on it less. *(weak link)*
 
-**Travel Demand Forecasting**, row 3. Must be outside Traffic Studies (row 2). Source: PE 2D, 2G.
+**Travel Demand Forecasting**, row 3. Must be outside Traffic Studies (row 2). Source: items 2D, 2G.
 - After **Traffic Studies**: forecasts start from counted trips.
 - After ***Regression***: trip numbers are fitted to things like population.
 
-**Road Safety Analysis**, row 3. Must be outside Traffic Studies (row 2). Source: PE 2E, 2H.
+**Road Safety Analysis**, row 3. Must be outside Traffic Studies (row 2). Source: items 2E, 2H.
 - After **Traffic Studies**: a crash rate divides crashes by the traffic counted.
 
-**Traffic Signal Timing**, row 3. Must be outside Intersection Capacity (row 2). Source: PE 7A.
+**Traffic Signal Timing**, row 3. Must be outside Intersection Capacity (row 2). Source: item 7A.
 - After **Intersection Capacity**: green time is shared according to each approach's capacity.
 
-**Special Horizontal Curves**, row 3. Must be outside Superelevation (row 2). Source: PE 4D.
+**Special Horizontal Curves**, row 3. Must be outside Superelevation (row 2). Source: item 4D.
 - After **Superelevation**: the tilt must change smoothly from one curve to the next.
 
-**Intersection and Roundabout Design**, row 3. Must be outside Intersection Capacity (row 2). Source: PE 6A, 6C.
+**Intersection and Roundabout Design**, row 3. Must be outside Intersection Capacity (row 2). Source: items 6A, 6C.
 - After **Road Cross-Sections**: the lanes and sidewalks of each road meet here.
 - After **Intersection Capacity**: capacity decides how many lanes are needed.
 
-**Work Zone Traffic Control**, row 3. Must be outside Signs and Pavement Markings (row 2). Source: PE 8B.
+**Work Zone Traffic Control**, row 3. Must be outside Signs and Pavement Markings (row 2). Source: item 8B.
 - After **Signs and Pavement Markings**: it uses the same signs and markings for a short time.
 
-**Signal Warrants and Design**, row 4. Must be outside Traffic Signal Timing (row 3). Source: PE 7B, 7C.
+**Signal Warrants and Design**, row 4. Must be outside Traffic Signal Timing (row 3). Source: items 7B, 7C.
 - After **Traffic Signal Timing**: the design includes a timing plan.
 - After **Traffic Studies**: the case for a signal rests on traffic counts.
 
-**Roadside and Barrier Design**, row 4. Must be outside Road Safety Analysis (row 3). Source: PE 3A, 3B.
+**Roadside and Barrier Design**, row 4. Must be outside Road Safety Analysis (row 3). Source: items 3A, 3B.
 - After **Road Cross-Sections**: the clear area begins at the edge of the lanes and shoulders.
 - After **Road Safety Analysis**: crash data shows where protection is needed.
 
-**Interchange Design**, row 4. Must be outside Intersection and Roundabout Design (row 3). Source: PE 6B.
+**Interchange Design**, row 4. Must be outside Intersection and Roundabout Design (row 3). Source: item 6B.
 - After **Intersection and Roundabout Design**: ramps often end in ordinary intersections.
 - After **Superelevation**: curved ramps need banking.
 
-**Pavement Evaluation and Rehabilitation**, row 4. It needs only the main tree. Source: PE 9D.
+**Pavement Evaluation and Rehabilitation**, row 4. It needs only the main tree. Source: item 9D.
 - After ***Pavement Design***: you compare the damaged pavement with how it was designed to work.
 
 **Also on this exam, but covered elsewhere:** *Construction Estimating*; *Project Scheduling*; *Engineering Economics*; *Slopes and Retaining Walls*; Ground Improvement (Geotechnical); *Settlement*; *Groundwater Flow*; *Earthwork*; Compaction (Geotechnical); *Rainfall and Runoff*; Green Stormwater Treatment (Water Resources and Environmental); *Stormwater and Flood Control*; *Open Channel Flow*; Storm Drains and Culverts (Water Resources and Environmental); Energy Dissipation (Water Resources and Environmental).
@@ -1062,57 +1062,57 @@ A topic with no link inside its small tree can be on any row, so its row has no 
 
 ### Construction
 
-**Construction Site Safety**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: PE 11A.
+**Construction Site Safety**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: item 11A.
 - After ***Construction Engineering***: the hazards come from how the work is done.
 - After ***Public Safety***: rules exist to protect workers and the public.
 
-**Construction Layout**, row 1. It needs only the main tree. Source: PE 2A.
+**Construction Layout**, row 1. It needs only the main tree. Source: item 2A.
 - After ***Surveying***: it uses survey measurements to mark the plan on the ground.
 
-**Linear Scheduling**, row 1. It needs only the main tree. Source: PE 5C.
+**Linear Scheduling**, row 1. It needs only the main tree. Source: item 5C.
 - After ***Project Scheduling***: it is another way to draw a schedule, for work that repeats.
 
-**Resource Leveling and Time-Cost Trade-Off**, row 1. It needs only the main tree. Source: PE 5D, 5E.
+**Resource Leveling and Time-Cost Trade-Off**, row 1. It needs only the main tree. Source: items 5D, 5E.
 - After ***Project Scheduling***: tasks are moved within the slack in the schedule.
 - After ***Types of Cost***: finishing sooner trades one cost for another.
 
-**Concrete Placement and Early Strength**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: PE 6D, 6E.
+**Concrete Placement and Early Strength**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: items 6D, 6E.
 - After ***Concrete Materials***: the mix controls how concrete flows and hardens.
 
-**Equipment and Productivity**, row 2. It needs only the main tree. Source: PE 4D, 9D.
+**Equipment and Productivity**, row 2. It needs only the main tree. Source: items 4D, 9D.
 - After ***Construction Engineering***: machines are chosen to suit the building method.
 - After ***Earthwork***: the volume of soil sets how much work there is.
 
-**Construction Material Testing**, row 2. It needs only the main tree, but must come before the topics that build on it. Source: PE 6A.
+**Construction Material Testing**, row 2. It needs only the main tree, but must come before the topics that build on it. Source: item 6A.
 - After ***Concrete Materials***: concrete tests check what the mix was designed to do.
 - After ***Soil Classification***: soil tests start from the type of soil.
 
-**Weld and Bolt Installation**, row 2. It needs only the main tree. Source: PE 6B.
+**Weld and Bolt Installation**, row 2. It needs only the main tree. Source: item 6B.
 - After ***Steel Design***: the design says which joints are needed.
 - After ***Joining Methods***: you must know how welds and bolts carry load.
 
-**Formwork**, row 2. Must be outside Concrete Placement and Early Strength (row 1). Source: PE 10A.
+**Formwork**, row 2. Must be outside Concrete Placement and Early Strength (row 1). Source: item 10A.
 - After **Concrete Placement and Early Strength**: pouring speed sets the pressure on the mold.
 - After ***Loads and Load Paths***: the mold must carry the concrete, workers and equipment.
 
-**Cranes and Rigging**, row 2. Must be outside Construction Site Safety (row 1). Source: PE 9A, 9B.
+**Cranes and Rigging**, row 2. Must be outside Construction Site Safety (row 1). Source: items 9A, 9B.
 - After **Construction Site Safety**: lifting is one of the main dangers on a site.
 - After ***Statics***: a crane tips when its loads are out of balance.
 
-**Earned Value**, row 3. It needs only the main tree. Source: PE 4D.
+**Earned Value**, row 3. It needs only the main tree. Source: item 4D.
 - After ***Construction Estimating***: the planned cost comes from the estimate.
 - After ***Project Scheduling***: the planned progress comes from the schedule.
 
-**Construction Quality Control**, row 3. Must be outside Construction Material Testing (row 2). Source: PE 6C.
+**Construction Quality Control**, row 3. Must be outside Construction Material Testing (row 2). Source: item 6C.
 - After **Construction Material Testing**: test results show whether work passes.
 - After ***Construction Engineering***: the checks are built into the construction steps.
 
-**Falsework, Scaffolding, and Shoring**, row 3. Must be outside Formwork (row 2). Source: PE 10B, 10C.
+**Falsework, Scaffolding, and Shoring**, row 3. Must be outside Formwork (row 2). Source: items 10B, 10C.
 - After **Formwork**: it holds up the formwork.
 - After ***Column Buckling***: thin posts can buckle.
 - After **Construction Site Safety**: people work on it and under it.
 
-**Erection and Temporary Bracing**, row 3. Must be outside Cranes and Rigging (row 2). Source: PE 10D, 10F.
+**Erection and Temporary Bracing**, row 3. Must be outside Cranes and Rigging (row 2). Source: items 10D, 10F.
 - After **Cranes and Rigging**: cranes put the parts in place.
 - After ***Column Buckling***: parts without bracing can buckle.
 - After ***Structural Analysis***: the unfinished structure must be analyzed at each stage.
@@ -1122,86 +1122,86 @@ A topic with no link inside its small tree can be on any row, so its row has no 
 
 ### Geotechnical
 
-**Site Investigation Planning**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: PE 1A, 1B.
+**Site Investigation Planning**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: items 1A, 1B.
 - After ***Geotechnical Engineering***: you must know which soil behavior matters before deciding where to look.
 
-**Chemical, Electrical, and Thermal Soil Behavior**, row 1. It needs only the main tree. Source: PE 2B, 7B.
+**Chemical, Electrical, and Thermal Soil Behavior**, row 1. It needs only the main tree. Source: items 2B, 7B.
 - After ***Soil Classification***: soil type and water content control these properties.
 - After ***Corrosion***: it explains why buried metal is attacked.
 
-**Problem Soils**, row 1. It needs only the main tree. Source: PE 7A, 7C.
+**Problem Soils**, row 1. It needs only the main tree. Source: items 7A, 7C.
 - After ***Geotechnical Engineering***: they are exceptions to normal soil behavior.
 
-**Compaction**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: PE 3A.
+**Compaction**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: item 3A.
 - After ***Soil Classification***: how well a soil compacts depends on its type.
 
-**Seepage, Drainage, and Dewatering**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: PE 2E, 6A, 6B.
+**Seepage, Drainage, and Dewatering**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: items 2E, 6A, 6B.
 - After ***Groundwater Flow***: it is groundwater flow around a structure.
 - After ***Effective Stress***: water pressure reduces the strength of soil.
 
-**Drilling and Sampling**, row 2. Must be outside Site Investigation Planning (row 1). Source: PE 1C, 1D, 1H.
+**Drilling and Sampling**, row 2. Must be outside Site Investigation Planning (row 1). Source: items 1C, 1D, 1H.
 - After **Site Investigation Planning**: the plan says where and how deep to drill.
 - After ***Groundwater Flow***: water levels are recorded while drilling, though little theory is needed. *(weak link)*
 
-**Geosynthetics and Reinforced Soil**, row 2. Must be outside Compaction (row 1). Source: PE 5B, 8B.
+**Geosynthetics and Reinforced Soil**, row 2. Must be outside Compaction (row 1). Source: items 5B, 8B.
 - After ***Slopes and Retaining Walls***: the sheets and grids hold back soil that would slide.
 - After **Compaction**: they are placed between compacted layers.
 
-**Embankments, Earth Dams, and Levees**, row 2. Must be outside Seepage, Drainage, and Dewatering (row 1). Source: PE 5D.
+**Embankments, Earth Dams, and Levees**, row 2. Must be outside Seepage, Drainage, and Dewatering (row 1). Source: item 5D.
 - After ***Slopes and Retaining Walls***: the sides must not slide.
 - After **Seepage, Drainage, and Dewatering**: water must not carry soil out from inside.
 - After **Compaction**: they are built in compacted layers.
 
-**Excavation Support**, row 2. Must be outside Seepage, Drainage, and Dewatering (row 1). Source: PE 3B, 8C, 8D.
+**Excavation Support**, row 2. Must be outside Seepage, Drainage, and Dewatering (row 1). Source: items 3B, 8C, 8D.
 - After ***Slopes and Retaining Walls***: the wall resists the push of the soil.
 - After **Seepage, Drainage, and Dewatering**: water pressure and leaks must be controlled.
 
-**Buried Utilities**, row 2. Must be outside Compaction (row 1). Source: PE 5G.
+**Buried Utilities**, row 2. Must be outside Compaction (row 1). Source: item 5G.
 - After ***Geotechnical Engineering***: the pipe carries the weight of soil and can settle.
 - After **Compaction**: the backfill must be compacted.
 
-**In Situ Testing**, row 3. Must be outside Drilling and Sampling (row 2). Source: PE 1E.
+**In Situ Testing**, row 3. Must be outside Drilling and Sampling (row 2). Source: item 1E.
 - After **Drilling and Sampling**: many tests are done in or beside drilled holes.
 
-**Rock Classification**, row 3. Must be outside Drilling and Sampling (row 2). Source: PE 1G.
+**Rock Classification**, row 3. Must be outside Drilling and Sampling (row 2). Source: item 1G.
 - After **Drilling and Sampling**: ratings are based on the rock cores recovered.
 
-**Ground Improvement**, row 3. Must be outside Compaction (row 1). Source: PE 5A.
+**Ground Improvement**, row 3. Must be outside Compaction (row 1). Source: item 5A.
 - After ***Geotechnical Engineering***: the aim is to change strength and settlement.
 - After **Compaction**: several methods work by making soil denser.
 - After **Seepage, Drainage, and Dewatering**: others work by draining water.
 
-**Underpinning and Nearby Structures**, row 3. Must be outside Excavation Support (row 2). Source: PE 8E.
+**Underpinning and Nearby Structures**, row 3. Must be outside Excavation Support (row 2). Source: item 8E.
 - After **Excavation Support**: the digging is what puts nearby buildings at risk.
 - After ***Foundation Design***: you must know how the existing foundation carries its load.
 
-**Earthquake Site Effects**, row 4. Must be outside In Situ Testing (row 3). Source: PE 4A.
+**Earthquake Site Effects**, row 4. Must be outside In Situ Testing (row 3). Source: item 4A.
 - After **In Situ Testing**: test results show how stiff the ground is.
 - After ***Vibrations***: shaking grows when it matches the ground's own rhythm.
 
-**Rock Slopes and Rockfall**, row 4. Must be outside Rock Classification (row 3). Source: PE 7D.
+**Rock Slopes and Rockfall**, row 4. Must be outside Rock Classification (row 3). Source: item 7D.
 - After **Rock Classification**: cracks in the rock decide how it fails.
 - After ***Slopes and Retaining Walls***: the idea of driving and resisting forces is the same.
 
-**Ground Anchors and Soil Nails**, row 4. Must be outside Rock Classification (row 3). Source: PE 8B, 8F.
+**Ground Anchors and Soil Nails**, row 4. Must be outside Rock Classification (row 3). Source: items 8B, 8F.
 - After **Excavation Support**: many of them hold back excavation walls.
 - After **Rock Classification**: some are fixed in rock, but not all. *(weak link)*
 
-**Deep Foundations**, row 4. Must be outside In Situ Testing (row 3). Source: PE 10A, 10B.
+**Deep Foundations**, row 4. Must be outside In Situ Testing (row 3). Source: items 10A, 10B.
 - After ***Foundation Design***: they are used when shallow foundations are not enough.
 - After **In Situ Testing**: pile strength is often estimated from field tests.
 
-**Geotechnical Instrumentation**, row 5. It needs only the main tree. Source: PE 3C.
+**Geotechnical Instrumentation**, row 5. It needs only the main tree. Source: item 3C.
 - After ***Geotechnical Engineering***: you must know which movements and pressures are warnings.
 
-**Liquefaction and Seismic Slope Stability**, row 5. Must be outside Earthquake Site Effects (row 4). Source: PE 4B.
+**Liquefaction and Seismic Slope Stability**, row 5. Must be outside Earthquake Site Effects (row 4). Source: item 4B.
 - After **Earthquake Site Effects**: the check needs the shaking expected at the site.
 - After ***Slopes and Retaining Walls***: earthquake forces are added to a normal slope check.
 
-**Deep Foundation Installation**, row 5. Must be outside Deep Foundations (row 4). Source: PE 10C.
+**Deep Foundation Installation**, row 5. Must be outside Deep Foundations (row 4). Source: item 10C.
 - After **Deep Foundations**: you must know the types before choosing how to install them.
 
-**Deep Foundation Testing**, row 5. Must be outside Deep Foundations (row 4). Source: PE 10D, 10E.
+**Deep Foundation Testing**, row 5. Must be outside Deep Foundations (row 4). Source: items 10D, 10E.
 - After **Deep Foundations**: results are compared with the strength used in design.
 
 **Also on this exam, but covered elsewhere:** *Earthwork*; Construction Site Safety (Construction); Erosion and Sediment Control (Water Resources and Environmental); Wind and Earthquake Loads (Structural); *Landfill Design*; *Pavement Design*.
@@ -1209,44 +1209,44 @@ A topic with no link inside its small tree can be on any row, so its row has no 
 
 ### Structural
 
-**Wind and Earthquake Loads**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: PE 1D, 1E.
+**Wind and Earthquake Loads**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: items 1D, 1E.
 - After ***Loads and Load Paths***: they are followed down to the ground like other loads.
 - After ***Vibrations***: a building's shaking depends on its natural rhythm.
 
-**Timber Design**, row 1. It needs only the main tree. Source: PE 4D.
+**Timber Design**, row 1. It needs only the main tree. Source: item 4D.
 - After ***Structural Analysis***: you need the force in each member.
 - After ***Column Buckling***: wood columns can buckle.
 
-**Masonry Design**, row 1. It needs only the main tree. Source: PE 4E.
+**Masonry Design**, row 1. It needs only the main tree. Source: item 4E.
 - After ***Reinforced Concrete Design***: reinforced masonry is designed in a similar way, though plain masonry is not. *(weak link)*
 
-**Anchors in Concrete**, row 1. It needs only the main tree. Source: PE 5D.
+**Anchors in Concrete**, row 1. It needs only the main tree. Source: item 5D.
 - After ***Steel Design***: the steel bolt or plate can fail.
 - After ***Reinforced Concrete Design***: the concrete around the bolt can break out.
 
-**Load Combinations**, row 2. Must be outside Wind and Earthquake Loads (row 1). Source: PE 1K.
+**Load Combinations**, row 2. Must be outside Wind and Earthquake Loads (row 1). Source: item 1K.
 - After **Wind and Earthquake Loads**: wind and earthquake loads are main parts of the combinations.
 
-**Moving and Impact Loads**, row 2. It needs only the main tree. Source: PE 1F, 1H.
+**Moving and Impact Loads**, row 2. It needs only the main tree. Source: items 1F, 1H.
 - After ***Indeterminate Structures***: long bridges are often continuous over several supports.
 - After ***Vibrations***: it explains why a sudden load has a larger effect. *(weak link)*
 
-**Prestressed Concrete**, row 2. It needs only the main tree. Source: PE 4B.
+**Prestressed Concrete**, row 2. It needs only the main tree. Source: item 4B.
 - After ***Reinforced Concrete Design***: it adds steel tension to ordinary reinforced concrete.
 
-**Special Inspections and Submittals**, row 2. It needs only the main tree. Source: PE 3A, 3B.
+**Special Inspections and Submittals**, row 2. It needs only the main tree. Source: items 3A, 3B.
 - After ***Construction Engineering***: the checks happen at set stages of construction.
 
-**Composite Construction**, row 3. It needs only the main tree. Source: PE 5C.
+**Composite Construction**, row 3. It needs only the main tree. Source: item 5C.
 - After ***Steel Design***: the steel beam carries tension.
 - After ***Reinforced Concrete Design***: the slab carries compression.
 
-**Shear Walls, Braced Frames, and Diaphragms**, row 3. Must be outside Load Combinations (row 2). Source: PE 5A, 5B, 5C.
+**Shear Walls, Braced Frames, and Diaphragms**, row 3. Must be outside Load Combinations (row 2). Source: items 5A, 5B, 5C.
 - After **Load Combinations**: the walls and frames are sized for combined loads.
 - After ***Steel Design***: braced frames are usually steel.
 - After ***Reinforced Concrete Design***: shear walls and floors are often concrete.
 
-**Progressive Collapse**, row 3. Must be outside Load Combinations (row 2). Source: PE 2G.
+**Progressive Collapse**, row 3. Must be outside Load Combinations (row 2). Source: item 2G.
 - After **Load Combinations**: a damaged building is checked with its own load combinations.
 - After ***Indeterminate Structures***: extra supports give loads another path.
 

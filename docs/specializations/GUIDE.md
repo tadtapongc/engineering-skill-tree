@@ -1,0 +1,130 @@
+# How to add specializations to a major
+
+Civil was the first major with specializations. This guide repeats what worked there, with Civil as the example. Nothing enters the app until step 6, and two steps need the owner's approval.
+
+| Step | Result | Civil example |
+|---|---|---|
+| 1. Find the source | A published list for each specialization | Five NCEES PE Civil exams |
+| 2. Sort every item | [worksheet.txt](civil/worksheet.txt) | 232 items, 86 new topics |
+| 3. Check the coverage | [coverage.md](civil/coverage.md) | Every item has a place |
+| 4. Explain and approve | A draft the owner has read | Each topic and link explained |
+| 5. Audit | Findings, each accepted or rejected | 21 findings, most accepted |
+| 6. Build | Small trees in the app | `src/data/civilSpecializations.ts` |
+| 7. Test | All checks pass | Data, layout and browser |
+| 8. Explain in writing | `EXPLANATION.md` | 142 links with a reason |
+
+## 1. Find the source
+
+A specialization must be named on a published list, and that list must break it into detailed topics. Do not pick specializations by judgment: the first idea for this app was three made-up ones, and they were dropped.
+
+- Prefer official exam lists, then lists from professional societies.
+- Use the newest version, and compare it with the one before. For Civil, the 2024 and 2027 lists had the same topics; only the design standards differed.
+- Read the full list, not a summary of it. For a PDF, save it and run `pdftotext -layout`.
+- Keep the PDF and its text outside the project. They belong to their publisher, so the project stores only links and item numbers.
+- If no good list exists, tell the owner instead of filling the gap.
+
+| Civil specialization | Source |
+|---|---|
+| Structural | [NCEES PE Civil: Structural](https://ncees.org/wp-content/uploads/2026/10/PE-Civil-STR-2027-Specs47.pdf) |
+| Geotechnical | [NCEES PE Civil: Geotechnical](https://ncees.org/wp-content/uploads/2026/04/PE-Civil-GEO-2027-Specs.pdf) |
+| Transportation | [NCEES PE Civil: Transportation](https://ncees.org/wp-content/uploads/2026/04/PE-Civil-TRN-2027-Specs63.pdf) |
+| Water Resources and Environmental | [NCEES PE Civil: Water Resources and Environmental](https://ncees.org/wp-content/uploads/2026/09/PE-Civil-WRE-2027-Specs-2.pdf) |
+| Construction | [NCEES PE Civil: Construction](https://ncees.org/wp-content/uploads/2026/10/PE-Civil-CON-2027-Specs40.pdf) |
+
+## 2. Sort every item
+
+Go through the list item by item:
+
+1. **Already in the main tree?** Point to that topic. Judge by its description, not only its name.
+2. **Already in another specialization?** Point to that one.
+3. **New?** Add a topic.
+4. **Combine items** only when they are normally learned together, such as scaffolding and shoring.
+
+Do not aim for a number of topics. The first Civil draft had 10 in each, with no reason for that number, and it left out real topics. With this rule the sizes came out between 11 and 22.
+
+Then link each new topic to what must be learned first:
+
+- A link means "learn this first", not "this is related".
+- Link only to the main tree or to the same specialization.
+- Leave out a link that another link already implies.
+
+Write the result in `worksheet.txt`:
+
+```
+# structural.txt Structural
+combos|Load Combinations|windseis|1K
+= 1A loads;4F mattest
+```
+
+- `#` starts a specialization: the text file of its list, then its name.
+- A topic line is `id|name|learn first|items`.
+- `=` lists items covered elsewhere, each with the topics that cover it.
+
+## 3. Check the coverage
+
+```
+node scripts/check-coverage.ts docs/specializations/civil <folder with the list texts>
+```
+
+It fails when an item has no place, or when a link is wrong, repeated or loops. It reads lists numbered `1.` and `A.`; a list in another style needs a change to `itemsOf`. It cannot judge whether the learning order makes sense.
+
+## 4. Explain and approve
+
+Show the owner, in plain language:
+
+- the source and how many items it has
+- every new topic, what it is, and why it comes after the topics it links to
+- what is weakly covered or left out
+
+**Stop here until the owner approves.**
+
+## 5. Audit
+
+Ask a different model to review the draft. Give it the worksheet, the coverage page and the list texts, and this brief:
+
+> Read-only audit. Do not change any file. Rules: every item has a place; an item the main tree already covers gets no new topic; items are combined only when normally learned together; a link means "learn this first"; links already implied are left out on purpose.
+>
+> Check: (A) links that are wrong, reversed, unnecessary or missing; (B) items marked as covered by a topic that does not really cover them, judged by its description; (C) items wrongly combined, split or placed; (D) references to other specializations that do not fit; (E) unclear or non-standard names; (F) your own count of the items.
+>
+> For each finding give the evidence, the exact change and your confidence. Do not pad the list. Say which checks you finished.
+
+Check every finding against the list before using it. An auditor can be wrong too. Then run step 3 again.
+
+| Civil findings | Example |
+|---|---|
+| Accepted | Progressive Collapse does not need Shear Walls first; it applies to every structure |
+| Accepted, with a different fix | Asphalt compaction: the Compaction topic was widened instead of adding a new one |
+| Rejected | A separate Retaining Wall Design topic: the main tree has one, so its description was improved |
+
+Show the owner what was accepted, rejected and why. **Stop here until the owner approves.**
+
+## 6. Build
+
+1. Copy `src/data/civilSpecializations.ts` for the new major. Add a one-line description and a real-world use to each topic, and fill `alsoOnExam` from the `=` lines.
+2. The first time a second major is added, some code that knows only Civil must change:
+   - `src/data/index.ts`: join the lists that make up `specializations`
+   - `src/data/sources.ts`: the same list, and the text "NCEES PE Civil"
+   - `src/main.ts`: "Also on this exam", if the source is not an exam
+   - `test/specializations.test.ts`: the number of specializations and the source format
+   - `index.html`: the sources in the footer
+3. Run `npm run layout:specializations`. Do not run `npm run layout`; the main tree must stay where it is.
+
+## 7. Test
+
+- `npm test` and `npm run build`
+- In a browser, at desktop and phone size: each badge opens and closes, no names overlap, a topic lights its path in both trees, search finds the new topics, "Also on this exam" and the learning path open, and marking a topic marks its path.
+- Look at screenshots as well. For Civil, badges that touched each other and unreadably small text were found this way.
+
+## 8. Explain in writing
+
+Add `docs/reasons/<major>.txt` with one reason for each link, in the order of the topic's `needs`:
+
+```
+timber: you need the force in each member | wood columns can buckle
+```
+
+End a reason with `~` if the link is easy to argue against. Then run `npm run explain`. It stops if any link has no reason.
+
+## What this does not prove
+
+The topics come from published lists, but the learning order does not. For Civil it was checked by Claude and by one other AI model, not by an engineer. A student or teacher of the major should review it, starting with the weak links in `EXPLANATION.md`.
