@@ -1,6 +1,7 @@
 import "./style.css";
 import { createCamera } from "./camera.ts";
 import { MAJORS, nodes, requiredFor, type Node } from "./data/index.ts";
+import { sourceOf } from "./data/sources.ts";
 import layout from "./data/layout.json";
 import type { MajorId } from "./data/types.ts";
 
@@ -186,6 +187,12 @@ function topicList(title: string, ids: string[], empty: string) {
   return section;
 }
 
+function sourceLine(id: string) {
+  const source = sourceOf(id);
+  if (!source) return el("p", { className: "source", textContent: "Source: added for this tree. It is not an item on the published lists." });
+  return el("p", { className: "source" }, "Source: ", el("a", { href: source.url, target: "_blank", rel: "noreferrer", textContent: source.text }));
+}
+
 function open(node: Node, moveCamera = false) {
   selected = node;
   const count = requiredFor(node.id).size;
@@ -209,6 +216,7 @@ function open(node: Node, moveCamera = false) {
     el("h3", { textContent: majors.length === MAJORS.length ? "Used in all seven majors" : "Used in" }),
     ...(majors.length === MAJORS.length ? [] : [el("ul", { className: "used" }, ...majors)]),
     ...(count > node.needs.length ? [el("p", { className: "count", textContent: `${count} topics lead here in total.` })] : []),
+    sourceLine(node.id),
   );
   popup.dataset.region = node.region;
   popup.hidden = false;

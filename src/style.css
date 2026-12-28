@@ -150,6 +150,8 @@ main { position: relative; min-height: 0; overflow: hidden; }
 #popup .kind { margin: 0; font-size: 13px; color: var(--region); font-weight: 600; }
 #popup .topics p, #popup .count { color: var(--muted); font-size: 14px; }
 #popup .count { margin: 12px 0 0; }
+#popup .source { margin: 14px 0 0; padding-top: 10px; border-top: 1px solid var(--line); color: var(--muted); font-size: 13px; }
+#popup .source a { color: inherit; }
 .close {
   position: absolute;
   top: 10px;
