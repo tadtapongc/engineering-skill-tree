@@ -2,6 +2,7 @@ import assert from "node:assert/strict";
 import { test } from "node:test";
 import { MAJORS, nodes, requiredFor, topics } from "../src/data/index.ts";
 import { SOURCES, sourcesOf } from "../src/data/sources.ts";
+import type { MajorId } from "../src/data/types.ts";
 
 test("learning order never loops", () => {
   for (const id of nodes.keys()) assert.ok(!requiredFor(id).has(id), `${id} requires itself`);
@@ -41,4 +42,12 @@ test("every major has core subjects of its own", () => {
 test("every topic has a source, and every source points to a real section", () => {
   assert.deepEqual(Object.keys(SOURCES).sort(), [...nodes.keys()].sort());
   for (const id of nodes.keys()) assert.ok(sourcesOf(id).every(({ text }) => !text.includes("undefined")), id);
+});
+
+test("a topic is shown for the major whose list it comes from", () => {
+  const majorOf: Record<string, MajorId> = { swebok: "software", ece: "ece", mech: "mechanical", civil: "civil", env: "environmental", chem: "chemical", ind: "industrial" };
+  for (const node of nodes.values()) {
+    const major = majorOf[SOURCES[node.id].split(" ")[0]];
+    if (major) assert.ok(node.majors.has(major), `${node.id} is hidden from ${major}`);
+  }
 });

@@ -26,6 +26,6 @@ export default [
   c("waste", "Waste Management", ["landfill", "hazwaste"], "Managing waste from its source to final treatment while protecting people.", "Creating a waste plan for an industrial area."),
   t("toxicology", "Toxicology", ["chemistry", "statistics", "biology"], "How the size of a dose changes its effect on health.", "Setting a safe limit for lead in water."),
   c("riskassess", "Health Risk Assessment", ["toxicology"], "Estimating harm from how people are exposed, and for how long.", "Deciding whether a site needs a cleanup.", ["chemical"]),
-  t("envhealth", "Environmental Health and Regulations", ["toxicology", "safety"], "Protecting workers and the public from hazards, and the laws that set the limits.", "Checking that a factory's discharge meets its permit.", ["chemical"]),
+  t("envhealth", "Environmental Health and Regulations", ["toxicology", "safety"], "Protecting workers and the public from hazards, and the laws that set the limits.", "Checking that a factory's discharge meets its permit.", ["chemical", "industrial"]),
   t("energyimpact", "Energy and Environment", ["thermolaws", "airpollutants"], "Comparing energy sources and their effects on climate and nature.", "Comparing wind power with natural gas."),
 ];
