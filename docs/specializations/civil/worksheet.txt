@@ -1,7 +1,7 @@
 # structural.txt Structural
 windseis|Wind and Earthquake Loads|loads vibrations|1D 1E
 combos|Load Combinations|windseis|1K
-moving|Moving and Impact Loads|indeterminate vibrations|1F 1H
+moving|Moving and Impact Loads|vibrations structural fatigue|1F 1H
 prestress|Prestressed Concrete|concrete|4B
 timber|Timber Design|structural buckling|4D
 masonry|Masonry Design|concrete|4E
@@ -13,7 +13,7 @@ inspections|Special Inspections and Submittals|construction|3A 3B
 = 1A loads;1B loads;1C loads;1G loads;1I slopes;1J loads;2A bending;2B stress;2C bending;2D bending;2E mohr;2F deflection;2G torsion buckling fatigue steel concrete;3C formwork falsework erection;3D underpin;3E sitesafety workzone;4A soils soilstrength consolidation groundwater;4B concrete;4C steel;4F mattest;5A concrete steel;5B concrete steel;5C trusses;5D steel joining;5E foundations;5F deepfound;5G slopes
 # geotechnical.txt Geotechnical
 siteplan|Site Investigation Planning|geotech|1A 1B
-drilling|Drilling and Sampling|siteplan groundwater|1C 1D 1H
+drilling|Drilling and Sampling|siteplan|1C 1D 1H
 insitu|In Situ Testing|drilling|1E
 rock|Rock Classification|drilling|1G
 corrosive|Chemical, Electrical, and Thermal Soil Behavior|soils corrosion|2B 7B
@@ -23,12 +23,12 @@ seepage|Seepage, Drainage, and Dewatering|groundwater effstress|2E 6A 6B
 instrument|Geotechnical Instrumentation|geotech|3C
 quakesite|Earthquake Site Effects|insitu vibrations|4A
 liquefaction|Liquefaction and Seismic Slope Stability|quakesite slopes|4B
-improve|Ground Improvement|geotech compaction seepage|5A
+improve|Ground Improvement|geotech compaction|5A
 geosyn|Geosynthetics and Reinforced Soil|slopes compaction|5B 8B
-dams|Embankments, Earth Dams, and Levees|slopes seepage compaction|5D
+dams|Embankments, Earth Dams, and Levees|slopes seepage compaction consolidation|5D
 rockslopes|Rock Slopes and Rockfall|rock slopes|7D
 excsupport|Excavation Support|slopes seepage|3B 8C 8D
-anchors|Ground Anchors and Soil Nails|excsupport rock|8B 8F
+anchors|Ground Anchors and Soil Nails|excsupport|8B 8F
 underpin|Underpinning and Nearby Structures|excsupport foundations|8E
 utilities|Buried Utilities|geotech compaction|5G
 deepfound|Deep Foundations|foundations insitu|10A 10B
@@ -50,7 +50,7 @@ superelev|Superelevation|roads|4C
 curves|Special Horizontal Curves|superelev|4D
 intdesign|Intersection and Roundabout Design|crosssec intcap|6A 6C
 interchange|Interchange Design|intdesign superelev|6B
-signs|Signs and Pavement Markings|crosssec|8A
+signs|Signs and Pavement Markings|roads|8A
 workzone|Work Zone Traffic Control|signs|8B
 subgrade|Subgrade Testing|soilstrength|9A
 rehab|Pavement Evaluation and Rehabilitation|pavement econ|9D
@@ -79,18 +79,18 @@ sewers|Sewers and Lift Stations|openchannel pumps|5C 11A
 nutrient|Nutrient Removal|biotreat|11F
 = 1A estimating;1B estimating;1C schedulingcpm;1D schedulingcpm;1E econ;2A slopes;2B consolidation compaction;2C foundations;2D consolidation;2E slopes;3A soils drilling;3B soils soilstrength consolidation groundwater;3C concretemix concrete;3E mattest;4A massbalance;5A bernoulli fluids;5B pipeflow;6B bernoulli;5C pumps;5D waterdist;6A openchannel;6C stormwater;7B runoff;7E runoff;7G watercycle;7H stormwater;8A groundwater;8B groundwater;9C waterquality;10A waterdist;10B watertreat;10E phystreat;10G phystreat;10H chemtreat;10I chemtreat;11B watertreat;11C phystreat;11D phystreat;11E biotreat phystreat chemtreat;11G sludge;11H chemtreat;11I reuse;12A earthwork;12B sitelayout;12D underpin;12E sitesafety workzone;12F roads;12G slopes;12H construction
 # construction.txt Construction
-sitesafety|Construction Site Safety|construction safety|11A
+sitesafety|Construction Site Safety|safety|11A
 sitelayout|Construction Layout|surveying|2A
 equipment|Equipment and Productivity|construction earthwork|4D 9D
 earned|Earned Value|estimating schedulingcpm|4D
 linear|Linear Scheduling|schedulingcpm|5C
 resources|Resource Leveling and Time-Cost Trade-Off|schedulingcpm costs|5D 5E
-mattest|Construction Material Testing|concretemix soils|6A
+mattest|Construction Material Testing|concretemix soils statistics|6A
 qaqc|Construction Quality Control|mattest construction|6C
 weldbolt|Weld and Bolt Installation|steel joining|6B
 placement|Concrete Placement and Early Strength|concretemix|6D 6E
-formwork|Formwork|placement loads|10A
+formwork|Formwork|placement loads bending|10A
 falsework|Falsework, Scaffolding, and Shoring|formwork buckling sitesafety|10B 10C
-cranes|Cranes and Rigging|sitesafety statics|9A 9B
+cranes|Cranes and Rigging|sitesafety statics centroids|9A 9B
 erection|Erection and Temporary Bracing|cranes buckling structural|10D 10F
 = 1A slopes;1B consolidation;1C effstress;1D foundations;1E slopes;2B roads;2C siteplan;3A soils soilstrength consolidation groundwater drilling;3B concretemix;3C steel concrete prestress;3D timber;4A estimating;4B estimating;4C econ;5A schedulingcpm;5B schedulingcpm;5C schedulingcpm;6F compaction;7A loads;7B statics bending stress mohr deflection;7C concrete steel;7D foundations slopes trusses structural concrete;8A stormwater openchannel culverts;8B runoff storms hydrograph erosion;8C stormwater;9C seepage pumps;9E pileinstall;9F earthwork;10E excsupport;11B workzone

@@ -513,4 +513,28 @@ export default {
       "choose a measure that fits the cost of each kind of mistake",
     ],
   },
+  ai: {
+    what: "A map app plans a route, and a chess program looks several moves ahead. AI covers search, reasoning and planning, as well as learning from data.",
+    learn: [
+      ["Intelligent agents", "programs that sense, decide and act toward a goal", "aima 2 Intelligent Agents"],
+      ["Problem solving by search", "exploring possible steps until a goal is reached", "aima 3 Solving Problems by Searching"],
+      ["Heuristics", "good guesses that lead a search to the goal faster", "aima 3.5 Informed (Heuristic) Search Strategies"],
+      ["Game playing", "choosing a move when the opponent also plays well", "aima 5 Adversarial Search and Games"],
+      ["Constraint satisfaction", "finding values that meet every rule, as in a timetable", "aima 6 Constraint Satisfaction Problems"],
+      ["Logical reasoning", "getting new facts from known facts and rules", "aima 7 Logical Agents"],
+      ["Knowledge representation", "storing facts so that a program can reason with them", "aima 10 Knowledge Representation"],
+      ["Automated planning", "finding a series of actions that reaches a goal", "aima 11 Automated Planning"],
+      ["Probabilistic reasoning", "drawing conclusions when facts are uncertain", "aima 13 Probabilistic Reasoning"],
+      ["Reinforcement learning", "learning by trial and error from rewards", "aima 22 Reinforcement Learning"],
+      ["Natural language processing", "working with human language", "aima 23 Natural Language Processing"],
+      ["Language models", "predicting the next word, the idea behind chatbots", "aima 23.1 Language Models"],
+      ["Computer vision", "finding meaning in images and video", "aima 25 Computer Vision"],
+      ["Limits and ethics of AI", "what AI does badly, and the harm it can do", "aima 27 Philosophy, Ethics, and Safety of AI"],
+    ],
+    goals: [
+      "describe a problem as states, actions and a goal",
+      "write a search that uses a heuristic to find a route",
+      "choose between rules, search and learning for a given task",
+    ],
+  },
 } satisfies Record<string, Study>;

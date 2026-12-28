@@ -11,6 +11,7 @@ const LISTS: Record<string, { name: string; url: string; sections: string[] }> =
   ind: { name: "NCEES FE Industrial and Systems", url: `${FE}/FE-Industrial-and-Systems-CBT-specs.pdf`, sections: ["Mathematics", "Engineering Sciences", "Ethics and Professional Practice", "Engineering Economics", "Probability and Statistics", "Modeling and Quantitative Analysis", "Engineering Management", "Manufacturing, Service, and Other Production Systems", "Facilities and Supply Chain", "Human Factors, Ergonomics, and Safety", "Work Design", "Quality", "Systems Engineering, Analysis, and Design"] },
   mech: { name: "NCEES FE Mechanical", url: `${FE}/FE-Mechanical-CBT-specs.pdf`, sections: ["Mathematics", "Probability and Statistics", "Ethics and Professional Practice", "Engineering Economics", "Electricity and Magnetism", "Statics", "Dynamics, Kinematics, and Vibrations", "Mechanics of Materials", "Material Properties and Processing", "Fluid Mechanics", "Thermodynamics", "Heat Transfer", "Measurements, Instrumentation, and Controls", "Mechanical Design and Analysis"] },
   swebok: { name: "SWEBOK v4", url: "https://www.computer.org/education/bodies-of-knowledge/software-engineering", sections: ["Software Requirements", "Software Architecture", "Software Design", "Software Construction", "Software Testing", "Software Engineering Operations", "Software Maintenance", "Software Configuration Management", "Software Engineering Management", "Software Engineering Process", "Software Engineering Models and Methods", "Software Quality", "Software Security", "Software Engineering Professional Practice", "Software Engineering Economics", "Computing Foundations", "Mathematical Foundations", "Engineering Foundations"] },
+  abet: { name: "ABET engineering criteria", url: "https://www.abet.org/wp-content/uploads/2025/12/2026-2027_EAC_Criteria.pdf", sections: ["Students", "Program Educational Objectives", "Student Outcomes", "Continuous Improvement", "Curriculum"] },
 };
 
 /**
@@ -22,11 +23,11 @@ export const SOURCES: Record<string, string> = {
   algebra: "ece 1A", vectors: "civil 1C", linalg: "ece 1G", calculus: "ece 1E", multivar: "mech 1B", ode: "ece 1F",
   complex: "ece 1B", numerical: "mech 1E", discrete: "ece 1C", probability: "ind 5A", statistics: "mech 2",
   regression: "mech 2D", hypothesis: "env 2E", uncertainty: "mech 13D", units: "chem 1F", kinematics: "mech 7A", newton: "mech 7C",
-  energy: "mech 7D", em: "mech 5", gases: "env 9C", atoms: "own", reactions: "env 6A", chemistry: "chem 5A",
+  energy: "mech 7D", em: "mech 5", waves: "own", gases: "env 9C", atoms: "own", reactions: "env 6A", chemistry: "chem 5A",
   biology: "chem 5D", matprops: "mech 9A", materials: "mech 9", corrosion: "mech 9I", fluidprops: "mech 10A",
   fluidstatics: "mech 10B", bernoulli: "chem 6D", fluids: "mech 10", pipeflow: "mech 10D", pumps: "env 8D",
   thermolaws: "mech 11C", thermo: "mech 11", programming: "swebok 16.4", tvm: "mech 4A", costs: "mech 4B",
-  econ: "mech 4", ethics: "mech 3A", safety: "mech 3B", contracts: "chem 17B", practice: "mech 3", drawing: "mech 14M",
+  econ: "mech 4", ethics: "mech 3A", safety: "mech 3B", contracts: "chem 17B", practice: "mech 3", communication: "abet 3.3", engdesign: "abet 3.2", drawing: "mech 14M",
   // Mechanical
   forces: "mech 6A", equilibrium: "mech 6C", centroids: "mech 6E", statics: "mech 6", rigidbody: "mech 7F", impulse: "mech 7E", vessels: "mech 14E", combustion: "mech 11K",
   dynamics: "mech 7", vibrations: "mech 7K", mechanisms: "mech 7G", stress: "civil 6B", bending: "mech 8D",
@@ -46,7 +47,7 @@ export const SOURCES: Record<string, string> = {
   versioncontrol: "swebok 8", unittest: "swebok 5.2", testing: "swebok 5", requirements: "swebok 1",
   usability: "swebok 16.8", modeling: "swebok 11.1", patterns: "swebok 3.4", softdesign: "swebok 3",
   architecture: "swebok 2", codequality: "swebok 12", cicd: "swebok 7.4", operations: "swebok 6", maintenance: "swebok 7",
-  lifecycle: "swebok 10.2", softsecurity: "swebok 13", ml: "swebok 16.9",
+  lifecycle: "swebok 10.2", softsecurity: "swebok 13", ml: "swebok 16.9", ai: "swebok 16.9",
   // Civil
   trusses: "civil 4D", loads: "civil 11F", deflection: "civil 11B", buckling: "mech 8J", structural: "civil 11",
   indeterminate: "civil 11E", steel: "civil 11G", concretemix: "civil 7A", concrete: "civil 11H", soils: "civil 12A",
@@ -63,7 +64,7 @@ export const SOURCES: Record<string, string> = {
   riskassess: "env 7", envhealth: "env 3C", energyimpact: "env 15B",
   // Chemical
   massbalance: "chem 8A", recycle: "chem 8E", energybalance: "chem 8C", balances: "chem 8", phaseeq: "chem 7F",
-  rxneq: "chem 7G", chemthermo: "chem 7", organic: "chem 5B", biochem: "chem 5D", kinetics: "chem 12A",
+  rxneq: "chem 7G", chemthermo: "chem 7", organic: "chem 5B", analytical: "chem 5C", biochem: "chem 5D", kinetics: "chem 12A",
   catalysis: "chem 12F", reactors: "chem 12E", rxneng: "chem 12", bioprocess: "chem 5E", diffusion: "chem 10A",
   masstransfer: "chem 10B", distillation: "chem 10C", absorption: "chem 10C", separations: "chem 10",
   drying: "chem 10F", solids: "chem 11", pfd: "chem 14A", processdesign: "chem 14", processcontrol: "chem 15",
@@ -209,6 +210,11 @@ const BOOKS: Record<string, { name: string; url: string }> = {
   epabmp: { name: "Construction Stormwater Practices (EPA)", url: "https://www.epa.gov/npdes/national-menu-best-management-practices-bmps-stormwater-construction" },
   epatmdl: { name: "Overview of Total Maximum Daily Loads (EPA)", url: "https://www.epa.gov/tmdl/overview-total-maximum-daily-loads-tmdls" },
   epadbp: { name: "Disinfection Byproducts Rules (EPA)", url: "https://www.epa.gov/dwreginfo/stage-1-and-stage-2-disinfectants-and-disinfection-byproducts-rules" },
+  phys3: { name: "OpenStax University Physics 3", url: "https://openstax.org/books/university-physics-volume-3/pages/1-introduction" },
+  techwrite: { name: "Technical Writing Essentials", url: "https://pressbooks.bccampus.ca/technicalwriting/" },
+  dym: { name: "Engineering Design: A Project-Based Introduction (Dym, Little and Orwin)", url: "https://www.wiley-vch.de/en/areas-interest/engineering/engineering-design-978-1-118-32458-5" },
+  harvey: { name: "Analytical Chemistry (Harvey)", url: "https://chem.libretexts.org/Bookshelves/Analytical_Chemistry/Analytical_Chemistry_2.1_(Harvey)" },
+  aima: { name: "Artificial Intelligence: A Modern Approach (Russell and Norvig)", url: "https://aima.cs.berkeley.edu/contents.html" },
 };
 
 /** The list, book or course that a study note's source, such as "calc1 4.1 Related Rates", starts with. */

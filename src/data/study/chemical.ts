@@ -147,6 +147,30 @@ export default {
       "plan a short route to make a compound",
     ],
   },
+  analytical: {
+    what: "What is in this water, and how much? Analytical chemistry answers such questions, and says how sure the answer is.",
+    learn: [
+      ["Representative sample", "a small part that truly matches the whole", "harvey 7.1 The Importance of Sampling"],
+      ["Experimental errors", "errors that repeat, and errors that vary by chance", "harvey 4.2 Characterizing Experimental Errors"],
+      ["Calibration curve", "signals from known amounts, used to read an unknown amount", "harvey 5.4 Linear Regression and Calibration Curves"],
+      ["Reagent blank", "a test without the target substance, to remove background signal", "harvey 5.5 Compensating for the Reagent Blank"],
+      ["Detection limit", "the smallest amount a method can find with confidence", "harvey 4.7 Detection Limits"],
+      ["Interferents", "other substances that disturb the result", "harvey 7.4 Separating the Analyte From Interferents"],
+      ["Gravimetric analysis", "finding an amount by weighing a solid", "harvey 8.1 Overview of Gravimetric Methods"],
+      ["Redox and complexation titrations", "titrations that do not depend on acids", "harvey 9.3 Complexation Titrations"],
+      ["Spectroscopy", "using light to identify or measure a substance", "harvey 10.1 Overview of Spectroscopy"],
+      ["Beer's law", "more substance absorbs more light", "harvey 10.2 Spectroscopy Based on Absorption"],
+      ["Atomic absorption", "measuring metals by the light their atoms absorb", "harvey 10.4 Atomic Absorption Spectroscopy"],
+      ["Electrochemical methods", "measuring a voltage or current, as a pH meter does", "harvey 11.2 Potentiometric Methods"],
+      ["Gas and liquid chromatography", "separating a mixture in a column, then measuring each part", "harvey 12.4 Gas Chromatography"],
+      ["Quality control of results", "repeat tests and known samples that catch mistakes", "harvey 15.2 Quality Control"],
+    ],
+    goals: [
+      "make a calibration curve and use it to find an unknown amount",
+      "choose a suitable method for a given substance and amount",
+      "report a result with its error and detection limit",
+    ],
+  },
   biochem: {
     what: "Cells are tiny chemical plants. Proteins do the work, sugar gives the energy, and DNA keeps the instructions.",
     learn: [

@@ -11,7 +11,7 @@ Civil was the first major with specializations. This guide repeats what worked t
 | 5. Audit | Findings, each accepted or rejected | 21 findings, most accepted |
 | 6. Build | Small trees in the app | `src/data/civilSpecializations.ts` |
 | 7. Test | All checks pass | Data, layout and browser |
-| 8. Explain in writing | `EXPLANATION.md` | 144 links with a reason |
+| 8. Explain in writing | `EXPLANATION.md` | 145 links with a reason |
 
 ## 1. Find the source
 

@@ -157,7 +157,6 @@ export default {
       ["Nontraditional machining", "cutting with heat, chemicals or electricity", "groover 22.2 Electrochemical Machining Processes"],
       ["Injection molding", "forcing melted plastic into a mold", "groover 10.6 Injection Molding"],
       ["Powder metallurgy", "pressing and heating metal powder", "groover 12.3 Conventional Pressing and Sintering"],
-      ["Heat treatment", "heating and cooling metal to change its strength", "groover 23.5 Heat Treatment Methods and Facilities"],
       ["Surface finishing", "cleaning, plating and coating", "groover 24.3 Plating and Related Processes"],
       ["Welding", "joining metal by melting it together", "ind 8A welding"],
       ["Brazing, soldering and adhesives", "joining parts without melting them", "groover 27.1 Brazing"],

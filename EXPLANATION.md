@@ -1,6 +1,6 @@
 # Why each topic is where it is
 
-This covers all 325 topics and all 522 links: 239 topics and 378 links in the main tree, and 86 topics and 144 links in the specializations.
+This covers all 330 topics and all 531 links: 244 topics and 386 links in the main tree, and 86 topics and 145 links in the specializations.
 
 ## How to read a position
 
@@ -9,7 +9,7 @@ This is about the main tree. The specializations are explained in their own sect
 - **Direction** shows the major. Each major has its own wedge, and majors that share many topics are neighbors.
 - **Distance from the center (the ring)** shows learning order. A topic is always on a ring outside everything it needs. Ring 1 is the innermost and ring 14 the outermost.
 - **The exact spot has no meaning.** A program chose it to shorten links and keep names apart. Two topics being close together does not mean they are related; only a line does.
-- **An outer ring does not mean harder.** 73 topics sit further out than they had to, to make room or shorten links.
+- **An outer ring does not mean harder.** 74 topics sit further out than they had to, to make room or shorten links.
 - **Gray topics** are shared by several majors. They start in the center, but later ones reach into the wedges.
 
 ## How to read a link
@@ -25,9 +25,6 @@ Check these first. They are the ones easiest to argue against:
 - **Algebra and Trigonometry → Discrete Mathematics:** it uses the same symbolic reasoning, though little actual trigonometry.
 - **Units and Measurement → Water Cycle:** it is a balance of volumes, needing only consistent units.
 - **Highway Capacity and Level of Service → Walking and Cycling Design** (Transportation): paths can be graded for service in a similar way.
-- **Road Cross-Sections → Signs and Pavement Markings** (Transportation): markings divide the width into lanes, though signs depend on it less.
-- **Groundwater Flow → Drilling and Sampling** (Geotechnical): water levels are recorded while drilling, though little theory is needed.
-- **Rock Classification → Ground Anchors and Soil Nails** (Geotechnical): some are fixed in rock, but not all.
 - **Reinforced Concrete Design → Masonry Design** (Structural): reinforced masonry is designed in a similar way, though plain masonry is not.
 - **Vibrations → Moving and Impact Loads** (Structural): it explains why a sudden load has a larger effect.
 
@@ -39,7 +36,7 @@ Check these first. They are the ones easiest to argue against:
 
 **Atoms and Bonding**, ring 1. Starting point, needs nothing first.
 
-**Types of Cost**, ring 1. Starting point, needs nothing first.
+**Communication and Teamwork**, ring 1. Starting point, needs nothing first.
 
 **Vectors**, ring 2. Must be outside Algebra and Trigonometry (ring 1).
 - After **Algebra and Trigonometry**: splitting a vector into parts uses sine and cosine.
@@ -50,33 +47,37 @@ Check these first. They are the ones easiest to argue against:
 **Probability**, ring 2. Must be outside Algebra and Trigonometry (ring 1).
 - After **Algebra and Trigonometry**: chances are combined with fractions and formulas.
 
-**Temperature and Gases**, ring 2. Must be outside Units and Measurement (ring 1).
-- After **Units and Measurement**: temperature must be absolute and units must match.
-- After **Algebra and Trigonometry**: the gas law is rearranged to find an unknown.
-
 **Chemical Reactions**, ring 2. Must be outside Atoms and Bonding (ring 1).
 - After **Atoms and Bonding**: a reaction rearranges atoms and bonds.
 - After **Algebra and Trigonometry**: balancing is solving for unknown amounts.
 
 **Basic Biology**, ring 2. Starting point, needs nothing first. Ring 1 was allowed; the layout moved it out to make room or shorten links.
 
+**Material Properties**, ring 2. Must be outside Units and Measurement (ring 1).
+- After **Units and Measurement**: strength and stiffness are measured quantities.
+
 **Programming Basics**, ring 2. Starting point, needs nothing first. Ring 1 was allowed; the layout moved it out to make room or shorten links.
+
+**Types of Cost**, ring 2. Starting point, needs nothing first. Ring 1 was allowed; the layout moved it out to make room or shorten links.
 
 **Codes of Ethics**, ring 2. Starting point, needs nothing first. Ring 1 was allowed; the layout moved it out to make room or shorten links.
 
 **Public Safety**, ring 2. Starting point, needs nothing first. Ring 1 was allowed; the layout moved it out to make room or shorten links.
 
-**Engineering Drawing**, ring 2. Must be outside Units and Measurement (ring 1).
-- After **Units and Measurement**: every dimension on a drawing needs a unit and precision.
+**Contracts and Intellectual Property**, ring 2. Starting point, needs nothing first. Ring 1 was allowed; the layout moved it out to make room or shorten links.
 
 **Linear Algebra** (core), ring 3. Must be outside Vectors (ring 2).
 - After **Vectors**: matrices extend the idea of a vector to many numbers at once.
 
+**Multivariable Calculus**, ring 3. Must be outside Calculus (ring 2).
+- After **Calculus**: it repeats derivatives and integrals for several variables.
+- After **Vectors**: positions and slopes in 3D are written as vectors.
+
 **Differential Equations** (core), ring 3. Must be outside Calculus (ring 2).
 - After **Calculus**: the equations are built from derivatives and solved by integrating.
 
-**Discrete Mathematics**, ring 3. Must be outside Algebra and Trigonometry (ring 1). Ring 2 was allowed; the layout moved it out to make room or shorten links.
-- After **Algebra and Trigonometry**: it uses the same symbolic reasoning, though little actual trigonometry. *(weak link)*
+**Complex Numbers**, ring 3. Must be outside Algebra and Trigonometry (ring 1). Ring 2 was allowed; the layout moved it out to make room or shorten links.
+- After **Algebra and Trigonometry**: they come from solving equations and are drawn with angles.
 
 **Statistics** (core), ring 3. Must be outside Probability (ring 2).
 - After **Probability**: distributions describe how likely results are.
@@ -87,91 +88,95 @@ Check these first. They are the ones easiest to argue against:
 - After **Vectors**: velocity has a direction.
 - After **Calculus**: velocity and acceleration are derivatives.
 
+**Temperature and Gases**, ring 3. Must be outside Units and Measurement (ring 1). Ring 2 was allowed; the layout moved it out to make room or shorten links.
+- After **Units and Measurement**: temperature must be absolute and units must match.
+- After **Algebra and Trigonometry**: the gas law is rearranged to find an unknown.
+
 **General Chemistry** (core), ring 3. Must be outside Chemical Reactions (ring 2).
 - After **Chemical Reactions**: acids, equilibrium and batteries are all kinds of reactions.
 
-**Material Properties**, ring 3. Must be outside Units and Measurement (ring 1). Ring 2 was allowed; the layout moved it out to make room or shorten links.
-- After **Units and Measurement**: strength and stiffness are measured quantities.
-- After **Atoms and Bonding**: bonding explains why properties differ.
+**Materials Science** (core), ring 3. Must be outside Material Properties (ring 2).
+- After **Material Properties**: it explains the properties already measured.
+- After **Atoms and Bonding**: bonds and atoms explain the structure of a material.
 
-**Fluid Properties**, ring 3. Must be outside Units and Measurement (ring 1). Ring 2 was allowed; the layout moved it out to make room or shorten links.
-- After **Units and Measurement**: density and viscosity are measured quantities.
+**Engineering Design**, ring 3. Must be outside Public Safety (ring 2).
+- After **Communication and Teamwork**: designs are made in teams and must be explained to others.
+- After **Public Safety**: codes and standards limit what a design may be.
 
-**Time Value of Money**, ring 3. Must be outside Algebra and Trigonometry (ring 1). Ring 2 was allowed; the layout moved it out to make room or shorten links.
-- After **Algebra and Trigonometry**: interest formulas are rearranged exponentials.
+**Engineering Drawing**, ring 3. Must be outside Units and Measurement (ring 1). Ring 2 was allowed; the layout moved it out to make room or shorten links.
+- After **Units and Measurement**: every dimension on a drawing needs a unit and precision.
 
-**Contracts and Intellectual Property**, ring 3. Must be outside Codes of Ethics (ring 2).
-- After **Codes of Ethics**: agreements rest on the duties and honesty in the codes.
-
-**Professional Practice** (core), ring 3. Must be outside Codes of Ethics (ring 2).
-- After **Codes of Ethics**: professional duties start from the codes.
-- After **Public Safety**: protecting the public is the first duty.
-
-**Complex Numbers**, ring 4. Must be outside Algebra and Trigonometry (ring 1). Ring 2 was allowed; the layout moved it out to make room or shorten links. Shared topic, drawn on the Electrical and Computer side.
-- After **Algebra and Trigonometry**: they come from solving equations and are drawn with angles.
-
-**Regression**, ring 4. Must be outside Statistics (ring 3). Shared topic, drawn on the Software side.
+**Regression**, ring 4. Must be outside Statistics (ring 3). Shared topic, drawn on the Chemical side.
 - After **Statistics**: judging a fit relies on averages, spread and error.
 
-**Measurement Uncertainty**, ring 4. Must be outside Statistics (ring 3). Shared topic, drawn on the Electrical and Computer side.
-- After **Statistics**: random error is described with averages and spread.
-- After **Units and Measurement**: precision depends on units and significant figures.
-
-**Newton's Laws**, ring 4. Must be outside Kinematics (ring 3). Shared topic, drawn on the Mechanical side.
+**Newton's Laws**, ring 4. Must be outside Kinematics (ring 3). Shared topic, drawn on the Civil side.
 - After **Kinematics**: you must be able to describe motion before explaining what changes it.
 
-**Materials Science** (core), ring 4. Must be outside Material Properties (ring 3). Shared topic, drawn on the Civil side.
-- After **Material Properties**: it explains the properties already measured.
-- After **General Chemistry**: structure and phase changes come from chemistry.
+**Time Value of Money**, ring 4. Must be outside Algebra and Trigonometry (ring 1). Ring 2 was allowed; the layout moved it out to make room or shorten links. Shared topic, drawn on the Chemical side.
+- After **Algebra and Trigonometry**: interest formulas are rearranged exponentials.
 
-**Engineering Economics** (core), ring 4. Must be outside Time Value of Money (ring 3). Shared topic, drawn on the Industrial and Systems side.
-- After **Time Value of Money**: costs at different dates must be converted to compare them.
-- After **Types of Cost**: you must know which costs matter.
+**Professional Practice** (core), ring 4. Must be outside Codes of Ethics (ring 2). Ring 3 was allowed; the layout moved it out to make room or shorten links. Shared topic, drawn on the Mechanical side.
+- After **Codes of Ethics**: professional duties start from the codes.
 
-**Numerical Methods**, ring 5. Must be outside Functions and Control Flow (ring 4). Shared topic, drawn on the Software side.
+**Numerical Methods**, ring 5. Must be outside Functions and Control Flow (ring 4). Shared topic, drawn on the Electrical and Computer side.
 - After **Differential Equations**: many methods step through a differential equation.
 - After **Linear Algebra**: large problems become systems of matrix equations.
 - After **Functions and Control Flow**: the methods are loops run on a computer.
 
-**Hypothesis Testing**, ring 5. Must be outside Statistics (ring 3). Ring 4 was allowed; the layout moved it out to make room or shorten links. Shared topic, drawn on the Chemical side.
-- After **Statistics**: the test compares a result with a statistical distribution.
+**Discrete Mathematics**, ring 5. Must be outside Algebra and Trigonometry (ring 1). Ring 2 was allowed; the layout moved it out to make room or shorten links. Shared topic, drawn on the Software side.
+- After **Algebra and Trigonometry**: it uses the same symbolic reasoning, though little actual trigonometry. *(weak link)*
 
 **Work and Energy**, ring 5. Must be outside Newton's Laws (ring 4). Shared topic, drawn on the Mechanical side.
 - After **Newton's Laws**: work is force acting over a distance.
 
-**Corrosion**, ring 5. Must be outside Materials Science (ring 4). Shared topic, drawn on the Civil side.
+**Corrosion**, ring 5. Must be outside Materials Science (ring 3). Ring 4 was allowed; the layout moved it out to make room or shorten links. Shared topic, drawn on the Environmental side.
 - After **Materials Science**: it is a chemical attack that depends on the metal's structure.
+- After **General Chemistry**: rusting is oxidation, and it works like a galvanic cell.
 
-**Fluid Statics**, ring 5. Must be outside Newton's Laws (ring 4). Shared topic, drawn on the Civil side.
-- After **Fluid Properties**: pressure depends on density.
-- After **Newton's Laws**: a still fluid has balanced forces.
+**Fluid Properties**, ring 5. Must be outside Newton's Laws (ring 4). Shared topic, drawn on the Civil side.
+- After **Newton's Laws**: weight, pressure and viscosity are all described with forces.
 
-**Multivariable Calculus**, ring 6. Must be outside Calculus (ring 2). Ring 3 was allowed; the layout moved it out to make room or shorten links. Shared topic, drawn on the Electrical and Computer side.
-- After **Calculus**: it repeats derivatives and integrals for several variables.
-- After **Vectors**: positions and slopes in 3D are written as vectors.
+**Measurement Uncertainty**, ring 6. Must be outside Statistics (ring 3). Ring 4 was allowed; the layout moved it out to make room or shorten links. Shared topic, drawn on the Software side.
+- After **Statistics**: random error is described with averages and spread.
+- After **Units and Measurement**: precision depends on units and significant figures.
 
 **Electricity and Magnetism** (core), ring 6. Must be outside Work and Energy (ring 5). Shared topic, drawn on the Electrical and Computer side.
 - After **Work and Energy**: voltage is energy per unit of charge, and charges exert forces.
 
-**Bernoulli's Equation**, ring 6. Must be outside Work and Energy (ring 5). Shared topic, drawn on the Civil side.
-- After **Fluid Properties**: density appears in every term.
-- After **Work and Energy**: the equation is conservation of energy.
-
-**Laws of Thermodynamics**, ring 6. Must be outside Work and Energy (ring 5). Shared topic, drawn on the Mechanical side.
+**Laws of Thermodynamics**, ring 6. Must be outside Work and Energy (ring 5). Shared topic, drawn on the Civil side.
 - After **Temperature and Gases**: gases are the standard working substance.
 - After **Work and Energy**: the first law is conservation of energy.
 
-**Fluid Mechanics** (core), ring 7. Must be outside Bernoulli's Equation (ring 6). Shared topic, drawn on the Civil side.
-- After **Fluid Statics**: pressure at rest is the starting case.
-- After **Bernoulli's Equation**: moving flow is analyzed with this energy balance.
+**Engineering Economics** (core), ring 6. Must be outside Time Value of Money (ring 4). Ring 5 was allowed; the layout moved it out to make room or shorten links. Shared topic, drawn on the Chemical side.
+- After **Time Value of Money**: costs at different dates must be converted to compare them.
+- After **Types of Cost**: you must know which costs matter.
+
+**Hypothesis Testing**, ring 7. Must be outside Statistics (ring 3). Ring 4 was allowed; the layout moved it out to make room or shorten links. Shared topic, drawn on the Chemical side.
+- After **Statistics**: the test compares a result with a statistical distribution.
+
+**Fluid Statics**, ring 7. Must be outside Centroids and Moments of Inertia (ring 6). Shared topic, drawn on the Civil side.
+- After **Fluid Properties**: pressure depends on density.
+- After **Centroids and Moments of Inertia**: the water force on a wall is found with the center and inertia of its area.
 
 **Thermodynamics** (core), ring 7. Must be outside Laws of Thermodynamics (ring 6). Shared topic, drawn on the Mechanical side.
 - After **Laws of Thermodynamics**: every machine or process is analyzed with these laws.
 
-**Pipe Flow**, ring 11. Must be outside Fluid Mechanics (ring 7). Ring 8 was allowed; the layout moved it out to make room or shorten links. Shared topic, drawn on the Environmental side.
+**Waves and Quantum Basics**, ring 8. Must be outside Electricity and Magnetism (ring 6). Ring 7 was allowed; the layout moved it out to make room or shorten links. Shared topic, drawn on the Electrical and Computer side.
+- After **Electricity and Magnetism**: light is an electric and magnetic wave, and electrons are held by electric force.
+
+**Bernoulli's Equation**, ring 8. Must be outside Fluid Statics (ring 7). Shared topic, drawn on the Civil side.
+- After **Work and Energy**: the equation is conservation of energy.
+- After **Fluid Statics**: pressure and height already trade places in a still fluid.
+
+**Fluid Mechanics** (core), ring 9. Must be outside Bernoulli's Equation (ring 8). Shared topic, drawn on the Civil side.
+- After **Bernoulli's Equation**: moving flow is analyzed with this energy balance.
+- After **Multivariable Calculus**: speed and pressure change in space, so slopes in several directions are used.
+- After **Impulse and Momentum**: the force of a jet comes from its change in momentum.
+
+**Pipe Flow**, ring 10. Must be outside Fluid Mechanics (ring 9). Shared topic, drawn on the Environmental side.
 - After **Fluid Mechanics**: friction loss depends on smooth or turbulent flow.
 
-**Pumps**, ring 12. Must be outside Pipe Flow (ring 11). Shared topic, drawn on the Environmental side.
+**Pumps**, ring 12. Must be outside Pipe Flow (ring 10). Ring 11 was allowed; the layout moved it out to make room or shorten links. Shared topic, drawn on the Environmental side.
 - After **Pipe Flow**: a pump must overcome the losses in the pipes.
 
 
@@ -180,21 +185,23 @@ Check these first. They are the ones easiest to argue against:
 **Functions and Control Flow**, ring 4. Ring 4 is the first ring for major topics.
 - After **Programming Basics**: decisions and loops act on basic variables and instructions.
 
-**Algorithm Efficiency**, ring 5. Must be outside Functions and Control Flow (ring 4).
-- After **Functions and Control Flow**: you count how often loops run.
-- After **Discrete Mathematics**: growth is expressed by counting.
+**Usability**, ring 4. Starting point, needs nothing first.
 
 **Requirements**, ring 5. Starting point, needs nothing first. Ring 4 was allowed; the layout moved it out to make room or shorten links.
 
-**Data Structures**, ring 6. Must be outside Functions and Control Flow (ring 4). Ring 5 was allowed; the layout moved it out to make room or shorten links.
+**Machine Learning**, ring 5. Must be outside Regression (ring 4).
+- After **Regression**: fitting a line is the simplest learning model.
+- After **Linear Algebra**: data and models are stored as matrices.
+- After **Multivariable Calculus**: training follows slopes in many variables.
+- After **Functions and Control Flow**: training repeats the same steps in a loop.
+
+**Data Structures**, ring 6. Must be outside Discrete Mathematics (ring 5).
 - After **Functions and Control Flow**: structures are built and searched with loops and functions.
 - After **Discrete Mathematics**: trees and sets are discrete mathematics.
 
-**Version Control**, ring 6. Ring 4 is the first ring for major topics. Ring 4 was allowed; the layout moved it out to make room or shorten links.
-- After **Programming Basics**: it is used to track code you have written.
-
-**Usability**, ring 6. Must be outside Requirements (ring 5).
-- After **Requirements**: you must know the users and their goals first.
+**Algorithm Efficiency**, ring 6. Must be outside Discrete Mathematics (ring 5).
+- After **Functions and Control Flow**: you count how often loops run.
+- After **Discrete Mathematics**: growth is expressed by counting.
 
 **Development Processes**, ring 6. Must be outside Requirements (ring 5).
 - After **Requirements**: every process is organized around delivering requirements.
@@ -206,8 +213,8 @@ Check these first. They are the ones easiest to argue against:
 **Computer Networks** (core), ring 7. Ring 4 is the first ring for major topics. Ring 4 was allowed; the layout moved it out to make room or shorten links.
 - After **Programming Basics**: programs are what send and receive data over a network.
 
-**Unit Testing**, ring 7. Must be outside Functions and Control Flow (ring 4). Ring 5 was allowed; the layout moved it out to make room or shorten links.
-- After **Functions and Control Flow**: a unit test checks one function.
+**Version Control**, ring 7. Ring 4 is the first ring for major topics. Ring 4 was allowed; the layout moved it out to make room or shorten links.
+- After **Programming Basics**: it is used to track code you have written.
 
 **Design Principles and Patterns**, ring 7. Must be outside Functions and Control Flow (ring 4). Ring 5 was allowed; the layout moved it out to make room or shorten links.
 - After **Functions and Control Flow**: patterns organize functions and decisions.
@@ -215,134 +222,138 @@ Check these first. They are the ones easiest to argue against:
 **Network Security**, ring 8. Must be outside Computer Networks (ring 7).
 - After **Computer Networks**: you must know how traffic flows before protecting it.
 
-**Software Modeling**, ring 8. Must be outside Requirements (ring 5). Ring 6 was allowed; the layout moved it out to make room or shorten links.
-- After **Requirements**: the model describes the system the requirements ask for.
+**Unit Testing**, ring 8. Must be outside Functions and Control Flow (ring 4). Ring 5 was allowed; the layout moved it out to make room or shorten links.
+- After **Functions and Control Flow**: a unit test checks one function.
 
-**Continuous Integration**, ring 8. Must be outside Unit Testing (ring 7).
-- After **Version Control**: each saved change starts the process.
-- After **Unit Testing**: the process runs the tests.
-
-**Machine Learning**, ring 8. Must be outside Algorithms (ring 7).
-- After **Algorithms**: training is an algorithm run on data.
-- After **Regression**: fitting a line is the simplest learning model.
-- After **Linear Algebra**: data and models are stored as matrices.
-- After **Multivariable Calculus**: training follows slopes in many variables.
+**Artificial Intelligence**, ring 8. Must be outside Algorithms (ring 7).
+- After **Algorithms**: finding a plan is a search through a graph.
+- After **Machine Learning**: modern language and image programs are trained models.
 
 **Databases**, ring 9. Must be outside Data Structures (ring 6). Ring 7 was allowed; the layout moved it out to make room or shorten links.
 - After **Data Structures**: indexes and tables are large data structures.
 
-**Software Testing** (core), ring 9. Must be outside Unit Testing (ring 7). Ring 8 was allowed; the layout moved it out to make room or shorten links.
+**Software Testing** (core), ring 9. Must be outside Unit Testing (ring 8).
 - After **Unit Testing**: larger tests build on small automatic checks.
 
-**Software Design** (core), ring 9. Must be outside Software Modeling (ring 8).
+**Software Modeling**, ring 9. Must be outside Design Principles and Patterns (ring 7). Ring 8 was allowed; the layout moved it out to make room or shorten links.
+- After **Requirements**: the model describes the system the requirements ask for.
+- After **Design Principles and Patterns**: patterns are drawn and discussed as models.
+
+**Continuous Integration**, ring 9. Must be outside Unit Testing (ring 8).
+- After **Version Control**: each saved change starts the process.
+- After **Unit Testing**: the process runs the tests.
+
+**Software Design** (core), ring 10. Must be outside Software Modeling (ring 9).
 - After **Software Modeling**: a design is worked out as a model.
-- After **Design Principles and Patterns**: good splits follow known principles.
-
-**Deployment and Operations**, ring 9. Must be outside Continuous Integration (ring 8).
-- After **Continuous Integration**: releases come out of the automated build.
-- After **Computer Networks**: running systems are reached over a network.
-
-**Operating Systems**, ring 10. Must be outside Computer Architecture (ring 9).
-- After **Computer Architecture**: it manages the processor and memory directly.
-- After **Algorithms**: scheduling and memory management are algorithms.
-
-**Software Architecture** (core), ring 10. Must be outside Software Design (ring 9).
-- After **Software Design**: it is design at the scale of whole systems.
-- After **Databases**: storing data is a major choice.
-- After **Computer Networks**: parts communicate over networks.
 
 **Code Quality and Review**, ring 10. Must be outside Software Testing (ring 9).
 - After **Design Principles and Patterns**: reviews judge code against design principles.
 - After **Software Testing**: automatic tests are part of quality.
 
-**Software Maintenance**, ring 10. Must be outside Software Design (ring 9).
+**Deployment and Operations**, ring 10. Must be outside Continuous Integration (ring 9).
+- After **Continuous Integration**: releases come out of the automated build.
+
+**Operating Systems**, ring 11. Must be outside Computer Architecture (ring 10).
+- After **Computer Architecture**: it manages the processor and memory directly.
+- After **Data Structures**: the system keeps its tasks and memory in queues, lists and tables.
+
+**Software Architecture** (core), ring 11. Must be outside Software Design (ring 10).
+- After **Software Design**: it is design at the scale of whole systems.
+- After **Databases**: storing data is a major choice.
+- After **Computer Networks**: parts communicate over networks.
+
+**Software Maintenance**, ring 11. Must be outside Software Design (ring 10).
 - After **Software Design**: safe changes require understanding the design.
 - After **Software Testing**: tests show whether a change broke something.
 - After **Version Control**: history shows what changed and why.
 
-**Software Security** (core), ring 10. Must be outside Software Design (ring 9).
+**Software Security** (core), ring 11. Must be outside Software Design (ring 10).
 - After **Software Design**: security has to be designed in.
 - After **Network Security**: many attacks arrive over the network.
+- After **Databases**: injection attacks go through database queries.
 
-**Concurrency**, ring 11. Must be outside Operating Systems (ring 10).
+**Concurrency**, ring 12. Must be outside Operating Systems (ring 11).
 - After **Operating Systems**: threads and processes are provided by the operating system.
 
 
 ## Electrical and Computer
 
-**Boolean Logic**, ring 4. Must be outside Discrete Mathematics (ring 3).
-- After **Discrete Mathematics**: it is the logic part of discrete mathematics.
+**Boolean Logic**, ring 4. Starting point, needs nothing first.
 
-**Fourier Analysis**, ring 5. Must be outside Complex Numbers (ring 4).
+**Fourier Analysis**, ring 5. Must be outside Complex Numbers (ring 3). Ring 4 was allowed; the layout moved it out to make room or shorten links.
 - After **Calculus**: wave amounts are found by integrating.
 - After **Complex Numbers**: waves are written compactly as complex numbers.
 
-**Laplace Transforms**, ring 5. Must be outside Complex Numbers (ring 4).
+**Laplace Transforms**, ring 5. Must be outside Differential Equations (ring 3). Ring 4 was allowed; the layout moved it out to make room or shorten links.
 - After **Differential Equations**: its purpose is to solve these equations.
 - After **Complex Numbers**: the transform variable is complex.
 
-**State Machines**, ring 5. Must be outside Boolean Logic (ring 4).
-- After **Boolean Logic**: gates decide the next state.
+**Signals and Systems** (core), ring 6. Must be outside Fourier Analysis (ring 5).
+- After **Fourier Analysis**: it describes a signal by its frequencies.
+- After **Laplace Transforms**: it describes how a system responds.
 
 **Feedback**, ring 6. Must be outside Laplace Transforms (ring 5).
 - After **Laplace Transforms**: loops are analyzed with transfer functions.
 
+**State Machines**, ring 6. Must be outside Boolean Logic (ring 4). Ring 5 was allowed; the layout moved it out to make room or shorten links.
+- After **Boolean Logic**: gates decide the next state.
+
 **DC Circuits**, ring 7. Must be outside Electricity and Magnetism (ring 6).
 - After **Electricity and Magnetism**: voltage and current are defined there.
-
-**Semiconductors**, ring 7. Must be outside Electricity and Magnetism (ring 6).
-- After **Electricity and Magnetism**: fields move the charges in a junction.
-- After **Material Properties**: conductivity is the property being controlled.
-
-**Signals and Systems** (core), ring 7. Must be outside Fourier Analysis (ring 5). Ring 6 was allowed; the layout moved it out to make room or shorten links.
-- After **Fourier Analysis**: it describes a signal by its frequencies.
-- After **Laplace Transforms**: it describes how a system responds.
 
 **Electromagnetic Waves**, ring 7. Must be outside Electricity and Magnetism (ring 6).
 - After **Electricity and Magnetism**: waves come from linked electric and magnetic fields.
 - After **Multivariable Calculus**: the field equations use derivatives in space.
 
-**Digital Systems** (core), ring 7. Must be outside State Machines (ring 5). Ring 6 was allowed; the layout moved it out to make room or shorten links.
-- After **State Machines**: larger hardware combines logic with memory.
+**Communications** (core), ring 7. Must be outside Signals and Systems (ring 6).
+- After **Signals and Systems**: modulation shifts a signal's frequency.
+- After **Statistics**: noise is described with the normal distribution.
 
 **AC Circuits and Phasors**, ring 8. Must be outside DC Circuits (ring 7).
 - After **DC Circuits**: AC circuits obey the same circuit laws.
 - After **Complex Numbers**: a phasor is a complex number.
 
+**Digital Signal Processing**, ring 8. Must be outside Signals and Systems (ring 6). Ring 7 was allowed; the layout moved it out to make room or shorten links.
+- After **Signals and Systems**: digital filters copy ideas from continuous signals.
+- After **Functions and Control Flow**: a digital filter is a loop over samples.
+
 **Stability**, ring 8. Must be outside Feedback (ring 6). Ring 7 was allowed; the layout moved it out to make room or shorten links.
 - After **Feedback**: feedback is what can make a system unstable.
 
-**Communications** (core), ring 8. Must be outside Signals and Systems (ring 7).
-- After **Signals and Systems**: modulation shifts a signal's frequency.
-- After **Probability**: noise is random.
-
-**Programmable Logic**, ring 8. Must be outside Digital Systems (ring 7).
-- After **Digital Systems**: you load a digital design onto the chip.
+**Digital Systems** (core), ring 8. Must be outside State Machines (ring 6). Ring 7 was allowed; the layout moved it out to make room or shorten links.
+- After **State Machines**: larger hardware combines logic with memory.
 
 **Equivalent Circuits**, ring 9. Must be outside DC Circuits (ring 7). Ring 8 was allowed; the layout moved it out to make room or shorten links.
 - After **DC Circuits**: the equivalent is found with Ohm's and Kirchhoff's laws.
 
-**Digital Signal Processing**, ring 9. Must be outside Signals and Systems (ring 7). Ring 8 was allowed; the layout moved it out to make room or shorten links.
-- After **Signals and Systems**: digital filters copy ideas from continuous signals.
+**Semiconductors**, ring 9. Must be outside Waves and Quantum Basics (ring 8).
+- After **Atoms and Bonding**: electrons shared in bonds are what doping changes.
+- After **Waves and Quantum Basics**: energy bands come from how electrons behave as waves.
 
-**Computer Architecture** (core), ring 9. Must be outside Digital Systems (ring 7). Ring 8 was allowed; the layout moved it out to make room or shorten links.
-- After **Digital Systems**: a processor is a large digital system.
-- After **Programming Basics**: its job is to run program instructions.
+**Control Systems** (core), ring 9. Must be outside Stability (ring 8).
+- After **Stability**: a controller is useless if the system is unstable.
+- After **Linear Algebra**: state-space models describe a system with matrices.
+
+**Programmable Logic**, ring 9. Must be outside Digital Systems (ring 8).
+- After **Digital Systems**: you load a digital design onto the chip.
+- After **Programming Basics**: the design is written as code.
 
 **Circuit Analysis** (core), ring 10. Must be outside Equivalent Circuits (ring 9).
 - After **Equivalent Circuits**: simplifying a circuit is a main tool.
 - After **AC Circuits and Phasors**: AC analysis is half of the subject.
+- After **Differential Equations**: capacitors and inductors make the circuit follow a differential equation.
 
-**Control Systems** (core), ring 10. Must be outside Stability (ring 8). Ring 9 was allowed; the layout moved it out to make room or shorten links.
-- After **Stability**: a controller is useless if the system is unstable.
-- After **Linear Algebra**: state-space models describe a system with matrices.
+**PID Control**, ring 10. Must be outside Control Systems (ring 9).
+- After **Control Systems**: it is a specific type of controller.
+- After **Functions and Control Flow**: a digital controller repeats its calculation in a loop.
+
+**Computer Architecture** (core), ring 10. Must be outside Digital Systems (ring 8). Ring 9 was allowed; the layout moved it out to make room or shorten links.
+- After **Digital Systems**: a processor is a large digital system.
+- After **Functions and Control Flow**: loops and decisions are what branch instructions carry out.
 
 **Diodes and Transistors**, ring 11. Must be outside Circuit Analysis (ring 10).
 - After **Semiconductors**: they are made from semiconductor junctions.
 - After **Circuit Analysis**: they only do something useful inside a circuit.
-
-**PID Control**, ring 11. Must be outside Control Systems (ring 10).
-- After **Control Systems**: it is a specific type of controller.
 
 **Sensors and Instrumentation**, ring 11. Must be outside Circuit Analysis (ring 10).
 - After **Circuit Analysis**: most sensors output a small electrical signal.
@@ -351,9 +362,6 @@ Check these first. They are the ones easiest to argue against:
 **Three-Phase Power**, ring 11. Must be outside Circuit Analysis (ring 10).
 - After **Circuit Analysis**: it is three AC circuits analyzed together.
 
-**Transformers**, ring 11. Must be outside Circuit Analysis (ring 10).
-- After **Circuit Analysis**: they are analyzed as coupled AC circuits.
-
 **Transmission Lines**, ring 11. Must be outside Circuit Analysis (ring 10).
 - After **Electromagnetic Waves**: signals on a line behave as waves.
 - After **Circuit Analysis**: the line is modeled as many small circuits.
@@ -361,32 +369,36 @@ Check these first. They are the ones easiest to argue against:
 **Amplifiers**, ring 12. Must be outside Diodes and Transistors (ring 11).
 - After **Diodes and Transistors**: an amplifier is built from transistors.
 
+**Transformers**, ring 12. Must be outside Three-Phase Power (ring 11).
+- After **Three-Phase Power**: power transformers are connected in three-phase groups.
+
 **Motors and Generators**, ring 12. Must be outside Three-Phase Power (ring 11).
 - After **Three-Phase Power**: most large motors run on three-phase supply.
 
 **Embedded Systems**, ring 12. Must be outside Sensors and Instrumentation (ring 11).
 - After **Computer Architecture**: you work close to the processor.
 - After **Sensors and Instrumentation**: the device reads the world through sensors.
-- After **Functions and Control Flow**: its program is a loop with decisions.
 
 **Electronics** (core), ring 13. Must be outside Amplifiers (ring 12).
 - After **Amplifiers**: most useful circuits combine amplifier stages.
 
-**Power Systems** (core), ring 13. Must be outside Motors and Generators (ring 12).
+**Power Systems** (core), ring 13. Must be outside Transformers (ring 12).
 - After **Transformers**: grids change voltage for transmission.
 - After **Motors and Generators**: generators supply the grid and motors load it.
 
 **Power Electronics**, ring 14. Must be outside Electronics (ring 13).
 - After **Electronics**: it uses electronic devices as fast switches.
+- After **Transformers**: many converters use a transformer to change voltage and isolate.
+- After **Fourier Analysis**: switching makes harmonics, which are found with Fourier series.
 
 
 ## Mechanical
 
-**Tolerances and Fits**, ring 4. Ring 4 is the first ring for major topics.
-- After **Engineering Drawing**: tolerances are written on drawings.
-
 **Force Systems**, ring 5. Must be outside Newton's Laws (ring 4).
 - After **Newton's Laws**: it applies Newton's idea of force to many forces at once.
+
+**Tolerances and Fits**, ring 5. Must be outside Engineering Drawing (ring 3). Ring 4 was allowed; the layout moved it out to make room or shorten links.
+- After **Engineering Drawing**: tolerances are written on drawings.
 
 **Equilibrium**, ring 6. Must be outside Force Systems (ring 5).
 - After **Force Systems**: you add up the forces and set the total to zero.
@@ -394,96 +406,100 @@ Check these first. They are the ones easiest to argue against:
 **Centroids and Moments of Inertia**, ring 6. Must be outside Force Systems (ring 5).
 - After **Force Systems**: a spread-out load is replaced by one force at its center.
 
-**Statics** (core), ring 7. Must be outside Equilibrium (ring 6).
-- After **Equilibrium**: finding supports is its central method.
-- After **Centroids and Moments of Inertia**: distributed loads and shapes need centers and inertia.
-
-**Impulse and Momentum**, ring 7. Must be outside Newton's Laws (ring 4). Ring 5 was allowed; the layout moved it out to make room or shorten links.
+**Impulse and Momentum**, ring 6. Must be outside Newton's Laws (ring 4). Ring 5 was allowed; the layout moved it out to make room or shorten links.
 - After **Newton's Laws**: it is Newton's second law applied over a period of time.
 
-**Conduction**, ring 7. Must be outside Laws of Thermodynamics (ring 6).
-- After **Laws of Thermodynamics**: heat flows from hot to cold.
-- After **Differential Equations**: temperature over time follows a differential equation.
+**Statics** (core), ring 7. Must be outside Equilibrium (ring 6).
+- After **Equilibrium**: finding supports is its central method.
+
+**Rigid Body Motion**, ring 7. Must be outside Centroids and Moments of Inertia (ring 6).
+- After **Centroids and Moments of Inertia**: resistance to spin depends on how mass is spread.
 
 **Thermal Radiation**, ring 7. Must be outside Laws of Thermodynamics (ring 6).
 - After **Laws of Thermodynamics**: it is energy transfer driven by temperature, and it must obey the energy balance.
+
+**Dynamics** (core), ring 8. Must be outside Rigid Body Motion (ring 7).
+- After **Rigid Body Motion**: real parts move and rotate together.
+- After **Work and Energy**: energy methods solve many motion problems faster.
+- After **Impulse and Momentum**: collisions are solved with momentum.
 
 **Stress and Strain**, ring 8. Must be outside Statics (ring 7).
 - After **Statics**: internal force comes from a balance of external forces.
 - After **Material Properties**: stiffness links stress to strain.
 
-**Convection**, ring 8. Must be outside Conduction (ring 7).
-- After **Conduction**: heat first conducts into the fluid.
-- After **Fluid Mechanics**: the fluid's motion carries the heat away.
-
-**Power Cycles**, ring 8. Must be outside Thermodynamics (ring 7).
-- After **Thermodynamics**: a cycle is a chain of thermodynamic processes.
+**Conduction**, ring 8. Must be outside Laws of Thermodynamics (ring 6). Ring 7 was allowed; the layout moved it out to make room or shorten links.
+- After **Laws of Thermodynamics**: heat flows from hot to cold.
+- After **Differential Equations**: temperature over time follows a differential equation.
 
 **Combustion**, ring 8. Must be outside Thermodynamics (ring 7).
 - After **Thermodynamics**: the heat released is tracked with energy and enthalpy.
 - After **General Chemistry**: burning is a chemical reaction that must be balanced.
 
-**Rigid Body Motion**, ring 9. Must be outside Centroids and Moments of Inertia (ring 6). Ring 7 was allowed; the layout moved it out to make room or shorten links.
-- After **Centroids and Moments of Inertia**: resistance to spin depends on how mass is spread.
+**Vibrations**, ring 9. Must be outside Dynamics (ring 8).
+- After **Dynamics**: a vibration is a repeating motion.
+- After **Differential Equations**: the motion follows a differential equation.
+- After **Linear Algebra**: systems with several masses become matrix equations.
+
+**Mechanisms**, ring 9. Must be outside Rigid Body Motion (ring 7). Ring 8 was allowed; the layout moved it out to make room or shorten links.
+- After **Rigid Body Motion**: each link of a mechanism moves and turns as a rigid body.
 
 **Shear and Bending**, ring 9. Must be outside Stress and Strain (ring 8).
 - After **Stress and Strain**: bending creates stress that varies across a beam.
+- After **Centroids and Moments of Inertia**: bending stress needs the center and inertia of the cross-section.
 
 **Torsion**, ring 9. Must be outside Stress and Strain (ring 8).
 - After **Stress and Strain**: twisting creates shear stress.
+- After **Centroids and Moments of Inertia**: twisting stress needs the polar moment of inertia.
 
-**Heat Transfer** (core), ring 9. Must be outside Convection (ring 8).
-- After **Convection**: fluid cooling is one of its main modes.
-- After **Thermal Radiation**: radiation completes the three modes.
+**Pressure Vessels**, ring 9. Must be outside Stress and Strain (ring 8).
+- After **Fluid Statics**: the load is the pressure of the fluid inside.
+- After **Stress and Strain**: the wall is checked by its stress.
 
-**Compressible Flow**, ring 9. Must be outside Thermodynamics (ring 7). Ring 8 was allowed; the layout moved it out to make room or shorten links.
-- After **Thermodynamics**: density and temperature change with speed.
-- After **Fluid Mechanics**: it extends ordinary flow.
-
-**Dynamics** (core), ring 10. Must be outside Rigid Body Motion (ring 9).
-- After **Rigid Body Motion**: real parts move and rotate together.
-- After **Work and Energy**: energy methods solve many motion problems faster.
-- After **Impulse and Momentum**: collisions are solved with momentum.
+**Joining Methods**, ring 9. Must be outside Stress and Strain (ring 8).
+- After **Stress and Strain**: bolts and welds are sized by the stress in them.
 
 **Mechanics of Materials** (core), ring 10. Must be outside Shear and Bending (ring 9).
 - After **Shear and Bending**: beams are half of the subject.
-- After **Torsion**: shafts are the other main case.
 
-**Heat Exchangers**, ring 10. Must be outside Heat Transfer (ring 9).
-- After **Heat Transfer**: they combine convection and conduction in one device.
+**Combined Stress**, ring 10. Must be outside Shear and Bending (ring 9).
+- After **Shear and Bending**: bending gives one of the stresses to combine.
+- After **Torsion**: twisting gives the shear stress to combine.
 
-**Vibrations**, ring 11. Must be outside Dynamics (ring 10).
-- After **Dynamics**: a vibration is a repeating motion.
-- After **Differential Equations**: the motion follows a differential equation.
+**Convection**, ring 10. Must be outside Fluid Mechanics (ring 9).
+- After **Conduction**: heat first conducts into the fluid.
+- After **Fluid Mechanics**: the fluid's motion carries the heat away.
 
-**Mechanisms**, ring 11. Must be outside Dynamics (ring 10).
-- After **Dynamics**: linkages are connected moving bodies.
+**Compressible Flow**, ring 10. Must be outside Fluid Mechanics (ring 9).
+- After **Thermodynamics**: density and temperature change with speed.
+- After **Fluid Mechanics**: it extends ordinary flow.
 
-**Pressure Vessels**, ring 11. Must be outside Mechanics of Materials (ring 10).
-- After **Mechanics of Materials**: the wall is stretched in two directions at once.
-- After **Fluid Statics**: the load is the pressure of the fluid inside.
-
-**Combined Stress**, ring 11. Must be outside Mechanics of Materials (ring 10).
-- After **Mechanics of Materials**: it combines the separate stresses found earlier.
-
-**Refrigeration and HVAC**, ring 11. Must be outside Heat Transfer (ring 9). Ring 10 was allowed; the layout moved it out to make room or shorten links.
-- After **Thermodynamics**: refrigeration is a cycle run in reverse.
-- After **Heat Transfer**: rooms gain and lose heat.
-
-**Failure and Fatigue**, ring 12. Must be outside Combined Stress (ring 11).
+**Failure and Fatigue**, ring 11. Must be outside Combined Stress (ring 10).
 - After **Combined Stress**: failure is judged from the combined stress.
 - After **Materials Science**: cracks depend on the material's structure.
 
-**Machine Design** (core), ring 13. Must be outside Failure and Fatigue (ring 12).
+**Heat Transfer** (core), ring 11. Must be outside Convection (ring 10).
+- After **Convection**: fluid cooling is one of its main modes.
+- After **Thermal Radiation**: radiation completes the three modes.
+
+**Power Cycles**, ring 11. Must be outside Thermodynamics (ring 7). Ring 8 was allowed; the layout moved it out to make room or shorten links.
+- After **Thermodynamics**: a cycle is a chain of thermodynamic processes.
+
+**Machine Design** (core), ring 12. Must be outside Failure and Fatigue (ring 11).
 - After **Failure and Fatigue**: a part must survive its loads.
-- After **Mechanisms**: a part must produce the right motion.
 - After **Tolerances and Fits**: parts must fit together.
+- After **Mechanics of Materials**: shafts and springs are sized from bending and twisting.
+- After **Dynamics**: flywheels and moving parts carry loads caused by motion.
 
-**Bearings and Gears**, ring 14. Must be outside Machine Design (ring 13).
-- After **Machine Design**: they are standard parts chosen during machine design.
+**Bearings and Gears**, ring 12. Must be outside Failure and Fatigue (ring 11).
+- After **Mechanisms**: gear ratios are about how motion is passed on.
+- After **Failure and Fatigue**: gear teeth and bearings fail after many load cycles.
 
-**Joining Methods**, ring 14. Must be outside Machine Design (ring 13).
-- After **Machine Design**: joints are sized with machine design methods.
+**Heat Exchangers**, ring 12. Must be outside Heat Transfer (ring 11).
+- After **Heat Transfer**: they combine convection and conduction in one device.
+
+**Refrigeration and HVAC**, ring 13. Must be outside Heat Transfer (ring 11). Ring 12 was allowed; the layout moved it out to make room or shorten links.
+- After **Thermodynamics**: refrigeration is a cycle run in reverse.
+- After **Heat Transfer**: rooms gain and lose heat.
 
 
 ## Civil
@@ -492,78 +508,83 @@ Check these first. They are the ones easiest to argue against:
 - After **Algebra and Trigonometry**: angles are turned into distances.
 - After **Units and Measurement**: precision matters in every reading.
 
-**Construction Estimating**, ring 4. Ring 4 is the first ring for major topics.
+**Traffic Flow**, ring 4. Must be outside Statistics (ring 3).
+- After **Statistics**: vehicle arrivals are random.
+
+**Surveying** (core), ring 5. Must be outside Distances and Leveling (ring 4).
+- After **Distances and Leveling**: maps are built from these measurements.
+
+**Construction Estimating**, ring 5. Must be outside Engineering Drawing (ring 3). Ring 4 was allowed; the layout moved it out to make room or shorten links.
 - After **Engineering Drawing**: quantities are measured from drawings.
 - After **Types of Cost**: quantities are multiplied by the right costs.
 
-**Traffic Flow**, ring 5. Must be outside Statistics (ring 3). Ring 4 was allowed; the layout moved it out to make room or shorten links.
-- After **Statistics**: vehicle arrivals are random.
+**Earthwork**, ring 6. Must be outside Surveying (ring 5).
+- After **Surveying**: volumes come from surveyed ground levels.
 
-**Surveying** (core), ring 6. Must be outside Distances and Leveling (ring 4). Ring 5 was allowed; the layout moved it out to make room or shorten links.
-- After **Distances and Leveling**: maps are built from these measurements.
+**Road Geometry**, ring 6. Must be outside Surveying (ring 5).
+- After **Surveying**: a road is fitted to surveyed land.
+- After **Newton's Laws**: a car stays on a curve because of friction and banking.
 
-**Construction Engineering** (core), ring 6. Must be outside Project Management (ring 5).
+**Concrete Materials**, ring 7. Ring 4 is the first ring for major topics. Ring 4 was allowed; the layout moved it out to make room or shorten links.
+- After **Material Properties**: a mix is chosen to reach a target strength.
+
+**Soil Classification**, ring 7. Ring 4 is the first ring for major topics. Ring 4 was allowed; the layout moved it out to make room or shorten links.
+- After **Material Properties**: soils are sorted by measured properties.
+
+**Transportation Engineering** (core), ring 7. Must be outside Road Geometry (ring 6).
+- After **Road Geometry**: safe geometry is one half.
+- After **Traffic Flow**: capacity is the other half.
+
+**Construction Engineering** (core), ring 7. Must be outside Project Management (ring 6).
 - After **Construction Estimating**: a job starts with an estimate.
 - After **Project Management**: the work is run as a project.
 - After **Contracts and Intellectual Property**: builders and owners are bound by contracts.
 
-**Soil Classification**, ring 7. Must be outside Material Properties (ring 3). Ring 4 was allowed; the layout moved it out to make room or shorten links.
-- After **Material Properties**: soils are sorted by measured properties.
-
-**Earthwork**, ring 7. Must be outside Surveying (ring 6).
-- After **Surveying**: volumes come from surveyed ground levels.
-
-**Road Geometry**, ring 7. Must be outside Surveying (ring 6).
-- After **Surveying**: a road is fitted to surveyed land.
-- After **Kinematics**: curves and stopping distances are motion problems.
-
-**Concrete Materials**, ring 8. Must be outside Materials Science (ring 4). Ring 5 was allowed; the layout moved it out to make room or shorten links.
-- After **Materials Science**: concrete is a material whose structure forms by chemistry.
-
-**Effective Stress**, ring 8. Must be outside Soil Classification (ring 7).
-- After **Soil Classification**: unit weight depends on the soil type.
-- After **Fluid Statics**: water pressure carries part of the load.
-
-**Transportation Engineering** (core), ring 8. Must be outside Road Geometry (ring 7).
-- After **Road Geometry**: safe geometry is one half.
-- After **Traffic Flow**: capacity is the other half.
-
-**Loads and Load Paths**, ring 9. Must be outside Statics (ring 7). Ring 8 was allowed; the layout moved it out to make room or shorten links.
+**Loads and Load Paths**, ring 8. Must be outside Statics (ring 7).
 - After **Statics**: loads are traced by balancing each member.
 
-**Pavement Design**, ring 9. Must be outside Concrete Materials (ring 8).
-- After **Road Geometry**: layers follow the planned road.
+**Pavement Design**, ring 8. Must be outside Soil Classification (ring 7).
 - After **Soil Classification**: the soil below carries the load.
 - After **Concrete Materials**: the surface is concrete or asphalt.
 
-**Open Channel Flow**, ring 9. Must be outside Fluid Mechanics (ring 7). Ring 8 was allowed; the layout moved it out to make room or shorten links.
+**Effective Stress**, ring 10. Must be outside Soil Classification (ring 7). Ring 8 was allowed; the layout moved it out to make room or shorten links.
+- After **Soil Classification**: unit weight depends on the soil type.
+- After **Fluid Statics**: water pressure carries part of the load.
+
+**Open Channel Flow**, ring 10. Must be outside Fluid Mechanics (ring 9).
 - After **Fluid Mechanics**: it is fluid flow with a free surface.
 
-**Trusses and Frames**, ring 10. Must be outside Statics (ring 7). Ring 8 was allowed; the layout moved it out to make room or shorten links.
-- After **Statics**: each joint is a balance of forces.
-
-**Settlement**, ring 10. Must be outside Effective Stress (ring 8). Ring 9 was allowed; the layout moved it out to make room or shorten links.
-- After **Effective Stress**: soil compresses as effective stress rises.
-
-**Stormwater and Flood Control**, ring 10. Must be outside Hydrology (ring 9).
-- After **Hydrology**: the design starts from how much rain runs off.
-- After **Open Channel Flow**: the water is carried in channels and drains.
+**Trusses and Frames**, ring 11. Must be outside Stress and Strain (ring 8). Ring 9 was allowed; the layout moved it out to make room or shorten links.
+- After **Stress and Strain**: each bar is sized by the stress in it.
 
 **Beam Deflection**, ring 11. Must be outside Mechanics of Materials (ring 10).
 - After **Mechanics of Materials**: bending stress and stiffness set the curve.
-- After **Differential Equations**: the beam's shape is a differential equation.
+
+**Soil Strength**, ring 11. Must be outside Effective Stress (ring 10).
+- After **Effective Stress**: soil strength depends on stress between grains.
+- After **Combined Stress**: sliding is studied with Mohr's circle.
+
+**Settlement**, ring 11. Must be outside Effective Stress (ring 10).
+- After **Effective Stress**: soil compresses as effective stress rises.
+
+**Stormwater and Flood Control**, ring 11. Must be outside Open Channel Flow (ring 10).
+- After **Hydrology**: the design starts from how much rain runs off.
+- After **Open Channel Flow**: the water is carried in channels and drains.
 
 **Column Buckling**, ring 12. Must be outside Mechanics of Materials (ring 10). Ring 11 was allowed; the layout moved it out to make room or shorten links.
 - After **Mechanics of Materials**: it depends on stiffness and cross-section shape.
 
-**Structural Analysis** (core), ring 12. Must be outside Beam Deflection (ring 11).
+**Structural Analysis** (core), ring 12. Must be outside Trusses and Frames (ring 11).
 - After **Trusses and Frames**: trusses are a basic structure type.
 - After **Loads and Load Paths**: you must know the loads first.
 - After **Beam Deflection**: movement is checked as well as force.
 
-**Soil Strength**, ring 12. Must be outside Combined Stress (ring 11).
-- After **Effective Stress**: soil strength depends on stress between grains.
-- After **Combined Stress**: sliding is studied with Mohr's circle.
+**Geotechnical Engineering** (core), ring 12. Must be outside Soil Strength (ring 11).
+- After **Soil Strength**: ground must not slide.
+- After **Settlement**: ground must not sink too far.
+
+**Slopes and Retaining Walls**, ring 12. Must be outside Soil Strength (ring 11).
+- After **Soil Strength**: a slope fails when the soil's strength is passed.
 
 **Indeterminate Structures**, ring 13. Must be outside Structural Analysis (ring 12).
 - After **Structural Analysis**: it extends ordinary analysis.
@@ -577,18 +598,11 @@ Check these first. They are the ones easiest to argue against:
 - After **Structural Analysis**: member forces come from the analysis.
 - After **Concrete Materials**: concrete strength comes from the mix.
 
-**Geotechnical Engineering** (core), ring 13. Must be outside Soil Strength (ring 12).
-- After **Soil Strength**: ground must not slide.
-- After **Settlement**: ground must not sink too far.
+**Foundation Design**, ring 13. Must be outside Geotechnical Engineering (ring 12).
+- After **Geotechnical Engineering**: the footing is sized from soil strength and settlement.
 
 **Water Distribution**, ring 13. Must be outside Pumps (ring 12).
 - After **Pumps**: pumps supply the pressure in the network.
-
-**Foundation Design**, ring 14. Must be outside Geotechnical Engineering (ring 13).
-- After **Geotechnical Engineering**: the footing is sized from soil strength and settlement.
-
-**Slopes and Retaining Walls**, ring 14. Must be outside Geotechnical Engineering (ring 13).
-- After **Geotechnical Engineering**: a slope is a soil strength problem.
 
 **Water Resources** (core), ring 14. Must be outside Water Distribution (ring 13).
 - After **Water Distribution**: supplying water is one half.
@@ -597,210 +611,212 @@ Check these first. They are the ones easiest to argue against:
 
 ## Environmental
 
-**Environmental Microbiology**, ring 4. Must be outside General Chemistry (ring 3).
-- After **General Chemistry**: microbes live on chemical reactions.
-- After **Basic Biology**: you need to know how cells work.
+**Water Cycle**, ring 4. Ring 4 is the first ring for major topics.
+- After **Units and Measurement**: it is a balance of volumes, needing only consistent units. *(weak link)*
 
 **Toxicology**, ring 4. Must be outside General Chemistry (ring 3).
 - After **General Chemistry**: effects depend on the chemical.
 - After **Statistics**: dose and response are fitted to data.
+- After **Basic Biology**: harm happens inside cells and organs.
 
-**Water Quality**, ring 5. Must be outside General Chemistry (ring 3). Ring 4 was allowed; the layout moved it out to make room or shorten links.
-- After **General Chemistry**: most measurements are chemical.
+**Environmental Microbiology**, ring 5. Must be outside General Chemistry (ring 3). Ring 4 was allowed; the layout moved it out to make room or shorten links.
+- After **General Chemistry**: microbes live on chemical reactions.
+- After **Basic Biology**: you need to know how cells work.
+
+**Air Pollutants**, ring 5. Must be outside Temperature and Gases (ring 3). Ring 4 was allowed; the layout moved it out to make room or shorten links.
+- After **Temperature and Gases**: concentrations depend on temperature and pressure.
+- After **General Chemistry**: pollutants form and change by reactions.
 
 **Solid Waste**, ring 5. Starting point, needs nothing first. Ring 4 was allowed; the layout moved it out to make room or shorten links.
 
-**Environmental Health and Regulations**, ring 5. Must be outside Toxicology (ring 4).
-- After **Toxicology**: legal limits are based on toxic effects.
-- After **Public Safety**: its aim is protecting the public.
+**Rainfall and Runoff**, ring 6. Must be outside Water Cycle (ring 4). Ring 5 was allowed; the layout moved it out to make room or shorten links.
+- After **Water Cycle**: runoff is the part of rain that does not soak in.
+- After **Statistics**: storms are described by how often they occur.
 
-**Biological Treatment**, ring 6. Must be outside Water Quality (ring 5).
-- After **Environmental Microbiology**: microbes do the cleaning.
-- After **Water Quality**: the waste is their food.
-- After **Reaction Rates**: growth and removal have rates.
-
-**Air Pollutants**, ring 6. Must be outside General Chemistry (ring 3). Ring 4 was allowed; the layout moved it out to make room or shorten links.
-- After **Temperature and Gases**: concentrations depend on temperature and pressure.
-- After **General Chemistry**: pollutants form and change by reactions.
+**Chemical Partitioning**, ring 6. Must be outside General Chemistry (ring 3). Ring 4 was allowed; the layout moved it out to make room or shorten links.
+- After **General Chemistry**: it depends on solubility and equilibrium.
 
 **Health Risk Assessment** (core), ring 6. Must be outside Toxicology (ring 4). Ring 5 was allowed; the layout moved it out to make room or shorten links.
 - After **Toxicology**: risk combines exposure with how toxic something is.
 
-**Water Cycle**, ring 7. Ring 4 is the first ring for major topics. Ring 4 was allowed; the layout moved it out to make room or shorten links.
-- After **Units and Measurement**: it is a balance of volumes, needing only consistent units. *(weak link)*
+**Environmental Health and Regulations**, ring 6. Must be outside Toxicology (ring 4). Ring 5 was allowed; the layout moved it out to make room or shorten links.
+- After **Toxicology**: legal limits are based on toxic effects.
+- After **Public Safety**: its aim is protecting the public.
 
-**Chemical Partitioning**, ring 7. Must be outside General Chemistry (ring 3). Ring 4 was allowed; the layout moved it out to make room or shorten links.
-- After **General Chemistry**: it depends on solubility and equilibrium.
+**Water Quality**, ring 7. Must be outside General Chemistry (ring 3). Ring 4 was allowed; the layout moved it out to make room or shorten links.
+- After **General Chemistry**: most measurements are chemical.
 
-**Air Dispersion**, ring 7. Must be outside Air Pollutants (ring 6).
+**Air Dispersion**, ring 7. Must be outside Air Pollutants (ring 5). Ring 6 was allowed; the layout moved it out to make room or shorten links.
 - After **Air Pollutants**: you need the source and type of pollutant.
 - After **Statistics**: the spread is modeled as a bell curve.
 
-**Rainfall and Runoff**, ring 8. Must be outside Water Cycle (ring 7).
-- After **Water Cycle**: runoff is the part of rain that does not soak in.
-- After **Statistics**: storms are described by how often they occur.
-
-**Groundwater Flow**, ring 8. Must be outside Fluid Mechanics (ring 7).
-- After **Fluid Mechanics**: water in soil still obeys fluid laws.
-- After **Soil Classification**: flow depends on the soil type.
-
-**Physical Treatment**, ring 8. Must be outside Fluid Mechanics (ring 7).
-- After **Water Quality**: you must know which particles to remove.
-- After **Fluid Mechanics**: settling depends on fluid drag.
-
-**Chemical Treatment**, ring 8. Must be outside Water Quality (ring 5). Ring 6 was allowed; the layout moved it out to make room or shorten links.
-- After **Water Quality**: the dose depends on what is in the water.
-- After **Reaction Rates**: disinfection takes time.
-
-**Emission Controls**, ring 8. Must be outside Fluid Mechanics (ring 7).
-- After **Air Pollutants**: the equipment depends on the pollutant.
-- After **Fluid Mechanics**: exhaust must flow through it.
-
-**Hazardous Waste**, ring 8. Must be outside Solid Waste (ring 5). Ring 6 was allowed; the layout moved it out to make room or shorten links.
-- After **Solid Waste**: it is a special class of waste.
+**Hazardous Waste**, ring 7. Must be outside General Chemistry (ring 3). Ring 4 was allowed; the layout moved it out to make room or shorten links.
 - After **General Chemistry**: danger comes from chemical properties.
 
-**Hydrology** (core), ring 9. Must be outside Rainfall and Runoff (ring 8).
-- After **Rainfall and Runoff**: rivers respond to the runoff they collect.
-
-**Contaminant Transport**, ring 9. Must be outside Groundwater Flow (ring 8).
-- After **Groundwater Flow**: pollution moves with the groundwater.
-- After **Chemical Partitioning**: it also sticks to soil or evaporates.
-
-**Water and Wastewater Treatment** (core), ring 9. Must be outside Physical Treatment (ring 8).
-- After **Physical Treatment**: solids are removed first.
-- After **Chemical Treatment**: dissolved substances and germs need chemicals.
-- After **Biological Treatment**: organic waste needs microbes.
-- After **Mass Balances**: what each step removes is found with a mass balance.
-
-**Landfill Design**, ring 9. Must be outside Groundwater Flow (ring 8).
-- After **Solid Waste**: a landfill holds solid waste.
-- After **Groundwater Flow**: leaks travel in groundwater.
-
-**Sludge Treatment**, ring 10. Must be outside Water and Wastewater Treatment (ring 9).
-- After **Water and Wastewater Treatment**: sludge is left over from treatment.
-
-**Water Reuse**, ring 10. Must be outside Water and Wastewater Treatment (ring 9).
-- After **Water and Wastewater Treatment**: water must be treated before reuse.
-
-**Air Quality Engineering** (core), ring 10. Must be outside Emission Controls (ring 8). Ring 9 was allowed; the layout moved it out to make room or shorten links.
-- After **Air Dispersion**: it predicts where pollution goes.
-- After **Emission Controls**: it reduces pollution at the source.
-
-**Waste Management** (core), ring 10. Must be outside Landfill Design (ring 9).
-- After **Landfill Design**: most waste ends in disposal.
-- After **Hazardous Waste**: dangerous waste needs its own route.
-
-**Energy and Environment**, ring 10. Must be outside Laws of Thermodynamics (ring 6). Ring 7 was allowed; the layout moved it out to make room or shorten links.
+**Energy and Environment**, ring 7. Must be outside Laws of Thermodynamics (ring 6).
 - After **Laws of Thermodynamics**: energy sources differ in efficiency.
 - After **Air Pollutants**: burning fuel releases pollutants.
 
-**Site Remediation**, ring 11. Must be outside Contaminant Transport (ring 9). Ring 10 was allowed; the layout moved it out to make room or shorten links.
+**Hydrology** (core), ring 8. Must be outside Rainfall and Runoff (ring 6). Ring 7 was allowed; the layout moved it out to make room or shorten links.
+- After **Rainfall and Runoff**: rivers respond to the runoff they collect.
+
+**Chemical Treatment**, ring 8. Must be outside Water Quality (ring 7).
+- After **Water Quality**: the dose depends on what is in the water.
+- After **Reaction Rates**: disinfection takes time.
+
+**Biological Treatment**, ring 8. Must be outside Water Quality (ring 7).
+- After **Environmental Microbiology**: microbes do the cleaning.
+- After **Water Quality**: the waste is their food.
+- After **Reaction Rates**: growth and removal have rates.
+- After **Mass Balances**: tank size comes from a balance on waste and microbes.
+
+**Groundwater Flow**, ring 10. Must be outside Fluid Mechanics (ring 9).
+- After **Fluid Mechanics**: water in soil still obeys fluid laws.
+- After **Soil Classification**: flow depends on the soil type.
+
+**Physical Treatment**, ring 10. Must be outside Fluid Mechanics (ring 9).
+- After **Water Quality**: you must know which particles to remove.
+- After **Fluid Mechanics**: settling depends on fluid drag.
+
+**Emission Controls**, ring 10. Must be outside Fluid Mechanics (ring 9).
+- After **Air Pollutants**: the equipment depends on the pollutant.
+- After **Fluid Mechanics**: exhaust must flow through it.
+
+**Contaminant Transport**, ring 11. Must be outside Groundwater Flow (ring 10).
+- After **Groundwater Flow**: pollution moves with the groundwater.
+- After **Chemical Partitioning**: it also sticks to soil or evaporates.
+- After **Reaction Rates**: pollution also breaks down at a certain rate.
+
+**Water and Wastewater Treatment** (core), ring 11. Must be outside Physical Treatment (ring 10).
+- After **Physical Treatment**: solids are removed first.
+- After **Chemical Treatment**: dissolved substances and germs need chemicals.
+- After **Biological Treatment**: organic waste needs microbes.
+
+**Air Quality Engineering** (core), ring 11. Must be outside Emission Controls (ring 10).
+- After **Air Dispersion**: it predicts where pollution goes.
+- After **Emission Controls**: it reduces pollution at the source.
+- After **Mass Balances**: a simple air model balances what enters and leaves.
+
+**Landfill Design**, ring 11. Must be outside Groundwater Flow (ring 10).
+- After **Solid Waste**: a landfill holds solid waste.
+- After **Groundwater Flow**: leaks travel in groundwater.
+
+**Site Remediation**, ring 12. Must be outside Contaminant Transport (ring 11).
 - After **Contaminant Transport**: a cleanup depends on where the pollution went.
+
+**Sludge Treatment**, ring 12. Must be outside Water and Wastewater Treatment (ring 11).
+- After **Water and Wastewater Treatment**: sludge is left over from treatment.
+
+**Water Reuse**, ring 12. Must be outside Water and Wastewater Treatment (ring 11).
+- After **Water and Wastewater Treatment**: water must be treated before reuse.
+
+**Waste Management** (core), ring 12. Must be outside Landfill Design (ring 11).
+- After **Landfill Design**: most waste ends in disposal.
+- After **Hazardous Waste**: dangerous waste needs its own route.
 
 
 ## Chemical
-
-**Organic Chemistry**, ring 4. Must be outside General Chemistry (ring 3).
-- After **General Chemistry**: it applies bonding and reactions to carbon compounds.
 
 **Diffusion**, ring 4. Must be outside Differential Equations (ring 3).
 - After **Differential Equations**: the spread follows a differential equation.
 - After **General Chemistry**: molecules move because concentration differs.
 
-**Mass Balances**, ring 5. Ring 4 is the first ring for major topics. Ring 4 was allowed; the layout moved it out to make room or shorten links.
-- After **Chemical Reactions**: reactions decide what is used and made.
+**Organic Chemistry**, ring 5. Must be outside General Chemistry (ring 3). Ring 4 was allowed; the layout moved it out to make room or shorten links.
+- After **General Chemistry**: it applies bonding and reactions to carbon compounds.
 
-**Biochemistry**, ring 5. Must be outside Organic Chemistry (ring 4).
+**Analytical Chemistry**, ring 5. Must be outside Regression (ring 4).
+- After **General Chemistry**: most methods use solutions, reactions and electrochemistry.
+- After **Regression**: a line fitted to known samples turns a signal into an amount.
+
+**Biochemistry**, ring 6. Must be outside Organic Chemistry (ring 5).
 - After **Organic Chemistry**: proteins and sugars are organic molecules.
 - After **Basic Biology**: these reactions happen inside cells.
 
-**Reaction Rates**, ring 5. Must be outside General Chemistry (ring 3). Ring 4 was allowed; the layout moved it out to make room or shorten links.
+**Reaction Rates**, ring 6. Must be outside General Chemistry (ring 3). Ring 4 was allowed; the layout moved it out to make room or shorten links.
 - After **General Chemistry**: rates depend on concentration.
 - After **Differential Equations**: a rate is a derivative.
 
-**Reactor Types**, ring 6. Must be outside Reaction Rates (ring 5).
-- After **Reaction Rates**: size depends on reaction speed.
-- After **Mass Balances**: the design equation is a mass balance.
+**Mass Balances**, ring 7. Ring 4 is the first ring for major topics. Ring 4 was allowed; the layout moved it out to make room or shorten links.
+- After **Chemical Reactions**: reactions decide what is used and made.
 
-**Recycle Streams**, ring 7. Must be outside Mass Balances (ring 5). Ring 6 was allowed; the layout moved it out to make room or shorten links.
+**Catalysis**, ring 7. Must be outside Reaction Rates (ring 6).
+- After **Reaction Rates**: a catalyst changes the reaction rate.
+
+**Recycle Streams**, ring 8. Must be outside Mass Balances (ring 7).
 - After **Mass Balances**: a recycle loop is a mass balance with a return stream.
 
-**Energy Balances**, ring 7. Must be outside Laws of Thermodynamics (ring 6).
+**Energy Balances**, ring 8. Must be outside Mass Balances (ring 7).
 - After **Mass Balances**: energy travels with the mass flows.
 - After **Laws of Thermodynamics**: it is the first law applied to a process.
 
-**Catalysis**, ring 7. Must be outside Reaction Rates (ring 5). Ring 6 was allowed; the layout moved it out to make room or shorten links.
-- After **Reaction Rates**: a catalyst changes the reaction rate.
+**Chemical Thermodynamics** (core), ring 8. Must be outside Thermodynamics (ring 7).
+- After **Thermodynamics**: it extends energy and entropy to mixtures.
 
-**Bioprocessing**, ring 7. Must be outside Reactor Types (ring 6).
-- After **Biochemistry**: cells and enzymes do the work.
-- After **Reactor Types**: they grow inside a reactor.
-- After **Environmental Microbiology**: you need to know how microbes grow and what they need.
+**Reactor Types**, ring 8. Must be outside Mass Balances (ring 7).
+- After **Reaction Rates**: size depends on reaction speed.
+- After **Mass Balances**: the design equation is a mass balance.
 
-**Phase Equilibrium**, ring 8. Must be outside Thermodynamics (ring 7).
-- After **Thermodynamics**: equilibrium comes from energy and entropy.
+**Phase Equilibrium**, ring 9. Must be outside Chemical Thermodynamics (ring 8).
 - After **General Chemistry**: mixtures depend on how molecules interact.
+- After **Chemical Thermodynamics**: two phases are in balance when fugacities are equal.
 
-**Reaction Equilibrium**, ring 8. Must be outside Thermodynamics (ring 7).
-- After **Thermodynamics**: the limit comes from free energy.
+**Reaction Equilibrium**, ring 9. Must be outside Chemical Thermodynamics (ring 8).
 - After **General Chemistry**: you need to know the reaction.
+- After **Chemical Thermodynamics**: free energy sets how far a reaction goes.
 
-**Particles and Solids**, ring 8. Must be outside Fluid Mechanics (ring 7).
-- After **Fluid Mechanics**: powders are often moved by air or liquid.
-- After **Material Properties**: behavior depends on size and hardness.
-
-**Material and Energy Balances** (core), ring 9. Must be outside Recycle Streams (ring 7). Ring 8 was allowed; the layout moved it out to make room or shorten links.
+**Material and Energy Balances** (core), ring 10. Must be outside Recycle Streams (ring 8). Ring 9 was allowed; the layout moved it out to make room or shorten links.
 - After **Recycle Streams**: real plants reuse material.
 - After **Energy Balances**: real plants also need heat accounted for.
 
-**Chemical Thermodynamics** (core), ring 9. Must be outside Phase Equilibrium (ring 8).
-- After **Phase Equilibrium**: it covers mixtures between liquid and vapor.
-- After **Reaction Equilibrium**: it covers the limits of reactions.
-
-**Mass Transfer**, ring 9. Must be outside Fluid Mechanics (ring 7). Ring 8 was allowed; the layout moved it out to make room or shorten links.
-- After **Diffusion**: molecules diffuse across the final thin layer.
-- After **Fluid Mechanics**: flow brings them to that layer.
-
-**Reaction Engineering** (core), ring 10. Must be outside Chemical Thermodynamics (ring 9).
+**Reaction Engineering** (core), ring 10. Must be outside Reaction Equilibrium (ring 9).
 - After **Reactor Types**: you choose and size a reactor type.
-- After **Catalysis**: many industrial reactions need a catalyst.
-- After **Chemical Thermodynamics**: equilibrium limits the possible yield.
 - After **Energy Balances**: an energy balance shows how hot the reactor gets.
+- After **Reaction Equilibrium**: equilibrium limits the possible yield.
 
-**Distillation**, ring 10. Must be outside Material and Energy Balances (ring 9).
+**Particles and Solids**, ring 10. Must be outside Fluid Mechanics (ring 9).
+- After **Fluid Mechanics**: powders are often moved by air or liquid.
+- After **Material Properties**: behavior depends on size and hardness.
+
+**Mass Transfer**, ring 11. Must be outside Convection (ring 10).
+- After **Diffusion**: molecules diffuse across the final thin layer.
+- After **Convection**: moving fluid carries substance the same way it carries heat.
+
+**Distillation**, ring 11. Must be outside Material and Energy Balances (ring 10).
 - After **Phase Equilibrium**: separation relies on vapor and liquid differing.
 - After **Material and Energy Balances**: each stage is balanced.
 
-**Absorption and Extraction**, ring 10. Must be outside Mass Transfer (ring 9).
+**Process Diagrams**, ring 11. Must be outside Material and Energy Balances (ring 10).
+- After **Material and Energy Balances**: the diagram shows the balanced flows.
+
+**Bioprocessing**, ring 12. Must be outside Mass Transfer (ring 11).
+- After **Biochemistry**: cells and enzymes do the work.
+- After **Reactor Types**: they grow inside a reactor.
+- After **Environmental Microbiology**: you need to know how microbes grow and what they need.
+- After **Mass Transfer**: cells need oxygen to pass from bubbles into the liquid.
+
+**Absorption and Extraction**, ring 12. Must be outside Mass Transfer (ring 11).
 - After **Mass Transfer**: the substance must cross between fluids.
 - After **Phase Equilibrium**: equilibrium limits how much can move.
+- After **Mass Balances**: the operating line is a mass balance.
 
-**Drying and Evaporation**, ring 10. Must be outside Heat Transfer (ring 9).
+**Drying and Evaporation**, ring 12. Must be outside Heat Transfer (ring 11).
 - After **Heat Transfer**: heat is needed to evaporate liquid.
 - After **Mass Transfer**: vapor must be carried away.
+- After **Material and Energy Balances**: the water removed is found with a balance.
 
-**Process Diagrams**, ring 10. Must be outside Material and Energy Balances (ring 9).
-- After **Material and Energy Balances**: the diagram shows the balanced flows.
-- After **Engineering Drawing**: it follows drawing conventions.
-
-**Separation Processes** (core), ring 11. Must be outside Distillation (ring 10).
-- After **Distillation**: it is the most common method.
-- After **Absorption and Extraction**: it covers cases where boiling does not work well.
-
-**Hazard Analysis**, ring 11. Must be outside Process Diagrams (ring 10).
-- After **Process Diagrams**: the review goes through the diagram line by line.
-- After **Public Safety**: the goal is preventing harm.
-
-**Process Control**, ring 12. Must be outside PID Control (ring 11).
+**Process Control**, ring 12. Must be outside PID Control (ring 10). Ring 11 was allowed; the layout moved it out to make room or shorten links.
 - After **PID Control**: PID is the usual controller in plants.
 - After **Material and Energy Balances**: balances predict how the process responds.
 
-**Process Safety** (core), ring 12. Must be outside Hazard Analysis (ring 11).
-- After **Hazard Analysis**: protection is designed for the hazards found.
-- After **Reaction Rates**: runaway reactions are a rate problem.
+**Hazard Analysis**, ring 12. Must be outside Process Diagrams (ring 11).
+- After **Process Diagrams**: the review goes through the diagram line by line.
+- After **Public Safety**: the goal is preventing harm.
 
-**Process Design** (core), ring 13. Must be outside Pumps (ring 12).
+**Separation Processes** (core), ring 13. Must be outside Absorption and Extraction (ring 12).
+- After **Distillation**: it is the most common method.
+- After **Absorption and Extraction**: it covers cases where boiling does not work well.
+
+**Process Design** (core), ring 14. Must be outside Separation Processes (ring 13).
 - After **Process Diagrams**: the diagram is the plan.
 - After **Reaction Engineering**: the reactor makes the product.
 - After **Separation Processes**: the product must be purified.
@@ -808,105 +824,104 @@ Check these first. They are the ones easiest to argue against:
 - After **Pumps**: fluids must be moved.
 - After **Engineering Economics**: the plant must be worth building.
 
+**Process Safety** (core), ring 14. Must be outside Hazard Analysis (ring 12). Ring 13 was allowed; the layout moved it out to make room or shorten links.
+- After **Hazard Analysis**: protection is designed for the hazards found.
+- After **Reaction Rates**: runaway reactions are a rate problem.
+- After **Bernoulli's Equation**: the flow from a leak is found with an energy balance.
+
 
 ## Industrial and Systems
+
+**Manufacturing Processes**, ring 4. Must be outside Materials Science (ring 3).
+- After **Materials Science**: heating and shaping change the structure of the metal.
 
 **Control Charts**, ring 4. Must be outside Statistics (ring 3).
 - After **Statistics**: the limits come from normal variation.
 
-**Project Scheduling**, ring 4. Starting point, needs nothing first.
+**Decision Analysis**, ring 4. Ring 4 is the first ring for major topics.
+- After **Probability**: outcomes are weighted by their chances.
 
-**Reliability**, ring 4. Must be outside Statistics (ring 3).
-- After **Statistics**: failure times follow distributions.
+**Queues and Waiting Lines**, ring 5. Must be outside Statistics (ring 3). Ring 4 was allowed; the layout moved it out to make room or shorten links.
+- After **Statistics**: arrivals and service times are random.
 
-**Manufacturing Processes**, ring 5. Must be outside Material Properties (ring 3). Ring 4 was allowed; the layout moved it out to make room or shorten links.
-- After **Material Properties**: the process must suit the material.
-- After **Engineering Drawing**: the drawing defines the part.
+**Facility Layout**, ring 5. Starting point, needs nothing first. Ring 4 was allowed; the layout moved it out to make room or shorten links.
 
 **Methods Analysis**, ring 5. Starting point, needs nothing first. Ring 4 was allowed; the layout moved it out to make room or shorten links.
 
-**Project Management** (core), ring 5. Must be outside Project Scheduling (ring 4).
+**Human Factors** (core), ring 5. Starting point, needs nothing first. Ring 4 was allowed; the layout moved it out to make room or shorten links.
+
+**Project Scheduling**, ring 5. Must be outside Statistics (ring 3). Ring 4 was allowed; the layout moved it out to make room or shorten links.
+- After **Statistics**: uncertain task times are described with a mean and variance.
+
+**Process Simulation**, ring 6. Must be outside Queues and Waiting Lines (ring 5).
+- After **Queues and Waiting Lines**: most models are networks of queues.
+- After **Functions and Control Flow**: the model is a program.
+
+**Work Measurement**, ring 6. Must be outside Methods Analysis (ring 5).
+- After **Methods Analysis**: the method must be fixed before timing it.
+- After **Statistics**: many timings are averaged.
+
+**Quality Engineering** (core), ring 6. Must be outside Tolerances and Fits (ring 5).
+- After **Control Charts**: it detects when a process changes.
+- After **Tolerances and Fits**: tolerances define what is acceptable.
+
+**Project Management** (core), ring 6. Must be outside Project Scheduling (ring 5).
 - After **Project Scheduling**: time is managed with the schedule.
 - After **Types of Cost**: the budget must be tracked.
 
-**Failure Analysis**, ring 5. Must be outside Reliability (ring 4).
-- After **Reliability**: failures are ranked partly by how often they occur.
-- After **Public Safety**: they are also ranked by the harm they cause.
-
-**Design of Experiments**, ring 6. Must be outside Hypothesis Testing (ring 5).
-- After **Hypothesis Testing**: results are judged with hypothesis tests.
-
-**Forecasting**, ring 6. Must be outside Regression (ring 4). Ring 5 was allowed; the layout moved it out to make room or shorten links.
-- After **Regression**: a trend is a line fitted to past data.
-
-**Ergonomics**, ring 6. Must be outside Newton's Laws (ring 4). Ring 5 was allowed; the layout moved it out to make room or shorten links.
-- After **Public Safety**: its aim is preventing injury.
-- After **Newton's Laws**: loads on the body are forces.
-
-**Decision Analysis**, ring 6. Must be outside Engineering Economics (ring 4). Ring 5 was allowed; the layout moved it out to make room or shorten links.
-- After **Probability**: outcomes are weighted by their chances.
-- After **Engineering Economics**: outcomes are compared in money.
-
-**Systems Engineering** (core), ring 6. Must be outside Requirements (ring 5).
-- After **Requirements**: the system is built to meet them.
-- After **Failure Analysis**: it must keep working when parts fail.
-- After **Project Management**: many teams must be coordinated.
+**Reliability**, ring 6. Must be outside Statistics (ring 3). Ring 4 was allowed; the layout moved it out to make room or shorten links.
+- After **Statistics**: failure times follow distributions.
 
 **Linear Programming**, ring 7. Must be outside Linear Algebra (ring 3). Ring 4 was allowed; the layout moved it out to make room or shorten links.
 - After **Linear Algebra**: the limits form a system of linear equations.
 
-**Queues and Waiting Lines**, ring 7. Must be outside Statistics (ring 3). Ring 4 was allowed; the layout moved it out to make room or shorten links.
-- After **Statistics**: arrivals and service times are random.
+**Ergonomics**, ring 7. Must be outside Force Systems (ring 5). Ring 6 was allowed; the layout moved it out to make room or shorten links.
+- After **Force Systems**: loads on the back and joints are found with moments.
 
-**Work Measurement**, ring 7. Must be outside Methods Analysis (ring 5). Ring 6 was allowed; the layout moved it out to make room or shorten links.
-- After **Methods Analysis**: the method must be fixed before timing it.
-- After **Statistics**: many timings are averaged.
-
-**Lean Improvement**, ring 7. Must be outside Methods Analysis (ring 5). Ring 6 was allowed; the layout moved it out to make room or shorten links.
-- After **Methods Analysis**: waste is found by studying the work.
-
-**Quality Engineering** (core), ring 7. Must be outside Control Charts (ring 4). Ring 5 was allowed; the layout moved it out to make room or shorten links.
-- After **Control Charts**: it detects when a process changes.
-- After **Tolerances and Fits**: tolerances define what is acceptable.
-
-**Depreciation and Taxes**, ring 7. Must be outside Engineering Economics (ring 4). Ring 5 was allowed; the layout moved it out to make room or shorten links.
+**Depreciation and Taxes**, ring 7. Must be outside Engineering Economics (ring 6).
 - After **Engineering Economics**: it adjusts the cash flows used to compare options.
+
+**Failure Analysis**, ring 7. Must be outside Reliability (ring 6).
+- After **Reliability**: failures are ranked partly by how often they occur.
+- After **Public Safety**: they are also ranked by the harm they cause.
+
+**Design of Experiments**, ring 8. Must be outside Hypothesis Testing (ring 7).
+- After **Hypothesis Testing**: results are judged with hypothesis tests.
 
 **Operations Research** (core), ring 8. Must be outside Linear Programming (ring 7).
 - After **Linear Programming**: it finds the best plan under fixed limits.
 - After **Queues and Waiting Lines**: it handles randomness and waiting.
 
-**Process Simulation**, ring 8. Must be outside Queues and Waiting Lines (ring 7).
-- After **Queues and Waiting Lines**: most models are networks of queues.
-- After **Functions and Control Flow**: the model is a program.
+**Forecasting**, ring 8. Must be outside Regression (ring 4). Ring 5 was allowed; the layout moved it out to make room or shorten links.
+- After **Regression**: a trend is a line fitted to past data.
 
-**Inventory Control**, ring 8. Must be outside Forecasting (ring 6). Ring 7 was allowed; the layout moved it out to make room or shorten links.
+**Lean Improvement**, ring 8. Must be outside Methods Analysis (ring 5). Ring 6 was allowed; the layout moved it out to make room or shorten links.
+- After **Methods Analysis**: waste is found by studying the work.
+
+**Systems Engineering** (core), ring 8. Must be outside Requirements (ring 5). Ring 6 was allowed; the layout moved it out to make room or shorten links.
+- After **Requirements**: the system is built to meet them.
+
+**Inventory Control**, ring 9. Must be outside Forecasting (ring 8).
 - After **Forecasting**: orders depend on expected demand.
 - After **Types of Cost**: holding and shortage costs are compared.
 
-**Facility Layout**, ring 8. Must be outside Manufacturing Processes (ring 5). Ring 6 was allowed; the layout moved it out to make room or shorten links.
-- After **Manufacturing Processes**: machines are arranged to follow the process steps.
-
-**Human Factors** (core), ring 8. Must be outside Ergonomics (ring 6). Ring 7 was allowed; the layout moved it out to make room or shorten links.
-- After **Ergonomics**: it adds thinking and perception to physical fit.
-
-**Six Sigma**, ring 8. Must be outside Quality Engineering (ring 7).
-- After **Quality Engineering**: it improves an existing quality system.
-- After **Design of Experiments**: experiments find the cause.
-
-**Production Planning**, ring 9. Must be outside Inventory Control (ring 8).
-- After **Inventory Control**: plans use current stock and orders.
-- After **Linear Programming**: the best product mix is a linear program.
-
-**Supply Chain** (core), ring 9. Must be outside Inventory Control (ring 8).
-- After **Inventory Control**: stock is held at each point in the chain.
-- After **Operations Research**: locations and routes are optimized.
-
-**Work Design** (core), ring 9. Must be outside Work Measurement (ring 7). Ring 8 was allowed; the layout moved it out to make room or shorten links.
+**Work Design** (core), ring 9. Must be outside Ergonomics (ring 7). Ring 8 was allowed; the layout moved it out to make room or shorten links.
 - After **Work Measurement**: a fair pace needs measured times.
 - After **Ergonomics**: the work must suit the body.
 
-**Production Systems** (core), ring 10. Must be outside Production Planning (ring 9).
+**Six Sigma**, ring 9. Must be outside Design of Experiments (ring 8).
+- After **Quality Engineering**: it improves an existing quality system.
+- After **Design of Experiments**: experiments find the cause.
+
+**Production Planning**, ring 10. Must be outside Inventory Control (ring 9).
+- After **Inventory Control**: plans use current stock and orders.
+- After **Linear Programming**: the best product mix is a linear program.
+
+**Supply Chain** (core), ring 10. Must be outside Inventory Control (ring 9).
+- After **Inventory Control**: stock is held at each point in the chain.
+- After **Operations Research**: locations and routes are optimized.
+
+**Production Systems** (core), ring 11. Must be outside Production Planning (ring 10).
 - After **Production Planning**: it decides what flows through the system.
 - After **Facility Layout**: it decides how the work flows.
 
@@ -1004,14 +1019,21 @@ A topic with no link inside its small tree can be on any row, so its row has no 
 **Highway Capacity and Level of Service**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: items 2A, 2B.
 - After ***Traffic Flow***: the grades are based on speed, spacing and volume.
 
+**Traffic Studies**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: item 2D.
+- After ***Traffic Flow***: you must know which traffic measures matter before counting.
+
 **Road Cross-Sections**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: item 3C.
 - After ***Road Geometry***: widths are added to a road whose line is already set.
 
-**Subgrade Testing**, row 1. It needs only the main tree. Source: item 9A.
-- After ***Soil Strength***: many tests measure or estimate the soil's strength.
+**Signs and Pavement Markings**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: item 8A.
+- After ***Road Geometry***: signs are placed using speed and sight distance.
 
-**Traffic Studies**, row 2. It needs only the main tree, but must come before the topics that build on it. Source: item 2D.
-- After ***Traffic Flow***: you must know which traffic measures matter before counting.
+**Travel Demand Forecasting**, row 2. Must be outside Traffic Studies (row 1). Source: items 2D, 2G.
+- After **Traffic Studies**: forecasts start from counted trips.
+- After ***Regression***: trip numbers are fitted to things like population.
+
+**Road Safety Analysis**, row 2. Must be outside Traffic Studies (row 1). Source: items 2E, 2H.
+- After **Traffic Studies**: a crash rate divides crashes by the traffic counted.
 
 **Intersection Capacity**, row 2. Must be outside Highway Capacity and Level of Service (row 1). Source: item 2C.
 - After **Highway Capacity and Level of Service**: it applies the same capacity and service ideas to a junction.
@@ -1021,47 +1043,40 @@ A topic with no link inside its small tree can be on any row, so its row has no 
 - After **Road Cross-Sections**: paths and bike lanes share the road's width.
 - After **Highway Capacity and Level of Service**: paths can be graded for service in a similar way. *(weak link)*
 
-**Superelevation**, row 2. It needs only the main tree, but must come before the topics that build on it. Source: item 4C.
-- After ***Road Geometry***: the tilt depends on curve radius and speed.
+**Work Zone Traffic Control**, row 2. Must be outside Signs and Pavement Markings (row 1). Source: item 8B.
+- After **Signs and Pavement Markings**: it uses the same signs and markings for a short time.
 
-**Signs and Pavement Markings**, row 2. Must be outside Road Cross-Sections (row 1). Source: item 8A.
-- After **Road Cross-Sections**: markings divide the width into lanes, though signs depend on it less. *(weak link)*
-
-**Travel Demand Forecasting**, row 3. Must be outside Traffic Studies (row 2). Source: items 2D, 2G.
-- After **Traffic Studies**: forecasts start from counted trips.
-- After ***Regression***: trip numbers are fitted to things like population.
-
-**Road Safety Analysis**, row 3. Must be outside Traffic Studies (row 2). Source: items 2E, 2H.
-- After **Traffic Studies**: a crash rate divides crashes by the traffic counted.
+**Pavement Evaluation and Rehabilitation**, row 2. It needs only the main tree. Source: item 9D.
+- After ***Pavement Design***: you compare the damaged pavement with how it was designed to work.
+- After ***Engineering Economics***: repair plans are compared by their cost over many years.
 
 **Traffic Signal Timing**, row 3. Must be outside Intersection Capacity (row 2). Source: item 7A.
 - After **Intersection Capacity**: green time is shared according to each approach's capacity.
 
-**Special Horizontal Curves**, row 3. Must be outside Superelevation (row 2). Source: item 4D.
-- After **Superelevation**: the tilt must change smoothly from one curve to the next.
+**Roadside and Barrier Design**, row 3. Must be outside Road Safety Analysis (row 2). Source: items 3A, 3B.
+- After **Road Cross-Sections**: the clear area begins at the edge of the lanes and shoulders.
+- After **Road Safety Analysis**: crash data shows where protection is needed.
+
+**Superelevation**, row 3. It needs only the main tree, but must come before the topics that build on it. Source: item 4C.
+- After ***Road Geometry***: the tilt depends on curve radius and speed.
 
 **Intersection and Roundabout Design**, row 3. Must be outside Intersection Capacity (row 2). Source: items 6A, 6C.
 - After **Road Cross-Sections**: the lanes and sidewalks of each road meet here.
 - After **Intersection Capacity**: capacity decides how many lanes are needed.
 
-**Work Zone Traffic Control**, row 3. Must be outside Signs and Pavement Markings (row 2). Source: item 8B.
-- After **Signs and Pavement Markings**: it uses the same signs and markings for a short time.
-
 **Signal Warrants and Design**, row 4. Must be outside Traffic Signal Timing (row 3). Source: items 7B, 7C.
 - After **Traffic Signal Timing**: the design includes a timing plan.
 - After **Traffic Studies**: the case for a signal rests on traffic counts.
 
-**Roadside and Barrier Design**, row 4. Must be outside Road Safety Analysis (row 3). Source: items 3A, 3B.
-- After **Road Cross-Sections**: the clear area begins at the edge of the lanes and shoulders.
-- After **Road Safety Analysis**: crash data shows where protection is needed.
+**Special Horizontal Curves**, row 4. Must be outside Superelevation (row 3). Source: item 4D.
+- After **Superelevation**: the tilt must change smoothly from one curve to the next.
 
 **Interchange Design**, row 4. Must be outside Intersection and Roundabout Design (row 3). Source: item 6B.
 - After **Intersection and Roundabout Design**: ramps often end in ordinary intersections.
 - After **Superelevation**: curved ramps need banking.
 
-**Pavement Evaluation and Rehabilitation**, row 4. It needs only the main tree. Source: item 9D.
-- After ***Pavement Design***: you compare the damaged pavement with how it was designed to work.
-- After ***Engineering Economics***: repair plans are compared by their cost over many years.
+**Subgrade Testing**, row 4. It needs only the main tree. Source: item 9A.
+- After ***Soil Strength***: many tests measure or estimate the soil's strength.
 
 **Also on this exam, but covered elsewhere:** *Construction Estimating*; *Project Scheduling*; *Slopes and Retaining Walls*; Ground Improvement (Geotechnical); *Settlement*; *Groundwater Flow*; *Earthwork*; Compaction (Geotechnical); *Rainfall and Runoff*; Green Stormwater Treatment (Water Resources and Environmental); *Stormwater and Flood Control*; *Open Channel Flow*; Storm Drains and Culverts (Water Resources and Environmental); Energy Dissipation (Water Resources and Environmental).
 
@@ -1069,45 +1084,47 @@ A topic with no link inside its small tree can be on any row, so its row has no 
 ### Construction
 
 **Construction Site Safety**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: item 11A.
-- After ***Construction Engineering***: the hazards come from how the work is done.
 - After ***Public Safety***: rules exist to protect workers and the public.
 
-**Construction Layout**, row 1. It needs only the main tree. Source: item 2A.
-- After ***Surveying***: it uses survey measurements to mark the plan on the ground.
-
-**Linear Scheduling**, row 1. It needs only the main tree. Source: item 5C.
-- After ***Project Scheduling***: it is another way to draw a schedule, for work that repeats.
+**Earned Value**, row 1. It needs only the main tree. Source: item 4D.
+- After ***Construction Estimating***: the planned cost comes from the estimate.
+- After ***Project Scheduling***: the planned progress comes from the schedule.
 
 **Resource Leveling and Time-Cost Trade-Off**, row 1. It needs only the main tree. Source: items 5D, 5E.
 - After ***Project Scheduling***: tasks are moved within the slack in the schedule.
 - After ***Types of Cost***: finishing sooner trades one cost for another.
 
+**Weld and Bolt Installation**, row 1. It needs only the main tree. Source: item 6B.
+- After ***Steel Design***: the design says which joints are needed.
+- After ***Joining Methods***: you must know how welds and bolts carry load.
+
 **Concrete Placement and Early Strength**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: items 6D, 6E.
 - After ***Concrete Materials***: the mix controls how concrete flows and hardens.
 
-**Equipment and Productivity**, row 2. It needs only the main tree. Source: items 4D, 9D.
-- After ***Construction Engineering***: machines are chosen to suit the building method.
-- After ***Earthwork***: the volume of soil sets how much work there is.
+**Construction Layout**, row 2. It needs only the main tree. Source: item 2A.
+- After ***Surveying***: it uses survey measurements to mark the plan on the ground.
+
+**Linear Scheduling**, row 2. It needs only the main tree. Source: item 5C.
+- After ***Project Scheduling***: it is another way to draw a schedule, for work that repeats.
 
 **Construction Material Testing**, row 2. It needs only the main tree, but must come before the topics that build on it. Source: item 6A.
 - After ***Concrete Materials***: concrete tests check what the mix was designed to do.
 - After ***Soil Classification***: soil tests start from the type of soil.
-
-**Weld and Bolt Installation**, row 2. It needs only the main tree. Source: item 6B.
-- After ***Steel Design***: the design says which joints are needed.
-- After ***Joining Methods***: you must know how welds and bolts carry load.
+- After ***Statistics***: test results are judged by their average and spread.
 
 **Formwork**, row 2. Must be outside Concrete Placement and Early Strength (row 1). Source: item 10A.
 - After **Concrete Placement and Early Strength**: pouring speed sets the pressure on the mold.
 - After ***Loads and Load Paths***: the mold must carry the concrete, workers and equipment.
+- After ***Shear and Bending***: the mold's boards and beams are checked for bending.
 
 **Cranes and Rigging**, row 2. Must be outside Construction Site Safety (row 1). Source: items 9A, 9B.
 - After **Construction Site Safety**: lifting is one of the main dangers on a site.
 - After ***Statics***: a crane tips when its loads are out of balance.
+- After ***Centroids and Moments of Inertia***: the center of gravity decides if a lift is stable.
 
-**Earned Value**, row 3. It needs only the main tree. Source: item 4D.
-- After ***Construction Estimating***: the planned cost comes from the estimate.
-- After ***Project Scheduling***: the planned progress comes from the schedule.
+**Equipment and Productivity**, row 3. It needs only the main tree. Source: items 4D, 9D.
+- After ***Construction Engineering***: machines are chosen to suit the building method.
+- After ***Earthwork***: the volume of soil sets how much work there is.
 
 **Construction Quality Control**, row 3. Must be outside Construction Material Testing (row 2). Source: item 6C.
 - After **Construction Material Testing**: test results show whether work passes.
@@ -1123,7 +1140,7 @@ A topic with no link inside its small tree can be on any row, so its row has no 
 - After ***Column Buckling***: parts without bracing can buckle.
 - After ***Structural Analysis***: the unfinished structure must be analyzed at each stage.
 
-**Also on this exam, but covered elsewhere:** *Slopes and Retaining Walls*; *Settlement*; *Effective Stress*; *Foundation Design*; *Road Geometry*; Site Investigation Planning (Geotechnical); *Soil Strength*; *Groundwater Flow*; Drilling and Sampling (Geotechnical); *Reinforced Concrete Design*; Prestressed Concrete (Structural); Timber Design (Structural); *Engineering Economics*; Compaction (Geotechnical); *Stormwater and Flood Control*; *Open Channel Flow*; Storm Drains and Culverts (Water Resources and Environmental); *Rainfall and Runoff*; Design Storms (Water Resources and Environmental); Hydrographs (Water Resources and Environmental); Erosion and Sediment Control (Water Resources and Environmental); Seepage, Drainage, and Dewatering (Geotechnical); *Pumps*; Deep Foundation Installation (Geotechnical); Excavation Support (Geotechnical); Work Zone Traffic Control (Transportation).
+**Also on this exam, but covered elsewhere:** *Slopes and Retaining Walls*; *Settlement*; *Effective Stress*; *Foundation Design*; *Road Geometry*; Site Investigation Planning (Geotechnical); *Soil Strength*; *Groundwater Flow*; Drilling and Sampling (Geotechnical); *Reinforced Concrete Design*; Prestressed Concrete (Structural); Timber Design (Structural); *Engineering Economics*; Compaction (Geotechnical); *Combined Stress*; *Stormwater and Flood Control*; *Open Channel Flow*; Storm Drains and Culverts (Water Resources and Environmental); *Rainfall and Runoff*; Design Storms (Water Resources and Environmental); Hydrographs (Water Resources and Environmental); Erosion and Sediment Control (Water Resources and Environmental); Seepage, Drainage, and Dewatering (Geotechnical); *Pumps*; Deep Foundation Installation (Geotechnical); Excavation Support (Geotechnical); Work Zone Traffic Control (Transportation).
 
 
 ### Geotechnical
@@ -1131,36 +1148,29 @@ A topic with no link inside its small tree can be on any row, so its row has no 
 **Site Investigation Planning**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: items 1A, 1B.
 - After ***Geotechnical Engineering***: you must know which soil behavior matters before deciding where to look.
 
-**Chemical, Electrical, and Thermal Soil Behavior**, row 1. It needs only the main tree. Source: items 2B, 7B.
-- After ***Soil Classification***: soil type and water content control these properties.
-- After ***Corrosion***: it explains why buried metal is attacked.
-
 **Problem Soils**, row 1. It needs only the main tree. Source: items 7A, 7C.
 - After ***Geotechnical Engineering***: they are exceptions to normal soil behavior.
 
 **Compaction**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: item 3A.
 - After ***Soil Classification***: how well a soil compacts depends on its type.
 
-**Seepage, Drainage, and Dewatering**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: items 2E, 6A, 6B.
-- After ***Groundwater Flow***: it is groundwater flow around a structure.
-- After ***Effective Stress***: water pressure reduces the strength of soil.
+**Geotechnical Instrumentation**, row 1. It needs only the main tree. Source: item 3C.
+- After ***Geotechnical Engineering***: you must know which movements and pressures are warnings.
 
 **Drilling and Sampling**, row 2. Must be outside Site Investigation Planning (row 1). Source: items 1C, 1D, 1H.
 - After **Site Investigation Planning**: the plan says where and how deep to drill.
-- After ***Groundwater Flow***: water levels are recorded while drilling, though little theory is needed. *(weak link)*
+
+**Seepage, Drainage, and Dewatering**, row 2. It needs only the main tree, but must come before the topics that build on it. Source: items 2E, 6A, 6B.
+- After ***Groundwater Flow***: it is groundwater flow around a structure.
+- After ***Effective Stress***: water pressure reduces the strength of soil.
+
+**Ground Improvement**, row 2. Must be outside Compaction (row 1). Source: item 5A.
+- After ***Geotechnical Engineering***: the aim is to change strength and settlement.
+- After **Compaction**: several methods work by making soil denser.
 
 **Geosynthetics and Reinforced Soil**, row 2. Must be outside Compaction (row 1). Source: items 5B, 8B.
 - After ***Slopes and Retaining Walls***: the sheets and grids hold back soil that would slide.
 - After **Compaction**: they are placed between compacted layers.
-
-**Embankments, Earth Dams, and Levees**, row 2. Must be outside Seepage, Drainage, and Dewatering (row 1). Source: item 5D.
-- After ***Slopes and Retaining Walls***: the sides must not slide.
-- After **Seepage, Drainage, and Dewatering**: water must not carry soil out from inside.
-- After **Compaction**: they are built in compacted layers.
-
-**Excavation Support**, row 2. Must be outside Seepage, Drainage, and Dewatering (row 1). Source: items 3B, 8C, 8D.
-- After ***Slopes and Retaining Walls***: the wall resists the push of the soil.
-- After **Seepage, Drainage, and Dewatering**: water pressure and leaks must be controlled.
 
 **Buried Utilities**, row 2. Must be outside Compaction (row 1). Source: item 5G.
 - After ***Geotechnical Engineering***: the pipe carries the weight of soil and can settle.
@@ -1172,14 +1182,15 @@ A topic with no link inside its small tree can be on any row, so its row has no 
 **Rock Classification**, row 3. Must be outside Drilling and Sampling (row 2). Source: item 1G.
 - After **Drilling and Sampling**: ratings are based on the rock cores recovered.
 
-**Ground Improvement**, row 3. Must be outside Compaction (row 1). Source: item 5A.
-- After ***Geotechnical Engineering***: the aim is to change strength and settlement.
-- After **Compaction**: several methods work by making soil denser.
-- After **Seepage, Drainage, and Dewatering**: others work by draining water.
+**Embankments, Earth Dams, and Levees**, row 3. Must be outside Seepage, Drainage, and Dewatering (row 2). Source: item 5D.
+- After ***Slopes and Retaining Walls***: the sides must not slide.
+- After **Seepage, Drainage, and Dewatering**: water must not carry soil out from inside.
+- After **Compaction**: they are built in compacted layers.
+- After ***Settlement***: the soil under a dam settles slowly under its weight.
 
-**Underpinning and Nearby Structures**, row 3. Must be outside Excavation Support (row 2). Source: item 8E.
-- After **Excavation Support**: the digging is what puts nearby buildings at risk.
-- After ***Foundation Design***: you must know how the existing foundation carries its load.
+**Excavation Support**, row 3. Must be outside Seepage, Drainage, and Dewatering (row 2). Source: items 3B, 8C, 8D.
+- After ***Slopes and Retaining Walls***: the wall resists the push of the soil.
+- After **Seepage, Drainage, and Dewatering**: water pressure and leaks must be controlled.
 
 **Earthquake Site Effects**, row 4. Must be outside In Situ Testing (row 3). Source: item 4A.
 - After **In Situ Testing**: test results show how stiff the ground is.
@@ -1189,16 +1200,20 @@ A topic with no link inside its small tree can be on any row, so its row has no 
 - After **Rock Classification**: cracks in the rock decide how it fails.
 - After ***Slopes and Retaining Walls***: the idea of driving and resisting forces is the same.
 
-**Ground Anchors and Soil Nails**, row 4. Must be outside Rock Classification (row 3). Source: items 8B, 8F.
+**Ground Anchors and Soil Nails**, row 4. Must be outside Excavation Support (row 3). Source: items 8B, 8F.
 - After **Excavation Support**: many of them hold back excavation walls.
-- After **Rock Classification**: some are fixed in rock, but not all. *(weak link)*
+
+**Underpinning and Nearby Structures**, row 4. Must be outside Excavation Support (row 3). Source: item 8E.
+- After **Excavation Support**: the digging is what puts nearby buildings at risk.
+- After ***Foundation Design***: you must know how the existing foundation carries its load.
 
 **Deep Foundations**, row 4. Must be outside In Situ Testing (row 3). Source: items 10A, 10B.
 - After ***Foundation Design***: they are used when shallow foundations are not enough.
 - After **In Situ Testing**: pile strength is often estimated from field tests.
 
-**Geotechnical Instrumentation**, row 5. It needs only the main tree. Source: item 3C.
-- After ***Geotechnical Engineering***: you must know which movements and pressures are warnings.
+**Chemical, Electrical, and Thermal Soil Behavior**, row 5. It needs only the main tree. Source: items 2B, 7B.
+- After ***Soil Classification***: soil type and water content control these properties.
+- After ***Corrosion***: it explains why buried metal is attacked.
 
 **Liquefaction and Seismic Slope Stability**, row 5. Must be outside Earthquake Site Effects (row 4). Source: item 4B.
 - After **Earthquake Site Effects**: the check needs the shaking expected at the site.
@@ -1219,33 +1234,34 @@ A topic with no link inside its small tree can be on any row, so its row has no 
 - After ***Loads and Load Paths***: they are followed down to the ground like other loads.
 - After ***Vibrations***: a building's shaking depends on its natural rhythm.
 
-**Timber Design**, row 1. It needs only the main tree. Source: item 4D.
-- After ***Structural Analysis***: you need the force in each member.
-- After ***Column Buckling***: wood columns can buckle.
-
 **Masonry Design**, row 1. It needs only the main tree. Source: item 4E.
 - After ***Reinforced Concrete Design***: reinforced masonry is designed in a similar way, though plain masonry is not. *(weak link)*
 
-**Anchors in Concrete**, row 1. It needs only the main tree. Source: item 5D.
-- After ***Steel Design***: the steel bolt or plate can fail.
-- After ***Reinforced Concrete Design***: the concrete around the bolt can break out.
+**Composite Construction**, row 1. It needs only the main tree. Source: item 5C.
+- After ***Steel Design***: the steel beam carries tension.
+- After ***Reinforced Concrete Design***: the slab carries compression.
+
+**Special Inspections and Submittals**, row 1. It needs only the main tree. Source: items 3A, 3B.
+- After ***Construction Engineering***: the checks happen at set stages of construction.
 
 **Load Combinations**, row 2. Must be outside Wind and Earthquake Loads (row 1). Source: item 1K.
 - After **Wind and Earthquake Loads**: wind and earthquake loads are main parts of the combinations.
 
 **Moving and Impact Loads**, row 2. It needs only the main tree. Source: items 1F, 1H.
-- After ***Indeterminate Structures***: long bridges are often continuous over several supports.
 - After ***Vibrations***: it explains why a sudden load has a larger effect. *(weak link)*
+- After ***Structural Analysis***: influence lines are a tool of structural analysis.
+- After ***Failure and Fatigue***: repeated traffic loads can crack steel bridges.
 
-**Prestressed Concrete**, row 2. It needs only the main tree. Source: item 4B.
+**Timber Design**, row 2. It needs only the main tree. Source: item 4D.
+- After ***Structural Analysis***: you need the force in each member.
+- After ***Column Buckling***: wood columns can buckle.
+
+**Anchors in Concrete**, row 2. It needs only the main tree. Source: item 5D.
+- After ***Steel Design***: the steel bolt or plate can fail.
+- After ***Reinforced Concrete Design***: the concrete around the bolt can break out.
+
+**Prestressed Concrete**, row 3. It needs only the main tree. Source: item 4B.
 - After ***Reinforced Concrete Design***: it adds steel tension to ordinary reinforced concrete.
-
-**Special Inspections and Submittals**, row 2. It needs only the main tree. Source: items 3A, 3B.
-- After ***Construction Engineering***: the checks happen at set stages of construction.
-
-**Composite Construction**, row 3. It needs only the main tree. Source: item 5C.
-- After ***Steel Design***: the steel beam carries tension.
-- After ***Reinforced Concrete Design***: the slab carries compression.
 
 **Shear Walls, Braced Frames, and Diaphragms**, row 3. Must be outside Load Combinations (row 2). Source: items 5A, 5B, 5C.
 - After **Load Combinations**: the walls and frames are sized for combined loads.
@@ -1256,5 +1272,5 @@ A topic with no link inside its small tree can be on any row, so its row has no 
 - After **Load Combinations**: a damaged building is checked with its own load combinations.
 - After ***Indeterminate Structures***: extra supports give loads another path.
 
-**Also on this exam, but covered elsewhere:** *Slopes and Retaining Walls*; *Combined Stress*; *Failure and Fatigue*; Formwork (Construction); Falsework, Scaffolding, and Shoring (Construction); Erection and Temporary Bracing (Construction); Underpinning and Nearby Structures (Geotechnical); Construction Site Safety (Construction); Work Zone Traffic Control (Transportation); *Soil Classification*; *Soil Strength*; *Settlement*; *Groundwater Flow*; Construction Material Testing (Construction); *Joining Methods*; *Foundation Design*; Deep Foundations (Geotechnical).
+**Also on this exam, but covered elsewhere:** *Slopes and Retaining Walls*; Formwork (Construction); Falsework, Scaffolding, and Shoring (Construction); Erection and Temporary Bracing (Construction); Underpinning and Nearby Structures (Geotechnical); Construction Site Safety (Construction); Work Zone Traffic Control (Transportation); *Soil Classification*; *Soil Strength*; *Settlement*; *Groundwater Flow*; Construction Material Testing (Construction); *Joining Methods*; *Foundation Design*; Deep Foundations (Geotechnical).
 

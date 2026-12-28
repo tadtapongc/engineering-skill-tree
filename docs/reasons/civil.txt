@@ -33,26 +33,26 @@ superelev: the tilt depends on curve radius and speed
 curves: the tilt must change smoothly from one curve to the next
 intdesign: the lanes and sidewalks of each road meet here | capacity decides how many lanes are needed
 interchange: ramps often end in ordinary intersections | curved ramps need banking
-signs: markings divide the width into lanes, though signs depend on it less ~
+signs: signs are placed using speed and sight distance
 workzone: it uses the same signs and markings for a short time
 subgrade: many tests measure or estimate the soil's strength
 rehab: you compare the damaged pavement with how it was designed to work | repair plans are compared by their cost over many years
-sitesafety: the hazards come from how the work is done | rules exist to protect workers and the public
+sitesafety: rules exist to protect workers and the public
 sitelayout: it uses survey measurements to mark the plan on the ground
 equipment: machines are chosen to suit the building method | the volume of soil sets how much work there is
 earned: the planned cost comes from the estimate | the planned progress comes from the schedule
 linear: it is another way to draw a schedule, for work that repeats
 resources: tasks are moved within the slack in the schedule | finishing sooner trades one cost for another
-mattest: concrete tests check what the mix was designed to do | soil tests start from the type of soil
+mattest: concrete tests check what the mix was designed to do | soil tests start from the type of soil | test results are judged by their average and spread
 qaqc: test results show whether work passes | the checks are built into the construction steps
 weldbolt: the design says which joints are needed | you must know how welds and bolts carry load
 placement: the mix controls how concrete flows and hardens
-formwork: pouring speed sets the pressure on the mold | the mold must carry the concrete, workers and equipment
+formwork: pouring speed sets the pressure on the mold | the mold must carry the concrete, workers and equipment | the mold's boards and beams are checked for bending
 falsework: it holds up the formwork | thin posts can buckle | people work on it and under it
-cranes: lifting is one of the main dangers on a site | a crane tips when its loads are out of balance
+cranes: lifting is one of the main dangers on a site | a crane tips when its loads are out of balance | the center of gravity decides if a lift is stable
 erection: cranes put the parts in place | parts without bracing can buckle | the unfinished structure must be analyzed at each stage
 siteplan: you must know which soil behavior matters before deciding where to look
-drilling: the plan says where and how deep to drill | water levels are recorded while drilling, though little theory is needed ~
+drilling: the plan says where and how deep to drill
 insitu: many tests are done in or beside drilled holes
 rock: ratings are based on the rock cores recovered
 corrosive: soil type and water content control these properties | it explains why buried metal is attacked
@@ -62,12 +62,12 @@ seepage: it is groundwater flow around a structure | water pressure reduces the 
 instrument: you must know which movements and pressures are warnings
 quakesite: test results show how stiff the ground is | shaking grows when it matches the ground's own rhythm
 liquefaction: the check needs the shaking expected at the site | earthquake forces are added to a normal slope check
-improve: the aim is to change strength and settlement | several methods work by making soil denser | others work by draining water
+improve: the aim is to change strength and settlement | several methods work by making soil denser
 geosyn: the sheets and grids hold back soil that would slide | they are placed between compacted layers
-dams: the sides must not slide | water must not carry soil out from inside | they are built in compacted layers
+dams: the sides must not slide | water must not carry soil out from inside | they are built in compacted layers | the soil under a dam settles slowly under its weight
 rockslopes: cracks in the rock decide how it fails | the idea of driving and resisting forces is the same
 excsupport: the wall resists the push of the soil | water pressure and leaks must be controlled
-anchors: many of them hold back excavation walls | some are fixed in rock, but not all ~
+anchors: many of them hold back excavation walls
 underpin: the digging is what puts nearby buildings at risk | you must know how the existing foundation carries its load
 utilities: the pipe carries the weight of soil and can settle | the backfill must be compacted
 deepfound: they are used when shallow foundations are not enough | pile strength is often estimated from field tests
@@ -75,7 +75,7 @@ pileinstall: you must know the types before choosing how to install them
 piletest: results are compared with the strength used in design
 windseis: they are followed down to the ground like other loads | a building's shaking depends on its natural rhythm
 combos: wind and earthquake loads are main parts of the combinations
-moving: long bridges are often continuous over several supports | it explains why a sudden load has a larger effect ~
+moving: it explains why a sudden load has a larger effect ~ | influence lines are a tool of structural analysis | repeated traffic loads can crack steel bridges
 prestress: it adds steel tension to ordinary reinforced concrete
 timber: you need the force in each member | wood columns can buckle
 masonry: reinforced masonry is designed in a similar way, though plain masonry is not ~

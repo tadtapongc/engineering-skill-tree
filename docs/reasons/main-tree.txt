@@ -16,102 +16,99 @@ em: voltage is energy per unit of charge, and charges exert forces
 gases: temperature must be absolute and units must match | the gas law is rearranged to find an unknown
 reactions: a reaction rearranges atoms and bonds | balancing is solving for unknown amounts
 chemistry: acids, equilibrium and batteries are all kinds of reactions
-matprops: strength and stiffness are measured quantities | bonding explains why properties differ
-materials: it explains the properties already measured | structure and phase changes come from chemistry
-corrosion: it is a chemical attack that depends on the metal's structure
-fluidprops: density and viscosity are measured quantities
-fluidstatics: pressure depends on density | a still fluid has balanced forces
-bernoulli: density appears in every term | the equation is conservation of energy
-fluids: pressure at rest is the starting case | moving flow is analyzed with this energy balance
+matprops: strength and stiffness are measured quantities
+materials: it explains the properties already measured | bonds and atoms explain the structure of a material
+corrosion: it is a chemical attack that depends on the metal's structure | rusting is oxidation, and it works like a galvanic cell
+fluidprops: weight, pressure and viscosity are all described with forces
+fluidstatics: pressure depends on density | the water force on a wall is found with the center and inertia of its area
+bernoulli: the equation is conservation of energy | pressure and height already trade places in a still fluid
+fluids: moving flow is analyzed with this energy balance | speed and pressure change in space, so slopes in several directions are used | the force of a jet comes from its change in momentum
 pipeflow: friction loss depends on smooth or turbulent flow
 pumps: a pump must overcome the losses in the pipes
 thermolaws: gases are the standard working substance | the first law is conservation of energy
 thermo: every machine or process is analyzed with these laws
 tvm: interest formulas are rearranged exponentials
 econ: costs at different dates must be converted to compare them | you must know which costs matter
-contracts: agreements rest on the duties and honesty in the codes
-practice: professional duties start from the codes | protecting the public is the first duty
+practice: professional duties start from the codes
 drawing: every dimension on a drawing needs a unit and precision
 controlflow: decisions and loops act on basic variables and instructions
 datastruct: structures are built and searched with loops and functions | trees and sets are discrete mathematics
 complexity: you count how often loops run | growth is expressed by counting
 algorithms: most algorithms depend on how data is stored | you need a way to compare algorithms
 databases: indexes and tables are large data structures
-os: it manages the processor and memory directly | scheduling and memory management are algorithms
+os: it manages the processor and memory directly | the system keeps its tasks and memory in queues, lists and tables
 concurrency: threads and processes are provided by the operating system
 networks: programs are what send and receive data over a network
 netsec: you must know how traffic flows before protecting it
 versioncontrol: it is used to track code you have written
 unittest: a unit test checks one function
 testing: larger tests build on small automatic checks
-usability: you must know the users and their goals first
-modeling: the model describes the system the requirements ask for
+modeling: the model describes the system the requirements ask for | patterns are drawn and discussed as models
 patterns: patterns organize functions and decisions
-softdesign: a design is worked out as a model | good splits follow known principles
+softdesign: a design is worked out as a model
 architecture: it is design at the scale of whole systems | storing data is a major choice | parts communicate over networks
 codequality: reviews judge code against design principles | automatic tests are part of quality
 cicd: each saved change starts the process | the process runs the tests
-operations: releases come out of the automated build | running systems are reached over a network
+operations: releases come out of the automated build
 maintenance: safe changes require understanding the design | tests show whether a change broke something | history shows what changed and why
 lifecycle: every process is organized around delivering requirements
-softsecurity: security has to be designed in | many attacks arrive over the network
-ml: training is an algorithm run on data | fitting a line is the simplest learning model | data and models are stored as matrices | training follows slopes in many variables
+softsecurity: security has to be designed in | many attacks arrive over the network | injection attacks go through database queries
+ml: fitting a line is the simplest learning model | data and models are stored as matrices | training follows slopes in many variables | training repeats the same steps in a loop
 dc: voltage and current are defined there
 thevenin: the equivalent is found with Ohm's and Kirchhoff's laws
 phasors: AC circuits obey the same circuit laws | a phasor is a complex number
-circuits: simplifying a circuit is a main tool | AC analysis is half of the subject
-semiconductors: fields move the charges in a junction | conductivity is the property being controlled
+circuits: simplifying a circuit is a main tool | AC analysis is half of the subject | capacitors and inductors make the circuit follow a differential equation
+semiconductors: electrons shared in bonds are what doping changes | energy bands come from how electrons behave as waves
 transistors: they are made from semiconductor junctions | they only do something useful inside a circuit
 opamps: an amplifier is built from transistors
 electronics: most useful circuits combine amplifier stages
-powerelec: it uses electronic devices as fast switches
+powerelec: it uses electronic devices as fast switches | many converters use a transformer to change voltage and isolate | switching makes harmonics, which are found with Fourier series
 fourier: wave amounts are found by integrating | waves are written compactly as complex numbers
 laplace: its purpose is to solve these equations | the transform variable is complex
 signals: it describes a signal by its frequencies | it describes how a system responds
-dsp: digital filters copy ideas from continuous signals
+dsp: digital filters copy ideas from continuous signals | a digital filter is a loop over samples
 feedback: loops are analyzed with transfer functions
 stability: feedback is what can make a system unstable
 controls: a controller is useless if the system is unstable | state-space models describe a system with matrices
-pid: it is a specific type of controller
+pid: it is a specific type of controller | a digital controller repeats its calculation in a loop
 sensors: most sensors output a small electrical signal | every reading has a margin of error
 uncertainty: random error is described with averages and spread | precision depends on units and significant figures
 impulse: it is Newton's second law applied over a period of time
-vessels: the wall is stretched in two directions at once | the load is the pressure of the fluid inside
+vessels: the load is the pressure of the fluid inside | the wall is checked by its stress
 combustion: the heat released is tracked with energy and enthalpy | burning is a chemical reaction that must be balanced
 waterdist: pumps supply the pressure in the network
 stormwater: the design starts from how much rain runs off | the water is carried in channels and drains
 depreciation: it adjusts the cash flows used to compare options
 threephase: it is three AC circuits analyzed together
-transformers: they are analyzed as coupled AC circuits
+transformers: power transformers are connected in three-phase groups
 motors: most large motors run on three-phase supply
 power: grids change voltage for transmission | generators supply the grid and motors load it
 maxwell: waves come from linked electric and magnetic fields | the field equations use derivatives in space
 txlines: signals on a line behave as waves | the line is modeled as many small circuits
-comms: modulation shifts a signal's frequency | noise is random
-logic: it is the logic part of discrete mathematics
+comms: modulation shifts a signal's frequency | noise is described with the normal distribution
 statemachines: gates decide the next state
 digital: larger hardware combines logic with memory
-fpga: you load a digital design onto the chip
-computerarch: a processor is a large digital system | its job is to run program instructions
-embedded: you work close to the processor | the device reads the world through sensors | its program is a loop with decisions
+fpga: you load a digital design onto the chip | the design is written as code
+computerarch: a processor is a large digital system | loops and decisions are what branch instructions carry out
+embedded: you work close to the processor | the device reads the world through sensors
 forces: it applies Newton's idea of force to many forces at once
 equilibrium: you add up the forces and set the total to zero
 centroids: a spread-out load is replaced by one force at its center
-statics: finding supports is its central method | distributed loads and shapes need centers and inertia
+statics: finding supports is its central method
 kinematics: distance, time and speed need consistent units | velocity has a direction | velocity and acceleration are derivatives
 rigidbody: resistance to spin depends on how mass is spread
 dynamics: real parts move and rotate together | energy methods solve many motion problems faster | collisions are solved with momentum
-vibrations: a vibration is a repeating motion | the motion follows a differential equation
-mechanisms: linkages are connected moving bodies
+vibrations: a vibration is a repeating motion | the motion follows a differential equation | systems with several masses become matrix equations
+mechanisms: each link of a mechanism moves and turns as a rigid body
 stress: internal force comes from a balance of external forces | stiffness links stress to strain
-bending: bending creates stress that varies across a beam
-torsion: twisting creates shear stress
-mom: beams are half of the subject | shafts are the other main case
-mohr: it combines the separate stresses found earlier
+bending: bending creates stress that varies across a beam | bending stress needs the center and inertia of the cross-section
+torsion: twisting creates shear stress | twisting stress needs the polar moment of inertia
+mom: beams are half of the subject
+mohr: bending gives one of the stresses to combine | twisting gives the shear stress to combine
 fatigue: failure is judged from the combined stress | cracks depend on the material's structure
-machine: a part must survive its loads | a part must produce the right motion | parts must fit together
-gears: they are standard parts chosen during machine design
-joining: joints are sized with machine design methods
+machine: a part must survive its loads | parts must fit together | shafts and springs are sized from bending and twisting | flywheels and moving parts carry loads caused by motion
+gears: gear ratios are about how motion is passed on | gear teeth and bearings fail after many load cycles
+joining: bolts and welds are sized by the stress in them
 gdt: tolerances are written on drawings
 conduction: heat flows from hot to cold | temperature over time follows a differential equation
 convection: heat first conducts into the fluid | the fluid's motion carries the heat away
@@ -121,14 +118,14 @@ heatex: they combine convection and conduction in one device
 powercycles: a cycle is a chain of thermodynamic processes
 hvac: refrigeration is a cycle run in reverse | rooms gain and lose heat
 compressible: density and temperature change with speed | it extends ordinary flow
-trusses: each joint is a balance of forces
+trusses: each bar is sized by the stress in it
 loads: loads are traced by balancing each member
-deflection: bending stress and stiffness set the curve | the beam's shape is a differential equation
+deflection: bending stress and stiffness set the curve
 buckling: it depends on stiffness and cross-section shape
 structural: trusses are a basic structure type | you must know the loads first | movement is checked as well as force
 indeterminate: it extends ordinary analysis | the extra unknowns form a matrix
 steel: member forces come from the analysis | thin steel members often fail by buckling
-concretemix: concrete is a material whose structure forms by chemistry
+concretemix: a mix is chosen to reach a target strength
 concrete: member forces come from the analysis | concrete strength comes from the mix
 soils: soils are sorted by measured properties
 effstress: unit weight depends on the soil type | water pressure carries part of the load
@@ -136,14 +133,14 @@ soilstrength: soil strength depends on stress between grains | sliding is studie
 consolidation: soil compresses as effective stress rises
 geotech: ground must not slide | ground must not sink too far
 foundations: the footing is sized from soil strength and settlement
-slopes: a slope is a soil strength problem
+slopes: a slope fails when the soil's strength is passed
 leveling: angles are turned into distances | precision matters in every reading
 surveying: maps are built from these measurements
 earthwork: volumes come from surveyed ground levels
-roads: a road is fitted to surveyed land | curves and stopping distances are motion problems
+roads: a road is fitted to surveyed land | a car stays on a curve because of friction and banking
 traffic: vehicle arrivals are random
 transport: safe geometry is one half | capacity is the other half
-pavement: layers follow the planned road | the soil below carries the load | the surface is concrete or asphalt
+pavement: the soil below carries the load | the surface is concrete or asphalt
 openchannel: it is fluid flow with a free surface
 waterres: supplying water is one half | managing excess water is the other half
 estimating: quantities are measured from drawings | quantities are multiplied by the right costs
@@ -153,24 +150,24 @@ runoff: runoff is the part of rain that does not soak in | storms are described 
 hydrology: rivers respond to the runoff they collect
 groundwater: water in soil still obeys fluid laws | flow depends on the soil type
 partitioning: it depends on solubility and equilibrium
-transportcontam: pollution moves with the groundwater | it also sticks to soil or evaporates
+transportcontam: pollution moves with the groundwater | it also sticks to soil or evaporates | pollution also breaks down at a certain rate
 remediation: a cleanup depends on where the pollution went
 waterquality: most measurements are chemical
 microbiology: microbes live on chemical reactions | you need to know how cells work
 phystreat: you must know which particles to remove | settling depends on fluid drag
 chemtreat: the dose depends on what is in the water | disinfection takes time
-biotreat: microbes do the cleaning | the waste is their food | growth and removal have rates
-watertreat: solids are removed first | dissolved substances and germs need chemicals | organic waste needs microbes | what each step removes is found with a mass balance
+biotreat: microbes do the cleaning | the waste is their food | growth and removal have rates | tank size comes from a balance on waste and microbes
+watertreat: solids are removed first | dissolved substances and germs need chemicals | organic waste needs microbes
 sludge: sludge is left over from treatment
 reuse: water must be treated before reuse
 airpollutants: concentrations depend on temperature and pressure | pollutants form and change by reactions
 dispersion: you need the source and type of pollutant | the spread is modeled as a bell curve
 aircontrol: the equipment depends on the pollutant | exhaust must flow through it
-airquality: it predicts where pollution goes | it reduces pollution at the source
+airquality: it predicts where pollution goes | it reduces pollution at the source | a simple air model balances what enters and leaves
 landfill: a landfill holds solid waste | leaks travel in groundwater
-hazwaste: it is a special class of waste | danger comes from chemical properties
+hazwaste: danger comes from chemical properties
 waste: most waste ends in disposal | dangerous waste needs its own route
-toxicology: effects depend on the chemical | dose and response are fitted to data
+toxicology: effects depend on the chemical | dose and response are fitted to data | harm happens inside cells and organs
 riskassess: risk combines exposure with how toxic something is
 envhealth: legal limits are based on toxic effects | its aim is protecting the public
 energyimpact: energy sources differ in efficiency | burning fuel releases pollutants
@@ -178,28 +175,28 @@ massbalance: reactions decide what is used and made
 recycle: a recycle loop is a mass balance with a return stream
 energybalance: energy travels with the mass flows | it is the first law applied to a process
 balances: real plants reuse material | real plants also need heat accounted for
-phaseeq: equilibrium comes from energy and entropy | mixtures depend on how molecules interact
-rxneq: the limit comes from free energy | you need to know the reaction
-chemthermo: it covers mixtures between liquid and vapor | it covers the limits of reactions
+phaseeq: mixtures depend on how molecules interact | two phases are in balance when fugacities are equal
+rxneq: you need to know the reaction | free energy sets how far a reaction goes
+chemthermo: it extends energy and entropy to mixtures
 organic: it applies bonding and reactions to carbon compounds
 biochem: proteins and sugars are organic molecules | these reactions happen inside cells
 kinetics: rates depend on concentration | a rate is a derivative
 catalysis: a catalyst changes the reaction rate
 reactors: size depends on reaction speed | the design equation is a mass balance
-rxneng: you choose and size a reactor type | many industrial reactions need a catalyst | equilibrium limits the possible yield | an energy balance shows how hot the reactor gets
-bioprocess: cells and enzymes do the work | they grow inside a reactor | you need to know how microbes grow and what they need
+rxneng: you choose and size a reactor type | an energy balance shows how hot the reactor gets | equilibrium limits the possible yield
+bioprocess: cells and enzymes do the work | they grow inside a reactor | you need to know how microbes grow and what they need | cells need oxygen to pass from bubbles into the liquid
 diffusion: the spread follows a differential equation | molecules move because concentration differs
-masstransfer: molecules diffuse across the final thin layer | flow brings them to that layer
+masstransfer: molecules diffuse across the final thin layer | moving fluid carries substance the same way it carries heat
 distillation: separation relies on vapor and liquid differing | each stage is balanced
-absorption: the substance must cross between fluids | equilibrium limits how much can move
+absorption: the substance must cross between fluids | equilibrium limits how much can move | the operating line is a mass balance
 separations: it is the most common method | it covers cases where boiling does not work well
-drying: heat is needed to evaporate liquid | vapor must be carried away
+drying: heat is needed to evaporate liquid | vapor must be carried away | the water removed is found with a balance
 solids: powders are often moved by air or liquid | behavior depends on size and hardness
-pfd: the diagram shows the balanced flows | it follows drawing conventions
+pfd: the diagram shows the balanced flows
 processdesign: the diagram is the plan | the reactor makes the product | the product must be purified | heat must be added and recovered | fluids must be moved | the plant must be worth building
 processcontrol: PID is the usual controller in plants | balances predict how the process responds
 hazop: the review goes through the diagram line by line | the goal is preventing harm
-processsafety: protection is designed for the hazards found | runaway reactions are a rate problem
+processsafety: protection is designed for the hazards found | runaway reactions are a rate problem | the flow from a leak is found with an energy balance
 doe: results are judged with hypothesis tests
 lp: the limits form a system of linear equations
 queues: arrivals and service times are random
@@ -207,21 +204,24 @@ opsresearch: it finds the best plan under fixed limits | it handles randomness a
 simulation: most models are networks of queues | the model is a program
 forecasting: a trend is a line fitted to past data
 inventory: orders depend on expected demand | holding and shortage costs are compared
-mfg: the process must suit the material | the drawing defines the part
+mfg: heating and shaping change the structure of the metal
 prodplanning: plans use current stock and orders | the best product mix is a linear program
-layout: machines are arranged to follow the process steps
 production: it decides what flows through the system | it decides how the work flows
 supplychain: stock is held at each point in the chain | locations and routes are optimized
 timestudy: the method must be fixed before timing it | many timings are averaged
 lean: waste is found by studying the work
 workdesign: a fair pace needs measured times | the work must suit the body
-ergonomics: its aim is preventing injury | loads on the body are forces
-humanfactors: it adds thinking and perception to physical fit
+ergonomics: loads on the back and joints are found with moments
 controlcharts: the limits come from normal variation
 quality: it detects when a process changes | tolerances define what is acceptable
 sixsigma: it improves an existing quality system | experiments find the cause
 projmgmt: time is managed with the schedule | the budget must be tracked
-decisions: outcomes are weighted by their chances | outcomes are compared in money
+decisions: outcomes are weighted by their chances
 reliability: failure times follow distributions
 fmea: failures are ranked partly by how often they occur | they are also ranked by the harm they cause
-systems: the system is built to meet them | it must keep working when parts fail | many teams must be coordinated
+systems: the system is built to meet them
+schedulingcpm: uncertain task times are described with a mean and variance
+waves: light is an electric and magnetic wave, and electrons are held by electric force
+engdesign: designs are made in teams and must be explained to others | codes and standards limit what a design may be
+analytical: most methods use solutions, reactions and electrochemistry | a line fitted to known samples turns a signal into an amount
+ai: finding a plan is a search through a graph | modern language and image programs are trained models
