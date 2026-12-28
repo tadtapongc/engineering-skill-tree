@@ -19,14 +19,14 @@ export const SOURCES: Record<string, string> = {
   // Shared foundation
   algebra: "ece 1A", vectors: "civil 1C", linalg: "ece 1G", calculus: "ece 1E", multivar: "mech 1B", ode: "ece 1F",
   complex: "ece 1B", numerical: "mech 1E", discrete: "ece 1C", probability: "ind 5A", statistics: "mech 2",
-  regression: "mech 2D", hypothesis: "env 2E", units: "chem 1F", kinematics: "mech 7A", newton: "mech 7C",
+  regression: "mech 2D", hypothesis: "env 2E", uncertainty: "mech 13D", units: "chem 1F", kinematics: "mech 7A", newton: "mech 7C",
   energy: "mech 7D", em: "mech 5", gases: "env 9C", atoms: "own", reactions: "env 6A", chemistry: "chem 5A",
   biology: "chem 5D", matprops: "mech 9A", materials: "mech 9", corrosion: "mech 9I", fluidprops: "mech 10A",
   fluidstatics: "mech 10B", bernoulli: "chem 6D", fluids: "mech 10", pipeflow: "mech 10D", pumps: "env 8D",
   thermolaws: "mech 11C", thermo: "mech 11", programming: "swebok 16.4", tvm: "mech 4A", costs: "mech 4B",
   econ: "mech 4", ethics: "mech 3A", safety: "mech 3B", contracts: "chem 17B", practice: "mech 3", drawing: "mech 14M",
   // Mechanical
-  forces: "mech 6A", equilibrium: "mech 6C", centroids: "mech 6E", statics: "mech 6", rigidbody: "mech 7F",
+  forces: "mech 6A", equilibrium: "mech 6C", centroids: "mech 6E", statics: "mech 6", rigidbody: "mech 7F", impulse: "mech 7E", vessels: "mech 14E", combustion: "mech 11K",
   dynamics: "mech 7", vibrations: "mech 7K", mechanisms: "mech 7G", stress: "civil 6B", bending: "mech 8D",
   torsion: "mech 8E", mom: "mech 8", mohr: "mech 8B", fatigue: "mech 9J", machine: "mech 14", gears: "mech 14F",
   joining: "mech 14I", gdt: "mech 14J", conduction: "mech 12A", convection: "mech 12B", radiation: "mech 12C",
@@ -51,7 +51,7 @@ export const SOURCES: Record<string, string> = {
   effstress: "civil 12D", soilstrength: "civil 12F", consolidation: "civil 12I", geotech: "civil 12",
   foundations: "civil 12H", slopes: "civil 12J", leveling: "civil 9E", surveying: "civil 9", earthwork: "civil 9C",
   roads: "civil 13A", traffic: "civil 13C", transport: "civil 13", pavement: "civil 13B", openchannel: "env 8C",
-  waterres: "civil 10", estimating: "civil 14D", construction: "civil 14",
+  waterdist: "civil 10D", stormwater: "civil 10F", waterres: "civil 10", estimating: "civil 14D", construction: "civil 14",
   // Environmental
   watercycle: "env 10E", runoff: "env 10A", hydrology: "env 10", groundwater: "env 11B", partitioning: "env 6D",
   transportcontam: "env 11B", remediation: "env 11D", waterquality: "env 12A", microbiology: "chem 5D",
@@ -71,7 +71,7 @@ export const SOURCES: Record<string, string> = {
   inventory: "ind 8D", mfg: "ind 8A", prodplanning: "ind 8D", layout: "ind 9A", production: "ind 8",
   supplychain: "ind 9C", methods: "ind 11A", timestudy: "ind 11B", lean: "ind 8E", workdesign: "ind 11",
   ergonomics: "ind 10C", humanfactors: "ind 10A", controlcharts: "ind 12B", quality: "ind 12", sixsigma: "ind 12A",
-  schedulingcpm: "ind 7B", projmgmt: "ind 7B", decisions: "ind 7D", reliability: "ind 13E", fmea: "ind 13C",
+  schedulingcpm: "ind 7B", projmgmt: "ind 7B", depreciation: "ind 4D", decisions: "ind 7D", reliability: "ind 13E", fmea: "ind 13C",
   systems: "ind 13",
 };
 

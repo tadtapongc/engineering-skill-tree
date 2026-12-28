@@ -24,6 +24,7 @@ export default [
   t("sixsigma", "Six Sigma", ["quality", "doe"], "A data-driven method for reducing variation and defects.", "Cutting errors in medical billing."),
   t("schedulingcpm", "Project Scheduling", [], "Ordering tasks and finding which ones control the finish date.", "Planning a stadium renovation.", ["civil"]),
   c("projmgmt", "Project Management", ["schedulingcpm", "costs"], "Planning and guiding scope, time, cost and people.", "Launching a new product on time.", ["civil", "software"]),
+  t("depreciation", "Depreciation and Taxes", ["econ"], "How equipment loses value on paper over time, and how tax changes the real return.", "Checking whether a new machine still pays off after tax."),
   t("decisions", "Decision Analysis", ["probability", "econ"], "Comparing choices when the outcome is uncertain.", "Deciding whether to build a second factory.", ["mechanical", "chemical"]),
   t("reliability", "Reliability", ["statistics"], "Predicting how long things work before they fail.", "Setting a warranty period.", ["mechanical", "ece"]),
   t("fmea", "Failure Analysis", ["reliability", "safety"], "Listing how a system can fail, and which failures matter most.", "Finding weak points in a braking system.", ["mechanical"]),

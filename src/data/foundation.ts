@@ -14,6 +14,7 @@ export default [
   c("statistics", "Statistics", ["probability", "calculus"], "Summarizing data and drawing careful conclusions from samples using distributions.", "Judging a batch of bolts by testing only a few."),
   t("regression", "Regression", ["statistics"], "Fitting a line or curve to data and checking how well it matches.", "Calibrating a sensor against known values."),
   t("hypothesis", "Hypothesis Testing", ["statistics"], "Deciding whether a difference in data is real or just chance.", "Checking whether a new alloy is truly stronger."),
+  t("uncertainty", "Measurement Uncertainty", ["statistics", "units"], "Estimating how far a measurement may be from the true value, and how errors combine.", "Reporting a lab result with an honest margin of error.", ["mechanical", "ece"]),
   t("units", "Units and Measurement", [], "Using units, precision and significant figures correctly.", "Avoiding a costly mix-up between metric and US units."),
   t("kinematics", "Kinematics", ["units", "vectors", "calculus"], "Describing position, speed and acceleration without asking what causes them.", "Planning the motion of a robot arm.", ["mechanical", "civil"]),
   t("newton", "Newton's Laws", ["kinematics"], "How forces cause changes in motion, and why forces come in pairs.", "Sizing the brakes needed to stop a train."),

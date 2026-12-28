@@ -40,7 +40,7 @@ function solve(seed: number) {
     (ring[i] ||= Math.max(inMajor[i] ? FIRST_MAJOR_RING : 1, ...needs[i].map((n) => place(n) + 1)));
   list.forEach((_, i) => place(i));
   // Keeps topics close to the earliest ring they could be on, so beginner topics do not look advanced.
-  const limit = ring.map((first, i) => first + (needs[i].length ? 2 : 1));
+  const limit = ring.map((first, i) => first + (needs[i].length ? 3 : 1));
 
   const angle = list.map((_, i) => (inMajor[i] ? center[i] + (random() - 0.5) * SECTOR * 0.8 : random() * 2 * Math.PI));
   const x = list.map(() => 0);

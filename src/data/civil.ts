@@ -25,7 +25,9 @@ export default [
   c("transport", "Transportation Engineering", ["roads", "traffic"], "Planning and designing safe, efficient ways to move people and goods.", "Redesigning a dangerous intersection."),
   t("pavement", "Pavement Design", ["roads", "soils", "concretemix"], "Choosing layers that carry traffic for many years.", "Designing an airport runway."),
   t("openchannel", "Open Channel Flow", ["fluids"], "Water flowing with a free surface, as in rivers and drains.", "Sizing a storm drain.", ["environmental"]),
-  c("waterres", "Water Resources", ["openchannel", "hydrology", "pumps"], "Supplying water and managing floods with channels, pipes, dams and reservoirs.", "Designing flood protection for a town.", ["environmental"]),
+  t("waterdist", "Water Distribution", ["pumps"], "Networks of pipes, pumps and tanks that deliver water at enough pressure.", "Keeping taps running on the top floors of a city.", ["environmental"]),
+  t("stormwater", "Stormwater and Flood Control", ["hydrology", "openchannel"], "Collecting, storing and safely releasing heavy rain.", "Sizing a detention basin for a new neighborhood.", ["environmental"]),
+  c("waterres", "Water Resources", ["waterdist", "stormwater"], "Supplying water and managing floods with channels, pipes, dams and reservoirs.", "Designing flood protection for a town.", ["environmental"]),
   t("estimating", "Construction Estimating", ["drawing", "costs"], "Working out quantities and prices from drawings.", "Preparing a bid for a new clinic."),
   c("construction", "Construction Engineering", ["estimating", "projmgmt", "contracts"], "Organizing people, equipment and methods to build safely and on time.", "Coordinating the construction of a high-rise."),
 ];

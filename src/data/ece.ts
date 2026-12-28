@@ -18,7 +18,7 @@ export default [
   t("stability", "Stability", ["feedback"], "Checking that a system settles instead of oscillating out of control.", "Keeping a drone level in wind.", ["mechanical", "chemical"]),
   c("controls", "Control Systems", ["stability"], "Designing systems that automatically reach and hold a target.", "Guiding a rocket during landing.", ["mechanical", "chemical"]),
   t("pid", "PID Control", ["controls"], "A common controller that reacts to present, past and predicted error.", "Keeping a 3D printer nozzle at a steady temperature.", ["mechanical", "chemical"]),
-  t("sensors", "Sensors and Instrumentation", ["circuits", "statistics"], "Turning physical quantities into signals, and knowing how far to trust them.", "Measuring strain on a bridge.", ["mechanical", "chemical"]),
+  t("sensors", "Sensors and Instrumentation", ["circuits", "uncertainty"], "Turning physical quantities into signals, and knowing how far to trust them.", "Measuring strain on a bridge.", ["mechanical", "chemical"]),
   t("threephase", "Three-Phase Power", ["circuits"], "Three offset AC supplies that deliver large amounts of power smoothly.", "Supplying a factory."),
   t("transformers", "Transformers", ["circuits"], "Using magnetic coupling to raise or lower AC voltage.", "Stepping down grid voltage for homes."),
   t("motors", "Motors and Generators", ["threephase"], "Machines that convert between electrical and mechanical power.", "Choosing a motor for a conveyor.", ["mechanical"]),
