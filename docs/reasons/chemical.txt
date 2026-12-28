@@ -25,3 +25,31 @@ siscycle: the life cycle starts from the hazards that were found
 lopa: this is one phase of the life cycle | failure rates give the chance that a layer fails
 sisdesign: the design must reach the chosen integrity level | the last part is a valve that must move | the logic runs on a special controller
 sisops: you test what was designed | validation uses the same loop tests and records
+enzbio: enzymes are proteins | their speed is described with rate laws
+immob: the same rate laws apply | cells can be fixed too | pores slow the reaction, as in solid catalysts
+growthstoich: you must know what cells use and make | growing cells give off heat
+growthkin: the models use yields to join growth, food and product
+media: a balance shows how much of each nutrient is needed
+steril: you must know why other microbes ruin a batch | liquids are often sterilized in heat exchangers
+oxygen: it uses the two-film theory for a growing culture | stirring breaks up the bubbles
+bioreactor: growth models give the size and feed | oxygen often sets the limit
+bioscale: you scale a chosen reactor | large tanks are hard to cool
+biocontrol: you control the way the reactor is run | it uses control loops
+recdna: genes carry the code for proteins | microbes are the usual workhorses
+hostsys: the new genes must work in the chosen cell | cells that lose the genes can grow faster
+proteng: a protein is changed through its gene | you compare its speed before and after
+metaeng: the paths are changed through genes | balances show where the carbon goes
+animalcell: the cells need gentle reactors | they also need complex media
+plantcell: the slow, fragile cells need a suitable reactor | they also need their own medium
+mixedcult: each species has its own growth model
+therapy: both grow animal cells | gene therapy delivers a changed gene
+downstream: you must know what the broth contains | you choose between separation methods
+cellremoval: it is the first step of the plan
+disrupt: it is needed only when the plan starts with a product inside the cell
+bioextract: these are often early steps in the plan
+memfilt: membranes are used at several places in the plan
+biochrom: it is often the main purifying step of the plan
+finishing: it is the last step of the plan | many products are dried | others are crystals
+biotest: you must know what the cells make and what else is in the broth | it uses calibration, light and chromatography
+gmp: every purification step must be proven | so must clean and sterile operation | a batch is released only after its tests
+biodesign: the rules shape the building | tank size affects the cost | it uses normal process design and cost methods

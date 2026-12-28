@@ -4,6 +4,10 @@ import type { SpecializationData, SpecializationTopic } from "./types.ts";
 const t = (id: string, name: string, items: string, needs: string[], description: string, use: string): SpecializationTopic =>
   ({ id, name, items: items.split(" "), core: false, needs, description, use, also: [] });
 
+/** `from` lists the books, courses and guidelines that name the topic. Each starts with a key from sources.ts. */
+const s = (id: string, name: string, from: string[], needs: string[], description: string, use: string): SpecializationTopic =>
+  ({ id, name, items: from, core: false, needs, description, use, also: [] });
+
 /** The NCEES PE Control Systems exam (list of April 2027). It belongs to no single major; it is placed here because most of its topics are about process plants. */
 const specializations: SpecializationData[] = [
   {
@@ -40,6 +44,40 @@ const specializations: SpecializationData[] = [
       t("sisops", "Safety System Validation and Operation", "5E 5F 5G", ["sisdesign", "commission"], "Testing and maintaining safety systems for their whole life.", "Showing that a shutdown valve is not stuck."),
     ],
   },
+  {
+    id: "bioprocess-eng", name: "Bioprocess Engineering", major: "chemical",
+    note: "We found no license exam for Bioprocess Engineering. Its topics come from textbooks, university courses and guidelines for making medicines. At least two independent sources name each topic.",
+    alsoOnExam: [],
+    topics: [
+      s("enzbio", "Enzyme Kinetics and Biocatalysis", ["shuler sections 3.2, 3.4, 3.5", "doran sections 12.3, 12.4, 12.5, 12.6", "edin", "ncsu BEC 577", "mit442 sessions 2 to 5, 8"], ["biochem", "kinetics"], "How fast enzymes work, what slows them, and how industry uses them.", "Turning corn starch into sweet syrup."),
+      s("immob", "Immobilized Enzymes and Cells", ["shuler sections 3.3, 9.3", "doran chapter 13", "mit442 sessions 6 to 7"], ["enzbio", "bioprocess", "catalysis"], "Fixing enzymes or cells on a support so they can be used again.", "Making lactose-free milk with enzymes that stay in the column."),
+      s("growthstoich", "Cell Growth Stoichiometry and Heat", ["shuler chapter 7", "doran sections 4.6, 5.9, 5.10, 5.11, 12.7, 12.14", "mit442 sessions 11 to 12"], ["bioprocess", "energybalance"], "Balancing what cells eat, breathe, make and give off as heat.", "Finding how much sugar and cooling a yeast factory needs."),
+      s("growthkin", "Cell Growth and Product Kinetics", ["shuler chapter 6", "doran sections 12.8, 12.10, 12.11, 12.12, 12.13, 12.15", "uab week 6", "mit442 sessions 9 to 10, 13 to 16"], ["growthstoich"], "Models of how fast cells grow, use food, make product and die.", "Predicting when a tank of yeast is ready to harvest."),
+      s("media", "Culture Medium Design", ["shuler section 2.3", "ncsu BEC 426", "uab week 3", "mit442 sessions 29 to 30"], ["growthstoich"], "Choosing the food, salts and other things that cells need.", "Feeding a mold so that it makes more penicillin."),
+      s("steril", "Sterilization and Aseptic Operation", ["shuler section 10.3", "doran section 14.6", "ncsu BEC 426", "mit442 session 22"], ["bioprocess", "heatex"], "Killing or removing unwanted microbes from liquid, air and equipment, and keeping them out.", "Heating a large tank of sugar water before the cells go in."),
+      s("oxygen", "Oxygen Transfer and Aeration", ["shuler section 10.1", "doran sections 7.7, 7.8, 8.6, 10.5 to 10.14", "ncsu BEC 488", "mit442 sessions 20 to 21"], ["bioprocess", "mixing"], "Giving cells enough oxygen, which dissolves poorly in water.", "Keeping baker's yeast breathing in a full tank."),
+      s("bioreactor", "Bioreactor Design and Operation", ["shuler sections 9.1, 9.2, 9.4, 9.5", "doran sections 14.1, 14.2, 14.3, 14.5", "edin", "ncsu BEC 488", "uab weeks 4, 8", "mit442 sessions 17 to 19"], ["growthkin", "oxygen"], "Choosing the tank and the way to run it: batch, fed-batch, continuous or perfusion.", "Choosing a fed-batch tank to make insulin."),
+      s("bioscale", "Bioreactor Scale-Up and Scale-Down", ["shuler section 10.1", "doran sections 8.11, 8.12, 8.13, 8.14, 8.16, 9.7", "edin", "ncsu BEC 480", "mit442 sessions 23 to 24"], ["bioreactor", "heatex"], "Keeping cells productive in a larger tank, and copying large-tank conditions in a small one.", "Moving a new vaccine from a small flask to a factory tank."),
+      s("biocontrol", "Bioreactor Monitoring and Control", ["shuler section 10.2", "doran section 14.4", "ncsu BEC 488", "uab week 5"], ["bioreactor", "processcontrol"], "Measuring and controlling acidity, oxygen, temperature and feed.", "Slowing the sugar feed when the oxygen level drops."),
+      s("recdna", "Genetic Engineering of Cells", ["shuler chapter 8", "doran section 1.1", "ncsu BEC 425", "uab week 2", "mit442 sessions 31 to 33"], ["biochem", "microbiology"], "Changing a cell's genes so that it makes a useful product.", "Making human insulin in bacteria."),
+      s("hostsys", "Production Hosts and Genetic Stability", ["shuler sections 14.1 to 14.5", "doran section 12.9", "ncsu BEC 445, BEC 463", "uab week 2"], ["recdna", "growthkin"], "Choosing the cell that makes the product, and keeping its new genes working.", "Choosing hamster cells or yeast to make a medicine."),
+      s("proteng", "Protein Engineering", ["shuler section 14.9", "ncsu BEC 577", "mit442 sessions 34 to 35"], ["recdna", "enzbio"], "Changing a protein to make it faster, stronger or more useful.", "Making a laundry enzyme that works in cold water."),
+      s("metaeng", "Metabolic Engineering and Synthetic Biology", ["shuler sections 14.7, 14.8", "doran section 12.16", "edin", "ncsu BEC 577"], ["recdna", "growthstoich"], "Redirecting a cell's reactions toward the product you want.", "Changing yeast so that it makes a malaria medicine."),
+      s("animalcell", "Animal Cell Culture", ["shuler chapter 12", "edin", "ncsu BEC 488", "uab week 1", "mit442 sessions 25 to 26"], ["bioreactor", "media"], "Growing delicate animal cells that make medicines such as antibodies.", "Making antibodies that treat cancer."),
+      s("plantcell", "Plant Cell Culture", ["shuler chapter 13", "iitplant weeks 1 to 8"], ["bioreactor", "media"], "Growing plant cells in tanks to make medicines, colors and flavors.", "Making a cancer medicine from the cells of a yew tree."),
+      s("mixedcult", "Mixed Cultures", ["shuler sections 16.1 to 16.5", "mit442 sessions 27 to 28"], ["growthkin"], "Several kinds of microbes living together, as in cheese or wastewater.", "Making yogurt with two kinds of bacteria."),
+      s("therapy", "Tissue Engineering and Gene Therapy", ["shuler chapter 15", "ncsu BEC 488, BEC 483"], ["animalcell", "recdna"], "Growing tissue, or using viruses to carry a healthy gene into cells.", "Growing skin for people with serious burns."),
+      s("downstream", "Downstream Process Strategy", ["shuler sections 11.1, 11.6", "doran section 11.1", "harrison chapters 1, 2", "edin", "ncsu BEC 330", "uab week 10", "mit445 sessions 1 to 2", "iitdown weeks 1 to 2"], ["bioprocess", "separations"], "Planning the steps from a tank of broth to a pure product.", "Planning how to purify an antibody from thousands of liters."),
+      s("cellremoval", "Cell Removal and Clarification", ["shuler section 11.2", "doran sections 11.2, 11.3, 11.4", "harrison chapters 4, 5", "edin", "ncsu BEC 330", "uab week 9", "mit445 sessions 4, 7, 9", "iitdown weeks 3 to 4"], ["downstream"], "Taking cells and solids out of the broth by filtering or spinning.", "Spinning yeast out of beer."),
+      s("disrupt", "Cell Disruption", ["shuler section 11.3", "doran section 11.5", "harrison chapters 1, 3", "edin", "ncsu BEC 330", "mit445 sessions 3, 6", "iitdown weeks 2 to 3"], ["downstream"], "Breaking cells open to release a product inside them.", "Breaking bacteria open to collect an enzyme."),
+      s("bioextract", "Precipitation and Extraction of Bioproducts", ["shuler section 11.4", "doran sections 11.7, 11.8", "harrison chapters 6, 8", "ncsu BEC 330", "iitdown weeks 6 to 7, 9"], ["downstream"], "Separating a product from the broth with salts or a second liquid.", "Moving penicillin from the broth into a solvent."),
+      s("memfilt", "Membrane Filtration of Bioproducts", ["shuler section 11.4", "doran section 11.10", "harrison chapter 4", "edin", "ncsu BEC 330", "mit445 session 8", "iitdown weeks 7 to 8"], ["downstream"], "Using membranes to concentrate, wash or sterilize a product.", "Concentrating the protein left over from making cheese."),
+      s("biochrom", "Protein Chromatography", ["shuler section 11.4", "doran sections 11.9, 11.11", "harrison chapter 7", "edin", "ncsu BEC 330", "mit445 session 5", "iitdown weeks 9 to 11"], ["downstream"], "Purifying proteins in a column by charge, size or attraction.", "Separating an antibody from thousands of other proteins."),
+      s("finishing", "Product Finishing and Formulation", ["shuler section 11.5", "doran sections 11.12, 11.13", "harrison chapters 9, 10, 11", "ncsu BEC 532", "uab week 11", "iitdown weeks 11 to 12"], ["downstream", "drying", "solids"], "Turning a purified product into a stable form that can be stored.", "Freeze drying a vaccine so that it is easier to store."),
+      s("biotest", "Bioproduct Testing", ["harrison chapter 2", "ncsu BEC 515"], ["bioprocess", "analytical"], "Measuring how much product there is, how pure it is, and whether it works.", "Checking that a batch of insulin is pure and works."),
+      s("gmp", "Good Manufacturing Practice and Validation", ["shuler sections 1.4, 14.6", "ncsu BEC 480, BEC 485, BEC 575", "uab week 12", "ichq7", "ichq5a", "mit445 session 13"], ["downstream", "steril", "biotest"], "Rules and proof that every batch of a medicine is safe and the same.", "Proving that every vial of a vaccine was made the same way."),
+      s("biodesign", "Bioprocess Plant Design and Economics", ["doran section 14.7", "harrison chapter 12", "uab week 13", "ncsu BEC 220", "mit445 sessions 10 to 12", "iitdown weeks 1 to 2"], ["gmp", "bioscale", "processdesign"], "Joining all steps into a plant, and finding what a dose or kilogram costs.", "Estimating what one dose of a new medicine will cost."),
+    ],
+  },
 ];
-
 export default specializations;

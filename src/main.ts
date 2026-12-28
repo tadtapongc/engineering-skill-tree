@@ -1,7 +1,7 @@
 import "./style.css";
 import { createCamera } from "./camera.ts";
 import { learningPath, MAJORS, nodes, requiredFor, specializations, topics, type Node, type Specialization } from "./data/index.ts";
-import { sourceOf, studySource } from "./data/sources.ts";
+import { sourcesOf, studySource } from "./data/sources.ts";
 import { STUDY, type Study } from "./data/study.ts";
 import { isReady, parse, serialize, toMark, toUnmark } from "./progress.ts";
 import layout from "./data/layout.json";
@@ -94,7 +94,7 @@ for (const [i, major] of MAJORS.entries()) {
     badges.push({ x: out * ux, y: out * uy, width, height });
     worldAcross = Math.max(worldAcross, Math.abs(out * ux) + width / 2 + 20);
     // The small tree starts past its badge.
-    const inner = Math.max(badgeRadius + badgeRoom + 330, out + (Math.abs(ux) * width + Math.abs(uy) * height) / 2 + 380);
+    const inner = Math.max(badgeRadius + badgeRoom + 330, out + (Math.abs(ux) * width + Math.abs(uy) * height) / 2 + 400);
     let [halfWidth, depth] = [0, 0];
     for (const { id } of specialization.topics) {
       const [across, outward] = (specializationLayout as unknown as Record<string, [number, number]>)[id];
@@ -422,17 +422,21 @@ function drawBar(lit: Set<string> | null) {
     const show = el("button", { type: "button", className: "show", textContent: `Show the ${count} main-tree topics to learn first` });
     show.dataset.key = "show";
     show.addEventListener("click", fit);
-    bar.append(show, panelButton("also", "Also on this exam"));
+    const exam = activeSpecialization.url !== undefined;
+    const label = exam ? "Also on this exam" : "About the sources";
+    bar.append(show, panelButton("also", label));
     if (openPanel === "also") {
       // Leave out what is already lit as something to learn first.
       const others = activeSpecialization.alsoOnExam.filter((id) => !lit.has(id));
-      panel.setAttribute("aria-label", "Also on this exam");
+      panel.setAttribute("aria-label", label);
       panel.replaceChildren(
         ...(activeSpecialization.note ? [el("p", { textContent: activeSpecialization.note })] : []),
-        el("p", { textContent: `You can learn every ${activeSpecialization.name} topic without the topics below. They are not highlighted, because no topic here needs them first.` }),
-        el("p", { textContent: "They are listed because the exam also asks about them. Learn them if you will take the exam. Many are also useful at work." }),
-        topicList("In other specializations", others.filter((id) => !nodes.has(id)), "None."),
-        topicList("In the main tree", others.filter((id) => nodes.has(id)), "None."),
+        ...(exam ? [
+          el("p", { textContent: `You can learn every ${activeSpecialization.name} topic without the topics below. They are not highlighted, because no topic here needs them first.` }),
+          el("p", { textContent: "They are listed because the exam also asks about them. Learn them if you will take the exam. Many are also useful at work." }),
+          topicList("In other specializations", others.filter((id) => !nodes.has(id)), "None."),
+          topicList("In the main tree", others.filter((id) => nodes.has(id)), "None."),
+        ] : []),
       );
     }
   }
@@ -531,9 +535,10 @@ function basis({ learn }: Study) {
 }
 
 function sourceLine(id: string) {
-  const source = sourceOf(id);
-  if (!source) return el("p", { className: "source", textContent: "Source: added for this tree. It is not an item on the published lists." });
-  return el("p", { className: "source" }, "Source: ", el("a", { href: source.url, target: "_blank", rel: "noreferrer", textContent: source.text }));
+  const sources = sourcesOf(id);
+  if (!sources.length) return el("p", { className: "source", textContent: "Source: added for this tree. It is not an item on the published lists." });
+  return el("p", { className: "source" }, sources.length > 1 ? "Sources: " : "Source: ",
+    ...sources.flatMap(({ text, url }, i) => [i ? "; " : "", el("a", { href: url, target: "_blank", rel: "noreferrer", textContent: text })]));
 }
 
 function open(node: Node, moveCamera = false) {

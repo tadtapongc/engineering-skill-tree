@@ -295,6 +295,16 @@ const BOOKS: Record<string, { name: string; url: string }> = {
   sp82: { name: "Guide to Operational Technology Security (NIST SP 800-82)", url: "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-82r3.pdf" },
   seborg: { name: "Process Dynamics and Control (Seborg)", url: "https://www.wiley.com/en-us/shop/general-introductory-chemical-engineering/process-dynamics-and-control-4th-edition-p-9781119285915" },
   doran: { name: "Bioprocess Engineering Principles (Doran)", url: "https://shop.elsevier.com/books/bioprocess-engineering-principles/doran/978-0-12-220851-5" },
+  harrison: { name: "Bioseparations Science and Engineering (Harrison)", url: "https://vufind.katalog.k.utb.cz/Record/kn-ocn899240244/TOC" },
+  mit442: { name: "MIT 10.442 Biochemical Engineering", url: "https://ocw.mit.edu/courses/10-442-biochemical-engineering-spring-2005/pages/readings/" },
+  mit445: { name: "MIT 10.445 Separation Processes for Biochemical Products", url: "https://ocw.mit.edu/courses/10-445-separation-processes-for-biochemical-products-summer-2005/pages/lecture-notes/" },
+  edin: { name: "Bioprocessing course (University of Edinburgh)", url: "https://www.drps.ed.ac.uk/24-25/dpt/cxpgee11185.htm" },
+  ncsu: { name: "Biomanufacturing courses (NC State University)", url: "https://catalog.ncsu.edu/course-descriptions/bec/" },
+  uab: { name: "Industrial Bioprocessing and Biomanufacturing (University of Alabama at Birmingham)", url: "https://www.uab.edu/engineering/bme/images/syllabi/3._BME_490-590_Ind_Bioproc_Bioman_-_Syllabus.pdf" },
+  iitdown: { name: "Downstream processing course (IIT Madras)", url: "https://nptel.ac.in/courses/102106022" },
+  iitplant: { name: "Plant Cell Bioprocessing (IIT Madras)", url: "https://nptel.ac.in/courses/102106080" },
+  ichq7: { name: "Good Manufacturing Practice Guide (ICH Q7)", url: "https://database.ich.org/sites/default/files/Q7%20Guideline.pdf" },
+  ichq5a: { name: "Viral Safety Evaluation (ICH Q5A)", url: "https://database.ich.org/sites/default/files/ICH_Q5A%28R2%29_Guideline_2023_1101.pdf" },
   hsealarm: { name: "Better alarm handling (UK Health and Safety Executive)", url: "https://www.hse.gov.uk/pubns/chis6.pdf" },
   hsg238: { name: "Out of control (UK Health and Safety Executive, HSG238)", url: "https://www.hse.gov.uk/pubns/priced/hsg238.pdf" },
   hsectl: { name: "Control systems (UK Health and Safety Executive)", url: "https://www.hse.gov.uk/comah/sragtech/techmeascontsyst.htm" },
@@ -316,17 +326,23 @@ const examOf = ({ id, name, major }: SpecializationData) =>
 export function studySource(from: string): { name: string; url: string } | undefined {
   const key = from.split(" ")[0];
   const exam = specializations.find(({ id }) => id === key);
-  return exam ? { name: examOf(exam), url: exam.url } : LISTS[key] ?? BOOKS[key];
+  return exam?.url ? { name: examOf(exam), url: exam.url } : LISTS[key] ?? BOOKS[key];
 }
 
-export function sourceOf(id: string): { text: string; url: string } | null {
+/** Where a topic comes from. It is empty for a topic that was added for this tree. */
+export function sourcesOf(id: string): { text: string; url: string }[] {
   for (const specialization of specializations) {
     const topic = specialization.topics.find((candidate) => candidate.id === id);
-    if (topic) return { text: `${examOf(specialization)}, ${topic.items.length > 1 ? "items" : "item"} ${topic.items.join(", ")}`, url: specialization.url };
+    if (!topic) continue;
+    if (specialization.url) return [{ text: `${examOf(specialization)}, ${topic.items.length > 1 ? "items" : "item"} ${topic.items.join(", ")}`, url: specialization.url }];
+    return topic.items.map((item) => {
+      const [key, ...place] = item.split(" ");
+      return { text: [BOOKS[key].name, ...(place.length ? [place.join(" ")] : [])].join(", "), url: BOOKS[key].url };
+    });
   }
-  if (SOURCES[id] === "own") return null;
+  if (SOURCES[id] === "own") return [];
   const [key, place] = SOURCES[id].split(" ");
   const list = LISTS[key];
   const title = list.sections[parseInt(place) - 1];
-  return { text: `${list.name}, ${key === "swebok" ? "chapter" : "section"} ${place} (${title})`, url: list.url };
+  return [{ text: `${list.name}, ${key === "swebok" ? "chapter" : "section"} ${place} (${title})`, url: list.url }];
 }

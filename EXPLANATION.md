@@ -1,6 +1,6 @@
 # Why each topic is where it is
 
-This covers all 452 topics and all 762 links: 246 topics and 391 links in the main tree, and 206 topics and 371 links in the specializations.
+This covers all 480 topics and all 814 links: 246 topics and 391 links in the main tree, and 234 topics and 423 links in the specializations.
 
 ## How to read a position
 
@@ -942,7 +942,7 @@ Check these first. They are the ones easiest to argue against:
 
 ## Electrical and Computer specializations
 
-Each one is a small tree outside the Electrical and Computer area. Its topics come from the published list named in each popup. Row 1 is nearest to the main tree. *Italic* marks a topic in the main tree.
+Each one is a small tree outside the Electrical and Computer area. Its topics come from the sources named in each popup. Row 1 is nearest to the main tree. *Italic* marks a topic in the main tree.
 
 A topic with no link inside its small tree can be on any row, so its row has no meaning.
 
@@ -1193,7 +1193,7 @@ A topic with no link inside its small tree can be on any row, so its row has no 
 
 ## Mechanical specializations
 
-Each one is a small tree outside the Mechanical area. Its topics come from the published list named in each popup. Row 1 is nearest to the main tree. *Italic* marks a topic in the main tree.
+Each one is a small tree outside the Mechanical area. Its topics come from the sources named in each popup. Row 1 is nearest to the main tree. *Italic* marks a topic in the main tree.
 
 A topic with no link inside its small tree can be on any row, so its row has no meaning.
 
@@ -1335,7 +1335,7 @@ A topic with no link inside its small tree can be on any row, so its row has no 
 
 ## Civil specializations
 
-Each one is a small tree outside the Civil area. Its topics come from the published list named in each popup. Row 1 is nearest to the main tree. *Italic* marks a topic in the main tree.
+Each one is a small tree outside the Civil area. Its topics come from the sources named in each popup. Row 1 is nearest to the main tree. *Italic* marks a topic in the main tree.
 
 A topic with no link inside its small tree can be on any row, so its row has no meaning.
 
@@ -1684,7 +1684,7 @@ A topic with no link inside its small tree can be on any row, so its row has no 
 
 ## Chemical specializations
 
-Each one is a small tree outside the Chemical area. Its topics come from the published list named in each popup. Row 1 is nearest to the main tree. *Italic* marks a topic in the main tree.
+Each one is a small tree outside the Chemical area. Its topics come from the sources named in each popup. Row 1 is nearest to the main tree. *Italic* marks a topic in the main tree.
 
 A topic with no link inside its small tree can be on any row, so its row has no meaning.
 
@@ -1809,4 +1809,115 @@ A topic with no link inside its small tree can be on any row, so its row has no 
 - After **Control System Testing and Commissioning**: validation uses the same loop tests and records.
 
 **Also on this exam, but covered elsewhere:** Relays, Ladder Logic, and PLCs (Power); Motor Starting (Power); Variable Frequency Drives (Power); *Motors and Generators*; *Electronics*; *Digital Signal Processing*; Wiring in Hazardous Areas (Power); Electrical Grounding (Earthing) (Power); Electromagnetic Compatibility (Electronics, Controls, and Communications); Optical Fibers (Electronics, Controls, and Communications); Wired Communication (Electronics, Controls, and Communications).
+
+
+### Bioprocess Engineering
+
+**Enzyme Kinetics and Biocatalysis**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: Bioprocess Engineering (Shuler and Kargi), sections 3.2, 3.4, 3.5; Bioprocess Engineering Principles (Doran), sections 12.3, 12.4, 12.5, 12.6; Bioprocessing course (University of Edinburgh); Biomanufacturing courses (NC State University), BEC 577; MIT 10.442 Biochemical Engineering, sessions 2 to 5, 8.
+- After ***Biochemistry***: enzymes are proteins.
+- After ***Reaction Rates***: their speed is described with rate laws.
+
+**Cell Growth Stoichiometry and Heat**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: Bioprocess Engineering (Shuler and Kargi), chapter 7; Bioprocess Engineering Principles (Doran), sections 4.6, 5.9, 5.10, 5.11, 12.7, 12.14; MIT 10.442 Biochemical Engineering, sessions 11 to 12.
+- After ***Bioprocessing***: you must know what cells use and make.
+- After ***Energy Balances***: growing cells give off heat.
+
+**Genetic Engineering of Cells**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: Bioprocess Engineering (Shuler and Kargi), chapter 8; Bioprocess Engineering Principles (Doran), section 1.1; Biomanufacturing courses (NC State University), BEC 425; Industrial Bioprocessing and Biomanufacturing (University of Alabama at Birmingham), week 2; MIT 10.442 Biochemical Engineering, sessions 31 to 33.
+- After ***Biochemistry***: genes carry the code for proteins.
+- After ***Environmental Microbiology***: microbes are the usual workhorses.
+
+**Immobilized Enzymes and Cells**, row 2. Must be outside Enzyme Kinetics and Biocatalysis (row 1). Source: Bioprocess Engineering (Shuler and Kargi), sections 3.3, 9.3; Bioprocess Engineering Principles (Doran), chapter 13; MIT 10.442 Biochemical Engineering, sessions 6 to 7.
+- After **Enzyme Kinetics and Biocatalysis**: the same rate laws apply.
+- After ***Bioprocessing***: cells can be fixed too.
+- After ***Catalysis***: pores slow the reaction, as in solid catalysts.
+
+**Cell Growth and Product Kinetics**, row 2. Must be outside Cell Growth Stoichiometry and Heat (row 1). Source: Bioprocess Engineering (Shuler and Kargi), chapter 6; Bioprocess Engineering Principles (Doran), sections 12.8, 12.10, 12.11, 12.12, 12.13, 12.15; Industrial Bioprocessing and Biomanufacturing (University of Alabama at Birmingham), week 6; MIT 10.442 Biochemical Engineering, sessions 9 to 10, 13 to 16.
+- After **Cell Growth Stoichiometry and Heat**: the models use yields to join growth, food and product.
+
+**Oxygen Transfer and Aeration**, row 2. It needs only the main tree, but must come before the topics that build on it. Source: Bioprocess Engineering (Shuler and Kargi), section 10.1; Bioprocess Engineering Principles (Doran), sections 7.7, 7.8, 8.6, 10.5 to 10.14; Biomanufacturing courses (NC State University), BEC 488; MIT 10.442 Biochemical Engineering, sessions 20 to 21.
+- After ***Bioprocessing***: it uses the two-film theory for a growing culture.
+- After ***Fluid Mixing***: stirring breaks up the bubbles.
+
+**Protein Engineering**, row 2. Must be outside Genetic Engineering of Cells (row 1). Source: Bioprocess Engineering (Shuler and Kargi), section 14.9; Biomanufacturing courses (NC State University), BEC 577; MIT 10.442 Biochemical Engineering, sessions 34 to 35.
+- After **Genetic Engineering of Cells**: a protein is changed through its gene.
+- After **Enzyme Kinetics and Biocatalysis**: you compare its speed before and after.
+
+**Metabolic Engineering and Synthetic Biology**, row 2. Must be outside Genetic Engineering of Cells (row 1). Source: Bioprocess Engineering (Shuler and Kargi), sections 14.7, 14.8; Bioprocess Engineering Principles (Doran), section 12.16; Bioprocessing course (University of Edinburgh); Biomanufacturing courses (NC State University), BEC 577.
+- After **Genetic Engineering of Cells**: the paths are changed through genes.
+- After **Cell Growth Stoichiometry and Heat**: balances show where the carbon goes.
+
+**Culture Medium Design**, row 3. Must be outside Cell Growth Stoichiometry and Heat (row 1). Source: Bioprocess Engineering (Shuler and Kargi), section 2.3; Biomanufacturing courses (NC State University), BEC 426; Industrial Bioprocessing and Biomanufacturing (University of Alabama at Birmingham), week 3; MIT 10.442 Biochemical Engineering, sessions 29 to 30.
+- After **Cell Growth Stoichiometry and Heat**: a balance shows how much of each nutrient is needed.
+
+**Sterilization and Aseptic Operation**, row 3. It needs only the main tree, but must come before the topics that build on it. Source: Bioprocess Engineering (Shuler and Kargi), section 10.3; Bioprocess Engineering Principles (Doran), section 14.6; Biomanufacturing courses (NC State University), BEC 426; MIT 10.442 Biochemical Engineering, session 22.
+- After ***Bioprocessing***: you must know why other microbes ruin a batch.
+- After ***Heat Exchangers***: liquids are often sterilized in heat exchangers.
+
+**Bioreactor Design and Operation**, row 3. Must be outside Cell Growth and Product Kinetics (row 2). Source: Bioprocess Engineering (Shuler and Kargi), sections 9.1, 9.2, 9.4, 9.5; Bioprocess Engineering Principles (Doran), sections 14.1, 14.2, 14.3, 14.5; Bioprocessing course (University of Edinburgh); Biomanufacturing courses (NC State University), BEC 488; Industrial Bioprocessing and Biomanufacturing (University of Alabama at Birmingham), weeks 4, 8; MIT 10.442 Biochemical Engineering, sessions 17 to 19.
+- After **Cell Growth and Product Kinetics**: growth models give the size and feed.
+- After **Oxygen Transfer and Aeration**: oxygen often sets the limit.
+
+**Production Hosts and Genetic Stability**, row 3. Must be outside Cell Growth and Product Kinetics (row 2). Source: Bioprocess Engineering (Shuler and Kargi), sections 14.1 to 14.5; Bioprocess Engineering Principles (Doran), section 12.9; Biomanufacturing courses (NC State University), BEC 445, BEC 463; Industrial Bioprocessing and Biomanufacturing (University of Alabama at Birmingham), week 2.
+- After **Genetic Engineering of Cells**: the new genes must work in the chosen cell.
+- After **Cell Growth and Product Kinetics**: cells that lose the genes can grow faster.
+
+**Mixed Cultures**, row 3. Must be outside Cell Growth and Product Kinetics (row 2). Source: Bioprocess Engineering (Shuler and Kargi), sections 16.1 to 16.5; MIT 10.442 Biochemical Engineering, sessions 27 to 28.
+- After **Cell Growth and Product Kinetics**: each species has its own growth model.
+
+**Downstream Process Strategy**, row 3. It needs only the main tree, but must come before the topics that build on it. Source: Bioprocess Engineering (Shuler and Kargi), sections 11.1, 11.6; Bioprocess Engineering Principles (Doran), section 11.1; Bioseparations Science and Engineering (Harrison), chapters 1, 2; Bioprocessing course (University of Edinburgh); Biomanufacturing courses (NC State University), BEC 330; Industrial Bioprocessing and Biomanufacturing (University of Alabama at Birmingham), week 10; MIT 10.445 Separation Processes for Biochemical Products, sessions 1 to 2; Downstream processing course (IIT Madras), weeks 1 to 2.
+- After ***Bioprocessing***: you must know what the broth contains.
+- After ***Separation Processes***: you choose between separation methods.
+
+**Bioproduct Testing**, row 3. It needs only the main tree, but must come before the topics that build on it. Source: Bioseparations Science and Engineering (Harrison), chapter 2; Biomanufacturing courses (NC State University), BEC 515.
+- After ***Bioprocessing***: you must know what the cells make and what else is in the broth.
+- After ***Analytical Chemistry***: it uses calibration, light and chromatography.
+
+**Bioreactor Scale-Up and Scale-Down**, row 4. Must be outside Bioreactor Design and Operation (row 3). Source: Bioprocess Engineering (Shuler and Kargi), section 10.1; Bioprocess Engineering Principles (Doran), sections 8.11, 8.12, 8.13, 8.14, 8.16, 9.7; Bioprocessing course (University of Edinburgh); Biomanufacturing courses (NC State University), BEC 480; MIT 10.442 Biochemical Engineering, sessions 23 to 24.
+- After **Bioreactor Design and Operation**: you scale a chosen reactor.
+- After ***Heat Exchangers***: large tanks are hard to cool.
+
+**Bioreactor Monitoring and Control**, row 4. Must be outside Bioreactor Design and Operation (row 3). Source: Bioprocess Engineering (Shuler and Kargi), section 10.2; Bioprocess Engineering Principles (Doran), section 14.4; Biomanufacturing courses (NC State University), BEC 488; Industrial Bioprocessing and Biomanufacturing (University of Alabama at Birmingham), week 5.
+- After **Bioreactor Design and Operation**: you control the way the reactor is run.
+- After ***Process Control***: it uses control loops.
+
+**Animal Cell Culture**, row 4. Must be outside Bioreactor Design and Operation (row 3). Source: Bioprocess Engineering (Shuler and Kargi), chapter 12; Bioprocessing course (University of Edinburgh); Biomanufacturing courses (NC State University), BEC 488; Industrial Bioprocessing and Biomanufacturing (University of Alabama at Birmingham), week 1; MIT 10.442 Biochemical Engineering, sessions 25 to 26.
+- After **Bioreactor Design and Operation**: the cells need gentle reactors.
+- After **Culture Medium Design**: they also need complex media.
+
+**Cell Removal and Clarification**, row 4. Must be outside Downstream Process Strategy (row 3). Source: Bioprocess Engineering (Shuler and Kargi), section 11.2; Bioprocess Engineering Principles (Doran), sections 11.2, 11.3, 11.4; Bioseparations Science and Engineering (Harrison), chapters 4, 5; Bioprocessing course (University of Edinburgh); Biomanufacturing courses (NC State University), BEC 330; Industrial Bioprocessing and Biomanufacturing (University of Alabama at Birmingham), week 9; MIT 10.445 Separation Processes for Biochemical Products, sessions 4, 7, 9; Downstream processing course (IIT Madras), weeks 3 to 4.
+- After **Downstream Process Strategy**: it is the first step of the plan.
+
+**Membrane Filtration of Bioproducts**, row 4. Must be outside Downstream Process Strategy (row 3). Source: Bioprocess Engineering (Shuler and Kargi), section 11.4; Bioprocess Engineering Principles (Doran), section 11.10; Bioseparations Science and Engineering (Harrison), chapter 4; Bioprocessing course (University of Edinburgh); Biomanufacturing courses (NC State University), BEC 330; MIT 10.445 Separation Processes for Biochemical Products, session 8; Downstream processing course (IIT Madras), weeks 7 to 8.
+- After **Downstream Process Strategy**: membranes are used at several places in the plan.
+
+**Product Finishing and Formulation**, row 4. Must be outside Downstream Process Strategy (row 3). Source: Bioprocess Engineering (Shuler and Kargi), section 11.5; Bioprocess Engineering Principles (Doran), sections 11.12, 11.13; Bioseparations Science and Engineering (Harrison), chapters 9, 10, 11; Biomanufacturing courses (NC State University), BEC 532; Industrial Bioprocessing and Biomanufacturing (University of Alabama at Birmingham), week 11; Downstream processing course (IIT Madras), weeks 11 to 12.
+- After **Downstream Process Strategy**: it is the last step of the plan.
+- After ***Drying and Evaporation***: many products are dried.
+- After ***Particles and Solids***: others are crystals.
+
+**Good Manufacturing Practice and Validation**, row 4. Must be outside Downstream Process Strategy (row 3). Source: Bioprocess Engineering (Shuler and Kargi), sections 1.4, 14.6; Biomanufacturing courses (NC State University), BEC 480, BEC 485, BEC 575; Industrial Bioprocessing and Biomanufacturing (University of Alabama at Birmingham), week 12; Good Manufacturing Practice Guide (ICH Q7); Viral Safety Evaluation (ICH Q5A); MIT 10.445 Separation Processes for Biochemical Products, session 13.
+- After **Downstream Process Strategy**: every purification step must be proven.
+- After **Sterilization and Aseptic Operation**: so must clean and sterile operation.
+- After **Bioproduct Testing**: a batch is released only after its tests.
+
+**Plant Cell Culture**, row 5. Must be outside Bioreactor Design and Operation (row 3). Source: Bioprocess Engineering (Shuler and Kargi), chapter 13; Plant Cell Bioprocessing (IIT Madras), weeks 1 to 8.
+- After **Bioreactor Design and Operation**: the slow, fragile cells need a suitable reactor.
+- After **Culture Medium Design**: they also need their own medium.
+
+**Tissue Engineering and Gene Therapy**, row 5. Must be outside Animal Cell Culture (row 4). Source: Bioprocess Engineering (Shuler and Kargi), chapter 15; Biomanufacturing courses (NC State University), BEC 488, BEC 483.
+- After **Animal Cell Culture**: both grow animal cells.
+- After **Genetic Engineering of Cells**: gene therapy delivers a changed gene.
+
+**Cell Disruption**, row 5. Must be outside Downstream Process Strategy (row 3). Source: Bioprocess Engineering (Shuler and Kargi), section 11.3; Bioprocess Engineering Principles (Doran), section 11.5; Bioseparations Science and Engineering (Harrison), chapters 1, 3; Bioprocessing course (University of Edinburgh); Biomanufacturing courses (NC State University), BEC 330; MIT 10.445 Separation Processes for Biochemical Products, sessions 3, 6; Downstream processing course (IIT Madras), weeks 2 to 3.
+- After **Downstream Process Strategy**: it is needed only when the plan starts with a product inside the cell.
+
+**Precipitation and Extraction of Bioproducts**, row 5. Must be outside Downstream Process Strategy (row 3). Source: Bioprocess Engineering (Shuler and Kargi), section 11.4; Bioprocess Engineering Principles (Doran), sections 11.7, 11.8; Bioseparations Science and Engineering (Harrison), chapters 6, 8; Biomanufacturing courses (NC State University), BEC 330; Downstream processing course (IIT Madras), weeks 6 to 7, 9.
+- After **Downstream Process Strategy**: these are often early steps in the plan.
+
+**Protein Chromatography**, row 5. Must be outside Downstream Process Strategy (row 3). Source: Bioprocess Engineering (Shuler and Kargi), section 11.4; Bioprocess Engineering Principles (Doran), sections 11.9, 11.11; Bioseparations Science and Engineering (Harrison), chapter 7; Bioprocessing course (University of Edinburgh); Biomanufacturing courses (NC State University), BEC 330; MIT 10.445 Separation Processes for Biochemical Products, session 5; Downstream processing course (IIT Madras), weeks 9 to 11.
+- After **Downstream Process Strategy**: it is often the main purifying step of the plan.
+
+**Bioprocess Plant Design and Economics**, row 5. Must be outside Good Manufacturing Practice and Validation (row 4). Source: Bioprocess Engineering Principles (Doran), section 14.7; Bioseparations Science and Engineering (Harrison), chapter 12; Industrial Bioprocessing and Biomanufacturing (University of Alabama at Birmingham), week 13; Biomanufacturing courses (NC State University), BEC 220; MIT 10.445 Separation Processes for Biochemical Products, sessions 10 to 12; Downstream processing course (IIT Madras), weeks 1 to 2.
+- After **Good Manufacturing Practice and Validation**: the rules shape the building.
+- After **Bioreactor Scale-Up and Scale-Down**: tank size affects the cost.
+- After ***Process Design***: it uses normal process design and cost methods.
 

@@ -15,7 +15,7 @@ export interface Topic {
 }
 
 export interface SpecializationTopic extends Topic {
-  /** Lettered items of the exam list, such as "1D". */
+  /** Lettered items of the exam list, such as "1D". Without an exam: sources, such as "doran section 13.4". */
   items: string[];
 }
 
@@ -24,8 +24,8 @@ export interface SpecializationData {
   id: string;
   name: string;
   major: MajorId;
-  /** The official exam list the topics come from. */
-  url: string;
+  /** The official exam list the topics come from. Left out when there is no exam. */
+  url?: string;
   /** Something the reader should know about where it is placed. */
   note?: string;
   /** Topics elsewhere, in the main tree or another specialization, that cover the remaining exam items. */

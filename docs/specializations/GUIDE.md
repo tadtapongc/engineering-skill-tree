@@ -21,7 +21,7 @@ A specialization must be named on a published list, and that list must break it 
 - Use the newest version, and compare it with the one before. For Civil, the 2024 and 2027 lists had the same topics; only the design standards differed.
 - Read the full list, not a summary of it. For a PDF, save it and run `pdftotext -layout`.
 - Keep the PDF and its text outside the project. They belong to their publisher, so the project stores only links and item numbers.
-- If no good list exists, tell the owner instead of filling the gap.
+- If no good list exists, tell the owner instead of filling the gap. With the owner's approval, use textbooks and university courses instead: a topic goes in only if at least two independent sources name it. Two courses of one university count as one source.
 
 | Civil specialization | Source |
 |---|---|
@@ -52,6 +52,9 @@ Chemical is the fourth major. NCEES has one Chemical exam with no parts, so it g
 | Chemical specialization | Source |
 |---|---|
 | Control Systems | [NCEES PE Control Systems](https://ncees.org/wp-content/uploads/2026/09/PE-Control-Systems-2027-Specs_.pdf) |
+| Bioprocess Engineering | No exam. Three textbooks, five universities and two ICH guidelines, listed for each topic in [bioprocess.txt](chemical/bioprocess.txt) |
+
+Without an exam, the coverage script cannot be used. Instead, leave out `url` and `alsoOnExam`'s topics in the data, and give each topic its sources. The app then shows "About the sources" in place of "Also on this exam", and a test checks that two publishers name each topic.
 
 ## 2. Sort every item
 
@@ -127,7 +130,6 @@ Show the owner what was accepted, rejected and why. **Stop here until the owner 
 2. Add the new file **at the end** of the list in `src/data/specializations.ts`, so the small trees that exist already stay where they are. Then update:
    - `src/data/study/`: one file of "What to learn" for each specialization, added in `src/data/study.ts`
    - `src/data/sources.ts`: new books, and `examOf` if the list is not an NCEES PE exam
-   - `src/main.ts`: "Also on this exam", if the source is not an exam
    - `test/specializations.test.ts`: the number of specializations and the source format
    - `index.html`: the sources in the footer
 3. Run `npm run layout:specializations`. Do not run `npm run layout`; the main tree must stay where it is.

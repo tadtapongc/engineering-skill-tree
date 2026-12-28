@@ -7,6 +7,7 @@ import { readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 const root = fileURLToPath(new URL("..", import.meta.url));
 const { nodes, MAJORS, topics, specializations, requiredFor } = await import("../src/data/index.ts");
+const { sourcesOf } = await import("../src/data/sources.ts");
 const L = JSON.parse(readFileSync(root + "/src/data/layout.json", "utf8"));
 const why = new Map(readdirSync(root + "/docs/reasons").flatMap((file) => readFileSync(root + "/docs/reasons/" + file, "utf8").trim().split(/\r?\n/)).map((l) => { const i = l.indexOf(":"); return [l.slice(0, i), l.slice(i + 1).split("|").map((x) => x.trim())]; }));
 const ring = (id) => Math.round((Math.hypot(...L[id]) - 135) / 116) + 1;
@@ -33,19 +34,19 @@ const P = JSON.parse(readFileSync(root + "/src/data/specialization-layout.json",
 const nm = (id) => topics.get(id).name, row = (id) => P[id][1] / 150 + 1; let links2 = 0;
 for (const major of MAJORS) {
   const own = specializations.filter((s) => s.major === major.id); if (!own.length) continue;
-  body.push(`\n## ${major.name} specializations\n\nEach one is a small tree outside the ${major.name} area. Its topics come from the published list named in each popup. Row 1 is nearest to the main tree. *Italic* marks a topic in the main tree.\n\nA topic with no link inside its small tree can be on any row, so its row has no meaning.\n`);
+  body.push(`\n## ${major.name} specializations\n\nEach one is a small tree outside the ${major.name} area. Its topics come from the sources named in each popup. Row 1 is nearest to the main tree. *Italic* marks a topic in the main tree.\n\nA topic with no link inside its small tree can be on any row, so its row has no meaning.\n`);
 for (const s of own) {
   body.push(`\n### ${s.name}\n`);
   for (const n of [...s.topics].sort((a, b) => row(a.id) - row(b.id))) {
     const inner = n.needs.filter((id) => P[id]).sort((a, b) => row(b) - row(a)), r = row(n.id);
     const place = inner.length ? `Must be outside ${nm(inner[0])} (row ${row(inner[0])}).` : n.unlocks.length ? "It needs only the main tree, but must come before the topics that build on it." : "It needs only the main tree.";
-    body.push(`**${n.name}**, row ${r}. ${place} Source: ${n.items.length > 1 ? "items" : "item"} ${n.items.join(", ")}.`);
+    body.push(`**${n.name}**, row ${r}. ${place} Source: ${s.url ? `${n.items.length > 1 ? "items" : "item"} ${n.items.join(", ")}` : sourcesOf(n.id).map(({ text }) => text).join("; ")}.`);
     const reasons = why.get(n.id) ?? []; if (reasons.length !== n.needs.length) throw new Error(`${n.id}: ${reasons.length} reasons for ${n.needs.length} links`);
     n.needs.forEach((need, i) => { links2++; const w = reasons[i].endsWith("~"), text = reasons[i].replace(/\s*~$/, ""), label = P[need] ? `**${nm(need)}**` : `***${nm(need)}***`; if (w) weak.push(`- **${nm(need)} → ${n.name}** (${s.name}): ${text}.`); body.push(`- After ${label}: ${text}.${w ? " *(weak link)*" : ""}`); });
     body.push("");
   }
   const lit = new Set(s.topics.flatMap((t) => [...requiredFor(t.id)])), rest = s.alsoOnExam.filter((id) => !lit.has(id));
-  body.push(`**Also on this exam, but covered elsewhere:** ${rest.map((id) => nodes.has(id) ? `*${nm(id)}*` : `${nm(id)} (${topics.get(id).specialization.name})`).join("; ")}.\n`);
+  if (s.url) body.push(`**Also on this exam, but covered elsewhere:** ${rest.map((id) => nodes.has(id) ? `*${nm(id)}*` : `${nm(id)} (${topics.get(id).specialization.name})`).join("; ")}.\n`);
 }
 }
 const head = `# Why each topic is where it is

@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
 import { MAJORS, nodes, requiredFor, topics } from "../src/data/index.ts";
-import { SOURCES, sourceOf } from "../src/data/sources.ts";
+import { SOURCES, sourcesOf } from "../src/data/sources.ts";
 
 test("learning order never loops", () => {
   for (const id of nodes.keys()) assert.ok(!requiredFor(id).has(id), `${id} requires itself`);
@@ -40,5 +40,5 @@ test("every major has core subjects of its own", () => {
 
 test("every topic has a source, and every source points to a real section", () => {
   assert.deepEqual(Object.keys(SOURCES).sort(), [...nodes.keys()].sort());
-  for (const id of nodes.keys()) assert.ok(!sourceOf(id)?.text.includes("undefined"), id);
+  for (const id of nodes.keys()) assert.ok(sourcesOf(id).every(({ text }) => !text.includes("undefined")), id);
 });

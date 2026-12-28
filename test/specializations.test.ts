@@ -1,14 +1,14 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
 import { nodes, requiredFor, specializations, topics } from "../src/data/index.ts";
-import { sourceOf } from "../src/data/sources.ts";
+import { sourcesOf } from "../src/data/sources.ts";
 import layout from "../src/data/specialization-layout.json" with { type: "json" };
 
 const positions = layout as unknown as Record<string, [number, number]>;
 const all = specializations.flatMap((specialization) => specialization.topics);
 
 test("specializations add to the main tree without changing it", () => {
-  assert.equal(specializations.length, 12);
+  assert.equal(specializations.length, 13);
   assert.equal(topics.size, nodes.size + all.length);
   for (const node of nodes.values()) for (const id of [...node.needs, ...node.unlocks]) assert.ok(nodes.has(id), `${node.id} -> ${id}`);
 });
@@ -30,13 +30,16 @@ test("every topic has text, a new name and a source", () => {
     assert.ok(node.needs.length && node.description && node.use, node.id);
     assert.ok(!names.has(node.name), `duplicate name ${node.name}`);
     names.add(node.name);
-    assert.match(sourceOf(node.id)!.text, /^NCEES PE (Control Systems|(Civil|Mechanical|Electrical and Computer): .+), items? \d+[A-O](, \d+[A-O])*$/);
+    const sources = sourcesOf(node.id);
+    if (node.specialization!.url) assert.match(sources[0].text, /^NCEES PE (Control Systems|(Civil|Mechanical|Electrical and Computer): .+), items? \d+[A-O](, \d+[A-O])*$/);
+    // Without an exam, at least two publishers must name the topic. Two courses of one university are on the same site.
+    else assert.ok(new Set(sources.map(({ url }) => new URL(url).host)).size >= 2, node.id);
   }
 });
 
 test("the exam list names real topics outside the specialization", () => {
-  for (const { id, topics: own, alsoOnExam } of specializations) {
-    assert.ok(alsoOnExam.length > 0, id);
+  for (const { id, url, topics: own, alsoOnExam } of specializations) {
+    assert.equal(alsoOnExam.length > 0, url !== undefined, id);
     assert.equal(new Set(alsoOnExam).size, alsoOnExam.length, `${id} repeats a topic`);
     for (const other of alsoOnExam) assert.ok(topics.has(other) && !own.some((node) => node.id === other), `${id}: ${other}`);
   }
