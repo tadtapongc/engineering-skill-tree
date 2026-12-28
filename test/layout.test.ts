@@ -14,6 +14,14 @@ test("every topic is further from the center than what it needs", () => {
   for (const node of nodes.values()) for (const need of node.needs) assert.ok(radius(need) < radius(node.id) - 50, `${need} -> ${node.id}`);
 });
 
+test("topics that need nothing first stay near the inner edge", () => {
+  for (const node of nodes.values()) {
+    if (node.needs.length) continue;
+    const limit = node.region === "foundation" ? 260 : 610;
+    assert.ok(Math.hypot(...positions[node.id]) <= limit, node.id);
+  }
+});
+
 test("topics never sit on top of each other", () => {
   const list = Object.entries(positions);
   for (const [i, [a, [ax, ay]]] of list.entries()) {

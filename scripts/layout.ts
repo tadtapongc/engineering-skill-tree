@@ -39,6 +39,8 @@ function solve(seed: number) {
   const place = (i: number): number =>
     (ring[i] ||= Math.max(inMajor[i] ? FIRST_MAJOR_RING : 1, ...needs[i].map((n) => place(n) + 1)));
   list.forEach((_, i) => place(i));
+  // Keeps topics close to the earliest ring they could be on, so beginner topics do not look advanced.
+  const limit = ring.map((first, i) => first + (needs[i].length ? 2 : 1));
 
   const angle = list.map((_, i) => (inMajor[i] ? center[i] + (random() - 0.5) * SECTOR * 0.8 : random() * 2 * Math.PI));
   const x = list.map(() => 0);
@@ -98,7 +100,7 @@ function solve(seed: number) {
     const oldRing = ring[i];
     if (random() < 0.25) {
       const min = Math.max(inMajor[i] ? FIRST_MAJOR_RING : 1, ...needs[i].map((n) => ring[n] + 1));
-      const max = Math.min(LAST_RING, ...unlocks[i].map((n) => ring[n] - 1));
+      const max = Math.min(LAST_RING, limit[i], ...unlocks[i].map((n) => ring[n] - 1));
       ring[i] = min + Math.floor(random() * (max - min + 1));
     }
     if (random() < 0.05 && !inMajor[i]) angle[i] = random() * 2 * Math.PI;

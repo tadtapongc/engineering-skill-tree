@@ -29,7 +29,7 @@ function draw<K extends keyof SVGElementTagNameMap>(tag: K, attributes: Record<s
 // ---- Draw the tree ----
 
 const treeRadius = Math.max(...Object.values(positions).map(([x, y]) => Math.hypot(x, y)));
-const wedgeRadius = treeRadius + 80;
+const wedgeRadius = treeRadius + 200; // Room for the names below the outermost topics.
 let labelScale = 0;
 const world = draw("g", {}, svg);
 const camera = createCamera(svg, world, wedgeRadius + 150, () => {
