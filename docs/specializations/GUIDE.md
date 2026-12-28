@@ -54,6 +54,13 @@ Chemical is the fourth major. NCEES has one Chemical exam with no parts, so it g
 | Control Systems | [NCEES PE Control Systems](https://ncees.org/wp-content/uploads/2026/09/PE-Control-Systems-2027-Specs_.pdf) |
 | Bioprocess Engineering | No exam. Three textbooks, five universities and two ICH guidelines, listed for each topic in [bioprocess.txt](chemical/bioprocess.txt) |
 
+Environmental was the fifth major. NCEES has one Environmental exam with no parts, so its 15 items were compared with the main tree ([pe-environmental.md](environmental/pe-environmental.md)). Two of its areas, air and site remediation, are taught as fields of their own in textbooks, courses and one professional certificate. Water topics are already under Civil.
+
+| Environmental specialization | Source |
+|---|---|
+| Air Quality | No exam. Sources for each topic are in [air-quality.txt](environmental/air-quality.txt) |
+| Site Assessment and Remediation | No exam. Sources for each topic are in [site-remediation.txt](environmental/site-remediation.txt) |
+
 Without an exam, the coverage script cannot be used. Instead, leave out `url` and `alsoOnExam`'s topics in the data, and give each topic its sources. The app then shows "About the sources" in place of "Also on this exam", and a test checks that two publishers name each topic.
 
 ## 2. Sort every item

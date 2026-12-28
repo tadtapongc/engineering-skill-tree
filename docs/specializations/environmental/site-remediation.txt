@@ -1,0 +1,39 @@
+# Site Assessment and Remediation: topics and sources. id|name|learn first|sources|what it is|why it comes after (one reason for each link)
+# No license exam covers only this field; the name follows area 5 of the PE Environmental exam.
+# It is not called "Site Remediation" because the main tree already has a topic with that name.
+# The first letter of a source is its publisher. The number is a chapter, lecture, week or outline item.
+# X Suthersan and others, Remediation Engineering, 2nd ed. (chapter, counted from the publisher's list) | B Surbeck and Kuo, Site Assessment and Remediation, 2nd ed. (chapter, same)
+# M MIT 1.34 (lecture) | D Edinburgh CIVE11035, UK (lecture) | I IIT Roorkee / NPTEL 105107181, India (course plan) | W Western CEE 4479, Canada (week)
+# T Georgia Tech CEE 4320 (learning outcome) | P Penn State ENVSE 408 (topic) | C SUNY Canton CIVL 424 (outline) | S Rutgers 11:117:468 (week)
+# F Federal Remediation Technologies Roundtable, list of technologies | A American Academy of Environmental Engineers and Scientists, Site Remediation specialty
+# Z ITRC, a coalition of US states: CS-2 Contaminated Sediments, SRR-1 Sustainable Resilient Remediation | K CL:AIRE SuRF-UK framework, UK
+# F-RIFS US EPA guidance for remedial investigations and feasibility studies; it counts with F as one publisher (US federal government)
+# Left out: brownfields (M only), treating metals as a topic (X only; metals are in contam), clearing old explosives (F only), landfills (main tree)
+# Taught inside a topic: emerging contaminants (contam: X2, F), recovering free product (napl: P2, F)
+cleanlaw|Cleanup Laws and Process|remediation|B3 M2 D7-8 I-II C-IV T S1-2|Who must clean a site, and the steps from discovery to closing it.|the main topic introduces cleanup levels and laws
+esa|Environmental Site Assessment|remediation|B4 C-IV A|Finding from records, visits and first tests whether a site is polluted.|it is the first step of the process in the main topic
+contam|Common Site Contaminants|partitioning toxicology|B2 X2 C-V T F A|Fuels, solvents, metals and newer chemicals such as PFAS, and how each behaves.|partitioning tells where each chemical goes; toxicology tells why it matters
+subsurv|Subsurface Investigation and Monitoring Wells|esa|B4 M6-7 D11-14 P7 W10 T S15 A|Designing monitoring wells, and using clean sampling and sensors to map pollution below ground.|the first assessment shows where to look
+napl|Non-Aqueous Phase Liquids (NAPLs)|transportcontam contam|M4-5 W2-8 P2 C-V F|How oils and solvents float, sink and get trapped in the ground, and how to recover them.|some of the liquid dissolves and spreads as a plume; fuels and solvents are the usual examples
+vapor|Soil Vapor and Vapor Intrusion|transportcontam contam|P5 S15|How vapors move through soil and enter buildings.|vapors spread and stick as dissolved chemicals do; only some chemicals evaporate easily
+plumemodel|Groundwater Contamination Modeling|transportcontam numerical|P6 D5-6 C-V W9 S15|Building a computer model of a site, matching it to measurements and testing cleanup choices.|the model solves the transport equations; it solves them in small steps
+cleangoal|Risk-Based Cleanup Goals|remediation|B3 M15 D10-11 I-III|Finding how clean the site must be for the way it will be used.|it joins health risk with the cleanup levels in the main topic
+landcontrol|Institutional Controls|cleangoal cleanlaw|C-VI S13 I-IVB|Legal limits on how a site is used, such as no wells and no homes.|the limits depend on how clean the site will be; the law makes the limits binding
+barrier|Caps and Cut-Off Walls|remediation|M8 I-IVD3 I-IVC1 C-VI P8 F|Covering or surrounding pollution so that it cannot move.|containment is introduced in the main topic
+pumptreat|Pump-and-Treat Design|remediation pumps|B6 X7 M9 D17 I-IVC2 C-VI T F|Placing wells that catch a plume and bring it to the surface.|the main topic introduces the method; the wells need pumps
+extreat|Treatment of Extracted Groundwater and Off-Gas|pumptreat phystreat chemtreat|B7 T P8 F|Joining steps such as air stripping, carbon and oxidation to clean pumped water and vapor before release.|the water must be brought up first; air stripping and carbon are physical steps; oxidation and precipitation are chemical steps
+reactwall|Permeable Reactive Barriers|barrier|X10 M11 D17 I-IVC4 C-VI F|An underground wall that cleans water as it flows through.|impermeable walls often guide the water to it
+sve|Soil Vapor Extraction and Air Sparging|vapor remediation|B5 X8 M10 D17 I-IVD7 C-VI T F|Pulling vapors out of soil, and blowing air below the water table.|the method depends on how vapors move; the main topic introduces treatment in the ground
+chemrem|In Situ Chemical Treatment|remediation|X5 I-IVD5 C-VI T F|Injecting chemicals that break pollution down in the ground.|the main topic introduces treatment in the ground
+stabil|Solidification and Stabilization|remediation|M8 D15 I-IVD4 C-VI T F|Mixing soil with cement or other materials to lock pollution in place, especially metals.|the main topic introduces treatment of soil
+biorem|Bioremediation|remediation microbiology|M12 D15 D19 I-IVD8 C-VI P8 T F|Helping microbes to eat pollution in soil or groundwater.|the main topic introduces treatment in the ground; you must know what microbes need
+mna|Monitored Natural Attenuation|biorem|M13 D19 I-IVC5 C-VI S13 T F|Proving that nature is cleaning the site fast enough.|microbes usually do most of the lasting work
+phyto|Phytoremediation|remediation|D19 I-IVD9 C-VI F|Using plants to take up, hold or break down pollution.|the main topic introduces treatment in the ground
+thermal|Thermal Remediation|napl remediation heattransfer|D15 I-IVD10 C-VI P8 F|Heating soil so that pollution evaporates or breaks down.|it is often used where oils and solvents are trapped; the main topic introduces treatment methods; you must know how heat spreads in the ground
+washing|Soil Washing and Flushing|napl remediation|M10 I-IVD6 I-IVD11 C-VI P8 T F|Removing pollution from soil with water, soaps or solvents.|soaps free trapped oils; the main topic introduces treatment methods
+electro|Electrokinetic Remediation|remediation em|C-VI P8 F|Using electric current to move pollution through clay toward electrodes.|the main topic introduces treatment in the ground; charged particles move in an electric field
+excav|Excavation and Off-Site Disposal|remediation landfill hazwaste|B8 D15 I-IVD1-2 T F|Digging out polluted soil and taking it to a safe place.|it is the simplest way to remove a source; the soil often goes to a landfill; some soil is hazardous waste by law
+sediment|Contaminated Sediments|barrier excav|F Z-CS2|Dealing with polluted mud below rivers, lakes and harbors.|a clean cap can cover the mud; dredging is digging under water
+remselect|Remedy Selection and Feasibility Studies|cleangoal extreat reactwall sve chemrem stabil mna phyto thermal washing excav econ|M15 D11 F-RIFS Z-CS2|Comparing methods for one site and choosing the best mix.|a method must reach the goal; pumping and treating holds a plume but is slow; a reactive wall works without power; vapor extraction suits chemicals that evaporate; injected chemicals work fast but cost more; cement holds metals but does not remove them; letting nature work is cheap but slow; plants suit shallow, light pollution; heat reaches trapped solvents but uses much energy; washing suits sandy soil; digging is quick for small, shallow sources; methods run for years, so cost over time matters
+longterm|Operation and Long-Term Monitoring|remselect subsurv|B9 D19 T|Running a cleanup, proving that it works, and knowing when to stop.|you must know the chosen method and its goal; monitoring wells give the proof
+greenrem|Sustainable Remediation|remselect|B10 Z-SRR1 K|Counting the energy, waste and carbon of the cleanup itself.|it adds one more way to compare methods

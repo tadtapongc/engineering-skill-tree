@@ -415,6 +415,7 @@ export default {
       ["Treatment methods", "physical, chemical, thermal and biological ways", "env 14F chemical, thermal, biological"],
       ["Secure disposal", "special landfills and storage", "env 14F disposal"],
       ["Radioactive waste", "waste that needs shielding and long storage", "env 14F radioactive"],
+      ["Medical waste", "needles, blood and other hospital waste that can spread disease", "peenv 2C medical waste"],
     ],
     goals: [
       "decide whether a waste is hazardous",
@@ -486,6 +487,7 @@ export default {
       ["Safety screening", "finding health problems early", "env 7C safety screening"],
       ["Radiation safety", "time, distance and shielding", "davis Ionizing Radiation"],
       ["Environmental laws", "the main laws for air, water and waste", "env 3C CWA, CAA"],
+      ["Emergency and security plans", "what to do after a spill, fire or break-in, and who does it", "peenv 6A emergency and security plans"],
       ["Environmental impact review", "studying effects before building", "env 3C NEPA"],
     ],
     goals: [

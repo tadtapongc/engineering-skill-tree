@@ -1,6 +1,6 @@
 # Why each topic is where it is
 
-This covers all 480 topics and all 814 links: 246 topics and 391 links in the main tree, and 234 topics and 423 links in the specializations.
+This covers all 534 topics and all 930 links: 246 topics and 391 links in the main tree, and 288 topics and 539 links in the specializations.
 
 ## How to read a position
 
@@ -1680,6 +1680,243 @@ A topic with no link inside its small tree can be on any row, so its row has no 
 - After ***Indeterminate Structures***: extra supports give loads another path.
 
 **Also on this exam, but covered elsewhere:** *Slopes and Retaining Walls*; Formwork (Construction); Falsework, Scaffolding, and Shoring (Construction); Erection and Temporary Bracing (Construction); Underpinning and Nearby Structures (Geotechnical); Construction Site Safety (Construction); Work Zone Traffic Control (Transportation); *Soil Classification*; *Soil Strength*; *Settlement*; *Groundwater Flow*; Construction Material Testing (Construction); *Joining Methods*; *Foundation Design*; Deep Foundations (Geotechnical).
+
+
+## Environmental specializations
+
+Each one is a small tree outside the Environmental area. Its topics come from the sources named in each popup. Row 1 is nearest to the main tree. *Italic* marks a topic in the main tree.
+
+A topic with no link inside its small tree can be on any row, so its row has no meaning.
+
+
+### Air Quality
+
+**Air Pollution Meteorology**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: Fundamentals of Air Pollution (Vallero), sections 2.4 to 2.5, 27.2; Air Pollution Control Engineering (de Nevers), chapter 5; Atmospheric Chemistry and Physics (Seinfeld and Pandis), chapters 16, 21; Air pollution course CEE 441 (University of Illinois), week 4; Air Quality ENGG 3180 (University of Guelph), weeks 1 to 5; Air pollution course CE 544 (King Saud University), topic 4; Air Quality Management EMSE 6225 (George Washington University), session 8; Air Pollution and Control (IIT Roorkee), weeks 2 to 3; Specialty descriptions (American Academy of Environmental Engineers and Scientists).
+- After ***Air Dispersion***: the main topic introduces wind, stability and plumes, and this one goes deeper.
+
+**Atmospheric Chemistry**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: Fundamentals of Air Pollution (Vallero), chapter 17, section 28.10; Introduction to Atmospheric Chemistry (Jacob), Stratospheric ozone; Atmospheric Chemistry and Physics (Seinfeld and Pandis), chapters 5, 6; Air pollution course CBE 4405 (Western University), Atmospheric chemistry; Air pollution course CE 544 (King Saud University), topic 3; Air Pollution and Control (IIT Roorkee), weeks 2, 8; Specialty descriptions (American Academy of Environmental Engineers and Scientists).
+- After ***Air Pollutants***: you must know the first pollutants.
+- After ***Reaction Rates***: reaction rates tell how fast they change.
+
+**Airborne Particle Behavior**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: Fundamentals of Air Pollution (Vallero), section 30.3; Air Pollution Control Engineering (de Nevers), chapter 8; Indoor Air Quality Engineering (Heinsohn and Cimbala), chapter 8; Atmospheric Chemistry and Physics (Seinfeld and Pandis), chapters 8, 9; Air pollution course CEE 441 (University of Illinois), week 9; Air Pollution Engineering (Rutgers University), Particle Behavior; Air pollution course CBE 4405 (Western University), Particulate control; Specialty descriptions (American Academy of Environmental Engineers and Scientists).
+- After ***Air Pollutants***: you must know what particulate matter is.
+- After ***Fluid Mechanics***: drag from the air controls the movement.
+
+**Health and Environmental Effects of Air Pollution**, row 1. It needs only the main tree. Source: Fundamentals of Air Pollution (Vallero), chapters 9 to 15; Air Pollution Control Engineering (de Nevers), chapter 2; Indoor Air Quality Engineering (Heinsohn and Cimbala), chapter 2; Air pollution course CEE 441 (University of Illinois), week 1; Air pollution course CE 544 (King Saud University), topic 1; Air Quality Management EMSE 6225 (George Washington University), session 5; Air Pollution and Control (IIT Roorkee), week 1; Specialty descriptions (American Academy of Environmental Engineers and Scientists).
+- After ***Air Pollutants***: you must know the pollutants.
+- After ***Health Risk Assessment***: the size of the harm is judged as a risk.
+
+**Air Quality Standards and Permits**, row 1. It needs only the main tree. Source: Fundamentals of Air Pollution (Vallero), sections 3.7, 29.6; Air Pollution Control Engineering (de Nevers), chapter 3; Air pollution course CEE 441 (University of Illinois), week 1; Air pollution course CE 544 (King Saud University), topic 2; Air Quality Management EMSE 6225 (George Washington University), sessions 10 to 11; Air Pollution and Control (IIT Roorkee), week 10; Specialty descriptions (American Academy of Environmental Engineers and Scientists).
+- After ***Air Quality Engineering***: the rules use the ideas of outdoor air quality and emission control.
+
+**Indoor Air Pollution**, row 1. It needs only the main tree. Source: Fundamentals of Air Pollution (Vallero), sections 26.10, 28.12; Indoor Air Quality Engineering (Heinsohn and Cimbala), chapters 1 to 6; Air pollution course CBE 4405 (Western University), Indoor air pollution; Air pollution course CE 544 (King Saud University), topic 3; Air Pollution Engineering (Rutgers University), Indoor Air Pollution; Air Pollution and Control (IIT Roorkee), week 7.
+- After ***Air Quality Engineering***: it extends the indoor box model.
+
+**Atmospheric Deposition**, row 2. Must be outside Atmospheric Chemistry (row 1). Source: Atmospheric Chemistry and Physics (Seinfeld and Pandis), chapters 19, 20; Fundamentals of Air Pollution (Vallero), section 28.9; Air pollution course CEE 441 (University of Illinois), week 8; Air Pollution and Control (IIT Roorkee), week 8.
+- After **Atmospheric Chemistry**: reactions in the air make the acids.
+- After **Air Pollution Meteorology**: wind, clouds and rain bring them down.
+
+**Emission Estimates and Inventories**, row 2. It needs only the main tree, but must come before the topics that build on it. Source: Fundamentals of Air Pollution (Vallero), section 29.8; Air Pollution Control Engineering (de Nevers), chapter 4; Indoor Air Quality Engineering (Heinsohn and Cimbala), chapter 4; Air Quality ENGG 3180 (University of Guelph), week 10; Air pollution course CE 544 (King Saud University), topic 5; Air Quality Management EMSE 6225 (George Washington University), session 6; Air Pollution and Control (IIT Roorkee), weeks 5 to 6.
+- After ***Air Quality Engineering***: it extends mass balances and emission factors to a whole area.
+
+**Cyclone Design**, row 2. Must be outside Airborne Particle Behavior (row 1). Source: Fundamentals of Air Pollution (Vallero), section 30.4; Air Pollution Control Engineering (de Nevers), chapter 9; Indoor Air Quality Engineering (Heinsohn and Cimbala), section 9.1; Air pollution course CEE 441 (University of Illinois), week 10; Air pollution course CE 544 (King Saud University), topic 6; Air Pollution Engineering (Rutgers University), Cyclones; Air pollution course CBE 4405 (Western University), Particulate control; Specialty descriptions (American Academy of Environmental Engineers and Scientists).
+- After **Airborne Particle Behavior**: particle size decides what is caught.
+- After ***Emission Controls***: the main topic explains the idea of the device.
+
+**Electrostatic Precipitator Design**, row 2. Must be outside Airborne Particle Behavior (row 1). Source: Fundamentals of Air Pollution (Vallero), section 30.5; Air Pollution Control Engineering (de Nevers), chapter 9; Air pollution course CEE 441 (University of Illinois), week 10; Air pollution course CE 544 (King Saud University), topic 6; Air Pollution Engineering (Rutgers University), Electrostatic Precipitators; Specialty descriptions (American Academy of Environmental Engineers and Scientists).
+- After **Airborne Particle Behavior**: particle size changes how fast they move.
+- After ***Emission Controls***: the main topic explains the idea of the device.
+- After ***Electricity and Magnetism***: an electric field moves the particles.
+
+**Wet Scrubber Design**, row 2. Must be outside Airborne Particle Behavior (row 1). Source: Fundamentals of Air Pollution (Vallero), section 30.6; Air Pollution Control Engineering (de Nevers), chapter 9; Air pollution course CE 544 (King Saud University), topic 6; Air Pollution Engineering (Rutgers University), Scrubbers; Air pollution course CBE 4405 (Western University), Particulate control; Specialty descriptions (American Academy of Environmental Engineers and Scientists).
+- After **Airborne Particle Behavior**: drops hit large particles more easily than small ones.
+- After ***Emission Controls***: the main topic explains the idea of the device.
+
+**Biofilter Design**, row 2. It needs only the main tree. Source: Air Pollution Control Engineering (Wang), chapter 11; Air pollution course CBE 4405 (Western University), Biofilters.
+- After ***Emission Controls***: it is one of the ways to control gases.
+- After ***Environmental Microbiology***: living microbes do the work.
+
+**Preventing Emissions at the Source**, row 2. It needs only the main tree. Source: Fundamentals of Air Pollution (Vallero), sections 32.3 to 32.4; Air Quality Management EMSE 6225 (George Washington University), session 13.
+- After ***Emission Controls***: prevention is compared with adding a control device.
+
+**Ambient Air Monitoring**, row 3. It needs only the main tree, but must come before the topics that build on it. Source: Fundamentals of Air Pollution (Vallero), chapters 25, 26; Air Pollution Control Engineering (de Nevers), chapter 4; Air Quality ENGG 3180 (University of Guelph), weeks 10 to 11; Air pollution course CE 544 (King Saud University), topic 7; Air Quality Management EMSE 6225 (George Washington University), session 6; Air Pollution and Control (IIT Roorkee), weeks 3, 12; Specialty descriptions (American Academy of Environmental Engineers and Scientists).
+- After ***Air Pollutants***: you must know what to measure.
+- After ***Measurement Uncertainty***: every reading has an error.
+
+**Regulatory Dispersion Models**, row 3. Must be outside Emission Estimates and Inventories (row 2). Source: Fundamentals of Air Pollution (Vallero), section 27.4; Air Pollution Control Engineering (de Nevers), chapter 6; Atmospheric Chemistry and Physics (Seinfeld and Pandis), chapter 18; Air pollution course CEE 441 (University of Illinois), weeks 5 to 8; Air Quality ENGG 3180 (University of Guelph), weeks 8 to 9; Air pollution course CBE 4405 (Western University), Atmospheric dispersion; Air pollution course CE 544 (King Saud University), topic 5; Air Pollution and Control (IIT Roorkee), week 4.
+- After **Air Pollution Meteorology**: the model needs weather data.
+- After **Emission Estimates and Inventories**: it also needs the emission of each source.
+
+**Hoods, Ducts, and Exhaust Fans**, row 3. It needs only the main tree, but must come before the topics that build on it. Source: Indoor Air Quality Engineering (Heinsohn and Cimbala), chapter 6, section 1.9; Air pollution course CEE 441 (University of Illinois), week 9; Specialty descriptions (American Academy of Environmental Engineers and Scientists).
+- After ***Emission Controls***: the system feeds a control device.
+- After ***Pipe Flow***: pressure is lost in ducts as in pipes.
+
+**Fabric Filter Design**, row 3. Must be outside Airborne Particle Behavior (row 1). Source: Fundamentals of Air Pollution (Vallero), section 30.4; Air Pollution Control Engineering (de Nevers), chapter 9; Indoor Air Quality Engineering (Heinsohn and Cimbala), chapter 9; Air pollution course CEE 441 (University of Illinois), week 11; Air pollution course CE 544 (King Saud University), topic 6; Air Pollution Engineering (Rutgers University), Baghouses; Air pollution course CBE 4405 (Western University), Particulate control; Specialty descriptions (American Academy of Environmental Engineers and Scientists).
+- After **Airborne Particle Behavior**: particles are caught in several ways that depend on size.
+- After ***Emission Controls***: the main topic explains the idea of the device.
+
+**Gas Absorption for Air Pollution**, row 3. It needs only the main tree, but must come before the topics that build on it. Source: Fundamentals of Air Pollution (Vallero), section 30.9; Air pollution course CEE 441 (University of Illinois), week 13; Air pollution course CE 544 (King Saud University), topic 6; Air Pollution Engineering (Rutgers University), Absorbers; Air pollution course CBE 4405 (Western University), Absorption; Specialty descriptions (American Academy of Environmental Engineers and Scientists).
+- After ***Emission Controls***: it is one of the ways to control gases.
+- After ***Absorption and Extraction***: tower size comes from transfer units.
+
+**Gas Adsorption for Air Pollution**, row 3. It needs only the main tree, but must come before the topics that build on it. Source: Fundamentals of Air Pollution (Vallero), section 30.9; Air Pollution Control Engineering (de Nevers), appendix Adsorber Breakthrough Time; Air pollution course CEE 441 (University of Illinois), week 12; Air pollution course CE 544 (King Saud University), topic 6; Air Pollution Engineering (Rutgers University), Adsorbers; Air pollution course CBE 4405 (Western University), Adsorption; Specialty descriptions (American Academy of Environmental Engineers and Scientists).
+- After ***Emission Controls***: it is one of the ways to control gases.
+- After ***Mass Transfer***: gas must reach the surface of the solid.
+
+**Thermal and Catalytic Oxidation**, row 3. It needs only the main tree, but must come before the topics that build on it. Source: Air Pollution Control Engineering (de Nevers), chapter 10; Air Pollution Control Engineering (Wang), chapter 7; Air pollution course CEE 441 (University of Illinois), week 14; Air pollution course CE 544 (King Saud University), topic 6; Air Pollution Engineering (Rutgers University), Combustion; Air pollution course CBE 4405 (Western University), Incineration; Specialty descriptions (American Academy of Environmental Engineers and Scientists).
+- After ***Emission Controls***: it is one of the ways to control gases.
+- After ***Combustion***: it is controlled burning.
+- After ***Catalysis***: a catalyst lowers the temperature needed.
+
+**Stack Testing**, row 4. Must be outside Ambient Air Monitoring (row 3). Source: Fundamentals of Air Pollution (Vallero), chapter 24; Air Pollution Control Engineering (de Nevers), chapter 4; Air Quality ENGG 3180 (University of Guelph), weeks 11 to 12; Specialty descriptions (American Academy of Environmental Engineers and Scientists).
+- After **Ambient Air Monitoring**: it uses the same kinds of measurement in hot, moving gas.
+- After ***Bernoulli's Equation***: a Pitot tube gives the gas speed.
+
+**Source Apportionment**, row 4. Must be outside Ambient Air Monitoring (row 3). Source: Atmospheric Chemistry and Physics (Seinfeld and Pandis), section 26.1; Air Pollution and Control (IIT Roorkee), week 6.
+- After **Ambient Air Monitoring**: it starts from monitoring data.
+- After **Emission Estimates and Inventories**: it is compared with the list of sources.
+
+**Sulfur Oxide Control**, row 4. Must be outside Gas Absorption for Air Pollution (row 3). Source: Air Pollution Control Engineering (de Nevers), chapter 11; Air pollution course CEE 441 (University of Illinois), week 14; Air pollution course CE 544 (King Saud University), topic 6.
+- After **Gas Absorption for Air Pollution**: most plants wash the gas with a lime or limestone mixture.
+- After ***Combustion***: the sulfur comes from the fuel.
+
+**Nitrogen Oxide Control**, row 4. It needs only the main tree. Source: Air Pollution Control Engineering (de Nevers), chapter 12; Air pollution course CEE 441 (University of Illinois), week 14; Air pollution course CE 544 (King Saud University), topic 6; Air Pollution Engineering (Rutgers University), Combustion.
+- After ***Emission Controls***: it is an emission control.
+- After ***Combustion***: much of it forms in hot flames.
+- After ***Catalysis***: a catalyst speeds the cleanup.
+
+**Vehicle Emission Control**, row 4. It needs only the main tree. Source: Air Pollution Control Engineering (de Nevers), chapter 13; Fundamentals of Air Pollution (Vallero), sections 29.5, 31.3; Air Quality Management EMSE 6225 (George Washington University), session 13; Air Pollution Engineering (Rutgers University), Combustion; Specialty descriptions (American Academy of Environmental Engineers and Scientists).
+- After ***Emission Controls***: it is an emission control.
+- After ***Combustion***: the pollutants form while fuel burns.
+- After ***Catalysis***: the exhaust passes over a catalyst.
+
+**Greenhouse Gas Control and Carbon Capture**, row 4. Must be outside Gas Absorption for Air Pollution (row 3). Source: Fundamentals of Air Pollution (Vallero), section 21.5; Air pollution course CEE 441 (University of Illinois), week 14; Air pollution course CE 544 (King Saud University), topic 7.
+- After ***Energy and Environment***: you must know where the gases come from.
+- After **Gas Absorption for Air Pollution**: capture often uses a liquid that absorbs the gas.
+
+**Air Pollution Control System Selection**, row 4. Must be outside Hoods, Ducts, and Exhaust Fans (row 3). Source: Fundamentals of Air Pollution (Vallero), section 30.8; Air Pollution Control Engineering (de Nevers), chapter 7; Air pollution course CEE 441 (University of Illinois), week 9; Air pollution course CE 544 (King Saud University), topic 6; Air Pollution Engineering (Rutgers University), Costs.
+- After **Hoods, Ducts, and Exhaust Fans**: the system needs hoods and a fan.
+- After **Cyclone Design**: cheap, but only for coarse dust.
+- After **Electrostatic Precipitator Design**: suits very large gas flows.
+- After **Fabric Filter Design**: catches fine dust, but not wet gas.
+- After **Wet Scrubber Design**: handles wet or sticky dust.
+- After **Gas Absorption for Air Pollution**: for gases that dissolve.
+- After **Gas Adsorption for Air Pollution**: for small amounts of vapor.
+- After **Thermal and Catalytic Oxidation**: for vapors that burn.
+- After ***Engineering Economics***: cost decides between devices that all work.
+
+
+### Site Assessment and Remediation
+
+**Common Site Contaminants**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: Site Assessment and Remediation (Surbeck and Kuo), chapter 2; Remediation Engineering (Suthersan), chapter 2; Site remediation course CIVL 424 (SUNY Canton), part V; Site remediation course CEE 4320 (Georgia Tech); Technology Screening Matrix (Federal Remediation Technologies Roundtable); Specialty descriptions (American Academy of Environmental Engineers and Scientists).
+- After ***Chemical Partitioning***: partitioning tells where each chemical goes.
+- After ***Toxicology***: toxicology tells why it matters.
+
+**Groundwater Contamination Modeling**, row 1. It needs only the main tree. Source: Contaminant hydrology course ENVSE 408 (Penn State), topic 6; Contaminated land course (University of Edinburgh), lectures 5 to 6; Site remediation course CIVL 424 (SUNY Canton), part V; Subsurface contamination course CEE 4479 (Western University), week 9; Site remediation course (Rutgers University), week 15.
+- After ***Contaminant Transport***: the model solves the transport equations.
+- After ***Numerical Methods***: it solves them in small steps.
+
+**Caps and Cut-Off Walls**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: MIT 1.34 Waste Containment and Remediation Technology, lecture 8; Site remediation course (IIT Roorkee), parts IV.D.3, IV.C.1; Site remediation course CIVL 424 (SUNY Canton), part VI; Contaminant hydrology course ENVSE 408 (Penn State), topic 8; Technology Screening Matrix (Federal Remediation Technologies Roundtable).
+- After ***Site Remediation***: containment is introduced in the main topic.
+
+**Pump-and-Treat Design**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: Site Assessment and Remediation (Surbeck and Kuo), chapter 6; Remediation Engineering (Suthersan), chapter 7; MIT 1.34 Waste Containment and Remediation Technology, lecture 9; Contaminated land course (University of Edinburgh), lecture 17; Site remediation course (IIT Roorkee), part IV.C.2; Site remediation course CIVL 424 (SUNY Canton), part VI; Site remediation course CEE 4320 (Georgia Tech); Technology Screening Matrix (Federal Remediation Technologies Roundtable).
+- After ***Site Remediation***: the main topic introduces the method.
+- After ***Pumps***: the wells need pumps.
+
+**Phytoremediation**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: Contaminated land course (University of Edinburgh), lecture 19; Site remediation course (IIT Roorkee), part IV.D.9; Site remediation course CIVL 424 (SUNY Canton), part VI; Technology Screening Matrix (Federal Remediation Technologies Roundtable).
+- After ***Site Remediation***: the main topic introduces treatment in the ground.
+
+**Excavation and Off-Site Disposal**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: Site Assessment and Remediation (Surbeck and Kuo), chapter 8; Contaminated land course (University of Edinburgh), lecture 15; Site remediation course (IIT Roorkee), parts IV.D.1 to 2; Site remediation course CEE 4320 (Georgia Tech); Technology Screening Matrix (Federal Remediation Technologies Roundtable).
+- After ***Site Remediation***: it is the simplest way to remove a source.
+- After ***Landfill Design***: the soil often goes to a landfill.
+- After ***Hazardous Waste***: some soil is hazardous waste by law.
+
+**Environmental Site Assessment**, row 2. It needs only the main tree, but must come before the topics that build on it. Source: Site Assessment and Remediation (Surbeck and Kuo), chapter 4; Site remediation course CIVL 424 (SUNY Canton), part IV; Specialty descriptions (American Academy of Environmental Engineers and Scientists).
+- After ***Site Remediation***: it is the first step of the process in the main topic.
+
+**Non-Aqueous Phase Liquids (NAPLs)**, row 2. Must be outside Common Site Contaminants (row 1). Source: MIT 1.34 Waste Containment and Remediation Technology, lectures 4 to 5; Subsurface contamination course CEE 4479 (Western University), weeks 2 to 8; Contaminant hydrology course ENVSE 408 (Penn State), topic 2; Site remediation course CIVL 424 (SUNY Canton), part V; Technology Screening Matrix (Federal Remediation Technologies Roundtable).
+- After ***Contaminant Transport***: some of the liquid dissolves and spreads as a plume.
+- After **Common Site Contaminants**: fuels and solvents are the usual examples.
+
+**Soil Vapor and Vapor Intrusion**, row 2. Must be outside Common Site Contaminants (row 1). Source: Contaminant hydrology course ENVSE 408 (Penn State), topic 5; Site remediation course (Rutgers University), week 15.
+- After ***Contaminant Transport***: vapors spread and stick as dissolved chemicals do.
+- After **Common Site Contaminants**: only some chemicals evaporate easily.
+
+**Treatment of Extracted Groundwater and Off-Gas**, row 2. Must be outside Pump-and-Treat Design (row 1). Source: Site Assessment and Remediation (Surbeck and Kuo), chapter 7; Site remediation course CEE 4320 (Georgia Tech); Contaminant hydrology course ENVSE 408 (Penn State), topic 8; Technology Screening Matrix (Federal Remediation Technologies Roundtable).
+- After **Pump-and-Treat Design**: the water must be brought up first.
+- After ***Physical Treatment***: air stripping and carbon are physical steps.
+- After ***Chemical Treatment***: oxidation and precipitation are chemical steps.
+
+**Permeable Reactive Barriers**, row 2. Must be outside Caps and Cut-Off Walls (row 1). Source: Remediation Engineering (Suthersan), chapter 10; MIT 1.34 Waste Containment and Remediation Technology, lecture 11; Contaminated land course (University of Edinburgh), lecture 17; Site remediation course (IIT Roorkee), part IV.C.4; Site remediation course CIVL 424 (SUNY Canton), part VI; Technology Screening Matrix (Federal Remediation Technologies Roundtable).
+- After **Caps and Cut-Off Walls**: impermeable walls often guide the water to it.
+
+**Bioremediation**, row 2. It needs only the main tree, but must come before the topics that build on it. Source: MIT 1.34 Waste Containment and Remediation Technology, lecture 12; Contaminated land course (University of Edinburgh), lectures 15, 19; Site remediation course (IIT Roorkee), part IV.D.8; Site remediation course CIVL 424 (SUNY Canton), part VI; Contaminant hydrology course ENVSE 408 (Penn State), topic 8; Site remediation course CEE 4320 (Georgia Tech); Technology Screening Matrix (Federal Remediation Technologies Roundtable).
+- After ***Site Remediation***: the main topic introduces treatment in the ground.
+- After ***Environmental Microbiology***: you must know what microbes need.
+
+**Contaminated Sediments**, row 2. Must be outside Caps and Cut-Off Walls (row 1). Source: Technology Screening Matrix (Federal Remediation Technologies Roundtable); Contaminated Sediments Remediation (ITRC).
+- After **Caps and Cut-Off Walls**: a clean cap can cover the mud.
+- After **Excavation and Off-Site Disposal**: dredging is digging under water.
+
+**Risk-Based Cleanup Goals**, row 3. It needs only the main tree, but must come before the topics that build on it. Source: Site Assessment and Remediation (Surbeck and Kuo), chapter 3; MIT 1.34 Waste Containment and Remediation Technology, lecture 15; Contaminated land course (University of Edinburgh), lectures 10 to 11; Site remediation course (IIT Roorkee), part III.
+- After ***Site Remediation***: it joins health risk with the cleanup levels in the main topic.
+
+**Soil Vapor Extraction and Air Sparging**, row 3. Must be outside Soil Vapor and Vapor Intrusion (row 2). Source: Site Assessment and Remediation (Surbeck and Kuo), chapter 5; Remediation Engineering (Suthersan), chapter 8; MIT 1.34 Waste Containment and Remediation Technology, lecture 10; Contaminated land course (University of Edinburgh), lecture 17; Site remediation course (IIT Roorkee), part IV.D.7; Site remediation course CIVL 424 (SUNY Canton), part VI; Site remediation course CEE 4320 (Georgia Tech); Technology Screening Matrix (Federal Remediation Technologies Roundtable).
+- After **Soil Vapor and Vapor Intrusion**: the method depends on how vapors move.
+- After ***Site Remediation***: the main topic introduces treatment in the ground.
+
+**In Situ Chemical Treatment**, row 3. It needs only the main tree, but must come before the topics that build on it. Source: Remediation Engineering (Suthersan), chapter 5; Site remediation course (IIT Roorkee), part IV.D.5; Site remediation course CIVL 424 (SUNY Canton), part VI; Site remediation course CEE 4320 (Georgia Tech); Technology Screening Matrix (Federal Remediation Technologies Roundtable).
+- After ***Site Remediation***: the main topic introduces treatment in the ground.
+
+**Solidification and Stabilization**, row 3. It needs only the main tree, but must come before the topics that build on it. Source: MIT 1.34 Waste Containment and Remediation Technology, lecture 8; Contaminated land course (University of Edinburgh), lecture 15; Site remediation course (IIT Roorkee), part IV.D.4; Site remediation course CIVL 424 (SUNY Canton), part VI; Site remediation course CEE 4320 (Georgia Tech); Technology Screening Matrix (Federal Remediation Technologies Roundtable).
+- After ***Site Remediation***: the main topic introduces treatment of soil.
+
+**Monitored Natural Attenuation**, row 3. Must be outside Bioremediation (row 2). Source: MIT 1.34 Waste Containment and Remediation Technology, lecture 13; Contaminated land course (University of Edinburgh), lecture 19; Site remediation course (IIT Roorkee), part IV.C.5; Site remediation course CIVL 424 (SUNY Canton), part VI; Site remediation course (Rutgers University), week 13; Site remediation course CEE 4320 (Georgia Tech); Technology Screening Matrix (Federal Remediation Technologies Roundtable).
+- After **Bioremediation**: microbes usually do most of the lasting work.
+
+**Thermal Remediation**, row 3. Must be outside Non-Aqueous Phase Liquids (NAPLs) (row 2). Source: Contaminated land course (University of Edinburgh), lecture 15; Site remediation course (IIT Roorkee), part IV.D.10; Site remediation course CIVL 424 (SUNY Canton), part VI; Contaminant hydrology course ENVSE 408 (Penn State), topic 8; Technology Screening Matrix (Federal Remediation Technologies Roundtable).
+- After **Non-Aqueous Phase Liquids (NAPLs)**: it is often used where oils and solvents are trapped.
+- After ***Site Remediation***: the main topic introduces treatment methods.
+- After ***Heat Transfer***: you must know how heat spreads in the ground.
+
+**Soil Washing and Flushing**, row 3. Must be outside Non-Aqueous Phase Liquids (NAPLs) (row 2). Source: MIT 1.34 Waste Containment and Remediation Technology, lecture 10; Site remediation course (IIT Roorkee), parts IV.D.6, IV.D.11; Site remediation course CIVL 424 (SUNY Canton), part VI; Contaminant hydrology course ENVSE 408 (Penn State), topic 8; Site remediation course CEE 4320 (Georgia Tech); Technology Screening Matrix (Federal Remediation Technologies Roundtable).
+- After **Non-Aqueous Phase Liquids (NAPLs)**: soaps free trapped oils.
+- After ***Site Remediation***: the main topic introduces treatment methods.
+
+**Cleanup Laws and Process**, row 4. It needs only the main tree, but must come before the topics that build on it. Source: Site Assessment and Remediation (Surbeck and Kuo), chapter 3; MIT 1.34 Waste Containment and Remediation Technology, lecture 2; Contaminated land course (University of Edinburgh), lectures 7 to 8; Site remediation course (IIT Roorkee), part II; Site remediation course CIVL 424 (SUNY Canton), part IV; Site remediation course CEE 4320 (Georgia Tech); Site remediation course (Rutgers University), weeks 1 to 2.
+- After ***Site Remediation***: the main topic introduces cleanup levels and laws.
+
+**Subsurface Investigation and Monitoring Wells**, row 4. Must be outside Environmental Site Assessment (row 2). Source: Site Assessment and Remediation (Surbeck and Kuo), chapter 4; MIT 1.34 Waste Containment and Remediation Technology, lectures 6 to 7; Contaminated land course (University of Edinburgh), lectures 11 to 14; Contaminant hydrology course ENVSE 408 (Penn State), topic 7; Subsurface contamination course CEE 4479 (Western University), week 10; Site remediation course CEE 4320 (Georgia Tech); Site remediation course (Rutgers University), week 15; Specialty descriptions (American Academy of Environmental Engineers and Scientists).
+- After **Environmental Site Assessment**: the first assessment shows where to look.
+
+**Electrokinetic Remediation**, row 4. It needs only the main tree. Source: Site remediation course CIVL 424 (SUNY Canton), part VI; Contaminant hydrology course ENVSE 408 (Penn State), topic 8; Technology Screening Matrix (Federal Remediation Technologies Roundtable).
+- After ***Site Remediation***: the main topic introduces treatment in the ground.
+- After ***Electricity and Magnetism***: charged particles move in an electric field.
+
+**Remedy Selection and Feasibility Studies**, row 4. Must be outside Risk-Based Cleanup Goals (row 3). Source: MIT 1.34 Waste Containment and Remediation Technology, lecture 15; Contaminated land course (University of Edinburgh), lecture 11; Remedial Investigation and Feasibility Study Guidance (EPA); Contaminated Sediments Remediation (ITRC).
+- After **Risk-Based Cleanup Goals**: a method must reach the goal.
+- After **Treatment of Extracted Groundwater and Off-Gas**: pumping and treating holds a plume but is slow.
+- After **Permeable Reactive Barriers**: a reactive wall works without power.
+- After **Soil Vapor Extraction and Air Sparging**: vapor extraction suits chemicals that evaporate.
+- After **In Situ Chemical Treatment**: injected chemicals work fast but cost more.
+- After **Solidification and Stabilization**: cement holds metals but does not remove them.
+- After **Monitored Natural Attenuation**: letting nature work is cheap but slow.
+- After **Phytoremediation**: plants suit shallow, light pollution.
+- After **Thermal Remediation**: heat reaches trapped solvents but uses much energy.
+- After **Soil Washing and Flushing**: washing suits sandy soil.
+- After **Excavation and Off-Site Disposal**: digging is quick for small, shallow sources.
+- After ***Engineering Economics***: methods run for years, so cost over time matters.
+
+**Institutional Controls**, row 5. Must be outside Cleanup Laws and Process (row 4). Source: Site remediation course CIVL 424 (SUNY Canton), part VI; Site remediation course (Rutgers University), week 13; Site remediation course (IIT Roorkee), part IV.B.
+- After **Risk-Based Cleanup Goals**: the limits depend on how clean the site will be.
+- After **Cleanup Laws and Process**: the law makes the limits binding.
+
+**Operation and Long-Term Monitoring**, row 5. Must be outside Remedy Selection and Feasibility Studies (row 4). Source: Site Assessment and Remediation (Surbeck and Kuo), chapter 9; Contaminated land course (University of Edinburgh), lecture 19; Site remediation course CEE 4320 (Georgia Tech).
+- After **Remedy Selection and Feasibility Studies**: you must know the chosen method and its goal.
+- After **Subsurface Investigation and Monitoring Wells**: monitoring wells give the proof.
+
+**Sustainable Remediation**, row 5. Must be outside Remedy Selection and Feasibility Studies (row 4). Source: Site Assessment and Remediation (Surbeck and Kuo), chapter 10; Sustainable Resilient Remediation (ITRC); Sustainable remediation framework (CL:AIRE SuRF-UK).
+- After **Remedy Selection and Feasibility Studies**: it adds one more way to compare methods.
 
 
 ## Chemical specializations

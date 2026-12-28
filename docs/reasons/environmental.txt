@@ -1,0 +1,54 @@
+airmet: the main topic introduces wind, stability and plumes, and this one goes deeper
+atmchem: you must know the first pollutants | reaction rates tell how fast they change
+deposit: reactions in the air make the acids | wind, clouds and rain bring them down
+aerosol: you must know what particulate matter is | drag from the air controls the movement
+airmonitor: you must know what to measure | every reading has an error
+stacktest: it uses the same kinds of measurement in hot, moving gas | a Pitot tube gives the gas speed
+emisinv: it extends mass balances and emission factors to a whole area
+apportion: it starts from monitoring data | it is compared with the list of sources
+airmodel: the model needs weather data | it also needs the emission of each source
+airhealth: you must know the pollutants | the size of the harm is judged as a risk
+airlaw: the rules use the ideas of outdoor air quality and emission control
+indoorair: it extends the indoor box model
+captsys: the system feeds a control device | pressure is lost in ducts as in pipes
+cyclone: particle size decides what is caught | the main topic explains the idea of the device
+precip: particle size changes how fast they move | the main topic explains the idea of the device | an electric field moves the particles
+baghouse: particles are caught in several ways that depend on size | the main topic explains the idea of the device
+wetscrub: drops hit large particles more easily than small ones | the main topic explains the idea of the device
+gasabs: it is one of the ways to control gases | tower size comes from transfer units
+gasads: it is one of the ways to control gases | gas must reach the surface of the solid
+oxid: it is one of the ways to control gases | it is controlled burning | a catalyst lowers the temperature needed
+biofilt: it is one of the ways to control gases | living microbes do the work
+sox: most plants wash the gas with a lime or limestone mixture | the sulfur comes from the fuel
+nox: it is an emission control | much of it forms in hot flames | a catalyst speeds the cleanup
+vehicle: it is an emission control | the pollutants form while fuel burns | the exhaust passes over a catalyst
+cleaner: prevention is compared with adding a control device
+carbon: you must know where the gases come from | capture often uses a liquid that absorbs the gas
+airdesign: the system needs hoods and a fan | cheap, but only for coarse dust | suits very large gas flows | catches fine dust, but not wet gas | handles wet or sticky dust | for gases that dissolve | for small amounts of vapor | for vapors that burn | cost decides between devices that all work
+cleanlaw: the main topic introduces cleanup levels and laws
+esa: it is the first step of the process in the main topic
+contam: partitioning tells where each chemical goes | toxicology tells why it matters
+subsurv: the first assessment shows where to look
+napl: some of the liquid dissolves and spreads as a plume | fuels and solvents are the usual examples
+vapor: vapors spread and stick as dissolved chemicals do | only some chemicals evaporate easily
+plumemodel: the model solves the transport equations | it solves them in small steps
+cleangoal: it joins health risk with the cleanup levels in the main topic
+landcontrol: the limits depend on how clean the site will be | the law makes the limits binding
+barrier: containment is introduced in the main topic
+pumptreat: the main topic introduces the method | the wells need pumps
+extreat: the water must be brought up first | air stripping and carbon are physical steps | oxidation and precipitation are chemical steps
+reactwall: impermeable walls often guide the water to it
+sve: the method depends on how vapors move | the main topic introduces treatment in the ground
+chemrem: the main topic introduces treatment in the ground
+stabil: the main topic introduces treatment of soil
+biorem: the main topic introduces treatment in the ground | you must know what microbes need
+mna: microbes usually do most of the lasting work
+phyto: the main topic introduces treatment in the ground
+thermal: it is often used where oils and solvents are trapped | the main topic introduces treatment methods | you must know how heat spreads in the ground
+washing: soaps free trapped oils | the main topic introduces treatment methods
+electro: the main topic introduces treatment in the ground | charged particles move in an electric field
+excav: it is the simplest way to remove a source | the soil often goes to a landfill | some soil is hazardous waste by law
+sediment: a clean cap can cover the mud | dredging is digging under water
+remselect: a method must reach the goal | pumping and treating holds a plume but is slow | a reactive wall works without power | vapor extraction suits chemicals that evaporate | injected chemicals work fast but cost more | cement holds metals but does not remove them | letting nature work is cheap but slow | plants suit shallow, light pollution | heat reaches trapped solvents but uses much energy | washing suits sandy soil | digging is quick for small, shallow sources | methods run for years, so cost over time matters
+longterm: you must know the chosen method and its goal | monitoring wells give the proof
+greenrem: it adds one more way to compare methods
