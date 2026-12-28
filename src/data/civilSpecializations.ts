@@ -20,7 +20,7 @@ const specializations: SpecializationData[] = [
       t("storms", "Design Storms", "7A 7D", ["hydrology"], "Choosing how large a storm to design for.", "Designing drains for a storm expected once in 25 years."),
       t("hydrograph", "Hydrographs", "7C", ["storms"], "Graphs of how flow rises and falls over time.", "Finding when a flood will peak in a town."),
       t("gauging", "Rain and Stream Gauging", "7F", ["flowmeas", "watercycle"], "Collecting rainfall and river flow data.", "Running the river stations behind flood warnings."),
-      t("culverts", "Storm Drains and Culverts", "6C", ["storms", "critical"], "Carrying stormwater under streets and roads.", "Sizing the pipe where a stream crosses a road."),
+      t("culverts", "Storm Drains and Culverts", "6C", ["storms", "critical", "stormwater"], "Carrying stormwater under streets and roads.", "Sizing the pipe where a stream crosses a road."),
       t("greenstorm", "Green Stormwater Treatment", "7H", ["stormwater", "waterquality"], "Using ponds, swales and wetlands to slow and clean runoff.", "Building a rain garden beside a parking lot."),
       t("erosion", "Erosion and Sediment Control", "12C", ["runoff", "openchannel", "soils"], "Stopping water from carrying soil away.", "Keeping mud from a building site out of a stream."),
       t("wells", "Well Hydraulics", "8C", ["groundwater"], "How pumping a well lowers the water around it.", "Spacing the wells that supply a town."),
@@ -56,7 +56,7 @@ const specializations: SpecializationData[] = [
       t("signs", "Signs and Pavement Markings", "8A", ["crosssec"], "Guiding and warning drivers with signs and painted lines.", "Marking the lanes before a highway exit."),
       t("workzone", "Work Zone Traffic Control", "8B", ["signs"], "Guiding traffic safely past road work.", "Closing one lane while a bridge is repaired."),
       t("subgrade", "Subgrade Testing", "9A", ["soilstrength"], "Checking how well the soil under a road can support it.", "Testing the ground before a road is widened."),
-      t("rehab", "Pavement Evaluation and Rehabilitation", "9D", ["pavement"], "Judging pavement damage and choosing how to renew it.", "Deciding between a new surface and a full rebuild."),
+      t("rehab", "Pavement Evaluation and Rehabilitation", "9D", ["pavement", "econ"], "Judging pavement damage and choosing how to renew it.", "Deciding between a new surface and a full rebuild."),
     ],
   },
   {

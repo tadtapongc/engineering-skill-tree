@@ -13,7 +13,7 @@ export default [
   t("phystreat", "Physical Treatment", ["waterquality", "fluids"], "Removing particles by settling and filtering.", "Clearing muddy river water."),
   t("chemtreat", "Chemical Treatment", ["waterquality", "kinetics"], "Using chemicals to disinfect, soften or remove substances from water.", "Choosing a chlorine dose for a city supply."),
   t("biotreat", "Biological Treatment", ["microbiology", "waterquality", "kinetics"], "Using controlled microbes to consume waste.", "Running the aeration tank at a wastewater plant."),
-  c("watertreat", "Water and Wastewater Treatment", ["phystreat", "chemtreat", "biotreat"], "Combining treatment steps to make water safe to drink or return to nature.", "Designing a treatment plant for a growing city.", ["civil"]),
+  c("watertreat", "Water and Wastewater Treatment", ["phystreat", "chemtreat", "biotreat", "massbalance"], "Combining treatment steps to make water safe to drink or return to nature.", "Designing a treatment plant for a growing city.", ["civil"]),
   t("sludge", "Sludge Treatment", ["watertreat"], "Handling the solids left after wastewater treatment.", "Producing biogas from sewage sludge."),
   t("reuse", "Water Reuse", ["watertreat"], "Treating used water so it can be used again.", "Watering parks with recycled water."),
   t("airpollutants", "Air Pollutants", ["gases", "chemistry"], "Where harmful gases and particles come from and how they are measured.", "Reporting city air quality."),

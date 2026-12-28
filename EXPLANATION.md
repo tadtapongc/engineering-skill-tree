@@ -1,6 +1,6 @@
 # Why each topic is where it is
 
-This covers all 325 topics and all 517 links: 239 topics and 375 links in the main tree, and 86 topics and 142 links in the specializations.
+This covers all 325 topics and all 522 links: 239 topics and 378 links in the main tree, and 86 topics and 144 links in the specializations.
 
 ## How to read a position
 
@@ -671,6 +671,7 @@ Check these first. They are the ones easiest to argue against:
 - After **Physical Treatment**: solids are removed first.
 - After **Chemical Treatment**: dissolved substances and germs need chemicals.
 - After **Biological Treatment**: organic waste needs microbes.
+- After **Mass Balances**: what each step removes is found with a mass balance.
 
 **Landfill Design**, ring 9. Must be outside Groundwater Flow (ring 8).
 - After **Solid Waste**: a landfill holds solid waste.
@@ -735,6 +736,7 @@ Check these first. They are the ones easiest to argue against:
 **Bioprocessing**, ring 7. Must be outside Reactor Types (ring 6).
 - After **Biochemistry**: cells and enzymes do the work.
 - After **Reactor Types**: they grow inside a reactor.
+- After **Environmental Microbiology**: you need to know how microbes grow and what they need.
 
 **Phase Equilibrium**, ring 8. Must be outside Thermodynamics (ring 7).
 - After **Thermodynamics**: equilibrium comes from energy and entropy.
@@ -764,6 +766,7 @@ Check these first. They are the ones easiest to argue against:
 - After **Reactor Types**: you choose and size a reactor type.
 - After **Catalysis**: many industrial reactions need a catalyst.
 - After **Chemical Thermodynamics**: equilibrium limits the possible yield.
+- After **Energy Balances**: an energy balance shows how hot the reactor gets.
 
 **Distillation**, ring 10. Must be outside Material and Energy Balances (ring 9).
 - After **Phase Equilibrium**: separation relies on vapor and liquid differing.
@@ -947,6 +950,7 @@ A topic with no link inside its small tree can be on any row, so its row has no 
 **Storm Drains and Culverts**, row 2. Must be outside Design Storms (row 1). Source: item 6C.
 - After **Design Storms**: the storm sets how much water must pass.
 - After **Subcritical and Supercritical Flow**: the type of flow decides what limits the culvert.
+- After ***Stormwater and Flood Control***: it introduces the inlets and storm sewers you size here.
 
 **Total Maximum Daily Load (TMDL)**, row 2. It needs only the main tree. Source: item 9B.
 - After ***Water Quality***: the limit comes from a water quality standard.
@@ -1057,8 +1061,9 @@ A topic with no link inside its small tree can be on any row, so its row has no 
 
 **Pavement Evaluation and Rehabilitation**, row 4. It needs only the main tree. Source: item 9D.
 - After ***Pavement Design***: you compare the damaged pavement with how it was designed to work.
+- After ***Engineering Economics***: repair plans are compared by their cost over many years.
 
-**Also on this exam, but covered elsewhere:** *Construction Estimating*; *Project Scheduling*; *Engineering Economics*; *Slopes and Retaining Walls*; Ground Improvement (Geotechnical); *Settlement*; *Groundwater Flow*; *Earthwork*; Compaction (Geotechnical); *Rainfall and Runoff*; Green Stormwater Treatment (Water Resources and Environmental); *Stormwater and Flood Control*; *Open Channel Flow*; Storm Drains and Culverts (Water Resources and Environmental); Energy Dissipation (Water Resources and Environmental).
+**Also on this exam, but covered elsewhere:** *Construction Estimating*; *Project Scheduling*; *Slopes and Retaining Walls*; Ground Improvement (Geotechnical); *Settlement*; *Groundwater Flow*; *Earthwork*; Compaction (Geotechnical); *Rainfall and Runoff*; Green Stormwater Treatment (Water Resources and Environmental); *Stormwater and Flood Control*; *Open Channel Flow*; Storm Drains and Culverts (Water Resources and Environmental); Energy Dissipation (Water Resources and Environmental).
 
 
 ### Construction

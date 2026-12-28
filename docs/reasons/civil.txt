@@ -6,7 +6,7 @@ dissip: water loses energy when it jumps from fast to slow flow
 storms: storm size and frequency come from rainfall records
 hydrograph: a storm is the input that produces the flow curve
 gauging: a stream gauge turns water depth into flow | rainfall and streamflow are the parts being measured
-culverts: the storm sets how much water must pass | the type of flow decides what limits the culvert
+culverts: the storm sets how much water must pass | the type of flow decides what limits the culvert | it introduces the inlets and storm sewers you size here
 greenstorm: these features also store and release runoff | the aim is to remove pollutants, so you must know what they are
 erosion: runoff is what carries the soil | the speed of water in a channel decides whether it erodes | grain size decides how easily soil moves
 wells: pumping makes groundwater flow toward the well
@@ -36,7 +36,7 @@ interchange: ramps often end in ordinary intersections | curved ramps need banki
 signs: markings divide the width into lanes, though signs depend on it less ~
 workzone: it uses the same signs and markings for a short time
 subgrade: many tests measure or estimate the soil's strength
-rehab: you compare the damaged pavement with how it was designed to work
+rehab: you compare the damaged pavement with how it was designed to work | repair plans are compared by their cost over many years
 sitesafety: the hazards come from how the work is done | rules exist to protect workers and the public
 sitelayout: it uses survey measurements to mark the plan on the ground
 equipment: machines are chosen to suit the building method | the volume of soil sets how much work there is

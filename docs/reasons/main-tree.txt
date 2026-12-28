@@ -160,7 +160,7 @@ microbiology: microbes live on chemical reactions | you need to know how cells w
 phystreat: you must know which particles to remove | settling depends on fluid drag
 chemtreat: the dose depends on what is in the water | disinfection takes time
 biotreat: microbes do the cleaning | the waste is their food | growth and removal have rates
-watertreat: solids are removed first | dissolved substances and germs need chemicals | organic waste needs microbes
+watertreat: solids are removed first | dissolved substances and germs need chemicals | organic waste needs microbes | what each step removes is found with a mass balance
 sludge: sludge is left over from treatment
 reuse: water must be treated before reuse
 airpollutants: concentrations depend on temperature and pressure | pollutants form and change by reactions
@@ -186,8 +186,8 @@ biochem: proteins and sugars are organic molecules | these reactions happen insi
 kinetics: rates depend on concentration | a rate is a derivative
 catalysis: a catalyst changes the reaction rate
 reactors: size depends on reaction speed | the design equation is a mass balance
-rxneng: you choose and size a reactor type | many industrial reactions need a catalyst | equilibrium limits the possible yield
-bioprocess: cells and enzymes do the work | they grow inside a reactor
+rxneng: you choose and size a reactor type | many industrial reactions need a catalyst | equilibrium limits the possible yield | an energy balance shows how hot the reactor gets
+bioprocess: cells and enzymes do the work | they grow inside a reactor | you need to know how microbes grow and what they need
 diffusion: the spread follows a differential equation | molecules move because concentration differs
 masstransfer: molecules diffuse across the final thin layer | flow brings them to that layer
 distillation: separation relies on vapor and liquid differing | each stage is balanced

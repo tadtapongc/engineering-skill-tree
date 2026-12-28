@@ -53,7 +53,7 @@ interchange|Interchange Design|intdesign superelev|6B
 signs|Signs and Pavement Markings|crosssec|8A
 workzone|Work Zone Traffic Control|signs|8B
 subgrade|Subgrade Testing|soilstrength|9A
-rehab|Pavement Evaluation and Rehabilitation|pavement|9D
+rehab|Pavement Evaluation and Rehabilitation|pavement econ|9D
 = 1A estimating;1B schedulingcpm;1C econ;4A roads;4B roads;5A roads;5B roads;9A soils slopes improve;9B soils soilstrength consolidation groundwater;9C earthwork compaction;9D pavement;10A runoff greenstorm;10B stormwater openchannel culverts dissip
 # water.txt Water Resources and Environmental
 pipemat|Pipe Materials|waterdist corrosion|3D
@@ -64,7 +64,7 @@ dissip|Energy Dissipation|critical|6B
 storms|Design Storms|hydrology|7A 7D
 hydrograph|Hydrographs|storms|7C
 gauging|Rain and Stream Gauging|flowmeas watercycle|7F
-culverts|Storm Drains and Culverts|storms critical|6C
+culverts|Storm Drains and Culverts|storms critical stormwater|6C
 greenstorm|Green Stormwater Treatment|stormwater waterquality|7H
 erosion|Erosion and Sediment Control|runoff openchannel soils|12C
 wells|Well Hydraulics|groundwater|8C
