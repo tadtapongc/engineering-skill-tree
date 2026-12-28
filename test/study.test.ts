@@ -4,7 +4,8 @@ import { requiredFor, topics } from "../src/data/index.ts";
 import { studySource } from "../src/data/sources.ts";
 import { STUDY } from "../src/data/study.ts";
 
-test("study notes belong to real topics and are complete", () => {
+test("every topic has a complete study note with real sources", () => {
+  assert.deepEqual([...topics.keys()].filter((id) => !STUDY[id]), []);
   for (const [id, { what, learn, goals }] of Object.entries(STUDY)) {
     assert.ok(topics.has(id), id);
     assert.ok(what && learn.length && goals.length, id);
