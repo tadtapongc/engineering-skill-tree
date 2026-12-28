@@ -39,13 +39,19 @@ Mechanical was the second major. Its lists are shorter (72 items) but name many 
 | Machine Design and Materials | [NCEES PE Mechanical: Machine Design and Materials](https://ncees.org/wp-content/uploads/2025/10/MDM_Oct-2025_CBT32.pdf) |
 | Thermal and Fluid Systems | [NCEES PE Mechanical: Thermal and Fluid Systems](https://ncees.org/wp-content/uploads/2025/10/TF_Oct-2025_CBT83.pdf) |
 
-Electrical and Computer was the third major, with 127 items on three lists. NCEES also has a Control Systems exam, which is shared with other majors, so it was left out for now.
+Electrical and Computer was the third major, with 127 items on three lists.
 
 | Electrical and Computer specialization | Source |
 |---|---|
 | Power | [NCEES PE Electrical and Computer: Power](https://ncees.org/wp-content/uploads/2025/04/PE-Electrical_Power_Oct_2025.pdf) |
 | Electronics, Controls, and Communications | [NCEES PE Electrical and Computer: Electronics, Controls, and Communications](https://ncees.org/wp-content/uploads/2025/10/PE-Electrical_ECC_April_2026.pdf) |
 | Computer Engineering | [NCEES PE Electrical and Computer: Computer Engineering](https://ncees.org/wp-content/uploads/2025/01/FINAL_PE-Electrical_Computer_Oct_2025.pdf) |
+
+Chemical is the fourth major. NCEES has one Chemical exam with no parts, so it gives no specializations; its 41 items were compared with the main tree instead ([pe-chemical.md](chemical/pe-chemical.md)). The Control Systems exam (47 items) is shared by several majors. It was placed under Chemical because most of its topics are about process plants, and the app says so.
+
+| Chemical specialization | Source |
+|---|---|
+| Control Systems | [NCEES PE Control Systems](https://ncees.org/wp-content/uploads/2026/09/PE-Control-Systems-2027-Specs_.pdf) |
 
 ## 2. Sort every item
 

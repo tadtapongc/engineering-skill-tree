@@ -223,3 +223,5 @@ waves: light is an electric and magnetic wave, and electrons are held by electri
 engdesign: designs are made in teams and must be explained to others | codes and standards limit what a design may be
 analytical: most methods use solutions, reactions and electrochemistry | a line fitted to known samples turns a signal into an amount
 ai: finding a plan is a search through a graph | modern language and image programs are trained models
+mixing: stirring power and flow patterns depend on the Reynolds number
+plantops: you must know why the plant was built this way | operators work through the control system | procedures and repairs must keep the protections working

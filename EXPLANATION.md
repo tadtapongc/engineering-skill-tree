@@ -1,15 +1,15 @@
 # Why each topic is where it is
 
-This covers all 423 topics and all 695 links: 244 topics and 387 links in the main tree, and 179 topics and 308 links in the specializations.
+This covers all 452 topics and all 762 links: 246 topics and 391 links in the main tree, and 206 topics and 371 links in the specializations.
 
 ## How to read a position
 
 This is about the main tree. The specializations are explained in their own section at the end.
 
 - **Direction** shows the major. Each major has its own wedge, and majors that share many topics are neighbors.
-- **Distance from the center (the ring)** shows learning order. A topic is always on a ring outside everything it needs. Ring 1 is the innermost and ring 14 the outermost.
+- **Distance from the center (the ring)** shows learning order. A topic is always on a ring outside everything it needs. Ring 1 is the innermost and ring 15 the outermost.
 - **The exact spot has no meaning.** A program chose it to shorten links and keep names apart. Two topics being close together does not mean they are related; only a line does.
-- **An outer ring does not mean harder.** 71 topics sit further out than they had to, to make room or shorten links.
+- **An outer ring does not mean harder.** 72 topics sit further out than they had to, to make room or shorten links.
 - **Gray topics** are shared by several majors. They start in the center, but later ones reach into the wedges.
 
 ## How to read a link
@@ -31,6 +31,7 @@ Check these first. They are the ones easiest to argue against:
 - **Highway Capacity and Level of Service → Walking and Cycling Design** (Transportation): paths can be graded for service in a similar way.
 - **Reinforced Concrete Design → Masonry Design** (Structural): reinforced masonry is designed in a similar way, though plain masonry is not.
 - **Vibrations → Moving and Impact Loads** (Structural): it explains why a sudden load has a larger effect.
+- **Control Valve Selection and Installation → Self-Acting Regulators** (Control Systems): a regulator is a valve and a controller in one, so valve types come first.
 
 ## Shared foundation
 
@@ -826,6 +827,9 @@ Check these first. They are the ones easiest to argue against:
 - After **Mass Transfer**: vapor must be carried away.
 - After **Material and Energy Balances**: the water removed is found with a balance.
 
+**Fluid Mixing**, ring 13. Must be outside Fluid Mechanics (ring 9). Ring 10 was allowed; the layout moved it out to make room or shorten links.
+- After **Fluid Mechanics**: stirring power and flow patterns depend on the Reynolds number.
+
 **Process Design** (core), ring 14. Must be outside Separation Processes (ring 13).
 - After **Process Diagrams**: the diagram is the plan.
 - After **Reaction Engineering**: the reactor makes the product.
@@ -833,6 +837,11 @@ Check these first. They are the ones easiest to argue against:
 - After **Heat Exchangers**: heat must be added and recovered.
 - After **Pumps**: fluids must be moved.
 - After **Engineering Economics**: the plant must be worth building.
+
+**Plant Operation and Maintenance**, ring 15. Must be outside Process Design (ring 14).
+- After **Process Design**: you must know why the plant was built this way.
+- After **Process Control**: operators work through the control system.
+- After **Process Safety**: procedures and repairs must keep the protections working.
 
 
 ## Industrial and Systems
@@ -1671,4 +1680,133 @@ A topic with no link inside its small tree can be on any row, so its row has no 
 - After ***Indeterminate Structures***: extra supports give loads another path.
 
 **Also on this exam, but covered elsewhere:** *Slopes and Retaining Walls*; Formwork (Construction); Falsework, Scaffolding, and Shoring (Construction); Erection and Temporary Bracing (Construction); Underpinning and Nearby Structures (Geotechnical); Construction Site Safety (Construction); Work Zone Traffic Control (Transportation); *Soil Classification*; *Soil Strength*; *Settlement*; *Groundwater Flow*; Construction Material Testing (Construction); *Joining Methods*; *Foundation Design*; Deep Foundations (Geotechnical).
+
+
+## Chemical specializations
+
+Each one is a small tree outside the Chemical area. Its topics come from the published list named in each popup. Row 1 is nearest to the main tree. *Italic* marks a topic in the main tree.
+
+A topic with no link inside its small tree can be on any row, so its row has no meaning.
+
+
+### Control Systems
+
+**Instrument Performance and Selection**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: items 1E, 1F.
+- After ***Sensors and Instrumentation***: you compare sensors by their accuracy and speed.
+- After ***Corrosion***: the fluid can attack the parts that touch it.
+
+**Control Strategies for Plant Equipment**, row 1. It needs only the main tree. Source: item 2B.
+- After ***Process Control***: each strategy combines basic control loops.
+- After ***Reaction Engineering***: a reactor can run away if heat is not removed.
+- After ***Separation Processes***: you must know what makes a column separate.
+- After ***Drying and Evaporation***: evaporators and dryers have their own balances.
+- After ***Heat Exchangers***: an exchanger is controlled with its flows or a bypass.
+- After ***Pumps***: a pump must be protected from low flow.
+
+**Operator Displays and Alarm Management**, row 1. It needs only the main tree. Source: item 2C.
+- After ***Process Control***: the screens show the loops and alarms of a process.
+- After ***Human Factors***: displays must fit how people see and decide.
+
+**Pressure Relief Devices**, row 1. It needs only the main tree. Source: items 3H, 3I.
+- After ***Process Safety***: relief protects against the hazards found.
+- After ***Pipe Flow***: the inlet and outlet pipes cause pressure drops.
+- After ***Compressible Flow***: gas flow through an open relief valve is usually choked.
+
+**Pressure and Level Measurement**, row 2. Must be outside Instrument Performance and Selection (row 1). Source: items 1A, 1I, 1J.
+- After **Instrument Performance and Selection**: the instrument must have the right range and material.
+- After ***Fluid Statics***: level is found from the pressure under a liquid.
+
+**Process Analyzers and Sampling**, row 2. Must be outside Instrument Performance and Selection (row 1). Source: item 1B.
+- After **Instrument Performance and Selection**: analyzers also drift and need calibration.
+- After ***Analytical Chemistry***: most use laboratory methods, made automatic.
+
+**Fire and Gas Detection**, row 2. Must be outside Instrument Performance and Selection (row 1). Source: item 1C.
+- After **Instrument Performance and Selection**: detectors are chosen by speed, reliability and surroundings.
+- After ***Process Safety***: flammability limits and gas clouds decide what to detect, and where.
+
+**Machinery Monitoring and Protection**, row 2. Must be outside Instrument Performance and Selection (row 1). Source: item 1D.
+- After **Instrument Performance and Selection**: each sensor suits a certain range and speed.
+- After ***Vibrations***: the readings are vibrations of a turning machine.
+
+**Process Flow Meters**, row 3. Must be outside Pressure and Level Measurement (row 2). Source: items 1A, 1H, 1J.
+- After **Pressure and Level Measurement**: many flow meters use a differential pressure transmitter.
+- After ***Pipe Flow***: a meter causes a pressure drop, and its reading depends on the flow in the pipe.
+- After ***Temperature and Gases***: the volume of a gas changes with pressure and temperature.
+
+**Temperature Measurement and Thermowells**, row 3. Must be outside Instrument Performance and Selection (row 1). Source: items 1A, 1K.
+- After **Instrument Performance and Selection**: you choose between sensors by range, speed and accuracy.
+- After ***Fluid Mechanics***: swirls behind the well depend on speed and Reynolds number.
+- After ***Vibrations***: the well must not shake at its natural frequency.
+
+**Control Drawings and Symbols**, row 3. It needs only the main tree, but must come before the topics that build on it. Source: item 2A.
+- After ***Process Control***: the drawings show control loops.
+- After ***Process Diagrams***: they add detail to the piping and instrumentation diagram.
+- After ***Boolean Logic***: logic diagrams use logic gates.
+
+**Control Logic and Batch Sequences**, row 3. It needs only the main tree. Source: items 2B, 2D.
+- After ***Process Control***: sequences work together with the control loops.
+- After ***State Machines***: a sequence is a set of states with conditions between them.
+
+**Control Valve Selection and Installation**, row 3. It needs only the main tree, but must come before the topics that build on it. Source: items 3A, 3B, 3G.
+- After ***Process Control***: the valve is the part of a loop that acts.
+- After ***Pipe Flow***: its pressure drop is shared with the pipe.
+- After ***Corrosion***: the material must resist the fluid.
+
+**Functional Safety Life Cycle**, row 3. It needs only the main tree, but must come before the topics that build on it. Source: items 5A, 5G.
+- After ***Hazard Analysis***: the life cycle starts from the hazards that were found.
+
+**Instrument Installation**, row 4. Must be outside Process Flow Meters (row 3). Source: item 1G.
+- After **Process Flow Meters**: flow meters need straight pipe and careful tubing.
+- After **Temperature Measurement and Thermowells**: a thermowell needs the right place and depth.
+- After **Control Drawings and Symbols**: the details are given on drawings.
+
+**Control System Architecture**, row 4. It needs only the main tree, but must come before the topics that build on it. Source: item 2E.
+- After ***Process Control***: the system must run the control loops of the plant.
+- After ***Computer Networks***: its parts talk over networks.
+- After ***Reliability***: backup parts are chosen by how often things fail.
+
+**Control Valve Sizing**, row 4. Must be outside Control Valve Selection and Installation (row 3). Source: items 3C, 3E.
+- After **Control Valve Selection and Installation**: the size depends on the type and trim of the valve.
+- After ***Compressible Flow***: gas can reach the speed of sound inside a valve.
+
+**Valve Actuators and Accessories**, row 4. Must be outside Control Valve Selection and Installation (row 3). Source: items 3D, 3F, 3K, 3L.
+- After **Control Valve Selection and Installation**: the actuator must fit the valve and its forces.
+
+**Self-Acting Regulators**, row 4. Must be outside Control Valve Selection and Installation (row 3). Source: item 3N.
+- After **Control Valve Selection and Installation**: a regulator is a valve and a controller in one, so valve types come first. *(weak link)*
+
+**Instrument Signals and Loop Wiring**, row 4. It needs only the main tree, but must come before the topics that build on it. Source: items 4A, 4B, 4E.
+- After ***Sensors and Instrumentation***: the signal starts as the output of a sensor.
+
+**Safety Integrity Levels and Layers of Protection**, row 4. Must be outside Functional Safety Life Cycle (row 3). Source: item 5B.
+- After **Functional Safety Life Cycle**: this is one phase of the life cycle.
+- After ***Reliability***: failure rates give the chance that a layer fails.
+
+**Control System Security**, row 5. Must be outside Control System Architecture (row 4). Source: item 2G.
+- After **Control System Architecture**: you protect the parts and networks of this system.
+- After ***Network Security***: the basic protections are the same as in other networks.
+
+**Instrument Power, Grounding, and Noise**, row 5. Must be outside Instrument Signals and Loop Wiring (row 4). Source: item 4D.
+- After **Instrument Signals and Loop Wiring**: noise and voltage drop act on the signal loops.
+
+**Industrial Communication Networks**, row 5. Must be outside Instrument Signals and Loop Wiring (row 4). Source: items 4A, 4F.
+- After **Instrument Signals and Loop Wiring**: digital networks replace or share the current loop.
+- After ***Computer Networks***: they use the same ideas of addresses, layers and packets.
+
+**Control System Testing and Commissioning**, row 5. Must be outside Instrument Installation (row 4). Source: items 1L, 2F, 3O.
+- After **Instrument Installation**: the installation is checked first.
+- After **Instrument Signals and Loop Wiring**: a loop test sends signals through the wiring.
+- After **Valve Actuators and Accessories**: valves are stroked as a part of the test.
+- After **Control System Architecture**: acceptance tests check the whole system.
+
+**Safety Instrumented System Design**, row 5. Must be outside Safety Integrity Levels and Layers of Protection (row 4). Source: items 5C, 5D.
+- After **Safety Integrity Levels and Layers of Protection**: the design must reach the chosen integrity level.
+- After **Valve Actuators and Accessories**: the last part is a valve that must move.
+- After **Control System Architecture**: the logic runs on a special controller.
+
+**Safety System Validation and Operation**, row 6. Must be outside Safety Instrumented System Design (row 5). Source: items 5E, 5F, 5G.
+- After **Safety Instrumented System Design**: you test what was designed.
+- After **Control System Testing and Commissioning**: validation uses the same loop tests and records.
+
+**Also on this exam, but covered elsewhere:** Relays, Ladder Logic, and PLCs (Power); Motor Starting (Power); Variable Frequency Drives (Power); *Motors and Generators*; *Electronics*; *Digital Signal Processing*; Wiring in Hazardous Areas (Power); Electrical Grounding (Earthing) (Power); Electromagnetic Compatibility (Electronics, Controls, and Communications); Optical Fibers (Electronics, Controls, and Communications); Wired Communication (Electronics, Controls, and Communications).
 

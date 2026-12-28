@@ -749,6 +749,7 @@ export default {
     learn: [
       ["Pure substances and phases", "how liquid, vapor and mixtures of both behave", "yan 2.2 Pure substance"],
       ["Property diagrams", "maps of pressure, temperature, volume, enthalpy and entropy, such as the Mollier diagram", "yan 2.4 Phase diagrams"],
+      ["Critical point", "above it, liquid and vapor can no longer be told apart", "liii 2.10.7 Phase diagrams and critical points"],
       ["Steam tables", "looking up energy and volume for real substances", "yan 2.5 Thermodynamic tables"],
       ["Quality", "the share of vapor in a liquid-vapor mixture", "yan 2.5 Thermodynamic tables"],
       ["Compressibility factor", "a correction for gases that are not ideal", "yan 3.3 Real gas and compressibility factor"],

@@ -1,0 +1,27 @@
+instrchar: you compare sensors by their accuracy and speed | the fluid can attack the parts that touch it
+pressuremeas: the instrument must have the right range and material | level is found from the pressure under a liquid
+flowmeter: many flow meters use a differential pressure transmitter | a meter causes a pressure drop, and its reading depends on the flow in the pipe | the volume of a gas changes with pressure and temperature
+tempmeas: you choose between sensors by range, speed and accuracy | swirls behind the well depend on speed and Reynolds number | the well must not shake at its natural frequency
+analyzers: analyzers also drift and need calibration | most use laboratory methods, made automatic
+firegas: detectors are chosen by speed, reliability and surroundings | flammability limits and gas clouds decide what to detect, and where
+machmon: each sensor suits a certain range and speed | the readings are vibrations of a turning machine
+instinstall: flow meters need straight pipe and careful tubing | a thermowell needs the right place and depth | the details are given on drawings
+instdiag: the drawings show control loops | they add detail to the piping and instrumentation diagram | logic diagrams use logic gates
+unitcontrol: each strategy combines basic control loops | a reactor can run away if heat is not removed | you must know what makes a column separate | evaporators and dryers have their own balances | an exchanger is controlled with its flows or a bypass | a pump must be protected from low flow
+sequence: sequences work together with the control loops | a sequence is a set of states with conditions between them
+hmi: the screens show the loops and alarms of a process | displays must fit how people see and decide
+ctrlarch: the system must run the control loops of the plant | its parts talk over networks | backup parts are chosen by how often things fail
+ctrlsec: you protect the parts and networks of this system | the basic protections are the same as in other networks
+ctrlvalves: the valve is the part of a loop that acts | its pressure drop is shared with the pipe | the material must resist the fluid
+valvesizing: the size depends on the type and trim of the valve | gas can reach the speed of sound inside a valve
+actuators: the actuator must fit the valve and its forces
+regulators: a regulator is a valve and a controller in one, so valve types come first ~
+reliefdev: relief protects against the hazards found | the inlet and outlet pipes cause pressure drops | gas flow through an open relief valve is usually choked
+loopwiring: the signal starts as the output of a sensor
+instpower: noise and voltage drop act on the signal loops
+fieldbus: digital networks replace or share the current loop | they use the same ideas of addresses, layers and packets
+commission: the installation is checked first | a loop test sends signals through the wiring | valves are stroked as a part of the test | acceptance tests check the whole system
+siscycle: the life cycle starts from the hazards that were found
+lopa: this is one phase of the life cycle | failure rates give the chance that a layer fails
+sisdesign: the design must reach the chosen integrity level | the last part is a valve that must move | the logic runs on a special controller
+sisops: you test what was designed | validation uses the same loop tests and records

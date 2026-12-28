@@ -1,5 +1,5 @@
 import specializations from "./specializations.ts";
-import type { MajorId } from "./types.ts";
+import type { SpecializationData } from "./types.ts";
 
 const FE = "https://ncees.org/wp-content/uploads/2022/09";
 
@@ -11,6 +11,7 @@ const LISTS: Record<string, { name: string; url: string; sections: string[] }> =
   env: { name: "NCEES FE Environmental", url: `${FE}/FE-Environmental-CBT-specs.pdf`, sections: ["Mathematics", "Probability and Statistics", "Ethics and Professional Practice", "Engineering Economics", "Fundamental Principles", "Environmental Chemistry", "Health Hazards and Risk Assessment", "Fluid Mechanics and Hydraulics", "Thermodynamics", "Surface Water Resources and Hydrology", "Groundwater, Soils, and Sediments", "Water and Wastewater", "Air Quality and Control", "Solid and Hazardous Waste", "Energy and Environment"] },
   ind: { name: "NCEES FE Industrial and Systems", url: `${FE}/FE-Industrial-and-Systems-CBT-specs.pdf`, sections: ["Mathematics", "Engineering Sciences", "Ethics and Professional Practice", "Engineering Economics", "Probability and Statistics", "Modeling and Quantitative Analysis", "Engineering Management", "Manufacturing, Service, and Other Production Systems", "Facilities and Supply Chain", "Human Factors, Ergonomics, and Safety", "Work Design", "Quality", "Systems Engineering, Analysis, and Design"] },
   mech: { name: "NCEES FE Mechanical", url: `${FE}/FE-Mechanical-CBT-specs.pdf`, sections: ["Mathematics", "Probability and Statistics", "Ethics and Professional Practice", "Engineering Economics", "Electricity and Magnetism", "Statics", "Dynamics, Kinematics, and Vibrations", "Mechanics of Materials", "Material Properties and Processing", "Fluid Mechanics", "Thermodynamics", "Heat Transfer", "Measurements, Instrumentation, and Controls", "Mechanical Design and Analysis"] },
+  pechem: { name: "NCEES PE Chemical", url: `${FE}/PE-Che_Jan2020-1.pdf`, sections: ["Mass/Energy Balances", "Thermodynamics", "Heat Transfer", "Chemical Reaction Engineering", "Fluids", "Mass Transfer", "Plant Design and Operation"] },
   swebok: { name: "SWEBOK v4", url: "https://www.computer.org/education/bodies-of-knowledge/software-engineering", sections: ["Software Requirements", "Software Architecture", "Software Design", "Software Construction", "Software Testing", "Software Engineering Operations", "Software Maintenance", "Software Configuration Management", "Software Engineering Management", "Software Engineering Process", "Software Engineering Models and Methods", "Software Quality", "Software Security", "Software Engineering Professional Practice", "Software Engineering Economics", "Computing Foundations", "Mathematical Foundations", "Engineering Foundations"] },
   abet: { name: "ABET engineering criteria", url: "https://www.abet.org/wp-content/uploads/2025/12/2026-2027_EAC_Criteria.pdf", sections: ["Students", "Program Educational Objectives", "Student Outcomes", "Continuous Improvement", "Curriculum"] },
 };
@@ -69,7 +70,7 @@ export const SOURCES: Record<string, string> = {
   catalysis: "chem 12F", reactors: "chem 12E", rxneng: "chem 12", bioprocess: "chem 5E", diffusion: "chem 10A",
   masstransfer: "chem 10B", distillation: "chem 10C", absorption: "chem 10C", separations: "chem 10",
   drying: "chem 10F", solids: "chem 11", pfd: "chem 14A", processdesign: "chem 14", processcontrol: "chem 15",
-  hazop: "chem 16C", processsafety: "chem 16",
+  hazop: "chem 16C", processsafety: "chem 16", mixing: "pechem 5B", plantops: "pechem 7C",
   // Industrial and Systems
   doe: "ind 5E", lp: "ind 6B", queues: "ind 6C", opsresearch: "ind 6", simulation: "ind 6C", forecasting: "ind 8C",
   inventory: "ind 8D", mfg: "ind 8A", prodplanning: "ind 8D", layout: "ind 9A", production: "ind 8",
@@ -290,22 +291,38 @@ const BOOKS: Record<string, { name: string; url: string }> = {
   binutils: { name: "GNU Binary Utilities", url: "https://sourceware.org/binutils/docs/binutils/index.html" },
   nasasw: { name: "NASA Software Safety Guidebook", url: "https://standards.nasa.gov/sites/default/files/standards/NASA/Baseline/0/nasa-gb-871913.pdf" },
   tdnd: { name: "Top-Down Network Design (Oppenheimer)", url: "https://www.informit.com/store/top-down-network-design-9781587202834" },
+  cvh: { name: "Control Valve Handbook (Emerson)", url: "https://www.emerson.com/is/content/emerson/en/final-control/flow-controls/documents/d101881x012.pdf" },
+  sp82: { name: "Guide to Operational Technology Security (NIST SP 800-82)", url: "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-82r3.pdf" },
+  seborg: { name: "Process Dynamics and Control (Seborg)", url: "https://www.wiley.com/en-us/shop/general-introductory-chemical-engineering/process-dynamics-and-control-4th-edition-p-9781119285915" },
+  doran: { name: "Bioprocess Engineering Principles (Doran)", url: "https://shop.elsevier.com/books/bioprocess-engineering-principles/doran/978-0-12-220851-5" },
+  hsealarm: { name: "Better alarm handling (UK Health and Safety Executive)", url: "https://www.hse.gov.uk/pubns/chis6.pdf" },
+  hsg238: { name: "Out of control (UK Health and Safety Executive, HSG238)", url: "https://www.hse.gov.uk/pubns/priced/hsg238.pdf" },
+  hsectl: { name: "Control systems (UK Health and Safety Executive)", url: "https://www.hse.gov.uk/comah/sragtech/techmeascontsyst.htm" },
+  hsevent: { name: "Relief systems (UK Health and Safety Executive)", url: "https://www.hse.gov.uk/comah/sragtech/techmeasventsyst.htm" },
+  hseleak: { name: "Leak and gas detection (UK Health and Safety Executive)", url: "https://www.hse.gov.uk/comah/sragtech/techmeasleakgas.htm" },
+  hseop: { name: "Operating procedures (UK Health and Safety Executive)", url: "https://www.hse.gov.uk/comah/sragtech/techmeasoperatio.htm" },
+  hsemaint: { name: "Maintenance procedures (UK Health and Safety Executive)", url: "https://www.hse.gov.uk/comah/sragtech/techmeasmaintena.htm" },
+  hselay: { name: "Plant layout (UK Health and Safety Executive)", url: "https://www.hse.gov.uk/comah/sragtech/techmeasplantlay.htm" },
+  hsemod: { name: "Plant modification (UK Health and Safety Executive)", url: "https://www.hse.gov.uk/comah/sragtech/techmeasplantmod.htm" },
+  hsepermit: { name: "Permit to work systems (UK Health and Safety Executive)", url: "https://www.hse.gov.uk/comah/sragtech/techmeaspermit.htm" },
+  hsecont: { name: "Secondary containment (UK Health and Safety Executive)", url: "https://www.hse.gov.uk/comah/sragtech/techmeascontain.htm" },
 };
 
-/** The license exam that a major's specializations come from. */
-const examOf = (major: MajorId) => `NCEES PE ${major === "ece" ? "Electrical and Computer" : major[0].toUpperCase() + major.slice(1)}`;
+/** The license exam that a specialization comes from. Control Systems is an exam of its own, not a part of the Chemical exam. */
+const examOf = ({ id, name, major }: SpecializationData) =>
+  id === "control-pe" ? `NCEES PE ${name}` : `NCEES PE ${major === "ece" ? "Electrical and Computer" : major[0].toUpperCase() + major.slice(1)}: ${name}`;
 
 /** The list, book or course that a study note's source, such as "calc1 4.1 Related Rates", starts with. */
 export function studySource(from: string): { name: string; url: string } | undefined {
   const key = from.split(" ")[0];
   const exam = specializations.find(({ id }) => id === key);
-  return exam ? { name: `${examOf(exam.major)}: ${exam.name}`, url: exam.url } : LISTS[key] ?? BOOKS[key];
+  return exam ? { name: examOf(exam), url: exam.url } : LISTS[key] ?? BOOKS[key];
 }
 
 export function sourceOf(id: string): { text: string; url: string } | null {
-  for (const { name, major, url, topics } of specializations) {
-    const topic = topics.find((candidate) => candidate.id === id);
-    if (topic) return { text: `${examOf(major)}: ${name}, ${topic.items.length > 1 ? "items" : "item"} ${topic.items.join(", ")}`, url };
+  for (const specialization of specializations) {
+    const topic = specialization.topics.find((candidate) => candidate.id === id);
+    if (topic) return { text: `${examOf(specialization)}, ${topic.items.length > 1 ? "items" : "item"} ${topic.items.join(", ")}`, url: specialization.url };
   }
   if (SOURCES[id] === "own") return null;
   const [key, place] = SOURCES[id].split(" ");

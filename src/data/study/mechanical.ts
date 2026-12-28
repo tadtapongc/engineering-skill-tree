@@ -388,6 +388,7 @@ export default {
       ["Steady conduction in a wall", "the simplest case, with a straight temperature line", "ahtt 2.2 Steady heat conduction in a slab: method"],
       ["Thermal resistance", "treating layers like resistors in a circuit", "ahtt 2.3 Thermal resistance and the electrical analogy"],
       ["Pipes and spheres", "conduction through round layers", "unif 16.5 Quasi-One-Dimensional Heat Flow"],
+      ["Insulation", "a layer that slows heat flow, chosen by heat loss and cost", "pechem 3B insulation"],
       ["Heat generation", "heat made inside a body, as in a wire", "unif 18.1 Temperature Distributions in the Presence of Heat Sources"],
       ["Fins", "extra surface that helps a part to cool", "ahtt 4.5 Fin design"],
       ["Lumped capacity", "when a whole body cools at one temperature", "ahtt 5.2 Lumped-capacity solutions"],

@@ -26,8 +26,8 @@ export default [
   t("radiation", "Thermal Radiation", ["thermolaws"], "Heat sent out as electromagnetic waves, even through empty space.", "Controlling a satellite's temperature.", ["chemical"]),
   c("heattransfer", "Heat Transfer", ["convection", "radiation"], "Predicting and controlling how quickly heat moves.", "Designing a battery cooling system.", ["chemical"]),
   t("heatex", "Heat Exchangers", ["heattransfer"], "Equipment that passes heat between two fluids without mixing them.", "Sizing a car radiator.", ["chemical"]),
-  t("powercycles", "Power Cycles", ["thermo"], "The repeating processes that let engines and power plants turn heat into work.", "Comparing gas and steam turbine plants."),
+  t("powercycles", "Power Cycles", ["thermo"], "The repeating processes that let engines and power plants turn heat into work.", "Comparing gas and steam turbine plants.", ["chemical"]),
   t("combustion", "Combustion", ["thermo", "chemistry"], "How fuel burns, how much air it needs, and how much heat it releases.", "Tuning a gas boiler to waste less fuel.", ["chemical"]),
-  t("hvac", "Refrigeration and HVAC", ["thermo", "heattransfer"], "Moving heat with refrigeration cycles and controlling indoor air.", "Sizing the air conditioning for an office."),
-  t("compressible", "Compressible Flow", ["thermo", "fluids"], "Gas flow fast enough for its density to change, including shock waves.", "Shaping a rocket nozzle."),
+  t("hvac", "Refrigeration and HVAC", ["thermo", "heattransfer"], "Moving heat with refrigeration cycles and controlling indoor air.", "Sizing the air conditioning for an office.", ["chemical"]),
+  t("compressible", "Compressible Flow", ["thermo", "fluids"], "Gas flow fast enough for its density to change, including shock waves.", "Shaping a rocket nozzle.", ["chemical"]),
 ];

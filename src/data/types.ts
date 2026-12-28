@@ -26,6 +26,8 @@ export interface SpecializationData {
   major: MajorId;
   /** The official exam list the topics come from. */
   url: string;
+  /** Something the reader should know about where it is placed. */
+  note?: string;
   /** Topics elsewhere, in the main tree or another specialization, that cover the remaining exam items. */
   alsoOnExam: string[];
   topics: SpecializationTopic[];

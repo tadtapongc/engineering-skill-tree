@@ -23,9 +23,11 @@ export default [
   c("separations", "Separation Processes", ["distillation", "absorption"], "Choosing and designing ways to split mixtures into useful products.", "Purifying a vaccine ingredient."),
   t("drying", "Drying and Evaporation", ["heattransfer", "masstransfer", "balances"], "Removing liquid by moving heat and vapor together.", "Making milk powder."),
   t("solids", "Particles and Solids", ["fluids", "matprops"], "Crushing, sizing, moving and storing powders and grains.", "Keeping flour from jamming in a hopper."),
+  t("mixing", "Fluid Mixing", ["fluids"], "Stirring liquids, gases and solids until they are blended.", "Making every can of paint the same color."),
   t("pfd", "Process Diagrams", ["balances"], "Standard drawings that show equipment, pipes, flows and instruments.", "Reviewing a plant before construction."),
   c("processdesign", "Process Design", ["pfd", "rxneng", "separations", "heatex", "pumps", "econ"], "Combining equipment into a complete plant that is safe, efficient and affordable.", "Designing a biodiesel plant."),
   t("processcontrol", "Process Control", ["pid", "balances"], "Keeping temperature, pressure, level and flow at their targets.", "Holding a reactor at a safe temperature."),
   t("hazop", "Hazard Analysis", ["pfd", "safety"], "Systematically asking what could go wrong in a process.", "Reviewing what happens if a valve sticks shut."),
   c("processsafety", "Process Safety", ["hazop", "kinetics", "bernoulli"], "Preventing fires, explosions and toxic releases with layers of protection.", "Sizing a pressure relief system."),
+  t("plantops", "Plant Operation and Maintenance", ["processdesign", "processcontrol", "processsafety"], "Starting, running, repairing and improving a plant safely.", "Restarting a refinery after its yearly repairs."),
 ];

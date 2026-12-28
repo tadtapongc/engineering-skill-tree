@@ -1,0 +1,29 @@
+# control.txt Control Systems
+instrchar|Instrument Performance and Selection|sensors corrosion|1E 1F
+pressuremeas|Pressure and Level Measurement|instrchar fluidstatics|1A 1I 1J
+flowmeter|Process Flow Meters|pressuremeas pipeflow gases|1A 1H 1J
+tempmeas|Temperature Measurement and Thermowells|instrchar fluids vibrations|1A 1K
+analyzers|Process Analyzers and Sampling|instrchar analytical|1B
+firegas|Fire and Gas Detection|instrchar processsafety|1C
+machmon|Machinery Monitoring and Protection|instrchar vibrations|1D
+instinstall|Instrument Installation|flowmeter tempmeas instdiag|1G
+instdiag|Control Drawings and Symbols|processcontrol pfd logic|2A
+unitcontrol|Control Strategies for Plant Equipment|processcontrol rxneng separations drying heatex pumps|2B
+sequence|Control Logic and Batch Sequences|processcontrol statemachines|2B 2D
+hmi|Operator Displays and Alarm Management|processcontrol humanfactors|2C
+ctrlarch|Control System Architecture|processcontrol networks reliability|2E
+ctrlsec|Control System Security|ctrlarch netsec|2G
+ctrlvalves|Control Valve Selection and Installation|processcontrol pipeflow corrosion|3A 3B 3G
+valvesizing|Control Valve Sizing|ctrlvalves compressible|3C 3E
+actuators|Valve Actuators and Accessories|ctrlvalves|3D 3F 3K 3L
+regulators|Self-Acting Regulators|ctrlvalves|3N
+reliefdev|Pressure Relief Devices|processsafety pipeflow compressible|3H 3I
+loopwiring|Instrument Signals and Loop Wiring|sensors|4A 4B 4E
+instpower|Instrument Power, Grounding, and Noise|loopwiring|4D
+fieldbus|Industrial Communication Networks|loopwiring networks|4A 4F
+commission|Control System Testing and Commissioning|instinstall loopwiring actuators ctrlarch|1L 2F 3O
+siscycle|Functional Safety Life Cycle|hazop|5A 5G
+lopa|Safety Integrity Levels and Layers of Protection|siscycle reliability|5B
+sisdesign|Safety Instrumented System Design|lopa actuators ctrlarch|5C 5D
+sisops|Safety System Validation and Operation|sisdesign commission|5E 5F 5G
+= 1E sensors uncertainty;1J units gases;2A pfd ladder;2B processcontrol controls stability;2D ladder;3H processsafety;3I processsafety;3J motorstart drives motors;3K ladder motorstart sensors;3M ladder;4B electronics dsp;4C hazloc;4D grounding emc dc;4E dc circuits;4F networks fiber wired;5B hazop

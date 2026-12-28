@@ -109,6 +109,13 @@ try {
   })()`);
   check("specialization buttons do not cover major names", covered.length === 0, covered);
 
+  const short = await tab.run(`[...document.querySelectorAll(".region-name")].filter((name) => {
+    const arc = document.querySelector(name.firstChild.getAttribute("href"));
+    const middle = parseFloat(name.firstChild.getAttribute("startOffset")) / 100 * arc.getTotalLength();
+    return Math.min(middle, arc.getTotalLength() - middle) < name.getComputedTextLength() / 2;
+  }).map((name) => name.textContent)`);
+  check("major names are not cut off", short.length === 0, short);
+
   const hidden = await tab.run(`[...document.querySelectorAll(".badge")].filter((badge) => {
     badge.dispatchEvent(new KeyboardEvent("keydown", { key: "Enter", bubbles: true }));
     const b = badge.getBoundingClientRect();

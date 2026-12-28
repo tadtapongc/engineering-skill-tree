@@ -10,7 +10,7 @@ import { MAJORS, nodes } from "../src/data/index.ts";
 const RING_GAP = 116;
 const FIRST_RING = 135;
 const FIRST_MAJOR_RING = 4;
-const LAST_RING = 14;
+const LAST_RING = 15;
 const LABEL_W = 122;
 const LABEL_H = 80;
 const NODE_CLEARANCE = 30;

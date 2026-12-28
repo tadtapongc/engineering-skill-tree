@@ -65,11 +65,11 @@ MAJORS.forEach((major, i) => {
     : `M${at(from, radius)} A${radius} ${radius} 0 0 1 ${at(to, radius)}`;
   draw("path", { id: `arc-${major.id}`, d: arc, class: "arc" }, group);
   const text = draw("text", { class: "region-name" }, group);
-  // At the sides, a wide button in the middle would cover the name, so the name goes between the first two buttons.
+  // At the sides, a wide button in the middle would cover the name, so the name goes a third of the way along, between the first two of three buttons.
   // A long name with a short button in the middle starts a little earlier, to clear the wide last button.
   const own = specializations.filter((specialization) => specialization.major === major.id);
   const wide = own.length % 2 === 1 && own[(own.length - 1) / 2].name.length > 8;
-  const beside = own.length % 2 === 0 || Math.abs(Math.cos(middle)) < 0.5 ? 50 : wide ? 100 / own.length : 43;
+  const beside = own.length % 2 === 0 || Math.abs(Math.cos(middle)) < 0.5 ? 50 : wide ? 100 / Math.max(own.length, 3) : 43;
   draw("textPath", { href: `#arc-${major.id}`, startOffset: `${flip ? 100 - beside : beside}%` }, text).textContent = major.name;
   wedges.set(major.id, group);
 });
@@ -428,6 +428,7 @@ function drawBar(lit: Set<string> | null) {
       const others = activeSpecialization.alsoOnExam.filter((id) => !lit.has(id));
       panel.setAttribute("aria-label", "Also on this exam");
       panel.replaceChildren(
+        ...(activeSpecialization.note ? [el("p", { textContent: activeSpecialization.note })] : []),
         el("p", { textContent: `You can learn every ${activeSpecialization.name} topic without the topics below. They are not highlighted, because no topic here needs them first.` }),
         el("p", { textContent: "They are listed because the exam also asks about them. Learn them if you will take the exam. Many are also useful at work." }),
         topicList("In other specializations", others.filter((id) => !nodes.has(id)), "None."),
