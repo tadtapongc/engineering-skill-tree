@@ -118,6 +118,7 @@ h1 { margin: 0; font-size: 17px; font-weight: 650; }
 #specializations button:hover { border-color: var(--region); }
 #specializations button[aria-pressed="true"] { background: var(--region); border-color: var(--region); color: #fff; }
 #panel {
+  max-height: var(--room);
   position: absolute;
   z-index: 1;
   left: 14px;
@@ -133,6 +134,7 @@ h1 { margin: 0; font-size: 17px; font-weight: 650; }
 #panel h2 { margin: 0 0 4px; font-size: 16px; line-height: 1.3; }
 #panel h3 { margin: 12px 0 6px; font-size: 13px; font-weight: 650; }
 #panel p { margin: 0; color: var(--muted); font-size: 14px; }
+#panel p + p { margin-top: 6px; }
 
 .path ol { margin: 8px 0 0; padding: 0; list-style: none; }
 .path li { margin-bottom: 6px; }
@@ -358,6 +360,6 @@ footer a { color: inherit; }
   .search { flex: 1; min-width: 150px; }
   #majors { width: 100%; flex-wrap: nowrap; overflow-x: auto; padding-bottom: 2px; }
   #specializations { left: 8px; max-width: calc(100% - 16px); flex-wrap: nowrap; overflow-x: auto; }
-  #panel { left: 8px; max-width: calc(100% - 16px); max-height: 60%; }
+  #panel { left: 8px; max-width: calc(100% - 16px); max-height: min(60%, var(--room)); }
   #popup { left: 8px !important; right: 8px; top: auto !important; bottom: 8px; width: auto; max-height: 55%; }
 }

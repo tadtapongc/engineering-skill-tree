@@ -420,7 +420,8 @@ function drawBar(lit: Set<string> | null) {
       const others = activeSpecialization.alsoOnExam.filter((id) => !lit.has(id));
       panel.setAttribute("aria-label", "Also on this exam");
       panel.replaceChildren(
-        el("p", { textContent: "The exam also covers these topics. They are not lit, because nothing in this small tree needs them first." }),
+        el("p", { textContent: `You can learn every ${activeSpecialization.name} topic without the topics below. They are not highlighted, because no topic here needs them first.` }),
+        el("p", { textContent: "They are listed because the exam also asks about them. Learn them if you will take the exam. Many are also useful at work." }),
         topicList("In other specializations", others.filter((id) => !nodes.has(id)), "None."),
         topicList("In the main tree", others.filter((id) => nodes.has(id)), "None."),
       );
@@ -440,7 +441,7 @@ function drawBar(lit: Set<string> | null) {
 function placePanel() {
   const top = bar.offsetTop + bar.offsetHeight + 6;
   panel.style.top = `${top}px`;
-  panel.style.maxHeight = `calc(100% - ${top + 14}px)`;
+  panel.style.setProperty("--room", `calc(100% - ${top + 14}px)`);
 }
 
 function setSpecialization(specialization: Specialization | null) {
