@@ -56,7 +56,7 @@ export default {
     ],
   },
   groundwater: {
-    what: "Much of the world's fresh water is hidden in tiny spaces underground. It moves slowly, from high pressure to low.",
+    what: "Much of the world's fresh water is hidden in tiny spaces underground. It moves slowly, from where water stands high to where it stands low.",
     learn: [
       ["Aquifer", "a layer that stores and gives water", "mit172 Aquifers, Porosity"],
       ["Confined and unconfined aquifers", "water trapped under pressure, or with a free surface", "env 11A aquifer properties"],
@@ -201,7 +201,7 @@ export default {
       ["Chemical precipitation", "turning dissolved matter into solids", "env 12D precipitation"],
       ["Ion exchange", "swapping unwanted ions for harmless ones", "env 12D ion exchange"],
       ["Disinfection", "killing germs with chlorine or other methods", "env 12D disinfection"],
-      ["Contact time", "how strong a dose is and how long it must act", "mihelcic 8.9.2 Disinfection Kinetics"],
+      ["Dose and contact time", "how strong a dose is and how long it must act; the two are multiplied", "mihelcic 8.9.2 Disinfection Kinetics"],
       ["Harmful byproducts of chlorine", "chemicals that form when chlorine meets natural matter in water", "epadbp Disinfection Byproducts"],
       ["Chemical dose", "finding how much to add with jar tests", "mihelcic 8.5.3 Other Considerations"],
       ["Oxidation of pollutants", "using strong chemicals to break them down", "mihelcic 3.8 Oxidation-Reduction"],
@@ -252,7 +252,7 @@ export default {
       ["Removal efficiency", "the share of pollution taken out", "env 12B removal efficiencies"],
       ["Natural treatment", "ponds and wetlands that clean slowly", "mihelcic 9.12 Natural Treatment Systems"],
       ["Discharge permits", "legal limits for water that leaves the plant", "env 3C CWA"],
-      ["Energy use at treatment plants", "where power goes, mostly to blowing air", "mihelcic 9.13 Energy Usage during Wastewater Treatment"],
+      ["Energy use at wastewater plants", "where power goes, mostly to blowing air", "mihelcic 9.13 Energy Usage during Wastewater Treatment"],
     ],
     goals: [
       "choose treatment steps for a river and for a well",
@@ -291,6 +291,7 @@ export default {
     goals: [
       "choose a safe use for a given water quality",
       "list extra steps needed for drinking use",
+      "compare saving water with reusing it for one town",
     ],
   },
   airpollutants: {
@@ -421,7 +422,7 @@ export default {
     goals: [
       "decide whether a waste is hazardous",
       "choose a treatment for solvent, acid or metal waste",
-      "store chemicals so that leaks cannot react",
+      "store chemicals so that leaks cannot mix and react",
     ],
   },
   waste: {
@@ -485,8 +486,9 @@ export default {
       ["Exposure limits", "the most allowed during a working day", "osha Occupational Health and Environmental Controls"],
       ["Order of controls", "remove the danger first, use protective gear last", "env 7C PPE"],
       ["Noise", "loudness, time and hearing loss", "env 7C noise pollution"],
+      ["Decibel scale", "a scale based on powers of ten; adding two equal noises raises the level by 3 decibels", "env 7C noise pollution"],
       ["Safety screening", "finding health problems early", "env 7C safety screening"],
-      ["Environmental laws", "the main laws for air, water and waste", "env 3C CWA, CAA"],
+      ["Environmental laws", "the main laws for air, rivers, drinking water and waste", "env 3C CWA, CAA, RCRA, SDWA"],
       ["Emergency and security plans", "what to do after a spill, fire or break-in, and who does it", "peenv 6A emergency and security plans"],
       ["Environmental impact review", "studying effects before building", "env 3C NEPA"],
     ],

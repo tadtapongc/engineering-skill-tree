@@ -12,7 +12,7 @@ erosion: runoff is what carries the soil | the speed of water in a channel decid
 wells: pumping makes groundwater flow toward the well
 stream: oxygen level is a basic measure of water quality | oxygen used and oxygen gained must be balanced | waste decays and oxygen returns at known rates
 tmdl: the limit comes from a water quality standard | the allowed load is shared between all sources
-demandstore: tanks exist to keep the network supplied at peak use
+demandstore: tanks exist to keep the network supplied at peak use | storage is the running balance between supply and use
 coag: added chemicals make the particles stick | the clumps are then removed by settling and filtering
 membrane: it is a much finer form of filtering
 dbp: they form when disinfectants react with matter in the water

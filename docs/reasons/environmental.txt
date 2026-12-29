@@ -27,7 +27,7 @@ carbon: you must know where the gases come from | capture often uses a liquid th
 airdesign: the system needs hoods and a fan | cheap, but only for coarse dust | suits very large gas flows | catches fine dust, but not wet gas | handles wet or sticky dust | for gases that dissolve | for small amounts of vapor | for vapors that burn | cost decides between devices that all work
 cleanlaw: the main topic introduces cleanup levels and laws
 esa: it is the first step of the process in the main topic
-contam: partitioning tells where each chemical goes | toxicology tells why it matters
+contam: partitioning tells where each chemical goes | toxicology tells why it matters | the total mass depends on the grains, water and air in the soil
 subsurv: the first assessment shows where to look
 napl: some of the liquid dissolves and spreads as a plume | fuels and solvents are the usual examples
 vapor: vapors spread and stick as dissolved chemicals do | only some chemicals evaporate easily

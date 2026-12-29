@@ -105,7 +105,7 @@ export default {
     ],
   },
   fluidpower: {
-    what: "A small pump can lift tons when oil pushes on a large piston. Air is fast and clean, but gives less force from the same size of cylinder.",
+    what: "A small pump can lift tons when oil pushes on a large piston. Air is fast and clean, but it usually works at lower pressure, so it gives less force.",
     learn: [
       ["Cylinders", "pistons that push or pull; a larger area gives more force", "navyact Cylinders"],
       ["Hydraulic motors", "oil flow that turns a shaft", "navyact Motors"],

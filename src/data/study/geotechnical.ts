@@ -63,7 +63,7 @@ export default {
     learn: [
       ["Intact rock strength", "crushing a piece without cracks", "codutof Foundations in Rocks and Intermediate Geomaterials"],
       ["Core recovery", "how much of the drilled length came up", "geotechnical 1G recovery"],
-      ["Rock quality designation", "the share of core in long pieces", "geotechnical 1G rock quality designation"],
+      ["Rock quality designation", "the share of core in sound pieces of at least 10 cm (4 inches)", "geotechnical 1G rock quality designation"],
       ["Weathering grade", "a rating of how far the rock has weakened", "geotechnical 1G weathering"],
       ["Discontinuities", "joints, faults and layers that split rock", "geotechnical 1G discontinuity"],
       ["Joint condition", "rough or smooth, open or filled, wet or dry", "geotechnical 1G discontinuity"],
@@ -83,7 +83,7 @@ export default {
       ["Acidity and salts", "pH, chloride and sulfate in soil", "geotechnical 2B Chemical"],
       ["Sulfate attack", "salts that crack concrete", "wight 3-10 Durability of Concrete"],
       ["Protecting buried steel", "coatings, extra thickness and electric protection", "geotechnical 7B protective measures"],
-      ["Thermal conductivity of soil", "how well soil carries heat from cables", "geotechnical 2B thermal"],
+      ["Thermal conductivity of soil", "how well soil carries heat from cables; wet soil carries it better", "geotechnical 2B thermal"],
       ["Electrical grounding of sites", "why soil type matters for safe grounding", "geotechnical 2B electrical"],
     ],
     goals: [
@@ -101,8 +101,8 @@ export default {
       ["Peat and organic soil", "very soft ground that settles for years", "geotechnical 7A peat, organic"],
       ["Sensitive clay", "clay that turns weak when disturbed", "geotechnical 7A sensitive soils"],
       ["Frost heave", "ice that lifts roads and footings", "geotechnical 7C Frost susceptibility"],
-      ["Swell and collapse tests", "adding water in the lab and watching", "codutof Foundations on Expansive Soils"],
-      ["Foundation choices", "going deeper, making it stiffer, or changing the soil", "codutof Foundations on Collapsible Soils"],
+      ["Swell and collapse tests", "adding water in the lab and watching", "codutof Foundations on Expansive Soils; Foundations on Collapsible Soils"],
+      ["Foundation choices", "going deeper, making it stiffer, or changing the soil", "codutof Foundations on Expansive Soils; Foundations on Collapsible Soils"],
     ],
     goals: [
       "match a warning sign with a problem soil",
@@ -220,6 +220,7 @@ export default {
     goals: [
       "choose a method for soft clay and one for loose sand",
       "explain how wick drains save time",
+      "explain how stone columns help weak ground",
     ],
   },
   geosyn: {
@@ -248,7 +249,7 @@ export default {
       ["Overtopping", "why water must never flow over soil", "chin 7.7 Dams and Reservoirs"],
       ["Seepage control in dams", "core, cutoff and drains", "geotechnical 6B seepage control"],
       ["Internal erosion", "small leaks that slowly grow", "coduto 8.7 Soil Migration and Filtration"],
-      ["Stages of stability", "after building, when full and after a fast drop in water", "geotechnical 5C Slope stability evaluation"],
+      ["Stages of stability", "after building, during steady seepage and after a fast drop in water", "geotechnical 5C Slope stability evaluation"],
       ["Embankment settlement", "sinking of the fill and the ground below", "geotechnical 5D settlement"],
       ["Stress from an embankment", "how the load spreads below", "geotechnical 5D stress"],
       ["Levee", "a long bank that keeps a river out", "geotechnical 5D levees"],
@@ -360,7 +361,7 @@ export default {
       ["Auger cast piles", "holes filled with grout as the drill is pulled out", "geotechnical 10A auger cast"],
       ["End bearing", "support from strong ground under the tip", "kouretzis 6.5 Load transfer mechanisms"],
       ["Side resistance", "support from friction along the sides", "kouretzis 6.5 Load transfer mechanisms"],
-      ["Drained and undrained capacity", "two ways to calculate strength, depending on whether water can leave the soil", "kouretzis 6.9 Ultimate geotechnical strength of piles subjected to axial compressive load under undrained conditions"],
+      ["Drained and undrained capacity", "two ways to calculate strength, depending on whether water can leave the soil", "kouretzis 6.9 Ultimate geotechnical strength of piles subjected to axial compressive load under undrained conditions; 6.10 under drained conditions"],
       ["Capacity from field tests", "estimating strength from test results such as cone resistance", "kouretzis 6.12 Ultimate geotechnical strength of piles subjected to axial compressive load from CPT"],
       ["Structural capacity", "the load the pile itself can carry before it breaks", "geotechnical 10A structural capacity"],
       ["Pile settlement", "how much a pile sinks under its load", "geotechnical 10A settlement"],

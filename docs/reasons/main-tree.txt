@@ -32,6 +32,7 @@ econ: costs at different dates must be converted to compare them | you must know
 practice: professional duties start from the codes
 drawing: every dimension on a drawing needs a unit and precision
 controlflow: decisions and loops act on basic variables and instructions
+proglang: languages are compared by how they write functions, decisions and loops
 datastruct: structures are built and searched with loops and functions | trees and sets are discrete mathematics
 complexity: you count how often loops run | growth is expressed by counting
 algorithms: most algorithms depend on how data is stored | you need a way to compare algorithms
@@ -146,7 +147,7 @@ construction: a job starts with an estimate | the work is run as a project | bui
 watercycle: it is a balance of volumes, needing only consistent units ~
 runoff: runoff is the part of rain that does not soak in | storms are described by how often they occur
 hydrology: rivers respond to the runoff they collect
-groundwater: water in soil still obeys fluid laws | flow depends on the soil type
+groundwater: hydraulic head is the same energy idea, height plus pressure | flow depends on the soil type
 partitioning: it depends on solubility and equilibrium
 transportcontam: pollution moves with the groundwater | it also sticks to soil or evaporates | pollution also breaks down at a certain rate
 remediation: a cleanup depends on where the pollution went | cleanup levels are set from the risk to people
@@ -164,7 +165,7 @@ aircontrol: the equipment depends on the pollutant | exhaust must flow through i
 airquality: it predicts where pollution goes | it reduces pollution at the source | a simple air model balances what enters and leaves
 landfill: a landfill holds solid waste | leaks travel in groundwater
 hazwaste: danger comes from chemical properties
-waste: most waste ends in disposal | dangerous waste needs its own route | the amount of future waste depends on population
+waste: most waste ends in disposal | dangerous waste needs its own route | the amount of future waste depends on population | a waste plan compares the costs of trucks, plants and closing
 toxicology: effects depend on the chemical | dose and response are fitted to data | harm happens inside cells and organs
 riskassess: risk combines exposure with how toxic something is
 envhealth: legal limits are based on toxic effects | its aim is protecting the public

@@ -60,7 +60,7 @@ export default {
       ["Critical depth", "the depth where one type changes into the other", "mit1060 Specific Head-Depth Diagram"],
       ["Alternate depths", "two depths with the same energy", "mit1060 Specific Head-Depth Diagram"],
       ["Momentum in channels", "finding the depths before and after a jump", "mit1060 Momentum Principle in Open Channel Flow"],
-      ["Mild and steep slopes", "how the slope decides the normal type of flow", "chin 4.3 Water-Surface Profiles"],
+      ["Mild and steep slopes", "how the slope, compared with the critical slope, sets whether normal flow is slow or fast", "chin 4.3 Water-Surface Profiles"],
       ["Control section", "a place where the depth is fixed by the flow", "mit1060 Gradually Varied Flow Profiles"],
       ["Water surface profiles", "the shape of the surface near a dam or a drop", "chin 4.3 Water-Surface Profiles"],
     ],
@@ -179,7 +179,7 @@ export default {
     what: "Bare soil washes away quickly in rain. It is easier to keep soil in place than to catch it later.",
     learn: [
       ["Causes of erosion", "rain, slope, soil type and bare ground", "water 12C erosion"],
-      ["Ground cover", "matting and plants that protect the soil", "epabmp Geotextiles, Matting and Netting"],
+      ["Ground cover", "matting and plants that protect the soil", "epabmp Geotextiles, Matting and Netting; Permanent Seeding"],
       ["Work sequence", "clearing only the area you need now", "epabmp Construction Sequencing"],
       ["Check dam", "small barriers that slow water in a ditch", "epabmp Check Dams"],
       ["Silt fence", "a fabric that holds back mud", "epabmp Silt Fences"],
@@ -204,7 +204,7 @@ export default {
       ["Pumping test", "finding aquifer properties by pumping a well", "mit172 Pump Test Analysis"],
       ["Superposition", "adding the effects of several wells", "chin 15.4 Principle of Superposition"],
       ["Image wells", "copying the effect of a river or a wall", "chin 15.5 Method of Images"],
-      ["Well efficiency", "extra loss caused by the well itself", "chin 16.5 Assessment of Well Performance"],
+      ["Well efficiency", "the share of the drawdown that comes from the aquifer, not from the well itself", "chin 16.5 Assessment of Well Performance"],
       ["Well construction", "casing, screen and seal", "chin 16.4 Design and Construction of Water-Supply Wells"],
       ["Saltwater intrusion", "sea water moving in when you pump too much", "chin 15.6 Saltwater Intrusion"],
     ],
@@ -255,13 +255,14 @@ export default {
     learn: [
       ["Sizing for growth", "building now for the demand of later years", "water 10C Present, short-term, and long-term demands"],
       ["Water losses", "water that leaks or is not counted", "mihelcic 7.5.4 Fire Flow Demand and Unaccounted for Water"],
-      ["Operating storage", "water that covers the daily peaks", "water 10D Storage"],
+      ["Operating storage", "the running difference between supply and use, which covers the daily peaks", "water 10D Storage"],
       ["Fire and emergency storage", "water kept for bad days", "mihelcic 7.5.4 Fire Flow Demand and Unaccounted for Water"],
       ["Tank height", "using height to give pressure", "chin 3.3 Components of Water-Distribution Systems"],
     ],
     goals: [
       "size a storage tank from an hourly table",
       "explain why a tank is placed on a hill",
+      "separate daily storage from fire storage in one tank",
     ],
   },
   coag: {
@@ -322,7 +323,7 @@ export default {
     learn: [
       ["Adsorption on carbon", "pollutants sticking to a carbon surface", "water 10J carbon adsorption"],
       ["Adsorption isotherm", "how much a given carbon can hold", "mihelcic Types of Adsorption Processes"],
-      ["Carbon bed life", "when the carbon is full and must be changed", "mit185 Adsorption and Ion Exchange"],
+      ["Carbon bed life", "how long until the carbon is full and must be renewed or replaced", "mit185 Adsorption and Ion Exchange"],
       ["Ozone", "a strong gas that breaks down pollutants", "water 10J ozone"],
       ["Ultraviolet light", "light that stops germs from growing", "water 10J UV"],
       ["Advanced oxidation", "very reactive chemicals that break hard pollutants", "water 11I advanced oxidation process"],
@@ -332,6 +333,7 @@ export default {
     goals: [
       "choose an extra step for a given pollutant",
       "estimate how long a carbon bed will last",
+      "compare ozone, ultraviolet light and carbon for one water supply",
     ],
   },
   sewers: {
@@ -343,6 +345,7 @@ export default {
       ["Self-cleaning speed", "fast enough to carry solids away", "chin 6.4 System Design Criteria"],
       ["Manholes and slope", "where to give access and how steep to build", "chin 6.4 System Design Criteria"],
       ["Lift station", "a wet well and pumps that raise wastewater", "water 11A lift stations"],
+      ["Wet well storage", "the volume between pump start and stop, set by the inflow and the pump rate", "water 11A lift stations"],
       ["Force main", "a pressure pipe after the pumps", "water 5B force mains"],
       ["Smell and corrosion", "gas from old wastewater that attacks concrete", "water 11A odor control"],
       ["Smoke testing", "finding leaks and wrong connections", "water 11A smoke testing"],

@@ -94,7 +94,7 @@ anonym: messages pass through several relays, each with its own encrypted channe
 socialeng: a tricked person hands over the logins and access that the main topic protects | security screens need the same tests as other screens
 physsec: doors and zones need the same rules about who may enter
 dbsec: views and roles apply access rules inside a database
-secassure: the main topic introduces the single practices | they are placed in the stages of a development process
+secassure: the main topic introduces the separate practices | they are placed in the stages of a development process
 secsupply: packages and builds are signed | the automatic build is a main target
 cloudsec: most cloud access is decided by accounts and roles | customers share machines that must stay separate
 iotsec: many devices cannot be updated, so the network around them must protect them
@@ -123,7 +123,7 @@ dataflow: it generalizes the map and reduce steps
 clusterres: the jobs that share a cluster are split into map and reduce tasks | it applies capacity planning to data jobs
 bigsketch: the error of each answer is a probability | sketches build on hashing
 parquery: the plan must now count the cost of moving data | each machine works on its own part of the data
-graphproc: graph steps run as repeated dataflow jobs
+graphproc: graph steps run as repeated dataflow jobs | page scores are found by repeating a matrix multiplication
 dimmodel: the main topic introduces data warehouses and table design
 olapcube: a cube is built from facts and dimensions | its totals use grouping operations in SQL
 clouddw: each query runs on many rented machines | the data is stored by column | shared object storage holds the tables
@@ -163,11 +163,11 @@ pathtrace: each path is a chain of traced rays | each bounce uses the material's
 volrender: light paths now also bounce inside a volume
 neuralrender: the scene is drawn as a volume | the scene's values are learned with gradient descent
 shadowmap: the scene is drawn once from the light on the GPU | the distances are stored in a texture
-rtglobal: blocked surrounding light is a wide, soft shadow | stored light is matched to the material
+rtglobal: blocked surrounding light is a wide, soft shadow | stored light is matched to the material | games trace a few rays with the same method
 postfx: each effect is a shader over the screen | the picture is read as a texture | glow comes from very bright values
 defershade: it splits drawing into two shader passes | surface data is saved in textures | lighting is computed in the second pass
 renderopt: the aim is to send less work to the GPU | hidden groups are skipped with a tree | simpler models come from reducing meshes
-stylized: shaders draw the outlines and flat color bands
+stylized: shaders draw the outlines and flat color bands | flat tones replace the smooth shading taught there
 curvesurf: pieces join smoothly when their slopes match
 meshproc: corners, edges and faces are linked records | corners are points in 3D
 subdiv: the limit is often a smooth spline surface | each step splits the faces of a mesh
@@ -176,7 +176,7 @@ procgen: the rules produce meshes | random values give variety with chosen odds
 keyframe: values follow smooth curves between keys | objects are moved and turned at each key
 skelanim: each joint is animated with keys | the joints form a tree
 invkin: it works backward from the position of the last joint
-mocap: recorded points are fitted to a skeleton
+mocap: recorded points are fitted to a skeleton | each camera view must be turned back into positions in space
 partsim: small time steps solve the equations of motion | force and mass give each acceleration
 collide: the shapes tested are meshes or simple shapes around them
 rigidsim: contact points tell where to push bodies apart | motion is updated in the same small steps | spin depends on mass moment of inertia

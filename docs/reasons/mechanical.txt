@@ -13,7 +13,7 @@ recovery: both air streams change temperature and moisture | the fresh air rate 
 acoustics: the fan is often the main source of noise | springs under machines work by keeping resonance away
 pins: they fail by the same shear and bearing as bolts
 belts: pulley sizes set the speed ratio, like gears ~ | the belt must carry the shaft's torque
-brakes: the brake must absorb the energy of motion | contact pressure limits the size of the pads
+brakes: the brake must absorb the energy of motion | contact pressure limits the size of the pads | heat capacity turns the absorbed energy into a rise in temperature
 shafts: gear and bearing forces are the loads on the shaft | hubs and bearings need the right fit | too much bending ruins gears and bearings | a shaft must not run at its natural frequency
 springs: a spring is loaded millions of times
 fluidpower: a pump supplies the flow and pressure | compressed air shrinks and heats up as a gas

@@ -1,6 +1,6 @@
 # Why each topic is where it is
 
-This covers all 998 topics and all 1641 links: 252 topics and 400 links in the main tree, and 746 topics and 1241 links in the specializations.
+This covers all 999 topics and all 1655 links: 253 topics and 402 links in the main tree, and 746 topics and 1253 links in the specializations.
 
 ## How to read a position
 
@@ -9,7 +9,7 @@ This is about the main tree. The specializations are explained in their own sect
 - **Direction** shows the major. Each major has its own wedge, and majors that share many topics are neighbors.
 - **Distance from the center (the ring)** shows learning order. A topic is always on a ring outside everything it needs. Ring 1 is the innermost and ring 15 the outermost.
 - **The exact spot has no meaning.** A program chose it to shorten links and keep names apart. Two topics being close together does not mean they are related; only a line does.
-- **An outer ring does not mean harder.** 92 topics sit further out than they had to, to make room or shorten links.
+- **An outer ring does not mean harder.** 94 topics sit further out than they had to, to make room or shorten links.
 - **Gray topics** are shared by several majors. They start in the center, but later ones reach into the wedges.
 
 ## How to read a link
@@ -215,6 +215,9 @@ Check these first. They are the ones easiest to argue against:
 **Data Structures**, ring 7. Must be outside Discrete Mathematics (ring 5). Ring 6 was allowed; the layout moved it out to make room or shorten links.
 - After **Functions and Control Flow**: structures are built and searched with loops and functions.
 - After **Discrete Mathematics**: trees and sets are discrete mathematics.
+
+**Programming Languages**, ring 7. Must be outside Functions and Control Flow (ring 4). Ring 5 was allowed; the layout moved it out to make room or shorten links.
+- After **Functions and Control Flow**: languages are compared by how they write functions, decisions and loops.
 
 **Unit Testing**, ring 7. Must be outside Functions and Control Flow (ring 4). Ring 5 was allowed; the layout moved it out to make room or shorten links.
 - After **Functions and Control Flow**: a unit test checks one function.
@@ -689,8 +692,8 @@ Check these first. They are the ones easiest to argue against:
 **Health Risk Assessment** (core), ring 8. Must be outside Toxicology (ring 4). Ring 5 was allowed; the layout moved it out to make room or shorten links.
 - After **Toxicology**: risk combines exposure with how toxic something is.
 
-**Groundwater Flow**, ring 10. Must be outside Fluid Mechanics (ring 9).
-- After **Fluid Mechanics**: water in soil still obeys fluid laws.
+**Groundwater Flow**, ring 10. Must be outside Bernoulli's Equation (ring 8). Ring 9 was allowed; the layout moved it out to make room or shorten links.
+- After **Bernoulli's Equation**: hydraulic head is the same energy idea, height plus pressure.
 - After **Soil Classification**: flow depends on the soil type.
 
 **Physical Treatment**, ring 10. Must be outside Fluid Mechanics (ring 9).
@@ -734,6 +737,7 @@ Check these first. They are the ones easiest to argue against:
 - After **Landfill Design**: most waste ends in disposal.
 - After **Hazardous Waste**: dangerous waste needs its own route.
 - After **Population and Demand Projections**: the amount of future waste depends on population.
+- After **Types of Cost**: a waste plan compares the costs of trucks, plants and closing.
 
 
 ## Chemical
@@ -1302,7 +1306,7 @@ A topic with no link inside its small tree can be on any row, so its row has no 
 - After ***Statistics***: differential privacy adds measured random noise to results.
 
 **Secure Development Lifecycle and Assurance**, row 6. It needs only the main tree. Source: Cyber Security Body of Knowledge (CyBOK), Secure Software Lifecycle; CSSLP exam outline (ISC2), items 2.1 to 2.7; CISSP exam outline (ISC2), items 8.1 to 8.3; Security Engineering, 3rd edition (Anderson), chapters 27 to 28; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SEC-Engineering item 5.
-- After ***Software Security***: the main topic introduces the single practices.
+- After ***Software Security***: the main topic introduces the separate practices.
 - After ***Development Processes***: they are placed in the stages of a development process.
 
 **Cyber-Physical and IoT Security**, row 6. Must be outside Secure Network Design (row 5). Source: Cyber Security Body of Knowledge (CyBOK), Cyber Physical Systems; Computer Security: Principles and Practice, 5th edition (Stallings and Brown), chapter 13; Cryptography and Network Security, 8th edition (Stallings), chapter 23; CISSP exam outline (ISC2), item 3.5; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SEC-Foundations item 12; Cybersecurity Curricula 2017 (ACM and others), section 4.7.
@@ -1466,6 +1470,7 @@ A topic with no link inside its small tree can be on any row, so its row has no 
 
 **Large-Scale Graph Processing**, row 7. Must be outside Dataflow Processing (row 6). Source: Big Data Computing (IIT Patna), week 8; Mining of Massive Datasets, 3rd edition (Leskovec, Rajaraman and Ullman), chapters 5, 10.
 - After **Dataflow Processing**: graph steps run as repeated dataflow jobs.
+- After ***Linear Algebra***: page scores are found by repeating a matrix multiplication.
 
 **Pipeline Testing and Deployment**, row 7. Must be outside Workflow Orchestration (row 6). Source: AWS Data Engineer Associate exam guide (Amazon), item 1.4; Professional Data Engineer exam guide (Google), section 2.3; Fabric Data Engineer study guide, DP-700 (Microsoft), lifecycle management; Data Engineer Associate exam guide (Databricks), chapter 4; Data Engineering Zoomcamp (DataTalks.Club), module 6; Berkeley Data 101 Data Engineering, lecture 21.
 - After **Workflow Orchestration**: the whole scheduled pipeline is tested and released.
@@ -1606,6 +1611,7 @@ A topic with no link inside its small tree can be on any row, so its row has no 
 
 **Motion Capture**, row 5. Must be outside Character Skeletons and Skinning (row 4). Source: Computer Animation, 3rd edition (Parent), chapter 6; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), GIT-Animation item 6.
 - After **Character Skeletons and Skinning**: recorded points are fitted to a skeleton.
+- After **Cameras and Projection**: each camera view must be turned back into positions in space.
 
 **Memory and Data Layout for Games**, row 5. Must be outside Game Engine Architecture (row 4). Source: Game Engine Architecture, 4th edition (Gregory), sections 3.3 to 3.5, 6.2; Real-Time Collision Detection (Ericson), chapter 13; Game Programming Patterns (Nystrom), Data Locality, Object Pool.
 - After **Game Engine Architecture**: the engine gives memory to all other parts.
@@ -1640,6 +1646,7 @@ A topic with no link inside its small tree can be on any row, so its row has no 
 
 **Stylized Rendering**, row 6. Must be outside GPUs and Shader Programming (row 5). Source: Real-Time Rendering, 4th edition (Akenine-Möller, Haines, Hoffman and others), chapter 15; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), GIT-Shading item 10.
 - After **GPUs and Shader Programming**: shaders draw the outlines and flat color bands.
+- After **Lighting and Shading Models**: flat tones replace the smooth shading taught there.
 
 **Game Objects and Components**, row 6. Must be outside Game Engine Architecture (row 4). Source: Game Engine Architecture, 4th edition (Gregory), chapters 16 to 17; Game Programming Patterns (Nystrom), Component, Type Object, Event Queue.
 - After **Game Engine Architecture**: the engine creates and updates these objects.
@@ -1671,6 +1678,7 @@ A topic with no link inside its small tree can be on any row, so its row has no 
 **Real-Time Global Illumination**, row 8. Must be outside Physically Based Materials (row 7). Source: Real-Time Rendering, 4th edition (Akenine-Möller, Haines, Hoffman and others), chapters 10 to 11; Stanford CS248A Computer Graphics, lecture 14; MIT 6.837 Computer Graphics, lecture 20; Game Engine Architecture, 4th edition (Gregory), section 12.6; Learn OpenGL (de Vries), PBR, SSAO; Cornell CS5625 Interactive Computer Graphics; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), GIT-Shading item 9.
 - After **Real-Time Shadows**: blocked surrounding light is a wide, soft shadow.
 - After **Physically Based Materials**: stored light is matched to the material.
+- After **Ray Tracing**: games trace a few rays with the same method.
 
 **Interaction and Comfort in Virtual Reality**, row 8. Must be outside Virtual and Augmented Reality Rendering (row 7). Source: Virtual Reality (LaValle), chapters 8, 10, 12; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), GIT-Immersion items 8 to 11.
 - After **Virtual and Augmented Reality Rendering**: delay and mismatched motion in the display can make people sick.
@@ -1854,7 +1862,7 @@ A topic with no link inside its small tree can be on any row, so its row has no 
 - After **Load Balancing and Content Delivery**: new servers get work through the balancer.
 - After ***Deployment and Operations***: it uses monitoring and capacity planning.
 
-**Overload and Cascading Failures**, row 6. Must be outside Timeouts, Retries and Circuit Breakers (row 5). Source: Site Reliability Engineering (Google), chapters 21 to 22; The Site Reliability Workbook (Google), chapter 17; Cloud design patterns (Microsoft), throttling, rate limiting, queue-based load leveling; AWS Solutions Architect Associate exam guide (Amazon), task 2.2.
+**Overload and Cascading Failures**, row 6. Must be outside Timeouts, Retries and Circuit Breakers (row 5). Source: Site Reliability Engineering (Google), chapters 21 to 22; Cloud design patterns (Microsoft), throttling, rate limiting, queue-based load leveling; AWS Solutions Architect Associate exam guide (Amazon), task 2.2.
 - After **Timeouts, Retries and Circuit Breakers**: careless retries add load.
 - After **Load Balancing and Content Delivery**: traffic from a failed server moves to the others.
 - After **Queueing and Tail Latency**: waiting grows quickly near full use.
@@ -2550,6 +2558,7 @@ A topic with no link inside its small tree can be on any row, so its row has no 
 **Clutches and Brakes**, row 2. It needs only the main tree. Source: item 4C.
 - After ***Dynamics***: the brake must absorb the energy of motion.
 - After ***Stress and Strain***: contact pressure limits the size of the pads.
+- After ***Temperature and Gases***: heat capacity turns the absorbed energy into a rise in temperature.
 
 **Springs**, row 2. It needs only the main tree. Source: item 5D.
 - After ***Failure and Fatigue***: a spring is loaded millions of times.
@@ -2619,6 +2628,7 @@ A topic with no link inside its small tree can be on any row, so its row has no 
 
 **Water Demand and Storage**, row 1. It needs only the main tree. Source: items 10C, 10D.
 - After ***Water Distribution***: tanks exist to keep the network supplied at peak use.
+- After ***Mass Balances***: storage is the running balance between supply and use.
 
 **Coagulation and Flocculation**, row 1. It needs only the main tree. Source: item 10F.
 - After ***Chemical Treatment***: added chemicals make the particles stick.
@@ -3076,6 +3086,7 @@ A topic with no link inside its small tree can be on any row, so its row has no 
 **Common Site Contaminants**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: Site Assessment and Remediation (Surbeck and Kuo), chapter 2; Remediation Engineering (Suthersan), chapter 2; Site remediation course CIVL 424 (SUNY Canton), part V; Site remediation course CEE 4320 (Georgia Tech); Technology Screening Matrix (Federal Remediation Technologies Roundtable); Specialty descriptions (American Academy of Environmental Engineers and Scientists).
 - After ***Chemical Partitioning***: partitioning tells where each chemical goes.
 - After ***Toxicology***: toxicology tells why it matters.
+- After ***Soil Classification***: the total mass depends on the grains, water and air in the soil.
 
 **Groundwater Contamination Modeling**, row 1. It needs only the main tree. Source: Contaminant hydrology course ENVSE 408 (Penn State), topic 6; Contaminated land course (University of Edinburgh), lectures 5 to 6; Site remediation course CIVL 424 (SUNY Canton), part V; Subsurface contamination course CEE 4479 (Western University), week 9; Site remediation course (Rutgers University), week 15.
 - After ***Contaminant Transport***: the model solves the transport equations.
@@ -3513,9 +3524,11 @@ A topic with no link inside its small tree can be on any row, so its row has no 
 
 **Metrology and Calibration**, row 1. It needs only the main tree. Source: Certified Quality Engineer list, older version (American Society for Quality), item III.D; NIST/SEMATECH e-Handbook of Statistical Methods, section 2.3.
 - After ***Measurement Uncertainty***: calibration corrects the systematic errors that the main topic describes.
+- After ***Tolerances and Fits***: the tolerance decides which gauge is exact enough.
 
 **Multivariate and Short-Run Control Charts**, row 1. It needs only the main tree. Source: Statistical Quality Control (Montgomery), chapters 10, 11; NIST/SEMATECH e-Handbook of Statistical Methods, section 6.3.4; Industrial and Systems Engineering Body of Knowledge (IISE), section 5.2.1; Certified Quality Engineer list, older version (American Society for Quality), item VI.G.7.
 - After ***Control Charts***: they extend the basic charts.
+- After ***Linear Algebra***: combined values come from matrices and eigenvectors.
 
 **Acceptance Sampling Plans**, row 1. It needs only the main tree. Source: Statistical Quality Control (Montgomery), chapters 15, 16; NIST/SEMATECH e-Handbook of Statistical Methods, section 6.2; Industrial and Systems Engineering Body of Knowledge (IISE), section 5.2.2; Certified Quality Engineer list, older version (American Society for Quality), item III.C; NCEES PE Industrial and Systems, item 5C; Quality Design and Control (IIT Kharagpur), weeks 7 to 8; Six Sigma (IIT Kharagpur), lectures 54 to 57; Industrial and systems engineering courses (Georgia Tech), ISYE 3039.
 - After ***Quality Engineering***: the main topic introduces sampling and its operating curve.
@@ -3523,6 +3536,7 @@ A topic with no link inside its small tree can be on any row, so its row has no 
 **Response Surface and Robust Design Methods**, row 1. It needs only the main tree. Source: Statistical Quality Control (Montgomery), chapter 14; NIST/SEMATECH e-Handbook of Statistical Methods, sections 5.3.3.6, 5.5.3, 5.5.6; Industrial and Systems Engineering Body of Knowledge (IISE), section 5.3.3; Certified Quality Engineer list, older version (American Society for Quality), item VI.F.7; Quality Design and Control (IIT Kharagpur), week 12; Six Sigma (IIT Kharagpur), lectures 45 to 46; Industrial and systems engineering courses (Georgia Tech), ISYE 6413.
 - After ***Quality Engineering***: robust design starts from the idea of loss in the main topic.
 - After ***Design of Experiments***: the runs are a designed experiment.
+- After ***Regression***: the curved surface is a regression fitted to the results.
 
 **Life Distributions and Hazard Functions**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: NIST/SEMATECH e-Handbook of Statistical Methods, section 8.1.6; Reliability Engineering (Elsayed), chapter 1; Industrial and Systems Engineering Body of Knowledge (IISE), section 5.5.1; Certified Reliability Engineer list (American Society for Quality), items III.A.3 to 4; Introduction to Reliability Engineering (IIT Kharagpur), weeks 2 to 3; Risk-Based Engineering (Homi Bhabha National Institute), week 2; Industrial and systems engineering courses (Georgia Tech), ISYE 6805.
 - After ***Reliability***: the main topic introduces failure rate and the Weibull model.
@@ -3607,6 +3621,7 @@ A topic with no link inside its small tree can be on any row, so its row has no 
 
 **Joint and Time-Varying Orders**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: Supply Chain Management (Chopra), chapter 11; MIT ESD.260J Logistics Systems, session 9; MIT ESD.273J Logistics and Supply Chain Management, sessions 4 to 5, 10 to 11.
 - After ***Inventory Control***: it relaxes the single item and steady demand of the basic order quantity.
+- After ***Operations Research***: the cheapest order plan is found with dynamic programming.
 
 **Distribution Channels and Last-Mile Delivery**, row 1. It needs only the main tree. Source: Supply Chain Management (Chopra), chapter 4; Industrial and Systems Engineering Body of Knowledge (IISE), sections 8.2.8, 8.4.4.4; Modelling and Analytics for Supply Chain Management (IIT Kharagpur), week 1; Industrial and systems engineering courses (Georgia Tech), ISYE 6337; Operations and Supply Chain Management (IIT Madras), week 10.
 - After ***Supply Chain***: it compares ways to pass through the distribution levels.
@@ -3687,6 +3702,7 @@ A topic with no link inside its small tree can be on any row, so its row has no 
 
 **Warehouse Profiling and Benchmarking**, row 5. Must be outside Order Picking and Sortation (row 4). Source: Warehouse and Distribution Science (Bartholdi and Hackman), chapters 14 to 15; Modelling and Analytics for Supply Chain Management (IIT Kharagpur), week 5.
 - After **Order Picking and Sortation**: picking uses the most labor, so its data show where to improve.
+- After ***Linear Programming***: comparing sites with several inputs and outputs is solved as a linear program.
 
 **Supply Chain Information Systems**, row 5. It needs only the main tree. Source: Industrial and systems engineering courses (Georgia Tech), ISYE 6339; Industrial and Systems Engineering Body of Knowledge (IISE), section 8.1.9; Supply Chain Analytics (IIT Roorkee), week 8; Operations and Supply Chain Management (IIT Madras), week 11; CPIM exam content manual (ASCM), item VIII.C.
 - After ***Supply Chain***: the data follow goods between companies.

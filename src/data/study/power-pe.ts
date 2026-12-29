@@ -67,7 +67,7 @@ export default {
     what: "In fuel stations and flour mills, one spark can start an explosion. You find where dangerous gas or dust can be, then choose equipment that cannot ignite it.",
     learn: [
       ["Classified areas", "places labeled by what could burn there: gas, dust or fibers", "liii 32.1.1 Classified area taxonomy"],
-      ["Divisions and zones", "two systems for how often the danger is present: divisions in North America, zones in many countries", "osha1910 1910.307 Division and zone classification"],
+      ["Divisions and zones", "two systems for how often the danger is present; North America uses both, and many countries use only zones", "osha1910 1910.307 Division and zone classification"],
       ["Material groups", "gases and dusts sorted by how easily they ignite and how flames spread", "liii 32.1.1 Classified area taxonomy"],
       ["Explosive limits", "too little or too much fuel in air will not burn", "liii 32.1.2 Explosive limits"],
       ["Temperature rating", "equipment surfaces must stay below the ignition temperature", "osha1910 1910.307 Temperature classification"],
@@ -348,7 +348,7 @@ export default {
   powerflow: {
     what: "A power flow study finds the voltage and power everywhere in a network. Engineers run it before they add a line, a load or a plant.",
     learn: [
-      ["Bus types", "slack: voltage and angle are known; generator: power and voltage; load: real and reactive power", "glover 6.4 The Power Flow Problem"],
+      ["Bus types", "slack: voltage and angle are known; generator: real power and voltage; load: real and reactive power", "glover 6.4 The Power Flow Problem"],
       ["Network admittance matrix", "one table that describes every line", "glover 2.4 Network Equations"],
       ["Power balance equations", "power in must equal power out at every bus", "glover 6.4 The Power Flow Problem"],
       ["Gauss-Seidel solution", "improve one bus at a time until values settle", "glover 6.5 Power Flow Solution by Gauss-Seidel"],

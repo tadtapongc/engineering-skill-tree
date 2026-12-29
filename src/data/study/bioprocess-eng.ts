@@ -11,7 +11,7 @@ export default {
       ["Noncompetitive and uncompetitive inhibition", "molecules that bind elsewhere and lower the top speed; uncompetitive ones also lower the substrate level needed for half speed", "mit442 3 Enzyme Inhibition"],
       ["Substrate inhibition", "too much substrate slows the enzyme down", "mit442 3 Enzyme Inhibition"],
       ["pH and temperature effects", "each enzyme works best in a limited range", "mit442 4 Enzyme Inhibition, pH and Temp Effects"],
-      ["Regulated enzymes", "enzymes with several sites that affect each other, often giving an S-shaped curve", "doran 12.5 Regulation of Enzyme Activity"],
+      ["Allosteric enzymes", "enzymes with several sites that affect each other, often giving an S-shaped curve", "doran 12.5 Regulation of Enzyme Activity"],
       ["Enzyme deactivation", "the slow loss of activity, usually faster when it is hot", "doran 12.6 Kinetics of Enzyme Deactivation"],
       ["Large-scale enzyme production", "growing cells that make the enzyme, then separating it", "shuler 3.4 Large-Scale Production of Enzymes"],
       ["Industrial and medical enzymes", "uses such as detergents, sweeteners and blood tests", "shuler 3.5 Medical and Industrial Utilization of Enzymes"],
@@ -105,6 +105,7 @@ export default {
     what: "One wrong microbe can take over a tank in a day. You kill or remove microbes before the start, then keep new ones out until the end.",
     learn: [
       ["Thermal death", "heat kills about the same fraction of microbes each minute", "doran 14.6 Sterilisation"],
+      ["Decimal reduction time", "the time at one temperature that kills 90 percent of the microbes", "doran 14.6 Sterilisation"],
       ["Spores", "resting cells that survive heat much better than growing cells", "shuler 10.3 Sterilization of Process Fluids"],
       ["Accepted contamination risk", "the small chance of a surviving microbe that the design allows", "doran 14.6 Sterilisation"],
       ["Batch sterilization cycle", "heating, holding and cooling, which all kill some microbes", "doran 14.6 Sterilisation"],
@@ -213,6 +214,7 @@ export default {
       ["Natural gene transfer", "ways in which bacteria share DNA with each other", "shuler 8.2 Natural Mechanisms for Gene Transfer and Rearrangement"],
       ["Transcription and translation", "copying a gene into RNA, then building the protein from it", "shuler 4.3 Transcription: Sending the Message; 4.4 Translation"],
       ["Gene cloning", "cutting out a gene and joining it to other DNA", "ncsu BEC 425 gene cloning"],
+      ["Cutting and joining enzymes", "restriction enzymes cut DNA at a chosen place, and ligase joins the pieces", "ncsu BEC 425 gene cloning"],
       ["Vectors and plasmids", "small pieces of DNA that carry a gene into a cell and copy themselves", "ncsu BEC 425 vector components"],
       ["Selectable marker", "a gene that lets only cells carrying the plasmid grow", "ncsu BEC 425 bacterial selection/screening"],
       ["Promoter", "the start signal that decides when, and how strongly, a gene is used", "ncsu BEC 425 detailed gene structure"],
@@ -298,7 +300,7 @@ export default {
       ["Improving reactor performance", "raising cell number, cell life and product per cell", "ncsu BEC 488 optimizing bioreactor performance"],
     ],
     goals: [
-      "compare a bacterial and an animal cell process for the same protein",
+      "explain why an animal cell culture needs gentler mixing than a bacterial one",
       "choose a reactor for cells that need a surface",
       "find the likely cause when living cells fall too early",
     ],
@@ -344,7 +346,7 @@ export default {
   therapy: {
     what: "Cells can be the medicine, not only its maker. Engineers grow tissue for patients, and make viruses that carry a working gene to where it is needed.",
     learn: [
-      ["Tissue engineering", "growing living tissue to replace or test damaged parts", "shuler 15.1 Tissue Engineering"],
+      ["Tissue engineering", "growing living tissue to replace damaged parts or to test treatments", "shuler 15.1 Tissue Engineering"],
       ["Scaffold", "a support that gives the cells a shape to grow in, often one that dissolves", "shuler 15.1 Tissue Engineering"],
       ["Biomaterials for tissue", "materials the body accepts and cells can grow on", "ncsu BEC 483 biomaterials"],
       ["Skin equivalents", "layered living skin grown outside the body", "ncsu BEC 483 multi-layered skin equivalents"],

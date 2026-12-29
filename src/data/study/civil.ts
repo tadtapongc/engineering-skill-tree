@@ -57,7 +57,7 @@ export default {
     learn: [
       ["Euler's formula", "the load at which a long, straight column buckles", "mccormac 5.5 The Euler Formula"],
       ["Effective length", "how end supports change the buckling length", "mccormac 5.6 End Restraint and Effective Lengths of Columns"],
-      ["Slenderness ratio", "length compared with the shape's stiffness", "mccormac 5.10 Maximum Slenderness Ratios"],
+      ["Slenderness ratio", "length compared with the width of the shape, measured by its radius of gyration", "mccormac 5.10 Maximum Slenderness Ratios"],
       ["Long, intermediate and short columns", "which kind of failure to expect", "mccormac 5.8 Long, Short, and Intermediate Columns"],
       ["Weak axis", "columns buckle in the direction that is easiest to bend", "mccormac 5.3 Sections Used for Columns"],
       ["Residual stress", "stress left from making the steel, which lowers strength", "mccormac 5.2 Residual Stresses"],
@@ -135,7 +135,7 @@ export default {
       ["Fly ash and other cement substitutes", "materials that replace some cement", "mamlouk 6.12 Supplementary Cementitious Materials"],
       ["Mix proportioning", "choosing the amount of each material", "mamlouk 7.1 Proportioning of Concrete Mixes"],
       ["Workability", "how easily fresh concrete can be placed", "mamlouk 7.2 Mixing, Placing, and Handling Fresh Concrete"],
-      ["Air content", "tiny bubbles that protect against frost", "mamlouk 7.2.7 Measuring Air Content in Fresh Concrete"],
+      ["Air content", "how much air is in the mix; tiny added bubbles protect against frost", "mamlouk 6.11.1 Air Entrainers"],
       ["Curing", "keeping concrete wet while it gains strength", "mamlouk 7.3 Curing Concrete"],
       ["Compressive strength test", "crushing samples to measure strength", "mamlouk 7.5.1 Compressive Strength Test"],
       ["Shrinkage and creep of concrete", "slow changes in size over time", "mamlouk 7.4.1 Early Volume Change; 7.4.2 Creep Properties"],
@@ -310,7 +310,7 @@ export default {
       ["Closing a level circuit", "returning to check and share out the error", "ghilani 5.6 Adjustments of Simple Level Circuits"],
       ["Profile leveling", "heights along a line, such as a road", "ghilani 5.9 Profile Leveling"],
       ["Grades", "slope written as a percent", "civil 9E percent grades"],
-      ["Taping", "measuring distance with a tape", "ghilani 6.9 Taping Equipment and Accessories"],
+      ["Taping", "measuring distance with a tape", "ghilani 6.8 Introduction to Taping; 6.11 Taping on Level Ground"],
       ["Electronic distance measurement", "measuring distance with light", "ghilani 6.17 Principles of Electronic Distance Measurement"],
       ["Field notes", "clear records made on site", "ghilani 2.6 Field Notes"],
     ],
@@ -363,7 +363,7 @@ export default {
   roads: {
     what: "A driver must see far enough to stop. Curves and hills are shaped around speed, sight and comfort.",
     learn: [
-      ["Design speed", "the speed that sets every other choice", "mannering 3.2 Principles of Highway Alignment"],
+      ["Design speed", "the speed that sets the curves, slopes and sight distances", "mannering 3.2 Principles of Highway Alignment"],
       ["Stopping sight distance", "the road length needed to see and stop", "mannering 3.3.2 Stopping Sight Distance"],
       ["Passing sight distance", "the length needed to overtake safely", "mannering 3.3.5 Passing Sight Distance and Crest Vertical Curve Design"],
       ["Reaction distance", "how far a car travels before the driver starts to brake", "mannering 2.9.6 Distance Traveled During Driver Perception/Reaction"],
@@ -428,6 +428,7 @@ export default {
       ["Drainage of pavement", "keeping water out of the layers", "civil 13B drainage"],
       ["Asphalt concrete", "stone held together with asphalt binder", "mamlouk 9.8 Asphalt Concrete"],
       ["Asphalt mix design", "choosing binder and stone for roads", "civil 7A asphalt"],
+      ["Aggregate and asphalt tests", "checking the hardness and cleanness of stone, and how the binder behaves when hot and cold", "civil 7B Test methods and specifications of aggregates, asphalt"],
       ["Pavement damage", "cracks, ruts and roughness", "mannering 4.8 Measuring Pavement Quality and Performance"],
       ["Pavement rehabilitation", "repairing or strengthening an old road so that it lasts longer", "civil 13B rehabilitation"],
       ["Mechanistic-empirical design", "a newer method based on stress and real data", "mannering 4.9 Mechanistic-Empirical Pavement Design"],

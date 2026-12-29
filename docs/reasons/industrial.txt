@@ -24,12 +24,12 @@ qtools: they add planning tools to the basic charts in the main topic
 rootcause: it goes deeper than the fishbone diagram in the main topic
 qms: the main topic introduces quality standards
 supplierq: a supplier is judged by its own quality system
-measlab: calibration corrects the systematic errors that the main topic describes
+measlab: calibration corrects the systematic errors that the main topic describes | the tolerance decides which gauge is exact enough
 msa: it separates kinds of measurement error | the usual method is an analysis of variance
 capab: the main topic introduces capability
-spcadv: they extend the basic charts
+spcadv: they extend the basic charts | combined values come from matrices and eigenvectors
 samplans: the main topic introduces sampling and its operating curve
-robustdoe: robust design starts from the idea of loss in the main topic | the runs are a designed experiment
+robustdoe: robust design starts from the idea of loss in the main topic | the runs are a designed experiment | the curved surface is a regression fitted to the results
 dfss: it applies the same thinking before the process exists
 lifedist: the main topic introduces failure rate and the Weibull model
 lifedata: you fit one of these models | goodness-of-fit tests check the choice
@@ -50,7 +50,7 @@ scmetrics: the main topic introduces performance measures
 custserv: the chain in the main topic is what keeps the service promise
 demandplan: it adds decisions across companies to the forecasting methods you already know
 invstoch: it calculates the reorder point and safety stock that the main topic introduces
-lotdyn: it relaxes the single item and steady demand of the basic order quantity
+lotdyn: it relaxes the single item and steady demand of the basic order quantity | the cheapest order plan is found with dynamic programming
 availpost: the profit is calculated from expected sales, shortages and leftovers
 multiech: safety stock is set for each level | order timing is matched between levels | the main topic introduces the levels
 drp: it uses the logic of material requirements planning | the needs come from several levels of warehouses
@@ -68,7 +68,7 @@ whdesign: it applies layout and storage systems to one building | the space need
 orderpick: the walking distance depends on where goods are stored
 crossdock: a cross-dock is a warehouse with almost no storage, so it builds on warehouse design | its value comes from combining loads
 whsystems: the system gives orders to the picking process
-whperf: picking uses the most labor, so its data show where to improve
+whperf: picking uses the most labor, so its data show where to improve | comparing sites with several inputs and outputs is solved as a linear program
 scinfo: the data follow goods between companies | the systems connect with enterprise resource planning
 revlogist: it runs the chain in the other direction
 greensc: it goes deeper into the sustainable supply chain

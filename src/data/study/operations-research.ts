@@ -107,7 +107,7 @@ export default {
   routing: {
     what: "Delivery trucks, drills and school buses must all visit many places. Good routes save fuel and time every single day.",
     learn: [
-      ["Traveling salesman problem", "the shortest tour that visits each place once", "mit053 Lecture 17 Networks 3: Traveling salesman problem"],
+      ["Traveling salesman problem", "the shortest tour that visits each place once and returns to the start", "mit053 Lecture 17 Networks 3: Traveling salesman problem"],
       ["Subtour elimination", "limits that stop the answer from splitting into separate small loops", "iitmor Lecture 25 Branch and Bound Algorithms for TSP"],
       ["Nearest-neighbor tour", "a quick tour that always goes to the closest place next", "iitmor Lecture 26 Heuristics for TSP"],
       ["Improving a tour", "swapping links for as long as the tour gets shorter", "iitmor Lecture 27 Heuristics for TSP"],

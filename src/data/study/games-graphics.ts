@@ -152,7 +152,7 @@ export default {
     ],
     goals: [
       "compute the color of a point from one light by hand",
-      "write a shader with ambient, diffuse and specular parts",
+      "show how the ambient, diffuse and specular parts each change the look of a ball",
       "compare shading by corner with shading by pixel on a coarse ball",
     ],
   },
@@ -326,7 +326,7 @@ export default {
       ["Jagged shadow edges", "too few map points for the screen", "mit837 24 Shadow Map Aliasing"],
       ["Percentage closer filtering", "averaging the tests, not the depths", "mit837 24 Percentage Closer Filtering"],
       ["Lamps that shine all around", "six maps on the faces of a cube", "mit837 24 Field of View Problem"],
-      ["Softer edges for large lamps", "wider blur where the blocker is far away", "cs5625 soft shadows"],
+      ["Softer edges for large lamps", "wider blur where the blocker is far from the surface that it shades", "cs5625 soft shadows"],
       ["Shadow volumes", "marking the space behind each object", "mit837 24 Shadow Volumes"],
       ["Stencil buffer", "a mask that counts or blocks pixels", "mit837 24 Stencil Buffer"],
     ],
@@ -374,7 +374,7 @@ export default {
     ],
   },
   defershade: {
-    what: "Testing each lamp against each object is slow. Storing surface data first, or sorting lamps by area, cuts the work.",
+    what: "Testing each lamp against each object is slow. Storing surface data first, or grouping lamps by the part of the view they light, cuts the work.",
     learn: [
       ["Forward shading", "each object is drawn with its lights", "cs5625 forward and deferred shading"],
       ["Deferred shading", "store the surface first, light the pixels later", "learnogl Deferred Shading"],
@@ -840,7 +840,7 @@ export default {
       ["Music that follows play", "layers that change with danger", "gea 15.6 Game-Specific Audio Features"],
     ],
     goals: [
-      "place a sound in the world and check it from four sides",
+      "place a sound in the world and check how it sounds from four places around it",
       "set up groups so that speech stays clear over music",
       "choose which sounds to drop when too many play",
     ],
@@ -993,7 +993,7 @@ export default {
       ["Information on the screen", "what to show now, later or not at all", "gea 12.8 Overlays and User Interfaces"],
       ["Loop of input and feedback", "each action gets a clear answer", "schell Information flows in a loop"],
       ["Mapping of controls to actions", "controls that match what players expect", "gdc level 17 user model"],
-      ["Menus and flow", "few steps from start to play", "gea 10.3 In-Game Menus"],
+      ["Menus and flow", "few steps from start to play", "gea 12.8 Overlays and User Interfaces"],
       ["Layouts for many screens", "sizes and anchors that adapt", "godot Size and anchors"],
       ["Teaching by play", "the first level as a lesson", "gag Include interactive tutorials"],
       ["Subtitles and captions", "speech and sounds as readable text", "gag Provide subtitles for all important speech"],

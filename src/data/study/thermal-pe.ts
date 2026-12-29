@@ -170,6 +170,7 @@ export default {
     goals: [
       "find the efficiency of a combined plant",
       "compare a cogeneration plant with buying power and heat separately",
+      "explain what is gained and lost when steam is taken for heating",
     ],
   },
 } satisfies Record<string, Study>;

@@ -10,7 +10,7 @@ export default {
       ["C-rate", "charging or discharging speed compared with capacity", "batspec C- and E- rates"],
       ["State of charge and depth of discharge", "how much is left, and how much was used", "batspec State of Charge (SOC); Depth of Discharge (DOD)"],
       ["Internal resistance", "it makes the voltage drop when the load is heavy", "batspec Internal Resistance"],
-      ["Self-discharge", "a resting battery slowly loses charge, which matters over a long time", "batspec Float Voltage"],
+      ["Self-discharge", "a resting battery slowly loses charge, which matters over a long time", "ecc-pe 1E Battery characteristics and applications"],
       ["Temperature effects", "cold lowers the usable capacity, and heat makes a battery age faster", "ecc-pe 1E Battery characteristics and applications"],
       ["Open-circuit and terminal voltage", "the voltage at rest, and the voltage under load", "batspec Terminal Voltage; Open-circuit voltage"],
       ["Cycle life", "how many charges before the battery is worn out", "batspec Cycle Life"],
@@ -53,7 +53,7 @@ export default {
       ["Filter transformations", "turning a low-pass design into another type", "steer4 2.9 Filter Transformations"],
       ["Passive filters", "resistors, coils and capacitors only", "aoe 6.2 Passive filters"],
       ["Active filter circuits", "op amp stages that replace bulky coils", "opf 11.6 Realizing Practical Filters"],
-      ["Band-pass and notch circuits", "keeping or removing one narrow band", "opf 11.7 Band-Pass Filter Realizations; 11.8 Notch Filter (Band-Reject) Realizations"],
+      ["Band-pass and notch circuits", "keeping one band of frequencies, or removing a narrow one", "opf 11.7 Band-Pass Filter Realizations; 11.8 Notch Filter (Band-Reject) Realizations"],
       ["Switched-capacitor filters", "filters inside a chip that are tuned by a clock", "opf 11.10 Switched-Capacitor Filters"],
     ],
     goals: [

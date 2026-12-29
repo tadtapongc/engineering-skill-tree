@@ -10,7 +10,7 @@ export default [
   t("opamps", "Amplifiers", ["transistors"], "Making small signals larger, often with operational amplifiers.", "Boosting a heartbeat signal so it can be recorded.", ["mechanical"]),
   c("electronics", "Electronics", ["opamps"], "Designing useful circuits from semiconductor devices.", "Building an audio amplifier."),
   t("powerelec", "Power Electronics", ["electronics", "transformers", "fourier"], "Converting electrical power efficiently with fast switching.", "Turning battery DC into AC for an electric car motor."),
-  t("fourier", "Fourier Analysis", ["calculus", "complex"], "Breaking a signal into simple waves of different frequencies.", "Finding the hum in a recording."),
+  t("fourier", "Fourier Analysis", ["calculus", "complex"], "Breaking a signal into simple waves of different frequencies.", "Finding the hum in a recording.", ["chemical"]),
   t("laplace", "Laplace Transforms", ["ode", "complex"], "Turning differential equations into algebra to study how systems respond.", "Predicting how a circuit reacts when switched on.", ["mechanical", "chemical"]),
   c("signals", "Signals and Systems", ["fourier", "laplace"], "Describing signals and how systems change them, in time and in frequency.", "Designing a noise-cancelling headphone."),
   t("dsp", "Digital Signal Processing", ["signals", "controlflow"], "Sampling signals and filtering them with a computer.", "Cleaning up speech in a phone call."),

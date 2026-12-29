@@ -26,7 +26,7 @@ const specializations: SpecializationData[] = [
       t("wells", "Well Hydraulics", "8C", ["groundwater"], "How pumping a well lowers the water around it.", "Spacing the wells that supply a town."),
       t("stream", "Stream Dissolved Oxygen", "9A", ["waterquality", "massbalance", "kinetics"], "How waste uses up the oxygen in a river, and how the river recovers.", "Checking whether fish can live below a wastewater outlet."),
       t("tmdl", "Total Maximum Daily Load (TMDL)", "9B", ["waterquality", "massbalance"], "The most pollution a water body can take in a day and still meet its standard.", "Sharing a nutrient limit between farms and cities."),
-      t("demandstore", "Water Demand and Storage", "10C 10D", ["waterdist"], "Estimating how much water people use and how much to store.", "Sizing a water tower for daily peaks and fires."),
+      t("demandstore", "Water Demand and Storage", "10C 10D", ["waterdist", "massbalance"], "Estimating how much water people use and how much to store.", "Sizing a water tower for daily peaks and fires."),
       t("coag", "Coagulation and Flocculation", "10F", ["chemtreat", "phystreat"], "Making tiny particles stick together so they can settle.", "Clearing cloudy river water for drinking."),
       t("membrane", "Membrane Filtration", "10G", ["phystreat"], "Filtering water through very fine barriers.", "Removing salt from seawater."),
       t("dbp", "Disinfection Byproducts", "10H", ["chemtreat"], "Unwanted chemicals that form while germs are being killed.", "Adjusting chlorine use to meet drinking water limits."),

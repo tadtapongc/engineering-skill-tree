@@ -23,7 +23,7 @@ export default {
     ],
   },
   cryptomath: {
-    what: "Modern ciphers rest on sums that are easy one way and very hard the other way. The rules of remainders explain why.",
+    what: "Public-key ciphers rest on sums that are easy one way and very hard the other way. The rules of remainders explain why.",
     learn: [
       ["Modular arithmetic", "counting that starts again, like a clock", "cs2023 SEC-Crypto 2 modular arithmetic"],
       ["Euclidean algorithm", "a fast way to find a common divisor and an inverse", "cs2023 SEC-Crypto 2 Euclidean algorithm"],
@@ -46,7 +46,7 @@ export default {
     what: "One shared key can protect any amount of data quickly. The hard part is using the cipher in the right way.",
     learn: [
       ["Kerckhoffs' principle", "only the key must be secret, not the method", "cs2023 SEC-Crypto 6 Kerckhoffs principle"],
-      ["Classical ciphers", "shifting and swapping letters, and why it is weak", "stallcns 3 Classical Encryption Techniques"],
+      ["Classical ciphers", "shifting and swapping letters, and why they are weak", "stallcns 3 Classical Encryption Techniques"],
       ["One-time pad", "perfect secrecy with a key as long as the message", "camcrypt one-time pads"],
       ["Pseudorandom generators", "long random-looking bits from a short secret", "cs161 9 Pseudorandom Number Generators"],
       ["Stream ciphers", "mixing the message with such bits", "boneh 3 Stream ciphers"],
@@ -244,7 +244,7 @@ export default {
       ["Account recovery", "the way back in, which attackers also try", "oorschot 3 User Authentication"],
     ],
     goals: [
-      "store a password safely in a small program",
+      "explain what a service should store in place of each password",
       "rank four login methods by how they resist a false site",
       "design a recovery step that is hard to misuse",
     ],
@@ -392,7 +392,7 @@ export default {
       ["Basic behavior checks", "running it and watching files and traffic", "pma 3 Basic Dynamic Analysis"],
       ["Hiding and staying", "how it starts again and hides in other programs", "pma 12 Covert Malware Launching"],
       ["Packed programs", "unpacking code that was compressed to hide it", "pma 18 Packers and Unpacking"],
-      ["Tricks against analysis", "noticing a debugger or a virtual machine", "pma 16 Anti-Debugging"],
+      ["Tricks against analysis", "noticing a debugger or a virtual machine", "pma 16 Anti-Debugging; 17 Anti-Virtual Machine Techniques"],
       ["Network signs", "traffic that gives it away", "pma 14 Malware-Focused Network Signatures"],
       ["Botnets", "many infected machines under one command", "gtnet Botnet detection"],
       ["Ransomware", "locking files and asking for money", "cs2023 SEC-Coding 12 Ransomware"],
@@ -552,7 +552,7 @@ export default {
       ["Persistence", "staying after a restart", "attck Persistence"],
       ["Lateral movement", "going from one machine to the next", "attck Lateral Movement"],
       ["Command and control", "sending orders to infected machines", "attck Command and Control"],
-      ["Data theft and damage", "the final goals", "attck Exfiltration"],
+      ["Data theft and damage", "the final goals", "attck Exfiltration; Impact"],
     ],
     goals: [
       "describe a likely attacker for a given organization",
@@ -606,7 +606,7 @@ export default {
       ["Checking with hashes", "proving that the copy is the same", "csec 4.1 Pre-exam and post-exam verification hashing"],
       ["Chain of custody", "who had the evidence, and when", "cs2023 SEC-Forensics 7 chains of custody"],
       ["Deleted files", "getting back data that is still on the disk", "csec 4.1 File carving"],
-      ["System traces", "browser history, logs and the registry", "csec 4.1 Browser history"],
+      ["System traces", "browser history, logs and other records of what was done", "cs2023 SEC-Forensics 3 operating systems, application forensics, web forensics"],
       ["Timeline", "putting events in order", "csec 4.1 Timeline analysis"],
       ["Network evidence", "recorded traffic and device logs", "iitfor Week 6 Network Forensics"],
       ["Mobile forensics", "phones, which are often locked and whose data changes quickly", "cs2023 SEC-Forensics 3 mobile device forensics"],
@@ -687,7 +687,7 @@ export default {
       ["Data life cycle", "from collecting to destroying", "cissp 2.4 Manage data lifecycle"],
       ["Security audit", "an independent check against the rules", "cissp 6.5 Conduct or facilitate security audits"],
       ["Security metrics", "numbers that show progress", "csec 4.7 Security metrics"],
-      ["Staff rules", "checks before hiring, and steps at the end", "cissp 1.8 Candidate screening and hiring"],
+      ["Staff rules", "checks before hiring, and steps at the end", "cissp 1.8 Candidate screening and hiring; Onboarding, transfers, and termination processes"],
       ["Reporting to leaders", "short facts for a decision", "csec 4.7 Executive and board level communication"],
     ],
     goals: [
@@ -777,7 +777,7 @@ export default {
     what: "It is often easier to fool a person than to break a cipher. Blaming users does not help, but better design does.",
     learn: [
       ["Phishing", "false messages that ask for a login or money", "csec 4.6 phishing and spear phishing attacks"],
-      ["Calls and visits", "a friendly voice or a false technician", "csec 4.6 vishing (phone phishing)"],
+      ["Calls and visits", "a friendly voice on the phone, or a false technician at the door", "csec 4.6 vishing (phone phishing); Psychology of social engineering attacks"],
       ["Business email fraud", "a false message from the boss", "csec 4.6 business email compromise"],
       ["Why people fall for it", "hurry, fear, respect and trust", "csec 4.6 Psychology of social engineering attacks"],
       ["False links and senders", "how screens mislead", "csec 4.6 misleading URLs"],

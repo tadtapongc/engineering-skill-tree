@@ -10,7 +10,7 @@ export default {
       ["Agile supply chain", "reacting quickly when demand is hard to predict", "iise 8.2.2 Designing agility into a supply chain"],
       ["Push-pull boundary", "the point where work changes from following a forecast to following real orders", "cpim I.B.7 push-pull boundary"],
       ["Triple-A supply chain", "a chain that is agile, adaptable and aligned", "dukescm Class 2 The Triple-A Supply Chain"],
-      ["Levers for uncertainty", "using spare capacity, stock, speed or shared parts to handle change", "chopscm 2 Supply Chain Levers to Deal with Uncertainty"],
+      ["Levers for uncertainty", "using spare capacity, stock, time, information and price to handle change", "chopscm 2 Supply Chain Levers to Deal with Uncertainty"],
     ],
     goals: [
       "choose a lean or an agile chain for a given product and explain why",
@@ -75,7 +75,7 @@ export default {
     what: "Basic formulas assume steady demand. Real demand jumps, so these models balance the cost of extra stock against the cost of running out.",
     learn: [
       ["Demand during lead time", "how much may be sold while you wait for an order", "chopscm 12 Determining the Appropriate Level of Safety Inventory"],
-      ["Continuous review (Q, R) policy", "ordering a fixed amount when stock falls to a set level", "iitscm Week 6 Continuous Review System"],
+      ["Continuous review (Q, R) policy", "ordering a fixed amount when stock on hand and on order falls to a set level", "iitscm Week 6 Continuous Review System"],
       ["Order-up-to level", "the target that each order brings stock back to", "iitscm Week 8 Choosing an Order-up-to Level"],
       ["Base stock model", "ordering one new unit for each unit sold", "dukescm Class 2 A Note on the Base Stock Model"],
       ["Cycle service level", "the chance of no shortage in one order cycle", "ysuscm Service level in (q, r) policy"],
@@ -164,6 +164,7 @@ export default {
     learn: [
       ["Demand signal processing", "planning from the orders you receive, not from real sales to end customers", "dukescm Class 3 Information Distortion"],
       ["Order batching", "large, rare orders that hide real demand", "chopscm 10 Obstacles to Coordination in a Supply Chain"],
+      ["Shortage gaming", "ordering too much in a shortage, because supply is shared out by order size", "chopscm 10 Obstacles to Coordination"],
       ["Information sharing", "letting every partner see real sales and stock", "mit762 Session 5 The Value of Information"],
       ["Vendor-managed inventory (VMI)", "the supplier watches the customer's stock and refills it", "cpim VI.D.2 vendor-managed inventory"],
       ["Joint planning (CPFR)", "partners make one shared forecast and one supply plan", "dukescm Collaborative Planning, Forecasting and Replenishment"],
@@ -251,7 +252,7 @@ export default {
   distchan: {
     what: "Customers can buy in a shop, order online or pick up a parcel. Each way gives a different mix of speed, variety and cost.",
     learn: [
-      ["Storage with direct shipping", "the maker or a store sends goods straight to the customer", "chopscm 4 Design Options for a Distribution Network"],
+      ["Storage with direct shipping", "the maker stores the goods and sends them straight to the customer", "chopscm 4 Design Options for a Distribution Network"],
       ["Customer pickup", "the customer collects goods from a shop or locker", "chopscm 4 Design Options for a Distribution Network"],
       ["Omnichannel retailing", "shops and online sales that share stock and orders", "chopscm 4 Online Sales and OmniChannel Retailing"],
       ["Last-mile delivery", "the final and often most expensive step to the door", "iise 8.4.4 Last-mile problem"],
@@ -271,7 +272,7 @@ export default {
       ["Offshoring and onshoring", "making goods abroad, or bringing the work back", "chopscm 6 To Onshore or To Offshore"],
       ["Global total cost", "adding freight, stock, duty and quality to the low price", "chopscm 6 The Importance of Total Cost in Global Networks"],
       ["Exchange-rate risk", "a change in currency that turns profit into loss", "iitscm Week 4 Location with foreign exchange risks"],
-      ["Tariffs and taxes", "payments at borders that change the best location", "iitscm Week 11 taxation"],
+      ["Tariffs and taxes", "import duties and local taxes that change the best location", "iitscm Week 11 taxation"],
       ["Decision tree evaluation", "comparing locations over several uncertain years", "chopscm 6 Evaluating Network Design Decisions using Decision Trees"],
       ["Operational flexibility", "spare capacity in several countries, so that work can move", "chopscm 6 The Value of Flexibility in a Supply Chain Under Uncertainty"],
       ["Country and institution factors", "laws, roads, skills and government rules", "iiscscm Supply Chain Ecosystem"],
@@ -349,7 +350,7 @@ export default {
       ["Dual-cycle operation", "storing one pallet and taking another on the same trip", "gtware 6.2.1 Reducing labor by dual-cycle operations"],
       ["Aisle configuration", "the direction and number of aisles", "gtware 6.2.4 Aisle configuration"],
       ["Fast-pick area", "a small zone that holds small amounts of popular items and is refilled from the main storage", "gtware 8.1 What is a fast-pick area"],
-      ["Restock cost", "an item belongs in the fast-pick area only if the picking time saved is more than the refilling work", "gtware 8.2 Estimating restocks"],
+      ["Restock cost", "the work of refilling the fast-pick area; an item belongs there only if the picking time saved is larger", "gtware 8.2 Estimating restocks"],
       ["Slotting", "choosing the exact shelf place for each case, to save space and make picking easy", "gtware 9 Detailed slotting"],
     ],
     goals: [
@@ -471,7 +472,7 @@ export default {
       ["Triple bottom line", "judging profit, people and planet together", "cpim I.G.1 triple bottom line"],
       ["Carbon footprint", "the greenhouse gases caused by a product or a chain", "cpim carbon footprint"],
       ["Sustainability by driver", "cutting harm in sites, stock, transport and sourcing", "chopscm 17 Sustainability and Supply Chain Drivers"],
-      ["Corporate social responsibility", "fair and safe work, also at suppliers", "chopscm 17 Key Pillars of Corporate Social Responsibility"],
+      ["Corporate social responsibility", "care for people, nature and honest management, also at suppliers", "chopscm 17 Key Pillars of Corporate Social Responsibility"],
       ["Tragedy of the commons", "shared resources that everyone uses and nobody protects", "chopscm 17 The Tragedy of the Commons"],
       ["Rules and incentives", "taxes, limits and rewards that change what companies do", "chopscm 17 The Role of Incentives and Regulation for Sustainability"],
       ["Sustainability reporting", "publishing results by a known standard", "cpim I.G.3 Global Reporting Initiative"],
@@ -488,7 +489,7 @@ export default {
     learn: [
       ["Design for logistics", "products that pack, stack and ship well", "mit762 Session 9 Coordinated Product and Supply Chain Design"],
       ["Packaging design", "protecting goods with little space and material", "iise 8.2.7 Packaging"],
-      ["Product modularity", "building many versions from a few standard parts", "bume420 Product and Process Modularity"],
+      ["Product modularity", "building many versions from separate modules that fit together in a standard way", "bume420 Product and Process Modularity"],
       ["Part commonality", "using the same part in many products", "mit762 Session 9 Coordinated Product and Supply Chain Design"],
       ["Supplier involvement in design", "asking suppliers before the drawing is final", "cpim IV.F.3 supplier participation"],
       ["Footprint in product design", "choosing materials and shapes that cause less harm", "iise 8.2.7 Environmental footprint in product design"],

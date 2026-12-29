@@ -179,7 +179,7 @@ export default {
     ],
     goals: [
       "choose between UART, SPI, I2C and CAN for a project",
-      "read an I2C message on a logic analyzer",
+      "read an I2C message from a picture of its two signals",
       "connect a 5-volt sensor to a 3.3-volt chip safely",
     ],
   },
@@ -339,7 +339,7 @@ export default {
       ["Current-mode logic", "steers a current for the highest speeds", "lvds 1.3 CML: Current-Mode Logic"],
       ["Termination", "a resistor that matches the line, at the receiver or at both ends of a shared bus, stops echoes", "lvds 4.1 Terminations and Impedance Matching"],
       ["Point-to-point and multidrop", "one driver with one receiver, or one driver with several receivers", "lvds 2.1 Point-to-Point; 2.2 Multipoint / Multidrop"],
-      ["AC coupling", "a capacitor joins parts with different voltages", "lvds 4.3 AC Coupling"],
+      ["AC coupling", "a capacitor passes signal changes between parts that rest at different steady voltages", "lvds 4.3 AC Coupling"],
       ["Serializer and deserializer", "many slow bits become one fast stream, and back", "lvds 2.3 SerDes Architectures"],
       ["Crosstalk", "a signal leaks into the wire next to it", "weste 6.3.3 Crosstalk"],
       ["Eye pattern", "many bits drawn together show how clean the signal is", "lvds 6.3 Pattern Dependencies and Eye Diagrams"],

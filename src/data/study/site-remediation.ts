@@ -80,7 +80,7 @@ export default {
     what: "Oil and solvent do not mix with water. They move as a separate liquid, get trapped in the pores and feed a plume for many years.",
     learn: [
       ["Light and dense liquids", "fuels float on the water table; chlorinated solvents sink below it", "mit134 4 Non-Aqueous Phase Liquids"],
-      ["Capillary pressure", "the pressure a liquid needs to enter small pores", "westernland Week 4 Capillary Pressure"],
+      ["Capillary pressure", "the pressure difference between two liquids that meet in a pore; it is larger in small pores", "westernland Week 4 Capillary Pressure"],
       ["Relative permeability", "each liquid flows less easily when others share the pores", "westernland Week 6 Relative Permeability"],
       ["Residual saturation", "drops that stay trapped after the liquid has passed", "mit134 4 Residual Saturation"],
       ["Fingers and pools", "it moves in thin paths and spreads on tight layers", "westernland Week 8 DNAPL Pools and Multiphase Flow Equations"],
@@ -209,6 +209,7 @@ export default {
       ["Metals removal", "a higher pH turns dissolved metals into solids that settle", "frtr Water Treatment Technologies"],
       ["Tray and tower strippers", "two ways to move solvents from water into air", "frtr Air Stripping"],
       ["Carbon vessels in series", "the second one catches what the first lets through", "frtr Vapor Treatment Technologies"],
+      ["Carbon use rate", "how much carbon each kilogram of chemical uses up, which sets how long a vessel lasts", "frtr Vapor Treatment Technologies"],
       ["Advanced oxidation", "ozone, peroxide or UV light for chemicals such as 1,4-dioxane", "gatech Advanced Oxidation"],
       ["Off-gas treatment", "carbon for low concentrations, and burning for high ones", "frtr Vapor Treatment Technologies"],
       ["Fouling", "iron, hardness and microbes block the equipment", "frtr Air Stripping"],
@@ -250,7 +251,7 @@ export default {
       ["Air sparging", "air blown below the water table lifts vapors out of the water", "frtr Air Sparging"],
       ["Air channels", "air moves in narrow paths, so some water is missed", "frtr Air Sparging"],
       ["Rebound", "vapor builds up again in tight soil after the fan stops", "frtr Soil Vapor Extraction"],
-      ["Bioventing", "slow air flow that feeds microbes and makes less vapor", "frtr Bioventing"],
+      ["Bioventing", "slow air flow that feeds microbes and carries away less vapor", "frtr Bioventing"],
     ],
     goals: [
       "decide whether vapor extraction suits a given soil and chemical",
@@ -418,7 +419,7 @@ export default {
       ["Backfill", "clean, compacted soil fills the hole", "iitland IV.D.1 Techniques"],
     ],
     goals: [
-      "calculate the truckloads needed, with soil swelling included",
+      "calculate the truckloads needed for a given volume of loose soil",
       "plan samples that prove the pit is clean",
       "compare digging with treatment in place for a small source",
     ],

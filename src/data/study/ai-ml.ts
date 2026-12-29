@@ -13,7 +13,7 @@ export default {
       ["Basis expansion", "adding squares or other curves of an input so that a straight model can bend", "cs2023 AI-ML 23 Basis expansion"],
       ["Perceptron", "an early method that corrects its line after each mistake", "cs229 Lecture 3 Perceptron"],
       ["Generalized linear models", "one family that covers yes-or-no answers, counts and amounts", "cs229 Lecture 3 Generalized Linear Models"],
-      ["Robust regression", "a fit that a few wild points cannot pull away", "murphy 11.6 Robust linear regression"],
+      ["Robust regression", "a fit that a few wild points pull much less", "murphy 11.6 Robust linear regression"],
     ],
     goals: [
       "train a logistic regression model and explain each weight",
@@ -892,7 +892,7 @@ export default {
   interpret: {
     what: "A correct answer is not always enough. People need to see why, and engineers need to find wrong reasons.",
     learn: [
-      ["Models that explain themselves", "short trees and rules that a person can read", "molnar 10 Decision Rules"],
+      ["Models that explain themselves", "short trees and rules that a person can read", "molnar 9 Decision Tree; 10 Decision Rules"],
       ["Permutation importance", "mixing up one input and watching the error", "molnar 23 Permutation Feature Importance"],
       ["Partial dependence plot", "how the answer changes with one input on average", "molnar 19 Partial Dependence Plot"],
       ["Shapley values", "sharing a prediction fairly between the inputs", "molnar 17 Shapley Values"],
@@ -931,7 +931,7 @@ export default {
   fairness: {
     what: "A model learns old decisions, including unfair ones. Different ideas of fairness can conflict, so someone must choose.",
     learn: [
-      ["Protected groups", "differences such as sex, race or age", "fairml 6 Understanding United States anti-discrimination law"],
+      ["Protected groups", "groups defined by traits such as sex, race or age", "fairml 6 Understanding United States anti-discrimination law"],
       ["Fairness criteria", "equal selection, equal errors or equal meaning of a score", "fairml 3 Classification"],
       ["Criteria that conflict", "why not all of them can hold at once", "fairml 3 Classification"],
       ["Leaving out the group", "other inputs can still reveal it", "fairml 3 Classification"],
@@ -989,7 +989,7 @@ export default {
     what: "The world changes, but a trained model does not. Without watching, it gets worse in silence.",
     learn: [
       ["Distribution shift", "new data that no longer looks like the training data", "cs329s data distribution shifts"],
-      ["Kinds of shift", "changed inputs, changed classes or a changed rule", "d2l 3.6 Environment and Distribution Shift"],
+      ["Kinds of shift", "changed inputs, changed shares of each class, or a changed rule", "d2l 3.6 Environment and Distribution Shift"],
       ["Causes of failure", "broken inputs, unusual cases and feedback loops", "cs329s Diagnosis of ML system failures"],
       ["What to watch", "inputs, answers, accuracy and complaints", "cs329s monitoring"],
       ["Late labels", "the true answer may come weeks later", "cs329s Continual Learning"],

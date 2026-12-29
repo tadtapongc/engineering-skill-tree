@@ -337,7 +337,7 @@ export default {
     learn: [
       ["Gas and liquid flow directions", "against each other, across, or the same way", "epacost Packed Towers 1.2.1 Absorber System Configuration"],
       ["Tower packing", "shapes that spread the liquid over a large area", "epacost Packed Towers 1.2.3 Packed Tower Internals"],
-      ["Absorption factor", "compares the liquid flow with the smallest flow that could work", "epacost Packed Towers 1.3.2 Determining Absorption Factor"],
+      ["Absorption factor", "the liquid-to-gas ratio divided by the slope of the equilibrium line", "epacost Packed Towers 1.3.2 Determining Absorption Factor"],
       ["Flooding", "too much gas holds the liquid up; it sets the tower diameter", "epacost Packed Towers 1.3.3 Determining Column Diameter"],
       ["Packing height", "the number of transfer units times the height of one", "epacost Packed Towers 1.3.4 Determining Tower Height and Surface Area"],
       ["Tower pressure drop", "decides the power of the fan", "epacost Packed Towers 1.3.5 Calculating Column Pressure Drop"],
@@ -358,7 +358,7 @@ export default {
       ["Working capacity", "what a bed really holds between cleanings, less than its limit", "epacost Carbon Adsorbers 1.2.3 Estimating Carbon Requirement"],
       ["Mass transfer zone", "the part of the bed where vapor is being caught; it moves along the bed", "epacost Carbon Adsorbers 1.1.3 Adsorption Theory"],
       ["Breakthrough", "the moment when vapor starts to leave the bed", "denevers Appendix: Adsorber Breakthrough Time"],
-      ["Fixed beds in turns", "one bed works while another is cleaned", "epacost Carbon Adsorbers 1.1.1 Fixed-bed Units"],
+      ["Fixed beds taking turns", "one bed works while another is cleaned", "epacost Carbon Adsorbers 1.1.1 Fixed-bed Units"],
       ["Regeneration", "steam, heat or low pressure frees the vapor", "epacost Carbon Adsorbers 1.0 Introduction"],
       ["Canister units", "replaceable units, often for low or irregular flows; the carbon is renewed off site", "epacost Carbon Adsorbers 1.1.2 Cannister Units"],
       ["Heat and humidity", "warm or wet gas lowers how much the carbon can hold", "wangair 10 Gas-Phase Activated Carbon Adsorption"],

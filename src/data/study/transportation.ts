@@ -10,7 +10,7 @@ export default {
       ["Analysis flow rate", "adjusting the count for trucks and busy minutes", "mannering 6.3.3 Determine Analysis Flow Rate"],
       ["Freeway analysis", "using density to find the grade", "mannering 6.4.6 Calculate Density and Determine LOS"],
       ["Two-lane highway analysis", "when passing uses the opposite lane", "mannering 6.6 Two-Lane Highways"],
-      ["Merging and weaving sections", "where joining and crossing vehicles lower the speed", "roess Weaving Segments on Freeways"],
+      ["Merging and weaving sections", "where joining and crossing vehicles lower the speed", "roess Weaving Segments on Freeways; Merge and Diverge Segments"],
       ["Street segment analysis", "travel speed between signals", "transportation 2B street"],
       ["Design traffic volume", "choosing which busy hour to design for", "mannering 6.7 Design Traffic Volumes"],
     ],
@@ -24,7 +24,7 @@ export default {
     what: "Good traffic decisions start with counting. Each study answers one question about how a road is really used.",
     learn: [
       ["Volume study", "counting vehicles by hour and direction", "transportation 2D volume studies"],
-      ["Average daily traffic", "turning short counts into a yearly average", "roess Traffic Volume Studies and Characteristics"],
+      ["Average annual daily traffic", "vehicles per day averaged over a year, estimated from short counts", "roess Traffic Volume Studies and Characteristics"],
       ["Speed study", "measuring how fast vehicles really go", "transportation 2D speed studies"],
       ["85th-percentile speed", "the speed that most drivers do not exceed", "roess Speed, Travel Time, and Delay Studies"],
       ["Travel time and delay study", "finding where a trip loses time", "roess Speed, Travel Time, and Delay Studies"],
@@ -35,7 +35,7 @@ export default {
     goals: [
       "plan a count for one intersection",
       "find the average and 85th-percentile speeds",
-      "estimate the traffic from a new shop",
+      "list the questions that a traffic impact study must answer",
     ],
   },
   demand: {
@@ -64,8 +64,8 @@ export default {
       ["Crash rate", "crashes compared with the amount of traffic", "transportation 2E crash rates"],
       ["Collision diagram", "a drawing of all crashes at one place", "transportation 2E collision diagrams"],
       ["Conflict analysis", "studying near misses before a crash happens", "transportation 2E conflict analysis"],
-      ["Expected crashes", "predicting crashes for a normal road of this type", "transportation 2H Highway Safety Manual"],
-      ["Crash modification factor", "how much one change reduces crashes", "transportation 2H crash modification factors"],
+      ["Expected crashes", "a site's own crash count combined with the number predicted for similar roads", "transportation 2H Highway Safety Manual"],
+      ["Crash modification factor", "a multiplier for how a change alters the number of crashes; below 1 means fewer", "transportation 2H crash modification factors"],
       ["Choosing sites", "finding places with more crashes than expected", "garber Highway Safety"],
       ["Before-and-after study", "testing whether the change worked", "roess Highway Traffic Safety: An Overview"],
       ["Human factors on the road", "what drivers see, expect and miss", "roess Road-User, Vehicle, and Roadway Characteristics"],
@@ -80,6 +80,7 @@ export default {
     what: "Intersections share space between directions, so they limit a street more than its lanes do. You study how many vehicles can pass.",
     learn: [
       ["Saturation flow", "the most vehicles that pass in an hour of green", "mannering 7.3 Traffic Flow Fundamentals for Signalized Intersections"],
+      ["Effective green ratio", "the share of the signal cycle that is green; capacity is saturation flow times this share", "mannering 7.4.6 Allocate Green Time"],
       ["Lane groups", "lanes that are studied together", "mannering 7.4.2 Establish Analysis Lane Groups"],
       ["Volume-to-capacity ratio", "how full a lane group is", "transportation 2C capacity"],
       ["Control delay", "the extra time caused by the intersection", "mannering 7.5.3 Control Delay Calculation for Level of Service Analysis"],
@@ -100,7 +101,7 @@ export default {
     learn: [
       ["Phasing", "which movements get green together", "transportation 7A phasing"],
       ["Cycle length", "the time for one full round of colors", "mannering 7.4.5 Calculate Cycle Length"],
-      ["Lost time", "seconds when nobody moves", "mannering 7.4.4 Determine Critical Lane Groups and Total Cycle Lost Time"],
+      ["Lost time", "the part of each phase that traffic cannot use, at its start and end", "mannering 7.4.4 Determine Critical Lane Groups and Total Cycle Lost Time"],
       ["Critical lane groups", "the busiest movement in each phase", "mannering 7.4.4 Determine Critical Lane Groups and Total Cycle Lost Time"],
       ["Green split", "sharing green time by need", "mannering 7.4.6 Allocate Green Time"],
       ["Yellow and all-red time", "letting vehicles stop or clear safely", "transportation 7A clearance intervals"],
@@ -165,14 +166,14 @@ export default {
     goals: [
       "find the clear zone for a road",
       "decide whether a barrier is needed",
-      "choose a barrier and its length",
+      "choose a barrier type for a site",
     ],
   },
   walkbike: {
     what: "A street should work for a child, an older person and a wheelchair user. Small details decide whether they can use it.",
     learn: [
       ["Pedestrian access route", "a clear, smooth path without steps", "prowag Pedestrian Access Routes"],
-      ["Path width and slope", "limits that let everyone pass", "prowag Continuous Clear Width"],
+      ["Path width and slope", "limits that let everyone pass", "prowag Continuous Clear Width; Grade; Cross Slope"],
       ["Curb ramp", "a gentle slope from sidewalk to street", "prowag Curb Ramps and Blended Transitions"],
       ["Detectable warning", "bumps that tell blind people where the street starts", "prowag Detectable Warning Surfaces"],
       ["Crosswalk design", "short, visible crossings with enough time", "prowag Crosswalks"],
@@ -243,7 +244,7 @@ export default {
   interchange: {
     what: "An interchange lets highways cross without stopping. Ramps must give drivers time to change speed and direction.",
     learn: [
-      ["Interchange types", "diamond, cloverleaf and direct ramps", "roess Interchanges and Alternative Intersections"],
+      ["Interchange types", "diamond, cloverleaf and directional interchanges", "roess Interchanges and Alternative Intersections"],
       ["When to build one", "traffic, safety and cost reasons", "transportation 6B Interchanges"],
       ["Ramp design", "curves and slopes that match lower speeds", "transportation 6B horizontal design, vertical design"],
       ["Entrance and speed-change lane", "room to reach highway speed", "transportation 6B entrance and exit design"],
@@ -316,7 +317,7 @@ export default {
       ["Condition survey", "recording cracks, ruts and holes", "mannering 4.8 Measuring Pavement Quality and Performance"],
       ["Roughness index", "how smooth the ride is", "mannering 4.8.1 International Roughness Index"],
       ["Skid resistance", "how well tires grip a wet road", "mannering 4.8.2 Friction Measurements"],
-      ["Structural testing", "finding how much strength is left", "transportation 9D Traffic characterization parameters, pavement design"],
+      ["Structural testing", "finding how much strength is left", "transportation 9D rehabilitation procedures"],
       ["Preventive treatment", "sealing cracks before water gets in", "garber Pavement Management"],
       ["Overlay", "a new layer on top of the old road", "transportation 9D rehabilitation procedures"],
       ["Recycled asphalt", "using the old road again", "mamlouk 9.12 Recycling of Asphalt Concrete"],

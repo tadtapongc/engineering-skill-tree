@@ -33,7 +33,7 @@ const specializations: SpecializationData[] = [
     topics: [
       t("pins", "Non-Threaded Fasteners", "3B", ["joining"], "Joining parts without screw threads.", "Holding a wheel on an axle with a small ring."),
       t("belts", "Belts and Chains", "4C", ["mechanisms", "torsion"], "Passing power between shafts that are some distance apart.", "Driving a car's alternator from its engine."),
-      t("brakes", "Clutches and Brakes", "4C", ["dynamics", "stress"], "Using friction to connect, slow down or stop moving parts.", "Stopping an elevator safely in a power cut."),
+      t("brakes", "Clutches and Brakes", "4C", ["dynamics", "stress", "gases"], "Using friction to connect, slow down or stop moving parts.", "Stopping an elevator safely in a power cut."),
       t("shafts", "Shafts and Keys", "4D", ["gears", "gdt", "deflection", "vibrations"], "Sizing a turning shaft, and fixing parts to it.", "Designing the shaft of an industrial mixer."),
       t("springs", "Springs", "5D", ["fatigue"], "Choosing springs that give the right force and do not break.", "Designing the valve springs of an engine."),
       t("fluidpower", "Hydraulic and Pneumatic Systems", "5B", ["pumps", "gases"], "Using liquid or compressed air to push, lift and turn things.", "Lifting the arm of an excavator."),

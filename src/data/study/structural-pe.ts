@@ -8,7 +8,7 @@ export default {
       ["Wind pressure", "speed, height, surroundings and shape combined", "structural-pe 1D Wind loads"],
       ["Pull on roofs and corners", "places where wind sucks hardest", "structural-pe 1D Wind loads"],
       ["Earthquake force", "weight times shaking", "wight 19-4 Seismic Forces on Structures"],
-      ["Structural response", "heavy and flexible buildings react differently", "chopra Earthquake Response of Linearly Elastic Buildings"],
+      ["Structural response", "weight raises the force, while stiffness and damping change how much a building shakes", "chopra Earthquake Response of Linearly Elastic Buildings"],
       ["Design spectrum", "the shaking used for design at each period", "wight 19-2 Seismic Response Spectra"],
       ["Force over the height", "how the total force is shared between floors", "chopra Structural Dynamics in Building Codes"],
       ["Ductility", "bending without breaking, which allows smaller forces", "wight 19-5 Ductility of Reinforced Concrete Members"],
@@ -66,7 +66,7 @@ export default {
       ["Load balancing", "the cable pushes up against the load", "naaman Load Balancing Feature of Prestressing"],
       ["Loading stages", "checking when made, moved and used", "naaman Loading Stages"],
       ["Allowable stress check", "limits at the top and bottom of the beam", "naaman Allowable Stresses"],
-      ["Prestress losses", "the squeeze becomes smaller with time", "naaman Methods for Estimating Prestress Losses"],
+      ["Prestress losses", "some of the squeeze is lost at once, through friction and slip, and some slowly with time", "naaman Methods for Estimating Prestress Losses"],
       ["Ultimate bending strength", "strength just before failure", "naaman Nominal Bending Resistance"],
       ["End zone", "strong steel ties where the force enters", "naaman End Zone: Posttensioned Members"],
     ],
@@ -98,7 +98,7 @@ export default {
     ],
   },
   masonry: {
-    what: "Masonry is strong when squeezed and weak when pulled. Steel and grout inside the wall carry the pull.",
+    what: "Masonry is strong when squeezed and weak when pulled. Steel inside the wall carries the pull, and grout joins it to the blocks.",
     learn: [
       ["Blocks and bricks", "sizes, strength and types", "mamlouk 8.1 Masonry Units"],
       ["Mortar", "joining the units and closing gaps", "mamlouk 8.2 Mortar"],

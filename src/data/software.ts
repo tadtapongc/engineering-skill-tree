@@ -3,6 +3,7 @@ import { c, t } from "./types.ts";
 export default [
   t("controlflow", "Functions and Control Flow", ["programming"], "Organizing code with decisions, loops and reusable functions.", "Checking a whole list of measurements for bad values.", ["ece", "mechanical", "industrial"]),
   t("datastruct", "Data Structures", ["controlflow", "discrete"], "Ways to organize data, such as lists, trees and hash tables.", "Finding a contact instantly among thousands.", ["ece"]),
+  t("proglang", "Programming Languages", ["controlflow"], "How languages differ in style, in types and in the way a program is run.", "Choosing a language for a phone app, a script or a fast game."),
   t("complexity", "Algorithm Efficiency", ["controlflow", "discrete"], "Estimating how running time grows as the input grows.", "Seeing why a search slows down with more users.", ["ece"]),
   c("algorithms", "Algorithms", ["datastruct", "complexity"], "Designing step-by-step methods that solve problems correctly and efficiently.", "Planning the fastest route on a map.", ["ece"]),
   t("databases", "Databases", ["datastruct"], "Storing, linking and querying data reliably.", "Running a university registration system.", ["industrial"]),

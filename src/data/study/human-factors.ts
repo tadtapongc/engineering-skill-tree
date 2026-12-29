@@ -64,7 +64,7 @@ export default {
       ["Inspection methods", "experts check a design without users, by known rules or by walking through each step", "bcpe inspection methods"],
       ["Task success rate", "the share of users who finish correctly", "bcpe performance metrics"],
       ["Rating scales for usability", "short standard forms, such as the SUS", "bcpe psychometric approaches"],
-      ["Number of test users", "a few users find many problems, but numbers need more", "lehto 15 Usability Analysis & Testing"],
+      ["Number of test users", "a few users find many problems, but measuring times and rates needs more", "lehto 15 Usability Analysis & Testing"],
       ["User experience", "feelings and trust before, during and after use", "bridger 14 Usability and User Experience"],
     ],
     goals: [
@@ -136,7 +136,7 @@ export default {
       ["Focused and divided attention", "keeping to one thing, or sharing between several", "cuhf Module 2 Attention"],
       ["Visual search", "looking for one item among many", "ufhf Week 4 Visual Search"],
       ["Inattentional blindness", "not seeing something clear, because attention is elsewhere", "purduehf Attention"],
-      ["Change blindness", "missing a change on a screen after looking away", "uthf Change Detection"],
+      ["Change blindness", "missing a change in a scene, for example after a blink or a short break", "uthf Change Detection"],
       ["Multiple resource theory", "two tasks interfere less when they use different senses or kinds of thinking", "uthf Week 11 Resource Theory"],
       ["Task switching and interruption", "the time and errors caused by changing tasks", "wickens 11 Multitasking"],
       ["Distraction", "a second task that takes attention from the main one, as with phones in cars", "cuhf Module 2 Distraction"],
@@ -153,7 +153,7 @@ export default {
       ["Working memory", "a small store that lasts only seconds", "purduehf Memory Stores"],
       ["Chunking", "joining small pieces into larger ones that are easier to hold", "wickens 8 Memory"],
       ["Long-term memory", "facts, events and skills that are stored for years", "purduehf Memory Stores"],
-      ["Forgetting", "losing access to what was stored, mainly without use", "lehto 9 Forgetting Curves"],
+      ["Forgetting", "losing access to what was stored, through lack of use or similar new learning", "lehto 9 Forgetting Curves"],
       ["Prospective memory", "remembering to do something later", "cuhf Module 2 Memory"],
       ["Mental model", "a person's idea of how a system works", "hfe 5 Information Processing"],
       ["Stages of skill", "from slow, careful steps to fast, automatic action", "purduehf Skill Acquisition and Expertise"],
@@ -233,7 +233,7 @@ export default {
       ["Speech display", "spoken words that need no training but take time", "wickens 7 Language and Communication"],
       ["Tactile display", "shapes and patterns that are read by touch", "purduehf Auditory and Tactual Displays"],
       ["Vibratory alert", "shaking a phone, seat or handle to get attention", "iise 6.12.3 vibratory displays"],
-      ["Redundant coding", "sending one message to two senses", "proctorvz 8 The Display of Visual, Auditory, and Tactual Information"],
+      ["Redundant coding", "giving one message in two ways, such as color and shape, or light and sound", "proctorvz 8 The Display of Visual, Auditory, and Tactual Information"],
     ],
     goals: [
       "choose sight, sound or touch for five messages",
@@ -716,7 +716,7 @@ export default {
   ergoprog: {
     what: "One good fix helps one job. A program finds the risky jobs, fixes them in order and shows managers the result.",
     learn: [
-      ["Injury records and rates", "counting cases and lost days for each group of jobs", "peind 4M Days Away, Restricted and Transferred (DART)"],
+      ["Injury records and rates", "counting injury cases, and those with lost days, for each group of jobs", "peind 4M Days Away, Restricted and Transferred (DART)"],
       ["Active search for risk", "checklists and body maps before anyone is hurt", "csuerg Module 9 Ergonomic Exposure Assessment Principles"],
       ["Ergonomics audit", "a regular check of workplaces against a standard", "hfe 33 Human Factors and Ergonomics Audits"],
       ["Priority list", "fixing the highest risk for the most people first", "csuerg 5-step ergonomics problem-solving process"],

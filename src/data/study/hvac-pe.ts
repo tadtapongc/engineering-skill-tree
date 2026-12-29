@@ -92,7 +92,7 @@ export default {
       ["Steam distribution", "steam flows by its own pressure", "mitbr 12.4 Steam distribution systems"],
       ["Steam traps", "letting water out while keeping steam in", "doesteam Steam Traps"],
       ["Condensate return", "sending the hot water back to the boiler", "doesteam Condensate Return System"],
-      ["Water hammer", "a violent knock when trapped water is pushed fast", "doesteam water hammer"],
+      ["Water hammer", "a violent knock when steam collapses or moving water stops suddenly", "doesteam water hammer"],
       ["Pipe heat loss and insulation", "keeping heat inside the pipe", "mitbr 12.6 Heat loss and gain for pipes"],
       ["Fuel gas and fuel oil pipes", "safe supply of fuel to burners", "hvac-pe 2C fuel oil, fuel gas"],
     ],
@@ -238,7 +238,7 @@ export default {
       ["Sound absorption", "soft surfaces that reduce echoes", "ufcnoise 6-2 Reverberant Noise Control"],
       ["Sound through walls", "heavy or double walls block more", "ufcnoise 5 Sound Isolation Between Rooms"],
       ["Duct silencers and lining", "quieting the air path", "hvac-pe 4B attenuators"],
-      ["Vibration isolation", "springs or pads whose natural frequency is well below the machine's", "ufcnoise A-11 Vibration Transmissibility"],
+      ["Vibration isolation", "springs or pads whose natural frequency is well below the machine's running speed", "ufcnoise A-11 Vibration Transmissibility"],
       ["Vibration limits in buildings", "what people and equipment can accept", "ufcnoise 4-2 Vibration Criteria in Buildings"],
     ],
     goals: [

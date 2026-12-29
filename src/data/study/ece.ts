@@ -156,6 +156,7 @@ export default {
     goals: [
       "design a small regulated power supply",
       "choose a filter that removes an unwanted hum",
+      "explain why a power amplifier needs a heat sink",
     ],
   },
   powerelec: {
@@ -223,7 +224,7 @@ export default {
       ["Linear time-invariant systems", "systems that add up and do not change with time", "sigb 2.2 Linear Time Invariant Systems"],
       ["Impulse response", "the output from one sharp input, which describes the whole system", "sigb 3.2 Continuous Time Impulse Response"],
       ["Convolution", "finding the output for any input", "sigb 3.3 Continuous Time Convolution"],
-      ["Bounded output", "a stable system never gives endless output for a limited input", "sigb 3.6 BIBO Stability of Continuous Time Systems"],
+      ["Bounded output", "a stable system gives a limited output for any limited input", "sigb 3.6 BIBO Stability of Continuous Time Systems"],
       ["Discrete-time systems", "systems that work with lists of numbers", "sigb 4.1 Discrete Time Systems"],
       ["System response in frequency", "which frequencies pass and which are blocked", "ece 7A Frequency"],
       ["System resonance", "a frequency at which the response is very strong", "ece 7B resonance"],
@@ -266,7 +267,7 @@ export default {
       ["Target, error and controller", "what you want, how far off you are, and what corrects it", "iqbal Static Feedback Controller"],
       ["Feedforward", "acting on a known change before it causes an error", "ece 12A feedforward"],
       ["Effect of gain", "more correction reduces error but can cause swings", "iqbal Static Feedback Controller"],
-      ["Sensitivity", "how little the output changes when the system does", "iqbal Sensitivity and Robustness"],
+      ["Sensitivity", "how little the output changes when the system's own parts change", "iqbal Sensitivity and Robustness"],
     ],
     goals: [
       "draw the feedback loop of a real device",
@@ -388,6 +389,7 @@ export default {
     goals: [
       "find voltages and currents on both sides of a transformer",
       "estimate the losses of a transformer at a given load",
+      "explain why the output voltage drops when the load grows",
     ],
   },
   motors: {
@@ -441,7 +443,7 @@ export default {
       ["Plane waves", "simple waves with flat fronts", "em1 9.5 Uniform Plane Waves - Characteristics"],
       ["Wavelength, frequency and speed", "how the three are linked", "em1 1.3 Fundamentals of Waves"],
       ["Polarization", "the direction in which the electric field points", "em1 9.6 Wave Polarization"],
-      ["Wave power", "the energy a wave carries through an area", "em1 9.7 Wave Power in a Lossless Medium"],
+      ["Wave power", "the energy a wave carries through an area each second", "em1 9.7 Wave Power in a Lossless Medium"],
       ["Electromagnetic spectrum", "from radio through light to gamma rays", "em1 1.2 Electromagnetic Spectrum"],
     ],
     goals: [
