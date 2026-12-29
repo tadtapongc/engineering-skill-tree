@@ -693,6 +693,9 @@ const BOOKS: Record<string, { name: string; url: string }> = {
   designtokens: { name: "Design Tokens format (Design Tokens Community Group)", url: "https://design-tokens.github.io/community-group/format/" },
   tailwind: { name: "Tailwind CSS documentation", url: "https://tailwindcss.com/docs/styling-with-utility-classes" },
   bootstrap: { name: "Bootstrap documentation", url: "https://getbootstrap.com/docs/5.3/customize/overview/" },
+  gcsdocs: { name: "Google Cloud Storage documentation", url: "https://docs.cloud.google.com/storage/docs/retry-strategy" },
+  couchdb: { name: "Apache CouchDB documentation", url: "https://docs.couchdb.org/en/stable/replication/conflicts.html" },
+  stripedocs: { name: "Stripe API documentation", url: "https://docs.stripe.com/api/idempotent_requests" },
 };
 
 /** The license exam that a specialization comes from. Control Systems is an exam of its own, not a part of the Chemical exam. */
