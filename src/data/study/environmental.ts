@@ -14,9 +14,8 @@ export default {
       ["Watershed", "all the land that drains to one point, found from the hills on a map", "mihelcic 7.2.2 Watersheds"],
     ],
     goals: [
-      "write a water balance for a lake or a field",
       "mark the edge of a watershed on a map",
-      "explain why a river still flows when it has not rained",
+      "write a water balance for a lake or a field",
     ],
   },
   runoff: {
@@ -34,7 +33,7 @@ export default {
     goals: [
       "estimate the peak flow from a parking lot",
       "explain what paving a field does to a stream",
-      "choose a method that suits the size of the area",
+      "calculate how much rain runs off a watershed from its soil and land cover",
     ],
   },
   hydrology: {
@@ -52,7 +51,6 @@ export default {
     goals: [
       "estimate the flow of a 100-year flood from records",
       "show how a pond changes a flood",
-      "explain what \"100-year flood\" really means",
     ],
   },
   groundwater: {
@@ -74,8 +72,8 @@ export default {
     ],
     goals: [
       "find the direction and speed of groundwater flow",
+      "draw a flow net and find the seepage under a dam",
       "estimate the drawdown near a well",
-      "explain why a polluted aquifer takes years to recover",
     ],
   },
   partitioning: {
@@ -89,8 +87,7 @@ export default {
       ["Bioaccumulation", "chemicals building up in living things", "mihelcic Eating Fish"],
     ],
     goals: [
-      "predict where most of a spilled chemical will go",
-      "use a coefficient to find a concentration in air or soil",
+      "predict where most of a spilled chemical will go, and how much stays in the water",
       "explain why some chemicals build up in fish",
     ],
   },
@@ -107,8 +104,7 @@ export default {
       ["Transport models", "equations or programs that predict spreading", "mit172 Solute Transport in Groundwater"],
     ],
     goals: [
-      "estimate when a pollutant will reach a well",
-      "explain why some chemicals arrive later than the water",
+      "estimate when a chemical will reach a well, allowing for it sticking to soil",
       "sketch how a plume changes over time",
     ],
   },
@@ -125,9 +121,9 @@ export default {
       ["Cleanup laws", "who must pay and what rules apply", "env 3C CERCLA"],
     ],
     goals: [
+      "plan samples that show how far pollution has spread",
       "choose a cleanup method for a fuel spill",
-      "plan where to place monitoring wells",
-      "explain why the last bit of pollution is hardest to remove",
+      "decide how clean a site must be for its next use",
     ],
   },
   waterquality: {
@@ -147,9 +143,10 @@ export default {
       ["Water quality standards", "legal limits for drinking and for nature", "mihelcic 8.3 Water Quality Standards"],
     ],
     goals: [
-      "read a water test report and find problems",
-      "explain how waste harms a river",
       "choose which tests a new water source needs",
+      "read a water test report and find problems",
+      "find the lowest oxygen level in a river below a waste outlet",
+      "explain how fertilizer can kill the fish in a lake",
     ],
   },
   microbiology: {
@@ -167,9 +164,10 @@ export default {
       ["Nitrogen and carbon cycles", "how microbes recycle materials in nature", "oxmicro 8.7 Biogeochemical Cycles"],
     ],
     goals: [
+      "say which conditions help or stop microbes from growing",
       "sketch a growth curve and explain each part",
       "match a disease with the way it spreads",
-      "say which conditions help or stop microbes",
+      "choose a way to kill microbes on a surface or in water",
     ],
   },
   phystreat: {
@@ -190,6 +188,7 @@ export default {
       "size a settling tank for a given flow",
       "choose physical steps for muddy river water",
       "explain why a filter clogs and how to clean it",
+      "choose a way to remove a dissolved gas or a bad taste",
     ],
   },
   chemtreat: {
@@ -207,9 +206,9 @@ export default {
       ["Oxidation of pollutants", "using strong chemicals to break them down", "mihelcic 3.8 Oxidation-Reduction"],
     ],
     goals: [
-      "find a softening or coagulant dose",
-      "check that disinfection is strong enough",
-      "explain why more chlorine is not always better",
+      "find a coagulant dose from a jar test",
+      "find the chemicals needed to soften hard water",
+      "check a chlorine dose so it kills germs without making harmful byproducts",
     ],
   },
   biotreat: {
@@ -234,10 +233,10 @@ export default {
       ["Sludge bulking", "microbes that settle badly and may leave with the clean water", "mit185 18 Activated Sludge Treatment - Part 2"],
     ],
     goals: [
-      "draw an activated sludge plant and label each flow",
-      "calculate a tank's size from its flow and retention time",
       "choose between aerobic and anaerobic treatment for a given waste",
+      "size an activated sludge tank from its flow and waste load",
       "explain what goes wrong when too much sludge is removed",
+      "find why sludge does not settle and suggest a fix",
     ],
   },
   watertreat: {
@@ -256,8 +255,8 @@ export default {
     ],
     goals: [
       "choose treatment steps for a river and for a well",
-      "find the removal needed to meet a limit",
       "draw a wastewater plant and name each part",
+      "find the removal needed to meet a limit",
     ],
   },
   sludge: {
@@ -273,8 +272,8 @@ export default {
       ["Land application", "using treated sludge on fields, with limits", "env 12F land application"],
     ],
     goals: [
-      "find how much sludge a plant makes",
-      "compare the volume before and after removing water",
+      "find how much sludge a plant makes and how much dewatering shrinks it",
+      "estimate the gas a sludge digester makes",
       "choose a safe final use for sludge",
     ],
   },
@@ -289,8 +288,7 @@ export default {
       ["Advanced filtration", "extra polishing after normal treatment", "water 11I effluent filtration, reclaimed water"],
     ],
     goals: [
-      "choose a safe use for a given water quality",
-      "list extra steps needed for drinking use",
+      "choose the treatment that makes used water safe for a given use",
       "compare saving water with reusing it for one town",
     ],
   },
@@ -309,9 +307,9 @@ export default {
       ["Standard conditions", "gas volumes at a fixed temperature and pressure", "env 13B STP"],
     ],
     goals: [
+      "name the main source of each common pollutant",
       "estimate emissions from fuel use",
       "convert ppm to micrograms per cubic meter",
-      "name the main source of each common pollutant",
     ],
   },
   dispersion: {
@@ -327,8 +325,7 @@ export default {
     ],
     goals: [
       "estimate the pollution downwind of a chimney",
-      "sketch smoke in stable and unstable air",
-      "say which weather is worst for a city",
+      "tell from air temperature and wind whether smoke will mix away or stay trapped",
     ],
   },
   aircontrol: {
@@ -402,9 +399,10 @@ export default {
       ["Groundwater monitoring", "wells that find leaks early", "env 14E monitoring"],
     ],
     goals: [
-      "estimate how long a landfill will last",
+      "choose a site for a landfill and give reasons",
       "draw the layers at its bottom and top",
-      "explain why care continues after it closes",
+      "estimate how long a landfill will last",
+      "plan what to do with the gas and dirty water a landfill makes",
     ],
   },
   hazwaste: {
@@ -421,8 +419,9 @@ export default {
     ],
     goals: [
       "decide whether a waste is hazardous",
-      "choose a treatment for solvent, acid or metal waste",
       "store chemicals so that leaks cannot mix and react",
+      "choose a treatment for solvent, acid or metal waste",
+      "suggest a change that makes less hazardous waste",
     ],
   },
   waste: {
@@ -437,8 +436,8 @@ export default {
       ["Future waste amounts", "using population to plan ahead", "env 5A solid waste"],
     ],
     goals: [
-      "compare burying, burning and recycling for a city",
-      "estimate the cost for each ton",
+      "predict how much waste a city will make in 20 years",
+      "compare burying, burning and recycling by cost and harm",
       "defend a plan to people who live nearby",
     ],
   },
@@ -456,8 +455,7 @@ export default {
     ],
     goals: [
       "read a dose-response curve",
-      "explain why the dose makes the poison",
-      "say why animal tests need safety factors",
+      "set a safe daily dose for people from an animal test",
     ],
   },
   riskassess: {
@@ -474,8 +472,7 @@ export default {
       ["Several exposure routes together", "adding water, food and air", "mihelcic Least Two Exposure Routes"],
     ],
     goals: [
-      "find the risk from a chemical in drinking water",
-      "name the most important exposure route",
+      "find the health risk from a polluted site and which exposure route causes most of it",
       "explain a small risk to people without causing panic",
     ],
   },
@@ -496,6 +493,8 @@ export default {
       "add two noise levels and compare them with a limit",
       "choose controls for a dusty workplace",
       "name the law that covers a given problem",
+      "plan what to do when a chemical spills at work",
+      "list the effects a new road could have on nature and people",
     ],
   },
   energyimpact: {
@@ -513,9 +512,9 @@ export default {
       ["Climate change", "causes, effects and ways to act", "envsci 7.3 The Science of Climate Change"],
     ],
     goals: [
-      "compare the emissions of two power sources",
+      "compare two power sources by their emissions, water use and waste",
       "estimate the carbon footprint of a trip",
-      "explain why no energy source is free of harm",
+      "find which change saves the most energy in a building",
     ],
   },
   popdemand: {
@@ -539,7 +538,6 @@ export default {
     goals: [
       "predict a town's population in 20 years with two methods and compare them",
       "calculate the average and peak water demand of a town",
-      "explain why a wrong forecast is costly in both directions",
     ],
   },
 } satisfies Record<string, Study>;

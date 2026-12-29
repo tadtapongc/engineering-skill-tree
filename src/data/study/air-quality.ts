@@ -18,7 +18,8 @@ export default {
     goals: [
       "decide from a temperature profile whether the air is stable",
       "estimate the wind speed at the top of a stack from a reading near the ground",
-      "explain why pollution is often worst on a calm winter morning",
+      "predict from the weather how a plume will spread",
+      "explain how a sea breeze or a valley wind moves pollution",
     ],
   },
   atmchem: {
@@ -37,9 +38,9 @@ export default {
       ["Ozone hole", "strong ozone loss each spring over Antarctica, helped by ice clouds", "seinfeld 5.7 Ozone Hole"],
     ],
     goals: [
-      "explain why ozone is often higher outside a city than in its center",
       "use an ozone chart to choose which gas to reduce",
-      "tell the difference between good ozone high up and bad ozone near the ground",
+      "explain how sulfur dioxide and nitrogen oxides turn into acid and fine particles",
+      "explain why the ozone layer has a hole over Antarctica",
     ],
   },
   deposit: {
@@ -55,9 +56,9 @@ export default {
       ["Measuring deposition", "rain samplers, and methods for dry deposition", "vallero 25.7 Analysis and Measurement of Acidic Deposition"],
     ],
     goals: [
-      "estimate how much of a pollutant falls on a field in one year",
-      "explain why acid rain can fall far from the source",
-      "list what makes dry deposition faster over a forest than over a desert",
+      "estimate dry deposition on a field from air concentration and deposition velocity",
+      "estimate how much pollution the rain brings down",
+      "explain why dry deposition is faster over a forest than over a desert",
     ],
   },
   aerosol: {
@@ -77,7 +78,8 @@ export default {
     goals: [
       "calculate how fast a dust particle falls",
       "plot a dust sample and find its middle size and spread",
-      "say which force matters most for a very small, a middle and a large particle",
+      "predict whether a particle follows the air around a bend or hits the wall",
+      "explain why the smallest particles do not stay small",
     ],
   },
   airmonitor: {
@@ -115,7 +117,7 @@ export default {
     ],
     goals: [
       "find the gas flow in a stack from Pitot tube readings",
-      "explain what goes wrong when the nozzle pulls gas too slowly",
+      "plan a dust sample that pulls gas at the right speed",
       "change a measured dust level into kilograms per hour",
     ],
   },
@@ -133,9 +135,8 @@ export default {
       ["Waste site emissions", "vapors and dust from landfills and polluted land", "vallero 29.4 Air Emissions from Hazardous Wastes"],
     ],
     goals: [
-      "estimate the yearly sulfur dioxide from a boiler",
       "choose between a stack test, a balance and an emission factor",
-      "find the three largest sources in a small inventory",
+      "estimate emissions for several sources in a small town and find the three largest",
     ],
   },
   apportion: {
@@ -149,8 +150,8 @@ export default {
       ["Similar sources", "two sources with nearly the same profile are hard to separate", "seinfeld 26.1.1 Chemical Mass Balance (CMB)"],
     ],
     goals: [
-      "solve a small balance with two sources and two elements",
       "choose a marker for wood smoke, sea salt and road dust",
+      "solve a small balance with two sources and two elements",
       "explain when factor analysis is a better choice than a mass balance",
     ],
   },
@@ -170,9 +171,10 @@ export default {
       ["Model evaluation", "comparing predictions with measurements", "seinfeld 25.7 Model Evaluation"],
     ],
     goals: [
-      "list the data needed to model one stack",
-      "find the place with the highest ground-level concentration on a model map",
       "choose a type of model for a single stack and for city ozone",
+      "list the data needed to model one stack",
+      "combine a model's peak concentration with background air and check it against a limit",
+      "compare a model's results with measurements and say whether you trust it",
     ],
   },
   airhealth: {
@@ -191,9 +193,8 @@ export default {
       ["Visibility loss", "fine particles scatter light and make haze", "seinfeld 15.2 Visibility"],
     ],
     goals: [
-      "match five pollutants with their main effects",
+      "match five air pollutants with their main health and environmental effects",
       "estimate the dose of a person who spends a day in different places",
-      "explain why fine particles are more harmful than coarse dust",
     ],
   },
   airlaw: {
@@ -212,8 +213,8 @@ export default {
     ],
     goals: [
       "compare a set of measurements with your country's standard",
-      "tell the difference between an outdoor air standard and an emission standard",
       "list what a new factory must show before it can be built",
+      "compare a limit, a tax and trading as ways to lower pollution",
     ],
   },
   indoorair: {
@@ -234,7 +235,7 @@ export default {
     goals: [
       "find the fresh air needed to keep a gas below its limit",
       "calculate how long a room needs to clear after a spill",
-      "list the likely sources in a building where people feel ill",
+      "find the likely pollution sources in a sick building and plan how to fix the air",
     ],
   },
   captsys: {
@@ -269,9 +270,8 @@ export default {
       ["Dust hopper and air lock", "remove dust without letting air leak in", "heinsohn 9 Hoppers"],
     ],
     goals: [
-      "calculate the cut diameter of a cyclone",
-      "find the total efficiency for a dust with known sizes",
-      "explain what happens to efficiency and cost when the gas flow drops",
+      "find the cut diameter and total efficiency of a cyclone for a given dust",
+      "choose between one large cyclone and many small ones for a given pressure loss",
     ],
   },
   precip: {
@@ -291,7 +291,6 @@ export default {
     goals: [
       "find the plate area needed for a given efficiency",
       "explain why a change of coal can make a precipitator fail",
-      "choose between a dry and a wet type for a sticky mist",
     ],
   },
   baghouse: {
@@ -311,7 +310,7 @@ export default {
     goals: [
       "find the number of bags for a given gas flow",
       "choose a cleaning method and a cloth for hot cement dust",
-      "explain why new bags let more dust through than used ones",
+      "find why the pressure loss of a filter keeps rising",
     ],
   },
   wetscrub: {
@@ -327,9 +326,8 @@ export default {
       ["Scrubber wastewater", "the dust is now in water, which needs its own treatment", "epacost Scrubbers 2.3.5 Waste Liquid Collection and Disposal"],
     ],
     goals: [
-      "estimate the water flow of a venturi scrubber",
-      "explain why higher efficiency costs more energy",
       "say when a scrubber is a better choice than a baghouse",
+      "estimate the pressure drop and water flow a venturi scrubber needs for a target efficiency",
     ],
   },
   gasabs: {
@@ -345,9 +343,8 @@ export default {
       ["Used scrubbing liquid", "it must be cleaned, used again or treated as waste", "uwoair Scrubbers and Absorption"],
     ],
     goals: [
-      "find the diameter and height of a tower that removes hydrogen chloride",
       "choose a liquid for ammonia, hydrogen sulfide and hydrogen chloride",
-      "explain what an operator sees when a tower floods",
+      "find the diameter and height of a tower that removes hydrogen chloride",
     ],
   },
   gasads: {
@@ -364,8 +361,7 @@ export default {
       ["Heat and humidity", "warm or wet gas lowers how much the carbon can hold", "wangair 10 Gas-Phase Activated Carbon Adsorption"],
     ],
     goals: [
-      "find the mass of carbon needed for an eight-hour shift",
-      "estimate when vapor will start to leave the bed",
+      "find the carbon mass a bed needs to last an eight-hour shift before breakthrough",
       "choose between a canister and beds that are cleaned on site",
     ],
   },
@@ -385,9 +381,9 @@ export default {
       ["Knock-out drum", "a tank that removes liquid before the flame", "epacost Flares 1.2.2 Knock-out Drum"],
     ],
     goals: [
-      "calculate the fuel needed to burn a thin vapor stream",
       "choose between a thermal unit, a catalytic unit and a flare",
-      "explain why chlorine in the vapor needs a scrubber after the burner",
+      "calculate the fuel needed to burn a thin vapor stream",
+      "calculate the air needed to keep a vapor stream safely below its explosive limit",
     ],
   },
   biofilt: {
@@ -402,8 +398,8 @@ export default {
       ["Suitable gases", "they dissolve in water, break down easily and are not too strong or hot", "uwoair Biofilters"],
     ],
     goals: [
-      "size a bed for the air from a wastewater plant",
       "decide whether a given vapor suits a biofilter",
+      "size a bed for the air from a wastewater plant",
       "find the cause when a biofilter starts to smell",
     ],
   },
@@ -420,9 +416,8 @@ export default {
       ["Sulfur recovery", "strong gas streams can become sulfur or sulfuric acid", "denevers 11 Control of Sulfur Oxides"],
     ],
     goals: [
-      "find the sulfur dioxide made by burning one ton of coal",
-      "calculate the limestone needed and the gypsum made",
       "compare low-sulfur fuel with a scrubber",
+      "calculate the limestone needed and gypsum made to scrub smoke from one ton of coal",
     ],
   },
   nox: {
@@ -440,8 +435,8 @@ export default {
     ],
     goals: [
       "explain why a hotter flame makes more NOx",
-      "calculate the ammonia needed for a given NOx removal",
       "choose between a burner change, a catalyst and both",
+      "calculate the ammonia needed for a given NOx removal",
     ],
   },
   vehicle: {
@@ -458,9 +453,8 @@ export default {
       ["Emission tests and standards", "a fixed driving cycle, with limits per kilometer or mile", "vallero 29.5 Mobile Emission Sources"],
     ],
     goals: [
-      "explain why a gasoline catalyst needs a balanced mixture",
-      "compare exhaust treatment for gasoline and diesel engines",
-      "estimate the daily emissions of the traffic on one road",
+      "choose the exhaust treatment for a gasoline and a diesel engine",
+      "find the faulty part from the results of an emission test",
     ],
   },
   cleaner: {
@@ -476,8 +470,7 @@ export default {
     ],
     goals: [
       "list three ways to cut vapor from a paint shop without a control device",
-      "argue whether a new fuel or a scrubber is the better choice",
-      "check whether a change only moves pollution to water or waste",
+      "compare a source change with a control device by cost and total life-cycle pollution",
     ],
   },
   carbon: {
@@ -497,7 +490,7 @@ export default {
     goals: [
       "add the emissions of three gases as carbon dioxide",
       "calculate the carbon dioxide from burning natural gas and coal for the same energy",
-      "compare three ways to capture carbon dioxide",
+      "choose a way to capture carbon dioxide and estimate the energy it takes",
     ],
   },
   airdesign: {
@@ -514,8 +507,7 @@ export default {
       ["Collected waste", "dust, liquid and used carbon must go somewhere safe", "epacost Cost Methods 2.5.5.5 Waste Treatment and Disposal"],
     ],
     goals: [
-      "find the efficiency a plant needs to meet its limit",
-      "choose a set of devices for a cement plant and defend the choice",
+      "choose a set of control devices for a cement plant to meet its emission limit",
       "calculate the cost per ton for two systems",
     ],
   },

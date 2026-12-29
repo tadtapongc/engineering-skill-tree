@@ -53,9 +53,9 @@ export default {
       ["Efficiency factor", "the part of each hour that is really productive", "construction-pe 4D productivity"],
     ],
     goals: [
-      "calculate the hourly output of an excavator",
-      "choose the number of trucks for the lowest unit cost",
-      "compare two machines for one job",
+      "choose a machine for the soil, the distance and the space",
+      "find an excavator's hourly output and match the number of trucks for lowest unit cost",
+      "decide whether to rent or buy a machine",
     ],
   },
   earned: {
@@ -71,9 +71,7 @@ export default {
       ["S-curve", "total cost over time, slow, then fast, then slow", "halpin Project Cash Flow"],
     ],
     goals: [
-      "calculate the cost and schedule indexes",
-      "estimate the final cost",
-      "explain to a manager what the numbers mean",
+      "find whether a project is over budget or behind schedule and forecast its final cost",
     ],
   },
   linear: {
@@ -88,8 +86,7 @@ export default {
       ["Balancing crews", "changing crew size so work flows at one speed", "construction-pe 5D Resource scheduling and leveling"],
     ],
     goals: [
-      "draw a linear schedule for a pipeline",
-      "find where two crews will meet",
+      "draw a linear schedule for a pipeline and spot where two crews would meet",
       "change one crew to finish earlier",
     ],
   },
@@ -107,8 +104,7 @@ export default {
     ],
     goals: [
       "draw a daily graph of workers and smooth it",
-      "choose the cheapest tasks to speed up",
-      "find the project length with the lowest cost",
+      "speed up the cheapest critical tasks to find the project length with the lowest total cost",
     ],
   },
   mattest: {
@@ -146,8 +142,8 @@ export default {
     ],
     goals: [
       "write a checklist for a concrete pour",
-      "decide whether to accept, repair or reject work",
       "read a set of test results and see a trend",
+      "decide whether to accept, repair or reject work, and find the root cause",
     ],
   },
   weldbolt: {
@@ -164,9 +160,9 @@ export default {
       ["Fire and fume safety", "protecting people while welding", "osha Ventilation and protection in welding, cutting, and heating"],
     ],
     goals: [
-      "choose how tight a bolt must be",
+      "choose how tight a bolt must be and check that it is",
       "find common defects in a weld photo",
-      "plan the checks for a steel joint",
+      "say what must be tested before a welder starts on a steel joint",
     ],
   },
   placement: {
@@ -201,8 +197,7 @@ export default {
       ["Reusing forms", "saving money on repeated shapes", "cmf Building Construction Methods"],
     ],
     goals: [
-      "find the pressure on a wall form",
-      "choose the spacing of studs and ties",
+      "find the concrete pressure on a wall form and choose the stud and tie spacing",
       "decide when forms can be removed",
     ],
   },
@@ -242,6 +237,7 @@ export default {
     ],
     goals: [
       "read a load chart for a given lift",
+      "find the load an outrigger puts on the ground",
       "calculate the force in each sling",
       "write a simple plan for a lift",
     ],

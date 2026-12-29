@@ -17,9 +17,10 @@ export default {
       ["Triggers and stored functions", "code kept in the database, run by a call or by a change", "dscbook 5 Triggers"],
     ],
     goals: [
-      "write a query with a window function that finds the top three items in each group",
       "rewrite an SQL query as a tree of relational operations",
+      "write a query with a window function that finds the top three items in each group",
       "list all parts inside a product with a recursive query",
+      "choose a view or a materialized view for a repeated report",
     ],
   },
   schemadep: {
@@ -57,9 +58,8 @@ export default {
       ["Counting I/Os", "measuring cost by the number of pages read or written", "cs186n 3 A Note on Counting Header Pages"],
     ],
     goals: [
-      "estimate how many page reads a full table scan needs",
+      "count page reads and writes to choose a heap or sorted file",
       "trace which pages stay in a small buffer pool under two replacement rules",
-      "choose a heap file or a sorted file for a given mix of reads and inserts",
     ],
   },
   dbindex: {
@@ -77,7 +77,7 @@ export default {
       ["Write amplification", "one small change causes several larger writes", "dscbook 24 LSM Tree"],
     ],
     goals: [
-      "count the page reads of a lookup in a B+ tree of a given height",
+      "trace a B+ tree lookup and an insertion that splits a page",
       "choose the columns and their order for an index that serves a given query",
       "compare a B+ tree with a log-structured tree for a workload with many writes",
     ],
@@ -116,9 +116,9 @@ export default {
       ["Blocking operations", "steps such as sorting that must see all input before giving output", "dscbook 15 Blocking Operations"],
     ],
     goals: [
-      "compute the page reads of three join algorithms for given table sizes and memory",
+      "count the passes and page reads to sort a file larger than memory",
+      "compute the page reads of join algorithms and choose the best one for two tables",
       "draw a query as a tree of operators and mark the blocking ones",
-      "choose a join algorithm for a given pair of tables and explain the choice",
     ],
   },
   queryopt: {
@@ -137,8 +137,8 @@ export default {
     ],
     goals: [
       "estimate the result size of a query with two filters and a join",
-      "read a query plan and name the step to fix first",
-      "improve a slow query and measure the time before and after",
+      "push filters down and choose a cheaper join order for a query",
+      "read a slow query's plan, fix the worst step and measure the speedup",
     ],
   },
   txncontrol: {
@@ -177,9 +177,8 @@ export default {
       ["Remote backup systems", "a second site that follows the log and can take over", "dscbook 19 Remote Backup Systems"],
     ],
     goals: [
-      "trace the three passes of recovery on a short log",
       "explain why the log must reach disk before the changed page",
-      "say which transactions survive a crash, given a log",
+      "trace the three passes of recovery on a short log",
     ],
   },
   replica: {
@@ -197,9 +196,10 @@ export default {
       ["Reconciling versions", "merging or picking one when two copies changed", "dscbook 23 How to Reconcile Inconsistent Versions"],
     ],
     goals: [
-      "choose quorum sizes for a given number of copies and allowed failures",
       "describe what a user may see when a copy is behind",
+      "choose quorum sizes for a given number of copies and allowed failures",
       "decide, for a given service, whether to stay available or stay consistent when the network splits",
+      "use version vectors to spot two conflicting writes and reconcile them",
     ],
   },
   shard: {
@@ -216,8 +216,8 @@ export default {
       ["Local and global secondary indexes", "an index beside each part, or one index split by its own key", "dscbook 21 Global Secondary Index"],
     ],
     goals: [
-      "choose a partition key for a table and defend it against skew",
-      "compare range and hash splitting for a given set of queries",
+      "choose a partition key and range or hash splitting to avoid hot spots",
+      "choose a local or global secondary index for a sharded table",
       "plan how data moves when two machines join a group of eight",
     ],
   },
@@ -237,7 +237,7 @@ export default {
     ],
     goals: [
       "trace two-phase commit when one machine or the coordinator crashes",
-      "explain why a majority is enough for the group to continue safely",
+      "trace how a consensus group commits a log entry when one node fails",
       "compare a transaction across services with stored messages and repair steps",
     ],
   },
@@ -295,9 +295,9 @@ export default {
       ["Optional and missing fields", "a missing field and a null one mean different things", "jsonschema Required Properties"],
     ],
     goals: [
+      "write a query that reads a value deep inside a record",
       "write a schema that accepts good records and rejects three kinds of bad ones",
       "turn a nested JSON file into two linked tables",
-      "write a query that reads a value deep inside a record",
     ],
   },
   schemaevo: {
@@ -314,9 +314,8 @@ export default {
       ["Schema conversion", "changing types and names when moving between systems", "awsde 2.4.3 Perform schema conversion"],
     ],
     goals: [
-      "change a message format so that old and new programs both keep working",
-      "find which of five schema changes would break existing readers",
       "compare the size of a record in text form and in binary form",
+      "check which schema changes break old or new readers and fix them",
     ],
   },
   spatialdata: {
@@ -354,6 +353,7 @@ export default {
     ],
     goals: [
       "build a small inverted index and rank documents by TF-IDF",
+      "measure the precision and recall of search results on a test set",
       "estimate the similarity of two documents from their shingles",
       "measure how many true nearest items an approximate index finds",
     ],
@@ -451,8 +451,9 @@ export default {
     ],
     goals: [
       "run reservoir sampling by hand and show that each item has the same chance",
-      "choose the size of a Bloom filter for a given error rate",
       "say when a sample would give a misleading answer",
+      "choose the size of a Bloom filter for a given error rate",
+      "choose a sketch to count distinct items within a memory and error limit",
     ],
   },
   parquery: {
@@ -472,7 +473,7 @@ export default {
     ],
     goals: [
       "choose a partitioned or a broadcast join from the table sizes and network cost",
-      "compute the network cost of a parallel join",
+      "fix a skewed parallel join by splitting heavy keys across machines",
       "explain why a query on twice the machines ran only a little faster",
     ],
   },
@@ -490,8 +491,8 @@ export default {
       ["Splitting the update into blocks", "handling scores that do not fit in memory", "mmds 5 k blocks that fit in memory"],
     ],
     goals: [
-      "compute two rounds of PageRank on a graph of four pages",
       "describe a shortest-path search as rounds of messages between nodes",
+      "compute two rounds of PageRank on a graph of four pages",
       "find the groups in a small network by removing links with high betweenness",
     ],
   },
@@ -512,8 +513,8 @@ export default {
     ],
     goals: [
       "design a star schema for a given business process, starting from its grain",
-      "keep the history of a customer's address with a new row for each change",
       "find the measures in a table that must not be summed over time",
+      "keep the history of a customer's address with a new row for each change",
     ],
   },
   olapcube: {
@@ -532,8 +533,8 @@ export default {
       ["Drilling across", "combining measures from two fact tables", "kimball Drilling Across"],
     ],
     goals: [
-      "write an SQL query that returns totals by month, by year and overall",
       "draw a small cube and show a slice, a roll-up and a drill-down",
+      "write an SQL query that returns totals by month, by year and overall",
       "choose which totals to store for a given list of reports",
     ],
   },
@@ -552,7 +553,6 @@ export default {
     ],
     goals: [
       "explain which part of the system to enlarge when queries wait in line",
-      "explain why skipping micro-partitions makes a query faster and cheaper",
       "lay out a large table so that common queries skip parts of it",
     ],
   },
@@ -573,8 +573,8 @@ export default {
     ],
     goals: [
       "explain how two writers can change one table without damaging it",
-      "sort a set of tables into raw, cleaned and ready layers",
       "read an older version of a table and explain how it differs from the current one",
+      "sort a set of tables into raw, cleaned and ready layers",
     ],
   },
   dataarch: {
@@ -593,7 +593,7 @@ export default {
     goals: [
       "draw the path of data from its sources to its users for a given company",
       "choose a store for each of four data sets and give the reason",
-      "list the questions to ask before choosing any tool",
+      "check a data design against country storage rules and provider lock-in",
     ],
   },
   ingestion: {
@@ -611,8 +611,8 @@ export default {
       ["Replayable loads", "loading the same day again without double rows", "awsde 1.1.11 replayability"],
     ],
     goals: [
-      "design an incremental load that survives a stop in the middle",
       "choose between copying tables and reading the change log",
+      "design an incremental load that survives a stop in the middle",
       "write a loader for an API with pages and rate limits",
     ],
   },
@@ -630,9 +630,8 @@ export default {
       ["Access without moving", "querying the old system from the new one", "awsde 2.1.5 remote access methods"],
     ],
     goals: [
-      "write a plan with a trial move, a switch-over and a way back",
+      "plan an online or offline move with a trial, a switch-over and a rollback",
       "list checks that prove the new copy equals the old one",
-      "choose an online or an offline move from the allowed stop time",
     ],
   },
   dataclean: {
@@ -689,9 +688,9 @@ export default {
       ["Debugging a transformation", "finding the step where the numbers went wrong", "awsde 1.2.7 debug common transformation failures"],
     ],
     goals: [
+      "choose between transforming before and after loading",
       "split a long script into named steps that depend on each other",
       "change a step so that it can safely run twice",
-      "choose between transforming before and after loading",
     ],
   },
   orchestr: {
@@ -708,9 +707,8 @@ export default {
       ["Alerts on failure", "telling a person when a run fails", "awsde 1.3.4 notification services to send alerts"],
     ],
     goals: [
-      "draw the task graph of a pipeline and give each task its limits",
+      "build a task graph with dependencies, sensors, retries and timeouts",
       "run a missing month again without touching the other months",
-      "put a set of steps in order and set how often a failed step is tried again",
     ],
   },
   pipetest: {
@@ -728,8 +726,8 @@ export default {
     ],
     goals: [
       "write tests for a transformation with normal, empty and wrong input",
-      "set up checks that run before a pipeline change is accepted",
-      "list the steps that move a change from a test to a live pipeline",
+      "write a data test query that catches rows breaking a business rule",
+      "set up automatic checks that test a pipeline change and deploy it",
     ],
   },
   pipewatch: {
@@ -768,7 +766,6 @@ export default {
     goals: [
       "write rules for a table that cover keys, gaps, ranges and freshness",
       "decide which failed checks should stop the pipeline",
-      "report how complete and how fresh a table is, and how many checks failed",
     ],
   },
   eventlog: {
@@ -807,8 +804,9 @@ export default {
       ["Fast path and slow path", "quick rough results beside slow exact ones", "dscbook 10 Stream Processing Architectures"],
     ],
     goals: [
-      "compute window totals for a list of events, some of them late",
       "choose the window and the allowed delay for a given alert",
+      "compute window totals for a list of events, some of them late",
+      "join two event streams within a time limit",
       "explain how a stream job continues after a crash without counting twice",
     ],
   },
@@ -828,8 +826,7 @@ export default {
     ],
     goals: [
       "write a catalog entry that a stranger could use",
-      "draw the lineage of one number in a report",
-      "list what must be checked before a column is removed",
+      "use data lineage to trace a number's source and spot what a column change breaks",
     ],
   },
   datagov: {
@@ -848,7 +845,7 @@ export default {
     ],
     goals: [
       "name the owner, the steward and the rules for one data set",
-      "write a short policy for a shared list of codes",
+      "set rules to keep one official customer list or shared code list",
       "judge whether a new use of old data should be allowed",
     ],
   },
@@ -869,8 +866,8 @@ export default {
     ],
     goals: [
       "mark the personal fields in a data set and choose a protection for each",
-      "show how a file without names can still reveal a person",
       "write access rules so that each role sees only what it needs",
+      "show how a file without names can still reveal a person",
     ],
   },
   dataretain: {
@@ -907,8 +904,8 @@ export default {
       ["Cost of sharing", "moving data between regions or clouds is charged", "dbx 5 cost considerations of data sharing"],
     ],
     goals: [
-      "choose a report, a shared table or a service for each of three users",
       "define one measure so that two reports give the same number",
+      "choose a report, a shared table or a service for each of three users",
       "write the terms for sharing a data set with a partner",
     ],
   },
@@ -930,6 +927,7 @@ export default {
       "build a training table that leaks nothing from the future",
       "find a difference between training inputs and live inputs",
       "prepare a set of documents for search by meaning",
+      "check a training dataset for missing groups or bias before training",
     ],
   },
 } satisfies Record<string, Study>;

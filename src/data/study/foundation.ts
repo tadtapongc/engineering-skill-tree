@@ -23,8 +23,10 @@ export default {
     ],
     goals: [
       "rearrange a formula to find any of its variables",
-      "solve a triangle from three sides, or from two sides and an angle",
+      "solve three linear equations for three unknowns",
+      "solve a quadratic equation in two different ways",
       "solve an equation with the unknown in an exponent",
+      "solve a triangle from three sides, or from two sides and an angle",
       "sketch a line, a parabola, an exponential curve and a sine wave from their equations",
     ],
   },
@@ -41,7 +43,7 @@ export default {
       ["Lines and planes in space", "describing them with a point and a vector", "calc3 2.5 Equations of Lines and Planes in Space"],
     ],
     goals: [
-      "split a force into its components and join them again",
+      "add two forces given by size and angle to find the total force",
       "find the angle between two vectors",
       "find a vector at right angles to a surface",
     ],
@@ -63,8 +65,9 @@ export default {
       ["Diagonalization", "rewriting a matrix so that its powers are easy to calculate", "kuttler 7.2 Diagonalization"],
     ],
     goals: [
-      "solve three equations with three unknowns by elimination",
-      "say whether a system has one answer, none or endlessly many",
+      "solve three equations with three unknowns, or show that they have no single answer",
+      "tell whether a set of vectors is independent",
+      "write the matrix that rotates, stretches or reflects a shape",
       "find the eigenvalues of a small matrix and explain what they mean",
     ],
   },
@@ -96,9 +99,11 @@ export default {
     ],
     goals: [
       "find the derivative of a function that mixes products, powers and sines",
-      "find the size that uses the least material for a container",
-      "calculate the area under a curve or the volume of a round shape",
       "explain what a derivative and an integral mean on a graph",
+      "find the size that uses the least material for a container",
+      "solve an integral by substitution and by parts",
+      "calculate the area under a curve or the volume of a round shape",
+      "approximate a function near a point with a few terms of its Taylor series",
     ],
   },
   multivar: {
@@ -122,6 +127,7 @@ export default {
       "find the direction in which a surface rises fastest",
       "find the smallest or largest value of a function of two variables",
       "calculate a volume or a mass with a double or triple integral",
+      "find the flow of a vector field through a closed surface in two ways and get the same answer",
     ],
   },
   ode: {
@@ -142,7 +148,8 @@ export default {
     goals: [
       "write an equation for a cooling cup or a draining tank, and solve it",
       "solve a mass-spring problem from its starting position and speed",
-      "check a solution by putting it back into the equation",
+      "predict what happens when a mass-spring system is pushed at its natural frequency",
+      "write the equations for two connected tanks and solve them",
     ],
   },
   complex: {
@@ -158,7 +165,6 @@ export default {
       ["Complex roots of quadratics", "the answers when a parabola never crosses zero", "kuttler 6.4 The Quadratic Formula"],
     ],
     goals: [
-      "change a complex number between its two forms",
       "multiply two complex numbers by adding their angles",
       "find both roots of a quadratic with no real answer",
     ],
@@ -181,7 +187,9 @@ export default {
     ],
     goals: [
       "find a root by hand with Newton's method and say when to stop",
+      "fit a curve to measured points and estimate a value between them",
       "write a short program that integrates a table of measurements",
+      "solve a differential equation step by step in code",
       "show that an answer stops changing as the steps get smaller",
     ],
   },
@@ -205,9 +213,11 @@ export default {
       ["Groups and rings", "sets with one or two operations that follow fixed rules, such as the integers with adding and multiplying", "swebok 17.11 Algebraic Structures"],
     ],
     goals: [
-      "count the possible passwords for a given rule",
       "prove a simple formula by induction",
+      "decide whether an argument is valid with a truth table",
+      "count the possible passwords for a given rule",
       "draw a real network as a graph and find a route through it",
+      "find the remainder of a large power without a calculator",
     ],
   },
   probability: {
@@ -231,6 +241,7 @@ export default {
       "find the chance that a system works when two parts must both work",
       "update a chance after learning new information",
       "choose between two options using their expected values",
+      "find the chance of exactly three defects in a batch of twenty",
     ],
   },
   statistics: {
@@ -252,6 +263,7 @@ export default {
     goals: [
       "summarize a data set with a graph, a center and a spread",
       "find what share of parts falls outside a limit",
+      "explain why averages of samples vary less than single readings",
       "give a confidence interval for a mean and explain what it says",
     ],
   },
@@ -272,7 +284,6 @@ export default {
     goals: [
       "fit a line to data and explain what its slope means",
       "use a residual plot to decide whether a line is suitable",
-      "explain why a strong relation does not prove a cause",
     ],
   },
   hypothesis: {
@@ -291,8 +302,7 @@ export default {
       ["Sample size", "how much data you need to see a real effect", "ind 5C sample size"],
     ],
     goals: [
-      "choose the right test for a question",
-      "run a t-test and state the result in plain words",
+      "choose and run the right test for a question, and state the result in plain words",
       "explain why a small p-value does not mean a large effect",
     ],
   },
@@ -309,9 +319,9 @@ export default {
       ["Reporting a result", "writing the value, its uncertainty and its unit", "gum 7.2 Specific guidance"],
     ],
     goals: [
+      "tell a random error from a systematic one",
       "report a set of readings with a sensible uncertainty",
       "find which input causes most of the uncertainty in a result",
-      "tell a random error from a systematic one",
     ],
   },
   units: {
@@ -351,9 +361,10 @@ export default {
       ["Dependent motion", "objects joined by ropes and pulleys", "mmap 8.7 Dependent Motion Systems"],
     ],
     goals: [
+      "read speed and acceleration from a graph of position and time",
       "calculate the stopping distance of a car",
       "find where a thrown object lands",
-      "read speed and acceleration from a graph of position and time",
+      "find the acceleration of a car on a curve while it brakes",
     ],
   },
   newton: {
@@ -370,8 +381,8 @@ export default {
       ["Drag and terminal speed", "air resistance, and the steady speed where it balances weight", "phys 6.4 Drag Force and Terminal Speed"],
     ],
     goals: [
-      "draw a correct free-body diagram for an object on a slope",
-      "find the acceleration of two objects joined by a rope",
+      "draw the forces on two objects joined by a rope and find their acceleration",
+      "find the force that keeps a car on a curve",
       "explain why equal and opposite forces do not cancel each other",
     ],
   },
@@ -388,8 +399,7 @@ export default {
       ["Efficiency", "the useful share of the energy you put in", "mmap 10.5 Efficiency for Particles"],
     ],
     goals: [
-      "find the speed of an object at the bottom of a slope",
-      "include friction in an energy calculation",
+      "find the speed of an object at the bottom of a slope, with and without friction",
       "choose a motor's power for lifting a load in a given time",
     ],
   },
@@ -413,7 +423,9 @@ export default {
     ],
     goals: [
       "find the force and field around simple charges",
+      "find the resistance, current and power of a wire from its size and voltage",
       "predict the direction of the force on a wire in a magnet",
+      "find the magnetic field near a long wire",
       "explain how a generator makes a voltage",
     ],
   },
@@ -434,8 +446,9 @@ export default {
       ["Exclusion principle", "two electrons cannot share exactly the same state", "phys3 8.4 The Exclusion Principle and the Periodic Table"],
     ],
     goals: [
-      "find a photon's energy from its wavelength",
-      "explain why an atom gives off only certain colors",
+      "predict where bright bands appear when light passes through two slits",
+      "calculate the colors of light an atom gives off from its energy levels",
+      "estimate the wavelength of a moving electron",
       "calculate the energy levels of a particle in a box",
     ],
   },
@@ -453,8 +466,8 @@ export default {
       ["Real gases", "when the simple law fails, at high pressure or low temperature", "oxchem 9.6 Non-Ideal Gas Behavior"],
     ],
     goals: [
-      "find a gas's new pressure after its temperature changes",
-      "calculate the mass of gas in a tank",
+      "find the final temperature when ice is dropped into warm water",
+      "find the mass of gas in a tank and its new pressure when it heats up",
       "say when the ideal gas law should not be trusted",
     ],
   },
@@ -478,8 +491,10 @@ export default {
     ],
     goals: [
       "use the periodic table to predict which ion an atom forms",
-      "draw a Lewis structure for a small molecule",
+      "draw a small molecule and predict its shape and whether it is polar",
+      "explain why a metal bends and a salt crystal breaks",
       "explain why water boils at a much higher temperature than methane",
+      "write the formula of a compound from its name",
     ],
   },
   reactions: {
@@ -496,9 +511,8 @@ export default {
       ["Enthalpy of reaction", "the heat a reaction releases or absorbs", "oxchem 5.3 Enthalpy"],
     ],
     goals: [
-      "balance an equation by counting atoms",
-      "calculate how much product a given mass of reactant can make",
-      "find which reactant limits a reaction",
+      "calculate how much product two given amounts of reactants can make",
+      "find how much heat a reaction gives off",
     ],
   },
   chemistry: {
@@ -523,8 +537,11 @@ export default {
       ["Electrolysis", "using electricity to force a reaction", "oxchem 17.7 Electrolysis"],
     ],
     goals: [
+      "prepare a solution of a given concentration",
       "calculate the pH of an acid, a base and a buffer",
+      "find an unknown concentration from a titration",
       "predict how an equilibrium moves when it is heated or squeezed",
+      "tell whether a solid forms when two solutions are mixed",
       "find the voltage of a simple battery from a table",
     ],
   },
@@ -547,7 +564,9 @@ export default {
     goals: [
       "label the main parts of a cell and say what each one does",
       "compare how cells get energy with and without oxygen",
+      "explain how a cell moves a substance in or out",
       "trace the path from a gene to a protein",
+      "follow carbon through an ecosystem",
     ],
   },
   matprops: {
@@ -568,7 +587,6 @@ export default {
     goals: [
       "read stiffness, strength and ductility from a stress-strain graph",
       "compare two materials for a part and defend your choice",
-      "explain the difference between strong, stiff and tough",
     ],
   },
   materials: {
@@ -591,7 +609,8 @@ export default {
       ["Material selection", "matching properties, price and shape to a job", "mech 9H materials selection"],
     ],
     goals: [
-      "read a simple phase diagram and name the phases present",
+      "explain why small grains make a metal stronger",
+      "read a phase diagram and find how much of each phase is present",
       "explain why fast cooling makes many steels harder",
       "choose a material family for a part and give reasons",
     ],
@@ -629,7 +648,6 @@ export default {
       ["Compressibility", "how much a fluid shrinks under pressure", "barmeir 1.6 Fluid Properties"],
     ],
     goals: [
-      "look up a fluid's properties at a given temperature",
       "calculate the drag force on a plate sliding over a thin oil film",
       "explain why a liquid can boil at room temperature",
     ],
@@ -665,7 +683,6 @@ export default {
       ["Orifice and Venturi meters", "finding flow from a drop in pressure", "chem 6F orifices"],
     ],
     goals: [
-      "find the speed of water leaving a hole in a tank",
       "calculate flow from the pressure drop in a narrow section",
       "list the conditions that make Bernoulli's equation wrong",
     ],
@@ -687,8 +704,10 @@ export default {
     ],
     goals: [
       "find the force of a water jet on a plate or a pipe bend",
+      "find the pump power needed to move water between two tanks",
       "use the Reynolds number to tell what kind of flow you have",
       "estimate the drag on a car or a building",
+      "plan a test on a small model and scale its result to the real thing",
     ],
   },
   pipeflow: {
@@ -706,8 +725,7 @@ export default {
       ["Flow meters", "devices that measure flow inside a pipe", "white 6.12 Fluid Meters"],
     ],
     goals: [
-      "find the pressure drop along a pipe with bends and valves",
-      "choose a pipe size for a needed flow",
+      "choose a pipe size from the flow you need and the pressure you can lose",
       "find how flow divides between two parallel pipes",
     ],
   },
@@ -728,6 +746,7 @@ export default {
       ["Fans, compressors and vacuum pumps", "machines that move, squeeze or remove gas", "chem 6G compressors, and vacuum systems"],
     ],
     goals: [
+      "choose a type of pump, fan or compressor for a job",
       "find the flow a given pump will deliver in a given pipe system",
       "check that a pump will not cavitate",
       "predict what happens when the pump runs 10% faster",
@@ -750,7 +769,7 @@ export default {
     goals: [
       "find the heat or work in a simple process",
       "calculate the highest possible efficiency between two temperatures",
-      "explain why a claimed 100% efficient engine must be false",
+      "use entropy to tell whether a process can happen",
     ],
   },
   thermo: {
@@ -770,9 +789,8 @@ export default {
       ["Gas mixtures", "properties of blended gases", "mech 11H mixtures of gases"],
     ],
     goals: [
-      "find a state in the steam tables from any two properties",
-      "calculate the power of a turbine or compressor",
-      "show a process on a temperature-entropy diagram",
+      "calculate the power of a real steam turbine and show the process on a temperature-entropy diagram",
+      "find the work needed to compress an ideal gas in two different ways",
     ],
   },
   programming: {
@@ -791,9 +809,9 @@ export default {
       ["Syntax and semantics", "the grammar of a language, and what the code means", "swebok 16.4.2 Syntax, Semantics, Type Systems"],
     ],
     goals: [
+      "predict what a short program will print before running it",
       "write a program that asks for numbers and prints a result",
       "find and fix a simple error from its message",
-      "predict what a short program will print before running it",
     ],
   },
   tvm: {
@@ -813,7 +831,8 @@ export default {
     goals: [
       "find what a future payment is worth today",
       "calculate the monthly payment on a loan",
-      "compare two loans that charge interest at different times",
+      "compare two loans that compound interest on different schedules",
+      "find what a payment is really worth after inflation",
     ],
   },
   costs: {
@@ -854,6 +873,8 @@ export default {
     goals: [
       "choose between two machines with different prices, costs and lives",
       "find a project's rate of return and say whether to accept it",
+      "find how many units must be sold to break even",
+      "judge a public project by its benefits and costs",
       "show which guess changes the decision the most",
     ],
   },
@@ -873,7 +894,6 @@ export default {
     ],
     goals: [
       "use a code of ethics to judge a real case",
-      "recognize a conflict of interest and say what to do about it",
       "explain what an engineer should do when a manager ignores a danger",
     ],
   },
@@ -893,6 +913,7 @@ export default {
     goals: [
       "find which code or standard applies to a design",
       "read a safety data sheet and list the main dangers",
+      "show how several small failures can lead to one large accident",
       "explain why some designs need a licensed engineer's approval",
     ],
   },
@@ -930,6 +951,7 @@ export default {
     goals: [
       "list who is affected by a project, now and later",
       "compare two designs by their life-cycle effects",
+      "plan how a water supply keeps working during a flood",
       "explain your own responsibility when you rely on software",
     ],
   },
@@ -955,6 +977,7 @@ export default {
     goals: [
       "explain a technical result to someone outside your field",
       "write a short report that a busy reader can act on",
+      "give a short talk on technical work and answer questions",
       "agree on roles, deadlines and rules with a new team",
     ],
   },
@@ -994,8 +1017,9 @@ export default {
     ],
     goals: [
       "draw the three main views of a simple part",
-      "read a drawing and describe the part in words",
+      "draw a section view that shows a hidden hole",
       "add dimensions so that someone else could make it",
+      "read a drawing and describe the part in words",
     ],
   },
 } satisfies Record<string, Study>;

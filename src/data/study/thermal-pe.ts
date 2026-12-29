@@ -20,7 +20,7 @@ export default {
     goals: [
       "choose a valve for shut-off, for adjusting flow and for one-way flow",
       "choose a pipe joint and explain why",
-      "explain why a relief valve must never be blocked",
+      "choose a pipe size and wall thickness for a flow and pressure",
     ],
   },
   compressors: {
@@ -38,9 +38,9 @@ export default {
       ["Bleed air", "air taken from the middle of a gas turbine's compressor", "thermal-pe 2D bleed air"],
     ],
     goals: [
-      "calculate the power to compress a gas",
-      "show how much an intercooler saves",
       "choose a compressor type for a pressure and flow",
+      "find the power to compress a gas and what an intercooler saves",
+      "draw how air moves through a compressor blade row and find the work done",
       "explain what surge is and how to avoid it",
     ],
   },
@@ -57,9 +57,8 @@ export default {
       ["Backpressure and condensing turbines", "exhaust steam used for heat, or turned to water", "doesteam Backpressure turbines; Condensing turbines"],
     ],
     goals: [
-      "find turbine power from the inlet and outlet states",
       "find the net power of a gas turbine with real losses",
-      "explain what the fixed and moving blades do",
+      "find the work of one turbine stage from the change in swirl",
       "decide when a backpressure turbine makes sense",
     ],
   },
@@ -75,10 +74,8 @@ export default {
       ["Pumped storage", "pumping water uphill when power is cheap", "usbr Pumped Storage"],
     ],
     goals: [
-      "estimate the power of a dam from its height and flow",
-      "choose an impulse or a reaction turbine for a site",
+      "estimate the power of a dam and choose its turbine type",
       "estimate a wind turbine's power at two wind speeds",
-      "explain why pumped storage gives back less than it uses",
     ],
   },
   boilers: {
@@ -97,10 +94,10 @@ export default {
       ["Heat recovery steam generator", "making steam from hot exhaust", "doesteam Heat recovery steam generators"],
     ],
     goals: [
-      "calculate a boiler's efficiency and fuel use",
-      "name the main losses and one way to cut each",
       "choose between a firetube and a watertube boiler",
+      "calculate a boiler's efficiency and fuel use",
       "estimate the steam that hot exhaust can make",
+      "find a boiler's main heat losses and choose a way to cut them",
     ],
   },
   condensers: {
@@ -114,8 +111,7 @@ export default {
       ["Tube materials", "good heat flow, and no corrosion", "thermal-pe 3C materials"],
     ],
     goals: [
-      "find the cooling water a condenser needs",
-      "find the tube area from the duty and temperatures",
+      "find the cooling water flow and tube area a steam condenser needs",
       "explain why a plant makes less power in summer",
     ],
   },
@@ -134,10 +130,9 @@ export default {
       ["Engine heat loss", "heat carried away by coolant and exhaust", "m261 Engine heat transfer"],
     ],
     goals: [
-      "find engine power from torque and speed",
-      "calculate fuel use for a given power",
-      "compare gasoline and diesel combustion",
-      "explain how a turbocharger raises power",
+      "find an engine's power and fuel use from its torque, speed and efficiency",
+      "explain what causes knock and how to stop it",
+      "choose a way to raise power or lower pollution, and name its cost",
     ],
   },
   steamplant: {

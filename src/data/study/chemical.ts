@@ -14,9 +14,9 @@ export default {
       ["Conversion and excess reactant", "how much reacts and what is left", "himmelblau 4.2 Terminology for Reaction Systems"],
     ],
     goals: [
-      "draw a process and label all known flows",
-      "find unknown flows for a mixer, a splitter or a reactor",
-      "check an answer by adding up the total mass",
+      "label a process drawing and find the unknown flows",
+      "find the flows around a reactor from its conversion",
+      "find how the amount in a tank changes with time",
     ],
   },
   recycle: {
@@ -30,9 +30,7 @@ export default {
       ["Tear stream", "guessing a flow and repeating until it fits", "turton Synthesis of a Process Using a Simulator"],
     ],
     goals: [
-      "solve a process with a recycle loop",
-      "explain why a purge is needed",
-      "explain why recycling raises the flow through a reactor",
+      "solve a process with a recycle loop and a purge",
     ],
   },
   energybalance: {
@@ -50,7 +48,7 @@ export default {
     goals: [
       "find the heating or cooling a unit needs",
       "include the heat of a reaction in a balance",
-      "read enthalpy from tables and charts",
+      "find the pump power a process needs",
     ],
   },
   balances: {
@@ -66,7 +64,8 @@ export default {
     ],
     goals: [
       "solve mass and energy balances for a small process",
-      "set up the equations so that a computer can solve them",
+      "find how long a tank takes to heat up",
+      "find how much water an air stream can still take up",
       "find a mistake from a balance that does not close",
     ],
   },
@@ -87,6 +86,7 @@ export default {
     goals: [
       "read a boiling diagram for a mixture",
       "find the vapor above an ideal mixture",
+      "find how much gas dissolves in a drink under pressure",
       "say when the ideal rule will be wrong",
     ],
   },
@@ -104,7 +104,6 @@ export default {
     goals: [
       "find the highest possible conversion",
       "choose temperature and pressure that give more product",
-      "explain why some reactions stop before everything is used",
     ],
   },
   chemthermo: {
@@ -124,6 +123,7 @@ export default {
       "choose an equation of state for a fluid",
       "find enthalpy and entropy changes for a real gas",
       "choose a mixture model and say why",
+      "find the most work a hot stream could give",
     ],
   },
   organic: {
@@ -145,8 +145,10 @@ export default {
     ],
     goals: [
       "name a simple molecule from its drawing",
-      "predict the product of a common reaction",
+      "tell whether two molecules are the same, isomers or mirror images",
+      "predict the product of a common reaction and draw how the electrons move",
       "plan a short route to make a compound",
+      "identify a simple compound from its spectra",
     ],
   },
   analytical: {
@@ -168,9 +170,11 @@ export default {
       ["Quality control of results", "repeat tests and known samples that catch mistakes", "harvey 15.2 Quality Control"],
     ],
     goals: [
-      "make a calibration curve and use it to find an unknown amount",
+      "use blanks, repeat tests and known samples to check if a measurement is trustworthy",
+      "find an unknown amount with a calibration curve and report its error",
+      "find the amount of a metal in water by titration",
+      "separate a mixture by chromatography and read the peaks",
       "choose a suitable method for a given substance and amount",
-      "report a result with its error and detection limit",
     ],
   },
   biochem: {
@@ -188,9 +192,9 @@ export default {
       ["Metabolic regulation", "how cells turn processes on and off", "shuler 4.5 Metabolic Regulation"],
     ],
     goals: [
-      "follow carbon and energy from sugar to ATP",
+      "match four kinds of large molecule with their jobs in a cell",
       "read an enzyme speed graph",
-      "explain what heat or acid does to a protein",
+      "follow carbon and energy from sugar to ATP",
     ],
   },
   kinetics: {
@@ -211,6 +215,7 @@ export default {
       "find the order and rate constant from data",
       "predict how much is left after some time",
       "estimate the speed at a new temperature",
+      "check whether a proposed set of steps fits the measured rate",
     ],
   },
   catalysis: {
@@ -227,9 +232,9 @@ export default {
       ["Biological catalysts", "enzymes used in industry", "chem 12F biocatalysis"],
     ],
     goals: [
-      "explain why catalysts have so much surface",
       "explain why a catalyst does not change the final balance of a reaction",
       "say which step limits a reaction",
+      "decide whether a pellet is too large for the reactant to reach its center",
       "suggest why a catalyst stopped working",
     ],
   },
@@ -247,8 +252,7 @@ export default {
     ],
     goals: [
       "choose a reactor for a given reaction",
-      "find the volume for a wanted conversion",
-      "compare a stirred tank with a tube",
+      "find the volume of a batch, stirred-tank or tube reactor for a target conversion",
     ],
   },
   rxneng: {
@@ -267,6 +271,7 @@ export default {
     goals: [
       "choose conditions that give more of the wanted product",
       "check whether a reactor can overheat",
+      "find the pressure drop through a bed of catalyst",
       "use tracer data to find poor mixing",
     ],
   },
@@ -287,6 +292,8 @@ export default {
     goals: [
       "read a growth curve from a fermenter",
       "choose batch or continuous operation",
+      "find how much air a tank of cells needs",
+      "say what gets harder when a small tank becomes a large one",
       "plan the steps from broth to pure product",
     ],
   },
@@ -304,7 +311,6 @@ export default {
     goals: [
       "find how fast a gas passes through a thin layer",
       "estimate how long spreading takes",
-      "explain why diffusion is slow over long distances",
     ],
   },
   masstransfer: {
@@ -319,9 +325,9 @@ export default {
       ["Heat and mass transfer together", "evaporation that also cools", "ahtt 11.7 Simultaneous heat and mass transfer at low rates"],
     ],
     goals: [
-      "find a transfer rate from a coefficient",
+      "estimate a mass transfer coefficient from a correlation and calculate the transfer rate",
       "say which side holds back the transfer",
-      "suggest two ways to speed it up",
+      "find how much air cools when water evaporates into it",
     ],
   },
   distillation: {
@@ -347,7 +353,7 @@ export default {
     ],
     goals: [
       "find the number of stages for a two-liquid mixture with the McCabe-Thiele method",
-      "calculate how much product leaves the top and the bottom",
+      "find the diameter and height a column needs",
       "explain what happens to cost and purity when the reflux ratio goes up",
       "say when normal distillation cannot separate a mixture",
     ],
@@ -366,9 +372,9 @@ export default {
       ["Triangle diagrams", "graphs for three substances", "matsoukas 8.7 Ternary Systems"],
     ],
     goals: [
-      "find the liquid flow needed to clean a gas",
-      "count the stages on a graph",
+      "find the liquid flow and the number of stages needed to clean a gas",
       "choose between absorption, stripping and extraction",
+      "find how much solvent an extraction needs",
     ],
   },
   separations: {
@@ -384,9 +390,9 @@ export default {
       ["Separation simulation", "testing columns on a computer", "turton Advanced Topics Using Steady-State Simulators"],
     ],
     goals: [
-      "suggest two ways to separate a given mixture",
-      "compare them by energy, purity and cost",
+      "suggest two ways to separate a mixture and compare energy, purity and cost",
       "put several separation steps in a good order",
+      "size a membrane or filter for a given flow",
     ],
   },
   drying: {
@@ -400,8 +406,8 @@ export default {
       ["Energy for drying", "heat needed to turn water into vapor", "himmelblau 10.3 Applications of the Humidity Chart"],
     ],
     goals: [
-      "find the water removed and the air needed",
-      "explain why drying slows down near the end",
+      "find the air flow and heat needed to dry a batch of wet solid",
+      "find how long a wet solid takes to dry, and explain why drying slows down",
       "choose between evaporation and drying for a wet product",
     ],
   },
@@ -420,6 +426,7 @@ export default {
     ],
     goals: [
       "read a particle size graph",
+      "find the air speed that lifts a bed of particles",
       "choose a way to move a powder",
       "explain why a hopper can block",
     ],
@@ -442,7 +449,7 @@ export default {
     goals: [
       "choose an impeller for a thin liquid and for a thick one",
       "calculate the motor power for a stirred tank",
-      "explain why a mix that works in the lab may fail in a large tank",
+      "choose what to keep constant when scaling up a stirred tank and explain the trade-off",
     ],
   },
   pfd: {
@@ -457,9 +464,9 @@ export default {
       ["Instrument tags", "letters that name each sensor and controller", "woolf 4.2 Piping and Instrumentation Diagram Standard Notation"],
     ],
     goals: [
-      "read a process drawing and explain the plant",
       "draw a simple diagram from a description",
-      "find the main control loops on a drawing",
+      "read a detailed piping drawing and find the valves and control loops",
+      "follow one chemical through a plant on its drawings",
     ],
   },
   processdesign: {
@@ -480,9 +487,11 @@ export default {
       ["Plant layout and siting", "where to build, and how far apart to place units, people and dangerous materials", "hselay General principles"],
     ],
     goals: [
-      "choose equipment and estimate its cost",
       "compare two process routes",
+      "size the main equipment and estimate its cost",
       "suggest where a plant can save heat",
+      "say whether a plant will earn back its cost",
+      "place the units of a plant so that danger stays away from people",
     ],
   },
   processcontrol: {
@@ -502,6 +511,7 @@ export default {
     ],
     goals: [
       "choose what to measure and what to adjust",
+      "find a process's gain and delay from a step test",
       "pick a control strategy for a heater or reactor",
       "choose the alarms and automatic stops that a tank needs",
     ],
@@ -520,6 +530,7 @@ export default {
     goals: [
       "run a small HAZOP on one pipe",
       "draw a simple fault tree",
+      "follow what could happen after a pipe breaks with an event tree",
       "say whether there are enough safeguards",
     ],
   },
@@ -542,8 +553,9 @@ export default {
       ["Lessons from accidents", "what past disasters teach", "crowl Case Histories"],
     ],
     goals: [
-      "explain what caused a famous accident",
-      "choose protection for a tank or reactor",
+      "estimate how far a gas leak could travel",
+      "decide whether a mixture of gas and air can burn",
+      "choose and size a pressure relief system for a reactor that may run away",
       "suggest a safer material or condition",
     ],
   },
@@ -565,6 +577,7 @@ export default {
     ],
     goals: [
       "write a start-up procedure for a pump and a tank",
+      "list the safety checks needed for a permit to weld on a plant pipe",
       "choose a maintenance strategy for a critical compressor",
       "find the likely cause when a column's product is no longer pure",
     ],

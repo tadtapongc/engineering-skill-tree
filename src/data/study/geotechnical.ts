@@ -15,8 +15,7 @@ export default {
     ],
     goals: [
       "list what old records can tell you about a site",
-      "plan borings for a small building",
-      "explain which risk each boring checks",
+      "plan the borings for a small building and say which risk each one checks",
     ],
   },
   drilling: {
@@ -36,7 +35,7 @@ export default {
     ],
     goals: [
       "choose a drilling method for a given ground",
-      "read a boring log",
+      "write and read a boring log",
       "explain which samples can be used for strength tests",
     ],
   },
@@ -70,9 +69,7 @@ export default {
       ["Rock mass rating", "adding scores into one class", "geotechnical 1G rock mass rating systems"],
     ],
     goals: [
-      "calculate rock quality from a core box",
-      "rate a rock mass from field data",
-      "explain why strong rock can still fail",
+      "measure rock quality from a core box and rate the rock mass",
     ],
   },
   corrosive: {
@@ -87,9 +84,9 @@ export default {
       ["Electrical grounding of sites", "why soil type matters for safe grounding", "geotechnical 2B electrical"],
     ],
     goals: [
-      "name the tests for a soil that may attack steel",
+      "decide from soil tests whether the soil will attack steel or concrete",
       "choose protection for a buried pipe",
-      "explain how water changes heat flow in soil",
+      "explain why a buried power cable runs hotter in dry soil",
     ],
   },
   problem: {
@@ -105,8 +102,7 @@ export default {
       ["Foundation choices", "going deeper, making it stiffer, or changing the soil", "codutof Foundations on Expansive Soils; Foundations on Collapsible Soils"],
     ],
     goals: [
-      "match a warning sign with a problem soil",
-      "choose a test that proves the problem",
+      "match a warning sign with a problem soil and choose a test that proves it",
       "suggest a foundation for swelling clay",
     ],
   },
@@ -126,8 +122,8 @@ export default {
     ],
     goals: [
       "draw a compaction curve and find the target",
-      "decide whether a layer passes",
       "choose a roller and a layer thickness",
+      "decide whether a layer passes",
     ],
   },
   seepage: {
@@ -148,7 +144,8 @@ export default {
     goals: [
       "calculate flow and uplift under a structure",
       "check whether the bottom of a hole is safe",
-      "explain how lowering the water can harm the buildings nearby",
+      "choose a filter or drain that lets water out and keeps the soil in",
+      "plan how to lower the water without harming the buildings nearby",
     ],
   },
   instrument: {
@@ -200,7 +197,7 @@ export default {
     ],
     goals: [
       "calculate the safety against liquefaction",
-      "name the damage it could cause at a site",
+      "estimate how far the ground sinks and spreads after liquefaction",
       "check a slope with an earthquake force",
     ],
   },
@@ -218,9 +215,8 @@ export default {
       ["Deep densification", "shaking or dropping weights on loose sand", "codutof Ground Improvement"],
     ],
     goals: [
-      "choose a method for soft clay and one for loose sand",
-      "explain how wick drains save time",
-      "explain how stone columns help weak ground",
+      "choose a method for soft clay and one for loose sand, and give reasons",
+      "estimate how much time wick drains save",
     ],
   },
   geosyn: {
@@ -237,9 +233,8 @@ export default {
       ["Long-term strength", "strength left after damage and many years", "geotechnical 5B strength"],
     ],
     goals: [
-      "choose a product for each job",
-      "find the length and spacing of layers in a wall",
-      "check a reinforced wall for sliding",
+      "choose a geotextile, geogrid or geomembrane for a site job",
+      "size the layers of a reinforced wall and check it for sliding",
     ],
   },
   dams: {
@@ -256,7 +251,7 @@ export default {
       ["Slope protection", "rock or grass against waves and rain", "geotechnical 3D scour protection measures"],
     ],
     goals: [
-      "draw the safe path of water through a dam",
+      "draw the core, filter and drain of an earth dam and the path of the water",
       "check a bank after the river falls quickly",
       "name warning signs during an inspection",
     ],
@@ -276,7 +271,7 @@ export default {
     goals: [
       "tell which failure type a slope allows",
       "calculate the safety of a sliding block",
-      "choose protection for a road below a cliff",
+      "choose a way to hold a loose slope or protect the road below",
     ],
   },
   excsupport: {
@@ -295,6 +290,7 @@ export default {
       "choose a wall for wet sand beside a street",
       "find the depth and strut forces for a simple wall",
       "check that the floor of the hole is safe",
+      "estimate how much the ground beside the hole will move",
     ],
   },
   anchors: {
@@ -311,7 +307,7 @@ export default {
     ],
     goals: [
       "find the length of an anchor",
-      "explain how a nail and an anchor differ",
+      "choose between nails and anchors for a wall",
       "decide whether an anchor passes its test",
     ],
   },
@@ -328,7 +324,7 @@ export default {
       ["Watching the building", "measuring movement during the work", "water 12D Impact of construction on adjacent facilities"],
     ],
     goals: [
-      "decide whether a dig can affect a building",
+      "decide whether a dig can affect a building and set the movement you will allow",
       "choose a way to support an old footing",
       "plan the order of work and the checks",
     ],
@@ -346,9 +342,9 @@ export default {
       ["Trench settlement", "why streets sink over old trenches", "coduto 6.9 Deep Fills"],
     ],
     goals: [
-      "draw a trench with bedding and backfill",
-      "explain what a flexible pipe needs from soil",
       "choose between a trench and drilling",
+      "draw a trench with bedding and backfill",
+      "check that a buried pipe can carry the soil and traffic above it",
     ],
   },
   deepfound: {
@@ -373,10 +369,11 @@ export default {
       ["Pile groups", "piles close together, which may hold less and sink more than separate piles", "codutof Group Effects. Settlement"],
     ],
     goals: [
-      "calculate how much load one pile can carry in layered soil",
       "choose a pile type for a given soil and site",
+      "calculate how much load one pile can carry in layered soil",
       "explain why a group of piles sinks more than a single pile with the same load on each",
       "say when sinking soil adds load to a pile",
+      "find how far a pile bends under a sideways load",
     ],
   },
   pileinstall: {
@@ -394,7 +391,7 @@ export default {
     ],
     goals: [
       "choose a method for a site beside a hospital",
-      "read a pile driving record",
+      "read a driving record and decide when to stop the hammer",
       "name problems that can occur in a drilled shaft",
     ],
   },
@@ -412,8 +409,8 @@ export default {
     ],
     goals: [
       "find the capacity from a load test graph",
-      "choose a test for strength and one for damage",
-      "explain what to do with a bad pile",
+      "read an integrity test and find where a pile is damaged",
+      "choose a test for a pile's strength and one for damage",
     ],
   },
 } satisfies Record<string, Study>;

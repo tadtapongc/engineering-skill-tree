@@ -18,9 +18,11 @@ export default {
       ["Flowcharts and pseudocode", "planning steps before writing real code", "mech 1F flowcharts"],
     ],
     goals: [
+      "use conditions to handle every case of a simple rule, such as ticket prices by age",
       "write a loop that finds the largest number in a list",
       "split a long program into small functions",
       "follow a recursive function by hand and write down each call",
+      "stop bad input from crashing a program",
     ],
   },
   proglang: {
@@ -39,8 +41,10 @@ export default {
       ["Pipes", "sending the output of one command into the next", "cs2023 FPL-Scripting 2 Piping"],
     ],
     goals: [
+      "explain how the same code runs in a compiled and an interpreted language",
+      "say which type errors are found before a program runs",
       "rewrite a loop that changes a variable as a function that changes nothing outside itself",
-      "compare a compiled and an interpreted language for one job",
+      "write a program that reacts to a button click",
       "write a shell script that joins two commands with a pipe",
     ],
   },
@@ -65,9 +69,9 @@ export default {
       ["Traversal", "visiting every item in a set order", "swebok 16.3 traversal"],
     ],
     goals: [
-      "add, find and remove items in a list, a hash table and a tree",
-      "choose a structure for a task and explain why it fits",
       "write a stack, a queue and a binary search tree yourself",
+      "choose a structure for a task and explain why it fits",
+      "store a network as a graph and visit every point in it",
     ],
   },
   complexity: {
@@ -83,8 +87,8 @@ export default {
     ],
     goals: [
       "find the big-O of a simple loop",
+      "estimate how much extra memory a method needs",
       "choose the faster of two methods for a million items",
-      "explain why a method that works for ten items may fail for a million",
     ],
   },
   algorithms: {
@@ -104,6 +108,8 @@ export default {
       "write a binary search and explain why it is fast",
       "choose a sorting method for a given kind of data",
       "find the shortest route in a small network by hand",
+      "solve a problem with dynamic programming and explain what is stored",
+      "show why an algorithm always gives the right answer",
     ],
   },
   databases: {
@@ -125,6 +131,7 @@ export default {
     goals: [
       "design tables for a small shop without storing anything twice",
       "write a query that joins two tables",
+      "make a slow search fast with an index",
       "explain what could go wrong when two people change the same row",
     ],
   },
@@ -147,6 +154,7 @@ export default {
       "explain what happens when you start a program",
       "compare two scheduling methods on a small example",
       "explain how a computer can run programs larger than its memory",
+      "explain how the system stops one program from reading the memory of another",
     ],
   },
   concurrency: {
@@ -166,6 +174,7 @@ export default {
     goals: [
       "find a race condition in a short program and fix it",
       "explain how two threads can block each other forever",
+      "pass work between two threads through a shared queue",
       "decide whether a task will gain from more threads",
     ],
   },
@@ -187,6 +196,7 @@ export default {
     ],
     goals: [
       "follow a web request through each layer",
+      "find the path of a packet between two networks from their addresses",
       "choose TCP or UDP for a task and explain why",
       "find where a simple connection problem begins",
     ],
@@ -211,6 +221,8 @@ export default {
     goals: [
       "draw a small network and place its protections",
       "explain what a secure connection hides and what it proves",
+      "show that a file has not been changed, with a hash and a signature",
+      "scan a test network you may use and explain each open port",
       "list the first steps after a system has been attacked",
     ],
   },
@@ -230,9 +242,10 @@ export default {
       ["Baseline", "an approved version that changes only through change control", "swebok 8.2.3 Baseline Identification"],
     ],
     goals: [
-      "save a change with a clear message",
       "make a branch, change it and merge it back",
       "solve a conflict between two edits of the same line",
+      "find the change that broke a program and undo it",
+      "share work through a remote repository and mark a release",
     ],
   },
   unittest: {
@@ -250,8 +263,9 @@ export default {
     ],
     goals: [
       "write tests for a function, including its edge cases",
-      "explain why full coverage does not prove code is correct",
+      "test code that needs a database without using a real one",
       "use a failing test to find and fix an error",
+      "explain why full coverage does not prove code is correct",
     ],
   },
   testing: {
@@ -275,6 +289,7 @@ export default {
     ],
     goals: [
       "plan tests for a small app at each level",
+      "design tests from a written rule with a decision table",
       "write a bug report that someone else can follow",
       "choose which tests to run first when time is short",
     ],
@@ -298,6 +313,7 @@ export default {
     goals: [
       "interview someone and write down what they need",
       "rewrite a vague wish so that it can be tested",
+      "settle two needs that conflict",
       "choose what to leave out when there is too little time",
     ],
   },
@@ -319,8 +335,8 @@ export default {
     ],
     goals: [
       "review a screen and list its problems with reasons",
+      "check that a page can be used without a mouse",
       "run a small test with a few people and note where they get stuck",
-      "rewrite an error message so that it helps the user",
     ],
   },
   modeling: {
@@ -338,9 +354,9 @@ export default {
       ["Prototypes", "quick trial versions that answer a question", "swebok 11.4.3 Prototyping Methods"],
     ],
     goals: [
-      "draw the main parts of an app and their links",
+      "draw the things in a system and their relations in a class diagram",
+      "draw the states of an order and what moves it between them",
       "draw the messages behind one user action",
-      "find something a model leaves out",
     ],
   },
   patterns: {
@@ -359,6 +375,7 @@ export default {
     ],
     goals: [
       "point to code that depends on too many other parts",
+      "replace a long chain of type checks with polymorphism",
       "recognize a common pattern in real code",
       "improve a messy function without changing its result",
     ],
@@ -381,8 +398,9 @@ export default {
     ],
     goals: [
       "split a small system into parts and describe each one's job",
-      "compare two designs and defend one of them",
       "design a simple API and show how it is used",
+      "plan what the rest of a system does when one part fails",
+      "compare two designs and defend one of them",
     ],
   },
   architecture: {
@@ -401,9 +419,10 @@ export default {
       ["Distributed systems", "parts on different machines that work as one", "swebok 3.3.4 Distribution of Components"],
     ],
     goals: [
-      "draw the architecture of a small web service",
+      "choose and draw an architecture for a small web service, and give reasons",
       "explain what a design gains and what it gives up",
       "suggest what to change when users grow a hundred times",
+      "test an architecture on paper against three real situations",
     ],
   },
   codequality: {
@@ -422,6 +441,7 @@ export default {
     goals: [
       "review a small change and give useful comments",
       "rewrite unclear code so that a beginner can read it",
+      "run an analysis tool on code and decide which warnings matter",
       "decide when to pay back a shortcut",
     ],
   },
@@ -440,7 +460,7 @@ export default {
     goals: [
       "set up a simple pipeline that builds and tests a project",
       "find why a build failed from its log",
-      "explain the difference between delivery and deployment",
+      "update an outside library safely",
     ],
   },
   operations: {
@@ -459,9 +479,11 @@ export default {
       ["Disaster recovery", "plans and copies for the worst day", "swebok 6.2.5 Disaster Recovery"],
     ],
     goals: [
+      "package an app in a container and run it on another machine",
       "deploy a small app and undo a bad release",
       "choose what to measure and when to send an alert",
-      "write a short report after a failure without blaming anyone",
+      "restore a failed service and find the root cause of the outage",
+      "plan how to recover after a whole data center is lost",
     ],
   },
   maintenance: {
@@ -480,6 +502,7 @@ export default {
       "find and fix a bug in code you did not write",
       "list what a change could affect before you make it",
       "decide whether to repair, rebuild or replace a system",
+      "switch off an old system without losing its data",
     ],
   },
   lifecycle: {
@@ -498,7 +521,7 @@ export default {
     goals: [
       "choose a way of working for a given project and explain why",
       "plan two weeks of work for a small team",
-      "explain when a detailed plan is better than quick changes",
+      "find one thing to improve from the last two weeks of work, and check that it helped",
     ],
   },
   softsecurity: {
@@ -519,8 +542,10 @@ export default {
       ["Security logging", "recording events so attacks can be seen", "owasp Security Logging and Alerting Failures"],
     ],
     goals: [
-      "find the injection problem in a short piece of code",
       "list the main threats to a login page",
+      "find the injection problem in a short piece of code",
+      "let each user see only their own data",
+      "find an outside library with a known weakness",
       "decide which security problem to fix first",
     ],
   },
@@ -543,9 +568,11 @@ export default {
       ["Bias and fairness", "unfair results, often caused by unfair or missing data", "oxds 8.2 Ethics in Data Analysis and Modeling"],
     ],
     goals: [
-      "train a simple model and test it on data it has not seen",
+      "clean and scale a data set, train a model and test it on unseen data",
       "explain why high training accuracy can be bad news",
       "choose a measure that fits the cost of each kind of mistake",
+      "group customers without known answers and describe each group",
+      "train a small neural network to recognize handwritten digits",
     ],
   },
   ai: {
@@ -567,9 +594,12 @@ export default {
       ["Limits and ethics of AI", "what AI does badly, and the harm it can do", "aima 27 Philosophy, Ethics, and Safety of AI"],
     ],
     goals: [
-      "describe a problem as states, actions and a goal",
       "write a search that uses a heuristic to find a route",
+      "draw a new conclusion from stored facts and rules",
+      "update a belief after uncertain evidence",
+      "train an agent to finish a simple game from rewards",
       "choose between rules, search and learning for a given task",
+      "name a harm an AI system could cause and a way to lower it",
     ],
   },
   construct: {
@@ -592,8 +622,8 @@ export default {
     ],
     goals: [
       "find a mistake in a program you did not write",
-      "measure a slow program and make its slowest part faster",
       "protect a function against bad input",
+      "measure a slow program and make its slowest part faster",
     ],
   },
   theory: {
@@ -620,7 +650,10 @@ export default {
     goals: [
       "draw a finite automaton that accepts a given pattern",
       "write a regular expression for a simple email or date format",
+      "write a grammar for correctly nested brackets",
+      "prove that a simple pattern needs more than a finite automaton",
       "explain why some problems can never be solved by a program",
+      "use a reduction to show that a problem is NP-complete",
     ],
   },
 } satisfies Record<string, Study>;

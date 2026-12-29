@@ -18,9 +18,8 @@ export default {
       ["Process and instrument suitability", "matching the wetted parts to the fluid, pressure and temperature", "liii 19.7 Process/instrument suitability"],
     ],
     goals: [
-      "compare two data sheets and choose the better instrument for a job",
+      "choose an instrument, its wetted materials and its range for a dirty or corrosive job from data sheets",
       "find the type of error from a table of test readings",
-      "explain why a sensor that works in water may fail in slurry",
     ],
   },
   pressuremeas: {
@@ -41,9 +40,9 @@ export default {
       ["Height to volume", "turning a level into an amount, for vertical, horizontal and round tanks", "control-pe 1J height to volume in cylindrical or sphere"],
     ],
     goals: [
+      "choose a pressure sensor for a hot or dirty fluid",
       "calculate the range of a level transmitter on a closed tank",
       "choose a level sensor for a foaming or dirty liquid",
-      "say how a change in liquid density affects the level reading",
     ],
   },
   flowmeter: {
@@ -65,9 +64,9 @@ export default {
       ["Pressure and temperature compensation", "correcting a gas reading when its density changes", "control-pe 1H pressure-temperature compensation"],
     ],
     goals: [
+      "choose a flow meter for a given fluid and pipe",
       "find the flow through an orifice from its pressure difference",
       "change a gas flow from standard to actual conditions",
-      "explain why a magnetic meter cannot measure oil",
     ],
   },
   tempmeas: {
@@ -87,7 +86,7 @@ export default {
     goals: [
       "choose between an RTD and a thermocouple",
       "turn a thermocouple voltage into a temperature with a table",
-      "explain how fast flow can break a thermowell",
+      "choose a thermowell that will not break in fast flow",
     ],
   },
   analyzers: {
@@ -105,8 +104,8 @@ export default {
     ],
     goals: [
       "choose an analyzer for a given liquid or gas",
+      "sketch a sample system that brings a clean sample to the analyzer",
       "estimate the delay of a long sample line",
-      "list what can make a good analyzer give a wrong result",
     ],
   },
   firegas: {
@@ -123,8 +122,7 @@ export default {
     ],
     goals: [
       "choose detectors for a natural gas compressor building",
-      "say where to place a detector for a gas heavier than air",
-      "explain why no single detector sees every leak or fire",
+      "choose where to place detectors from the wind and the weight of the gas",
     ],
   },
   machmon: {
@@ -142,8 +140,7 @@ export default {
     ],
     goals: [
       "choose the sensors for a large compressor",
-      "explain the difference between an alarm limit and a stop limit",
-      "say which sensor would show a worn thrust bearing",
+      "explain the difference between an alarm limit and a stop limit on a monitoring rack",
     ],
   },
   instinstall: {
@@ -200,6 +197,7 @@ export default {
     ],
     goals: [
       "choose the loops for a small distillation column",
+      "decide which valve should control which measurement when two loops disturb each other",
       "design an override that protects a pump from low flow",
       "explain why a level loop and a flow loop need different settings",
     ],
@@ -219,9 +217,10 @@ export default {
       ["Logic troubleshooting", "watching live values to find the condition that is blocking a step", "control-pe 2D diagnosis of unexpected behavior"],
     ],
     goals: [
-      "draw a step chart for filling, heating and emptying a tank",
       "read a ladder program and say when its output turns on",
+      "draw a step chart for filling, heating and emptying a tank",
       "decide what the program must do if a valve does not open",
+      "find the condition that keeps a sequence stuck at one step",
     ],
   },
   hmi: {
@@ -238,8 +237,8 @@ export default {
       ["Simulator training", "practicing rare upsets before they happen", "hsealarm simulator training"],
     ],
     goals: [
-      "decide whether a message should be an alarm",
-      "give priorities to the alarms of one tank",
+      "decide which messages on a tank should be alarms and give each a priority",
+      "find the alarms that ring too often and stop the cause",
       "improve a crowded operator screen",
     ],
   },
@@ -259,6 +258,7 @@ export default {
     goals: [
       "choose between a DCS and a PLC for a given plant",
       "count the input and output cards for a list of instruments",
+      "decide which parts need a backup when one fails",
       "estimate the heat inside a control cabinet",
     ],
   },
@@ -280,8 +280,9 @@ export default {
       ["Stuxnet", "a real attack that damaged machines through their controllers", "liii 33.1 Stuxnet"],
     ],
     goals: [
+      "list what an attacker could do to a plant and what would physically happen",
       "draw a safer network for a small plant",
-      "explain why a plant may delay an update",
+      "plan how to install a security update without stopping the plant",
       "plan how to restore a controller after an attack",
     ],
   },
@@ -303,7 +304,7 @@ export default {
     goals: [
       "choose a valve type for clean steam and for thick slurry",
       "choose a flow characteristic for a loop",
-      "explain the trade-off between tight shutoff and stem friction",
+      "explain the trade-off between tight stem packing and valve sticking",
     ],
   },
   valvesizing: {
@@ -322,9 +323,8 @@ export default {
       ["Split range", "one controller output shared by two valves", "liii 27.11 Split-ranging"],
     ],
     goals: [
-      "calculate the flow coefficient for a water valve",
+      "find the size of a control valve for a liquid and for a gas",
       "check a valve for flashing and cavitation",
-      "explain why a valve should not normally run almost closed",
     ],
   },
   actuators: {
@@ -345,7 +345,6 @@ export default {
       "choose the failure position for a fuel valve and for a cooling water valve",
       "check that an actuator has enough force to close",
       "choose accessories that make a slow valve faster",
-      "choose a solenoid valve for a small process line",
     ],
   },
   regulators: {
@@ -361,7 +360,6 @@ export default {
     goals: [
       "say when a regulator is a better choice than a control valve",
       "choose a regulator that keeps gas over the liquid in a tank",
-      "explain how the spring setting sets the outlet pressure",
     ],
   },
   reliefdev: {
@@ -382,6 +380,7 @@ export default {
       "choose a relief device for a dirty or corrosive fluid",
       "find the relief case that needs the most flow",
       "calculate a relief area for a simple gas case",
+      "check that the pipes around a relief valve do not make it chatter",
     ],
   },
   loopwiring: {
@@ -437,6 +436,7 @@ export default {
     ],
     goals: [
       "compare 4 to 20 mA, HART and fieldbus for a new unit",
+      "check that a bus segment is within its length and power limits",
       "read a value from a Modbus device",
       "find why one device on a bus does not answer",
     ],
@@ -457,9 +457,9 @@ export default {
       ["Change control for a system", "review, test and record each change", "control-pe 2F management of change"],
     ],
     goals: [
-      "write a loop test sheet for a flow loop",
-      "judge a calibration from its as-found record",
       "say what belongs in a factory test and what must wait for the site",
+      "calibrate a transmitter at five points and record the errors before and after",
+      "write a loop test sheet for a flow loop",
     ],
   },
   siscycle: {
@@ -475,8 +475,7 @@ export default {
     ],
     goals: [
       "put the phases of the life cycle in order",
-      "say which document each phase must hand over",
-      "explain why normal control and safety functions are kept separate",
+      "say which life-cycle phases and documents must be revisited before changing a safety function",
     ],
   },
   lopa: {
@@ -492,8 +491,7 @@ export default {
       ["Tolerable risk", "the target that all layers together must reach", "control-pe 5B Hazard and risk assessment"],
     ],
     goals: [
-      "do a layer of protection analysis for an overfilled tank",
-      "find the safety integrity level that a function needs",
+      "do a layer of protection analysis for an overfilled tank to find the safety integrity level it needs",
       "explain why an alarm and a trip that share one sensor are not independent",
     ],
   },

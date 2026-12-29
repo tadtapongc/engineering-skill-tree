@@ -13,9 +13,8 @@ export default {
       ["Material standards", "tests a pipe must pass before use", "water 3E specification conformance"],
     ],
     goals: [
-      "compare two materials for the same pipeline",
+      "choose a pipe material and pressure class for a buried water main",
       "explain where a metal pipe needs protection",
-      "choose a pressure rating and leave a safety margin",
     ],
   },
   loading: {
@@ -30,9 +29,8 @@ export default {
       ["Tank size and number", "keeping one tank working while another is cleaned", "mihelcic 8.7 Sedimentation"],
     ],
     goals: [
-      "calculate both loadings for a settling tank",
-      "decide which loading limits the design",
-      "choose the number and size of tanks",
+      "find which loading limits a settling tank, and choose the number and size of tanks",
+      "explain how single particles and thick sludge settle differently",
     ],
   },
   flowmeas: {
@@ -48,6 +46,7 @@ export default {
     ],
     goals: [
       "choose a meter for a pipe, a small channel and a river",
+      "find the flow in a pipe from the pressure difference across a meter",
       "calculate the flow over a weir",
       "find the flow of a stream from depth and speed",
     ],
@@ -65,8 +64,8 @@ export default {
       ["Water surface profiles", "the shape of the surface near a dam or a drop", "chin 4.3 Water-Surface Profiles"],
     ],
     goals: [
-      "find the critical depth for a channel",
-      "tell which type of flow you have",
+      "find the critical depth and tell which type of flow you have",
+      "find the two depths on each side of a hydraulic jump",
       "sketch the water surface when the slope changes",
     ],
   },
@@ -82,9 +81,8 @@ export default {
       ["Scour", "the hole that moving water digs in the bed", "chin 5.6 Scour at Bridges"],
     ],
     goals: [
-      "find the depth after a hydraulic jump",
+      "check whether a stilling basin will hold a hydraulic jump, and say what happens when the tailwater is too low",
       "choose a way to protect a pipe outlet",
-      "explain what happens when the tailwater is too low",
     ],
   },
   storms: {
@@ -99,9 +97,8 @@ export default {
       ["Probable maximum storm", "the largest storm that seems possible", "chin 9.2 Rainfall"],
     ],
     goals: [
-      "choose a design storm for a small drain and a large dam",
-      "read rainfall intensity from a curve",
-      "calculate the risk of a flood during a project life",
+      "choose a design storm from the risk of a flood during the project life",
+      "turn a rainfall curve into a storm that changes hour by hour",
     ],
   },
   hydrograph: {
@@ -116,8 +113,8 @@ export default {
       ["Runoff volume", "the area under the graph", "water 7C Hydrograph development"],
     ],
     goals: [
+      "split a river's flow into storm runoff and baseflow",
       "build a storm hydrograph from a unit hydrograph",
-      "find the peak, its time and the total volume",
       "explain how building a town changes the graph",
     ],
   },
@@ -133,9 +130,9 @@ export default {
       ["Station network", "choosing where gauges are most useful", "water 7F stations"],
     ],
     goals: [
-      "read the flow from a stage and a rating curve",
-      "find mistakes in a rainfall record",
       "choose a good place for a river station",
+      "build a rating curve and read the flow from a water level",
+      "find mistakes in a rainfall record",
     ],
   },
   culverts: {
@@ -152,7 +149,7 @@ export default {
     ],
     goals: [
       "size a culvert for a design storm",
-      "check whether water will cover the road",
+      "size the pipes of a simple storm drain system",
       "place inlets along a street",
     ],
   },
@@ -172,7 +169,6 @@ export default {
     goals: [
       "choose a system for a small site",
       "size a rain garden for a given rain",
-      "compare a pond with a rain garden for the same street",
     ],
   },
   erosion: {
@@ -191,7 +187,6 @@ export default {
     goals: [
       "choose controls for a building site",
       "size a channel lining so it stays in place",
-      "explain why a sediment basin needs cleaning",
     ],
   },
   wells: {
@@ -209,9 +204,10 @@ export default {
       ["Saltwater intrusion", "sea water moving in when you pump too much", "chin 15.6 Saltwater Intrusion"],
     ],
     goals: [
-      "calculate how far the water falls at a given distance",
+      "find how far the water falls near a well after a day and after a year",
       "find aquifer properties from test data",
       "choose the distance between two wells",
+      "say when a coastal well will start to pull in salt water",
     ],
   },
   stream: {
@@ -226,8 +222,7 @@ export default {
       ["Critical point", "the place with the lowest oxygen", "mihelcic Dissolved-Oxygen Sag Curve and Critical Distance"],
     ],
     goals: [
-      "calculate the mixed oxygen level below an outlet",
-      "find the lowest oxygen and where it happens",
+      "find the lowest oxygen level below an outlet and where it happens",
       "say how much waste the river can accept",
     ],
   },
@@ -245,9 +240,8 @@ export default {
       ["Water-quality model", "testing the limit on a computer first", "chin 10.7 Water-Quality Models"],
     ],
     goals: [
-      "calculate a load from flow and concentration",
-      "divide a total limit between several sources",
-      "explain why a safety margin is included",
+      "calculate pollutant loads and divide a river's daily limit among its sources",
+      "choose steps to bring a river's pollutant load down to its limit",
     ],
   },
   demandstore: {
@@ -261,8 +255,7 @@ export default {
     ],
     goals: [
       "size a storage tank from an hourly table",
-      "explain why a tank is placed on a hill",
-      "separate daily storage from fire storage in one tank",
+      "choose a tank height that gives enough pressure",
     ],
   },
   coag: {
@@ -277,9 +270,9 @@ export default {
       ["Floc settling", "clumps grow and sink faster on the way down", "mihelcic 8.7.3 Other Types of Settling"],
     ],
     goals: [
-      "choose a dose from jar test results",
-      "calculate mixing time and power",
       "explain why cloudy water stays cloudy without chemicals",
+      "use a jar test to choose the chemical dose and pH",
+      "calculate the mixing time and power for a flocculation tank",
     ],
   },
   membrane: {
@@ -296,8 +289,8 @@ export default {
     ],
     goals: [
       "choose a membrane for a given pollutant",
-      "calculate the membrane area you need",
-      "explain why pressure rises as a membrane gets dirty",
+      "find the membrane area and pressure a plant needs",
+      "find why a membrane gives less water and choose a way to clean it",
     ],
   },
   dbp: {
@@ -313,9 +306,8 @@ export default {
       ["Safety balance", "never weakening germ control to reduce byproducts", "mit185 Disinfection"],
     ],
     goals: [
-      "name ways to lower byproducts",
-      "compare two disinfectants for one plant",
-      "check test results against the limits",
+      "explain which byproducts chlorine and ozone form, and why",
+      "change a plant so that byproducts fall and germs are still killed",
     ],
   },
   advtreat: {
@@ -333,7 +325,6 @@ export default {
     goals: [
       "choose an extra step for a given pollutant",
       "estimate how long a carbon bed will last",
-      "compare ozone, ultraviolet light and carbon for one water supply",
     ],
   },
   sewers: {
@@ -353,7 +344,6 @@ export default {
     goals: [
       "size a gravity sewer and check its speed",
       "choose pump and wet well sizes",
-      "find where rainwater enters a sewer",
     ],
   },
   nutrient: {
@@ -370,7 +360,6 @@ export default {
     ],
     goals: [
       "draw a tank order that removes nitrogen",
-      "explain which bacteria need oxygen",
       "compare biological and chemical phosphorus removal",
     ],
   },

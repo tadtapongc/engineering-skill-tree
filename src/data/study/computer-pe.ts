@@ -16,9 +16,10 @@ export default {
       ["Unicode", "a number for each letter and symbol of most writing systems; UTF-8 and UTF-16 store it in bytes", "computer-pe 1B Character representation"],
     ],
     goals: [
-      "store a negative number in eight bits",
-      "read a floating-point number from its bits",
-      "explain why 0.1 plus 0.2 may not equal 0.3",
+      "store a negative number in eight bits and tell when a sum overflows",
+      "choose a fixed-point scale for a sensor reading",
+      "read a floating-point number from its bits and explain why 0.1 plus 0.2 may not equal 0.3",
+      "turn a short text into UTF-8 bytes",
     ],
   },
   errorcodes: {
@@ -37,9 +38,9 @@ export default {
       ["Error-correcting memory", "memory that repairs its own single-bit errors", "weste 12.8.2 Error Correcting Codes (ECC)"],
     ],
     goals: [
-      "find and repair one wrong bit with a simple code",
       "choose between a parity bit, a checksum and a CRC",
-      "explain why position sensors often use Gray code",
+      "find and repair one wrong bit with a simple code",
+      "find how many wrong bits a code can detect and repair",
     ],
   },
   compression: {
@@ -56,9 +57,10 @@ export default {
       ["Image and video formats", "how JPEG and MPEG join these ideas", "ble 8.1 JPEG; 8.2 MPEG"],
     ],
     goals: [
-      "build a Huffman code for a short text",
-      "calculate the entropy and compare it with your code",
+      "build a Huffman code for a short text and compare its average length with the entropy",
+      "shrink a list with many repeats using run-length or dictionary coding",
       "choose lossless or lossy for a photo and for a program",
+      "explain where a JPEG photo loses detail",
     ],
   },
   compperf: {
@@ -77,8 +79,9 @@ export default {
     ],
     goals: [
       "compare two processors with the performance equation",
-      "use Amdahl's law to find the best possible speedup",
       "find the part of a program that uses the most time before changing it",
+      "use Amdahl's law to find the best possible speedup",
+      "choose a server for a job from its benchmarks and power use",
     ],
   },
   processor: {
@@ -100,6 +103,7 @@ export default {
     goals: [
       "find the hazards in a short list of instructions",
       "calculate the time lost to wrong branch guesses",
+      "explain how a processor finishes more than one instruction in each clock cycle",
       "choose a processor type for video, for a sensor and for a server",
     ],
   },
@@ -121,6 +125,7 @@ export default {
     goals: [
       "draw a CMOS NAND gate with transistors",
       "check that one chip can drive another safely",
+      "find how much slower a gate gets when it drives more inputs",
       "estimate how power changes when voltage is lowered",
     ],
   },
@@ -140,7 +145,7 @@ export default {
     goals: [
       "choose a memory type for a cache, a phone and a boot program",
       "read the access time from a timing diagram",
-      "explain why DRAM needs refresh and SRAM does not",
+      "estimate how long a flash chip lasts at a given write rate",
     ],
   },
   memsystems: {
@@ -159,8 +164,9 @@ export default {
     ],
     goals: [
       "calculate the average access time of a two-level cache",
-      "choose a RAID level for a small company",
+      "choose a cache layout for a program from how it reads memory",
       "design a memory from smaller chips",
+      "choose a RAID level for a small company",
     ],
   },
   interfaces: {
@@ -181,6 +187,7 @@ export default {
       "choose between UART, SPI, I2C and CAN for a project",
       "read an I2C message from a picture of its two signals",
       "connect a 5-volt sensor to a 3.3-volt chip safely",
+      "move data from a sensor to memory without using the processor",
     ],
   },
   parallel: {
@@ -203,8 +210,8 @@ export default {
     ],
     goals: [
       "split a large calculation among several computers",
-      "choose a cloud service model for a small team",
       "calculate the availability of two servers when either one is enough",
+      "choose a cloud service model for a small team",
     ],
   },
   rtos: {
@@ -222,9 +229,10 @@ export default {
       ["Messages between tasks", "queues that pass data safely", "computer-pe 3B Real-time operating systems"],
     ],
     goals: [
+      "decide whether a project needs a real-time system",
       "check if a set of tasks can meet all deadlines",
       "find a priority inversion and suggest a fix",
-      "decide whether a project needs a real-time system",
+      "pass data between two tasks without losing any",
     ],
   },
   virtualization: {
@@ -243,7 +251,7 @@ export default {
     ],
     goals: [
       "choose between a virtual machine and a container",
-      "describe the steps from an image to a running container",
+      "build a container image, store it and run it with a memory limit",
       "list two security risks of containers",
     ],
   },
@@ -263,7 +271,7 @@ export default {
     ],
     goals: [
       "list the steps a computer takes when it starts",
-      "explain the difference between an interrupt and an exception",
+      "trace how a processor uses its vector table to handle an exception or a nested interrupt",
       "plan a firmware update that cannot leave a dead device",
     ],
   },
@@ -286,7 +294,7 @@ export default {
     goals: [
       "find the line that crashes a program from its stack trace",
       "use a watchpoint to find who changes a variable",
-      "choose between a debugger, a trace and an emulator",
+      "find a bug that disappears when you stop the program",
     ],
   },
   safetycritical: {
@@ -305,8 +313,9 @@ export default {
       ["Independent verification", "a separate team checks the work", "nasasw 5.4 Independent Verification and Validation"],
     ],
     goals: [
-      "list the software dangers of an infusion pump",
+      "list the dangers of an infusion pump and rank their risk",
       "choose a safe state for a train door controller",
+      "choose where to add a backup and a vote in a control system",
       "trace one danger from analysis to test",
     ],
   },
@@ -326,7 +335,7 @@ export default {
       ["Crossing between clocks", "moving data between two parts with different clocks", "weste 10.6.3 Communicating Between Asynchronous Clock Domains"],
     ],
     goals: [
-      "calculate the fastest clock for a small circuit",
+      "calculate the fastest safe clock for a small circuit including clock skew and jitter",
       "find a hold time problem and suggest a fix",
       "add a safe path for a button signal",
     ],
@@ -349,7 +358,7 @@ export default {
     goals: [
       "choose a signaling standard for a display cable",
       "place a termination resistor correctly",
-      "judge a link from its eye diagram",
+      "judge a link from its eye diagram and choose a fix when it fails",
     ],
   },
   chipdesign: {
@@ -369,7 +378,7 @@ export default {
     goals: [
       "choose between an FPGA and a custom chip from the number of units",
       "list the steps from hardware code to a finished layout",
-      "explain why a larger chip costs much more",
+      "find the cost of one good chip from the wafer cost, chip area and defects",
     ],
   },
   dft: {
@@ -388,8 +397,8 @@ export default {
     ],
     goals: [
       "find a test for one stuck wire in a small circuit",
-      "explain what a scan chain adds and what it costs",
       "calculate fault coverage from a list of faults",
+      "add a scan chain to a small circuit and say what it costs",
     ],
   },
   hdlverify: {
@@ -407,9 +416,9 @@ export default {
       ["Testing on real hardware", "checking the first chips with instruments", "weste 15.4 Silicon Debug Principles"],
     ],
     goals: [
-      "write a testbench for a small counter",
-      "find what the tests have missed from a coverage report",
+      "write a testbench that checks a small counter by itself",
       "write one assertion for a bus rule",
+      "find what the tests have missed from a coverage report",
     ],
   },
   netdesign: {
@@ -428,8 +437,9 @@ export default {
       ["Testing the design", "building a small copy and measuring it", "computer-pe 7A Network design and testing"],
     ],
     goals: [
-      "draw a network for a school with two buildings",
+      "design a layered network for a two-building school from its traffic needs",
       "divide an address range among four departments",
+      "choose where to put wireless access points from a signal survey",
       "test a new link and compare it with the plan",
     ],
   },

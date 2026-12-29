@@ -18,7 +18,6 @@ export default {
     goals: [
       "train a logistic regression model and explain each weight",
       "compare ridge and lasso on the same data",
-      "show what happens as the penalty grows",
     ],
   },
   traindata: {
@@ -36,7 +35,9 @@ export default {
       ["Data leakage", "an input that secretly contains the answer, or test data used in training", "googleml inadvertently trained on some of your test data"],
     ],
     goals: [
+      "plot a new dataset and find what looks wrong",
       "clean a table with gaps, words and very different scales",
+      "create a new feature from existing columns that improves a model",
       "write labeling rules that two people follow in the same way",
       "find a feature that would not exist at the time of prediction",
     ],
@@ -55,7 +56,7 @@ export default {
     ],
     goals: [
       "calculate the entropy of a fair and an unfair coin",
-      "show that KL divergence changes when you swap the two sides",
+      "calculate the cross-entropy loss of a model's predicted probabilities",
       "choose the most informative question in a guessing game",
     ],
   },
@@ -75,8 +76,9 @@ export default {
     ],
     goals: [
       "choose a model with cross-validation and test it only once",
-      "pick a threshold when a missed case costs more than a false alarm",
       "tell from two error numbers whether a model is too simple or too complex",
+      "pick a threshold when a missed case costs more than a false alarm",
+      "study the wrong answers of a model and choose what to fix next",
     ],
   },
   genclass: {
@@ -93,8 +95,9 @@ export default {
       ["Bayesian parameter learning", "keeping a range of possible values instead of one", "aima 20.2.5 Bayesian parameter learning"],
     ],
     goals: [
-      "build a spam filter by counting words",
       "estimate a rate from data by maximum likelihood",
+      "show how a prior belief changes an estimate from little data",
+      "build a spam filter by counting words",
       "say when a generative model is the better choice",
     ],
   },
@@ -112,8 +115,8 @@ export default {
     ],
     goals: [
       "draw the margin and mark the support vectors",
-      "choose a kernel for a circle inside a ring",
       "explain how the allowed error changes the border",
+      "choose a kernel for a circle inside a ring",
     ],
   },
   ensembles: {
@@ -149,7 +152,6 @@ export default {
     goals: [
       "find how many examples a small finite set of rules needs",
       "find the VC dimension of a line in the plane",
-      "explain why more flexible models need more data",
     ],
   },
   dimred: {
@@ -166,8 +168,7 @@ export default {
       ["t-SNE", "a map that keeps close neighbors together, but not large distances", "murphy 20.4.10 t-SNE"],
     ],
     goals: [
-      "reduce ten measurements to two and plot them",
-      "say how much variation the plot keeps",
+      "reduce ten measurements to two and say how much variation is left",
       "explain what distances in a t-SNE plot do not mean",
     ],
   },
@@ -187,8 +188,9 @@ export default {
     ],
     goals: [
       "do two rounds of K-means by hand",
+      "choose the number of groups and defend it when there are no true labels",
       "compare hard and soft groups on the same data",
-      "show how a bad start leads to a bad result",
+      "choose a method for groups that are not round",
     ],
   },
   recsys: {
@@ -206,7 +208,7 @@ export default {
     goals: [
       "predict a missing rating from a small table",
       "suggest something for a person with no history",
-      "explain why clicks are not the same as liking",
+      "rank a list from clicks and test whether the order is good",
     ],
   },
   backprop: {
@@ -222,9 +224,9 @@ export default {
       ["Loss functions", "the number that training makes smaller", "aima 21.2.2 Output layers and loss functions"],
     ],
     goals: [
+      "explain why layers without a bend are no better than one layer",
       "find the gradients of a tiny network by hand",
       "write a two-layer network without a deep learning library",
-      "explain why layers without a bend are no better than one layer",
     ],
   },
   dltrain: {
@@ -243,9 +245,11 @@ export default {
       ["Debugging a network", "first fitting a tiny batch, then adding parts", "fsdl21 Troubleshooting Deep Neural Networks"],
     ],
     goals: [
+      "make a network overfit ten examples to prove that the code works",
       "read two training curves and say what is wrong",
       "compare two optimizers fairly",
-      "make a network overfit ten examples to prove that the code works",
+      "fix a deep network whose gradients vanish",
+      "stop a network from learning its training data by heart",
     ],
   },
   scaletrain: {
@@ -262,8 +266,9 @@ export default {
     ],
     goals: [
       "estimate how much memory a model needs for training",
-      "choose between splitting the data and splitting the model",
       "find whether the chip or the data loading is the slow part",
+      "choose between splitting the data and splitting the model",
+      "make a model fit in memory without changing its size",
     ],
   },
   cnn: {
@@ -280,8 +285,7 @@ export default {
       ["Visualizing features", "seeing what each filter reacts to", "murphy 14.6.3 Visualizing the features learned by a CNN"],
     ],
     goals: [
-      "calculate the output size of a layer",
-      "count the weights in a small network",
+      "calculate the output size and weight count of a small convolutional network",
       "train an image classifier and study its mistakes",
     ],
   },
@@ -302,6 +306,7 @@ export default {
       "unroll a recurrent network for three steps",
       "explain how a gate protects an old memory",
       "train a small model that predicts the next letter",
+      "build a model that turns one sequence into another, such as a date into a new format",
     ],
   },
   wordembed: {
@@ -358,8 +363,8 @@ export default {
       ["Few-shot learning", "learning a new class from a handful of examples", "murphy 19.6 Few-shot learning"],
     ],
     goals: [
-      "adapt a pretrained network to a new set of images",
-      "decide how many layers to train again",
+      "adapt a pretrained network to new images and choose which layers to retrain",
+      "get a useful model from many images when only a few have labels",
       "choose which hundred images to label next",
     ],
   },
@@ -377,9 +382,9 @@ export default {
       ["Pose estimation", "finding the joints of a body", "murphy 14.5.5 Human pose estimation"],
     ],
     goals: [
-      "measure the overlap of two boxes",
+      "measure the overlap between a predicted box or mask and the true one",
       "choose a detector for speed or for accuracy",
-      "compare a predicted outline with the true one",
+      "choose between boxes, pixel labels and outlines for a task",
     ],
   },
   vision3d: {
@@ -398,6 +403,7 @@ export default {
     goals: [
       "calculate depth from two images",
       "explain why one camera cannot tell the true size",
+      "follow how things move between two video frames",
       "choose a shape format for a game and for a robot",
     ],
   },
@@ -420,6 +426,7 @@ export default {
       "compare four families of generative models in a table",
       "train a small model that draws digits",
       "explain what each noise step adds or removes",
+      "steer a model so that it makes the class you ask for",
     ],
   },
   llmpretrain: {
@@ -436,6 +443,7 @@ export default {
     ],
     goals: [
       "explain the difference between BERT and GPT",
+      "train a tiny model that predicts the next word piece",
       "change the randomness of a model and describe the effect",
       "estimate what doubling the training data may bring",
     ],
@@ -455,7 +463,6 @@ export default {
     goals: [
       "search a photo folder with a sentence",
       "test a model with a question that needs both the picture and the words",
-      "find a case where the model says something that is not in the picture",
     ],
   },
   seqlabel: {
@@ -473,9 +480,9 @@ export default {
       ["Entity linking", "connecting a name to the right person or place", "iitkgpnlp Week 10 Entity Linking"],
     ],
     goals: [
-      "mark the names and dates in a news text",
       "draw the links between words in a sentence",
       "find a sentence that has two correct structures",
+      "turn a news text into a table of who did what and when",
     ],
   },
   translation: {
@@ -490,9 +497,9 @@ export default {
       ["Rare languages", "using other languages or one-sided text when pairs are few", "aima 21.7.1 Unsupervised translation"],
     ],
     goals: [
-      "score a translation against two human versions",
-      "find an error that a score misses",
+      "train a small translation model on pairs of sentences",
       "explain how attention handles a different word order",
+      "score a translation against human versions and spot an error the score misses",
     ],
   },
   speech: {
@@ -509,6 +516,7 @@ export default {
     ],
     goals: [
       "read vowels and silence in a spectrogram",
+      "use a language model to pick the better match between two similar-sounding sentences",
       "calculate the word error rate of one sentence",
       "test a recognizer with noise and different accents",
     ],
@@ -527,6 +535,7 @@ export default {
     ],
     goals: [
       "rank five short documents for a question by hand",
+      "measure how good a ranking is",
       "build a small question system over your own notes",
       "tell whether a wrong answer came from the search or from the model",
     ],
@@ -547,6 +556,7 @@ export default {
       "rewrite a vague prompt so that five answers follow one format",
       "connect a model to one tool and handle its errors",
       "list the actions that need a person's approval",
+      "test an agent on twenty whole tasks and report where it fails",
     ],
   },
   heursearch: {
@@ -622,7 +632,6 @@ export default {
     goals: [
       "draw a small ontology for a library",
       "write one rule and its exception",
-      "find two meanings of a word that must be separate kinds",
     ],
   },
   autoplan: {
@@ -640,7 +649,7 @@ export default {
       ["Time and resources", "actions that take time and share tools", "aima 11.6 Time, Schedules, and Resources"],
     ],
     goals: [
-      "describe three robot actions with conditions and effects",
+      "describe three robot actions with conditions and effects, and let a planner find the plan",
       "find which steps of a plan can be done in any order",
       "add a branch for a door that may be locked",
     ],
@@ -660,8 +669,9 @@ export default {
     ],
     goals: [
       "draw a network for a burglar alarm",
-      "calculate one chance exactly in a small network",
       "say which facts become independent after an observation",
+      "calculate one chance exactly in a small network",
+      "estimate a chance by sampling and compare it with the exact answer",
     ],
   },
   causal: {
@@ -679,6 +689,7 @@ export default {
     goals: [
       "draw the causes behind a surprising result",
       "choose which facts to adjust for",
+      "estimate what would have happened with a different choice",
       "describe an experiment that would settle the question",
     ],
   },
@@ -698,6 +709,7 @@ export default {
     goals: [
       "update a belief by hand for two steps",
       "find the most likely weather from a list of umbrellas",
+      "follow a moving object from noisy readings",
       "choose between a Kalman filter and a particle filter",
     ],
   },
@@ -753,8 +765,8 @@ export default {
       ["Regret", "what you lost by not always using the best option", "iitmrl Week 2 Bandit algorithms - UCB, PAC"],
     ],
     goals: [
-      "simulate three options and compare two methods",
       "explain why always taking the best so far can fail",
+      "simulate three options and compare two methods",
       "choose a method when tastes change every week",
     ],
   },
@@ -795,7 +807,8 @@ export default {
       ["Reward shaping", "small extra rewards that guide learning", "aima 22.4.4 Reward shaping"],
     ],
     goals: [
-      "train a program to balance a pole",
+      "train a policy-gradient agent to balance a pole",
+      "train a network that estimates the value of each action in a simple game",
       "compare learning curves over several random starts",
       "find a reward that a program can cheat",
     ],
@@ -813,8 +826,8 @@ export default {
     ],
     goals: [
       "explain why copying alone fails after a small error",
-      "collect ten preferences and find where people disagree",
       "say when a demonstration is better than a reward",
+      "train a small model to score choices from pairwise preferences",
     ],
   },
   llmtune: {
@@ -833,6 +846,7 @@ export default {
       "choose between training all weights and only a few",
       "prepare fifty good training examples for one task",
       "compare a model before and after tuning with the same questions",
+      "find an answer that scores high with the reward model but is bad",
     ],
   },
   pomdp: {
@@ -884,9 +898,11 @@ export default {
       ["Working near people", "guessing what they will do and staying safe", "aima 26.8 Humans and Robots"],
     ],
     goals: [
+      "find the joint angles that bring a robot hand to a point",
       "draw the configuration space of a simple robot",
       "plan a path around two boxes",
       "explain when random points beat a grid",
+      "keep a robot on its path when it is pushed",
     ],
   },
   interpret: {
@@ -905,7 +921,9 @@ export default {
       ["Judging an explanation", "is it true to the model, and does it help people", "molnar 32 Evaluation of Interpretability Methods"],
     ],
     goals: [
+      "build a model small enough to read and compare it with a complex one",
       "explain one prediction in two different ways",
+      "find which features matter most to a model",
       "find a model that uses the wrong clue",
       "say what an explanation does not prove",
     ],
@@ -923,8 +941,8 @@ export default {
       ["Unknown inputs", "noticing that a case is unlike the training data", "murphy 16.1.4 Open set recognition"],
     ],
     goals: [
-      "make an adversarial image for a small network",
-      "measure accuracy before and after an attack",
+      "make adversarial images for a small network and measure how much accuracy drops",
+      "train a model that resists the attack and say what it costs",
       "write a test plan for bad weather and dirty cameras",
     ],
   },
@@ -941,8 +959,8 @@ export default {
       ["Ways to reduce harm", "changing the data, the training, the threshold or the process", "fairml 8 A broader view of discrimination"],
     ],
     goals: [
-      "calculate two fairness measures for two groups",
-      "show a case in which they disagree",
+      "find how a model can use a hidden sign of a person's group",
+      "calculate two fairness measures for two groups and show a case where they disagree",
       "explain a choice of measure to people who are affected",
     ],
   },
@@ -982,7 +1000,8 @@ export default {
     goals: [
       "put a small model behind a web address",
       "measure how long the slowest answers take",
-      "describe how you would go back to the old model",
+      "make a model small enough for a phone and check what it loses",
+      "build a pipeline that tests a new model before release",
     ],
   },
   mlmonitor: {

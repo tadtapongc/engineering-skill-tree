@@ -18,10 +18,10 @@ export default {
       ["Yearly energy use", "estimating fuel or power for a whole season", "mitbr 18.3 Degree-day Method for Estimation of Heating Energy Use; 18.4 Bin Method for Estimating Energy Use"],
     ],
     goals: [
-      "list every heat gain and loss of a real room",
       "calculate the heating load of a simple room",
       "separate the sensible and latent parts of a cooling load",
       "explain why the cooling load peaks later than the sun",
+      "estimate a year of heating energy from degree days",
     ],
   },
   airproc: {
@@ -38,10 +38,9 @@ export default {
       ["Low-temperature air", "near freezing, moisture can turn to frost", "hvac-pe 1B low temperature"],
     ],
     goals: [
-      "draw a heating, cooling or mixing step on the chart",
-      "calculate the heat and water removed by a cooling step",
+      "plot an air heating, cooling or mixing step on the chart and find the heat and moisture changed",
+      "find the condition of the supply air a room needs",
       "choose a way to add moisture in winter",
-      "explain what changes at high altitude",
     ],
   },
   ducts: {
@@ -58,9 +57,8 @@ export default {
     ],
     goals: [
       "find the airflow a room needs from its load",
-      "size a simple duct with two branches",
-      "find the duct path with the largest pressure loss",
-      "compare constant and variable air volume",
+      "size a two-branch duct and find the path with the largest pressure loss",
+      "choose the air outlets and control type that keep every room comfortable",
     ],
   },
   ventilation: {
@@ -97,10 +95,8 @@ export default {
       ["Fuel gas and fuel oil pipes", "safe supply of fuel to burners", "hvac-pe 2C fuel oil, fuel gas"],
     ],
     goals: [
-      "find the water flow needed for a given heating load",
-      "find the pump head for a simple loop",
+      "find the water flow and pump head for a simple heating loop",
       "explain why steam pipes need traps",
-      "choose between water and steam for a building",
     ],
   },
   hvaccontrol: {
@@ -116,7 +112,7 @@ export default {
     ],
     goals: [
       "draw the control loop for one room",
-      "explain what happens when a sensor reads too high",
+      "find why a room is too cold from its sensor, valve and controller readings",
       "choose a reset rule that saves energy in mild weather",
     ],
   },
@@ -158,8 +154,8 @@ export default {
     ],
     goals: [
       "calculate the power a chiller needs for a load",
+      "find the outdoor temperature at which a heat pump needs backup heat",
       "compare air-source and ground-source heat pumps",
-      "explain why heat pumps lose capacity in cold weather",
       "decide when cold storage saves money",
     ],
   },
@@ -176,9 +172,8 @@ export default {
       ["Fluid coolers", "coolers that keep the fluid inside closed tubes", "hvac-pe 3A Fluid Coolers"],
     ],
     goals: [
-      "find the range and approach of a tower",
       "calculate how much water a tower uses",
-      "explain why towers work worse on humid days",
+      "choose a tower for the most humid day of the year",
     ],
   },
   fans: {
@@ -192,9 +187,8 @@ export default {
       ["Choosing a fan", "working near the best point of its curve", "hvac-pe 3E selection"],
     ],
     goals: [
-      "find the operating point of a fan and its ducts",
       "predict airflow, pressure and power at a new speed",
-      "choose the better of two fans and explain why",
+      "choose the better of two fans for a duct system from their curves",
     ],
   },
   coils: {
@@ -208,8 +202,7 @@ export default {
     ],
     goals: [
       "find the heat passed by a coil from air and water temperatures",
-      "decide whether a coil will be wet or dry",
-      "explain why more rows of tubes help less and less",
+      "size a cooling coil that also removes moisture",
     ],
   },
   recovery: {
@@ -222,9 +215,8 @@ export default {
       ["Sensible and total recovery", "saving heat only, or heat and moisture", "hvac-pe 3G Energy Recovery"],
     ],
     goals: [
-      "calculate the heat saved from the airflow and effectiveness",
-      "choose a device when the two ducts are far apart",
-      "compare the saving with the extra fan power",
+      "choose a heat recovery device for a building",
+      "find the energy it saves after the extra fan power",
     ],
   },
   acoustics: {
@@ -242,8 +234,7 @@ export default {
       ["Vibration limits in buildings", "what people and equipment can accept", "ufcnoise 4-2 Vibration Criteria in Buildings"],
     ],
     goals: [
-      "add the levels of two machines correctly",
-      "check a room against a noise criterion curve",
+      "add the sound levels of two machines and check the room against a noise criterion curve",
       "choose whether to quiet the machine, the path or the room",
       "check that a mount is soft enough for a machine's speed",
     ],

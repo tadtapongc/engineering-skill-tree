@@ -19,8 +19,9 @@ export default {
     ],
     goals: [
       "choose a battery for a sensor that must run for a year",
-      "estimate the terminal voltage at a heavy load",
-      "read the main numbers on a battery data sheet",
+      "predict how long a battery runs and its voltage at a heavy load",
+      "build a pack from cells to reach a voltage and capacity",
+      "set a safe charging voltage and rate",
     ],
   },
   circuitlimits: {
@@ -39,7 +40,7 @@ export default {
     goals: [
       "check that a transistor stays below its temperature limit",
       "add protection to a transistor that drives a relay",
-      "find the part of a circuit that is likely to fail first",
+      "check a circuit when every part is at the worst end of its tolerance",
     ],
   },
   filterdesign: {
@@ -57,9 +58,9 @@ export default {
       ["Switched-capacitor filters", "filters inside a chip that are tuned by a clock", "opf 11.10 Switched-Capacitor Filters"],
     ],
     goals: [
-      "find the order needed for a given cut",
+      "choose the filter type and order for a given cut",
       "design a two-pole active low-pass filter",
-      "choose between a Butterworth and a Chebyshev design",
+      "design a filter that removes the 50 Hz hum from a signal",
     ],
   },
   digfilter: {
@@ -79,6 +80,7 @@ export default {
     goals: [
       "choose FIR or IIR for a hearing aid",
       "design a simple FIR filter from its cutoff frequency",
+      "check that a filter stays stable after its numbers are rounded",
       "reduce the sampling rate of a recording without false signals",
     ],
   },
@@ -96,9 +98,9 @@ export default {
       ["Discrete state-space control", "control with a set of step-by-step equations", "iqbal 10 Controllers for Discrete State Variable Models"],
     ],
     goals: [
+      "choose a sampling time for a motor speed loop",
       "turn an analog controller into program steps",
       "test whether a sampled loop is stable",
-      "choose a sampling time for a motor speed loop",
     ],
   },
   waveguides: {
@@ -118,8 +120,8 @@ export default {
     ],
     goals: [
       "find the lowest frequency that a waveguide can carry",
-      "read a match from a Smith chart",
-      "explain what an isolator does in a radar",
+      "match a load with a Smith chart",
+      "read the reflection and loss of a part from its S-parameters",
     ],
   },
   antennas: {
@@ -138,9 +140,10 @@ export default {
       ["Link budget", "adding gains and losses in decibels", "ecc-pe 6E link budget"],
     ],
     goals: [
-      "calculate the received power of a radio link",
-      "choose an antenna for a satellite and for a phone",
       "read beamwidth from a radiation pattern",
+      "choose an antenna for a satellite and for a phone",
+      "calculate the received power of a radio link",
+      "explain how a row of antennas can steer a beam without moving",
     ],
   },
   emexposure: {
@@ -158,8 +161,7 @@ export default {
       ["Controlling exposure", "fences, signs, lower power and less time", "oet65 4 Controlling Exposure to RF Fields"],
     ],
     goals: [
-      "estimate a safe distance from an antenna",
-      "explain why workers and the public have different limits",
+      "calculate a safe distance from an antenna using the exposure limit",
       "suggest three ways to lower exposure on a roof",
     ],
   },
@@ -179,9 +181,10 @@ export default {
       ["Testing a fiber", "measuring loss, or finding a break from its echo", "foa Using an OTDR"],
     ],
     goals: [
-      "calculate the loss budget of a fiber link",
       "choose single-mode or multimode fiber for a building",
-      "explain what limits the data rate of a long fiber",
+      "calculate the loss budget of a fiber link",
+      "find the highest data rate a long fiber allows",
+      "find where a fiber is broken from its reflection",
     ],
   },
   emc: {
@@ -204,7 +207,7 @@ export default {
     goals: [
       "find the source, path and receiver in a noise problem",
       "choose between a shield, a filter and a better layout",
-      "explain why a long slot can ruin a shield",
+      "plan the tests a product must pass before it is sold",
     ],
   },
   anamod: {
@@ -225,8 +228,8 @@ export default {
     ],
     goals: [
       "find the bandwidth of an AM and an FM signal",
-      "draw the blocks of a radio receiver",
       "compare the power that AM and single-sideband need",
+      "draw the blocks of an AM or FM receiver and explain how each stage recovers the sound",
     ],
   },
   digimod: {
@@ -244,9 +247,9 @@ export default {
       ["Software-defined radio", "modulation done by a program", "steer1 3.15 Introduction to Software Defined Radios"],
     ],
     goals: [
-      "find the bit rate from the symbol rate and the constellation",
+      "draw a PSK or QAM constellation and find its bit rate from the symbol rate",
       "choose a modulation for a weak and for a strong signal",
-      "draw the constellation of QPSK",
+      "use quadrature demodulation to recover symbols from a received wave",
     ],
   },
   commnoise: {
@@ -268,6 +271,7 @@ export default {
     goals: [
       "calculate the noise power in a receiver",
       "find the total noise figure of three stages",
+      "find the highest data rate a noisy channel allows",
       "calculate how many bits a sampled signal needs for a given quality",
     ],
   },
@@ -287,9 +291,10 @@ export default {
       ["Coding gain", "a code lets you use less power for the same quality", "dcs 8.7 Comparing the Error-Correction Performance of Codes"],
     ],
     goals: [
+      "choose between resending data and repairing it",
       "find how many errors a code can repair from its distance",
       "repair one wrong bit in a Hamming code",
-      "choose between resending data and repairing it",
+      "decode a short convolutional code with the Viterbi method",
     ],
   },
   wired: {
@@ -307,8 +312,8 @@ export default {
     ],
     goals: [
       "choose a cable for a given length and data rate",
-      "read an eye diagram",
-      "explain why long rows of zeros cause trouble",
+      "choose a line code that keeps the clock in the signal",
+      "read an eye diagram and choose a filter that opens it",
     ],
   },
   wireless: {
@@ -328,7 +333,8 @@ export default {
     ],
     goals: [
       "estimate the range of a wireless link with a fade margin",
-      "explain why a phone signal changes when you move a little",
+      "find the delay and Doppler spread of a moving phone's channel",
+      "choose a way to keep a link working when it fades",
       "plan which cells can use the same channels",
     ],
   },
@@ -365,9 +371,9 @@ export default {
       ["Capacity of a cell", "how many users its channels can serve at the chosen grade of service", "steer1 5.3 Cellular Communications"],
     ],
     goals: [
-      "calculate the traffic from a number of users",
-      "find how many channels keep refused calls under two percent",
+      "calculate offered traffic from user call rates and size the channels to keep refused calls under two percent",
       "explain why two small groups are worse than one large group",
+      "find how long callers wait when calls can queue",
     ],
   },
 } satisfies Record<string, Study>;

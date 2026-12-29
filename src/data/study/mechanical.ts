@@ -14,7 +14,7 @@ export default {
       ["Distributed loads", "loads spread over a length, replaced by one force", "statics 7.8 Distributed Loads"],
     ],
     goals: [
-      "find the total moment of several forces about a point",
+      "find the moment of a force about a hinge",
       "replace a spread load with a single force in the right place",
       "simplify several forces to one force and one couple",
     ],
@@ -31,9 +31,9 @@ export default {
       ["Slipping or tipping", "which one happens first when you push", "mmap 7.3 Slipping vs Tipping"],
     ],
     goals: [
-      "draw every force acting on a supported beam",
       "find the support reactions of a beam",
       "decide whether a pushed box slides or falls over",
+      "tell whether a structure has too many supports to solve with equilibrium alone",
     ],
   },
   centroids: {
@@ -50,9 +50,8 @@ export default {
       ["Mass moment of inertia", "how a body resists spinning faster", "statics 10.8 Mass Moment of Inertia"],
     ],
     goals: [
-      "find the centroid of an L-shaped or T-shaped section",
-      "calculate the moment of inertia of a built-up section",
-      "choose the stronger way to place a rectangular beam",
+      "find the centroid and moment of inertia of a T-shaped section",
+      "find the mass moment of inertia of a wheel",
     ],
   },
   statics: {
@@ -70,6 +69,7 @@ export default {
     goals: [
       "find the forces in the bars of a simple truss",
       "find the pin forces in pliers or a folding chair",
+      "find the force and moment at a cut inside a beam",
       "find the force needed to drive a wedge",
     ],
   },
@@ -104,9 +104,8 @@ export default {
       ["Steady-flow forces", "the push from a jet of water or gas", "mmap 11.7 Steady-Flow Devices"],
     ],
     goals: [
-      "find speeds after two objects collide",
-      "explain how an airbag lowers the force on a person",
       "find the average force during a short impact",
+      "find speeds after two objects collide",
     ],
   },
   dynamics: {
@@ -123,7 +122,8 @@ export default {
     goals: [
       "choose the quickest method for a new motion problem",
       "find the speed of a machine part after it has turned a given angle",
-      "explain why a skater spins faster with arms pulled in",
+      "find the forces in a machine with several connected moving parts",
+      "find how fast a pivoted bar spins after a moving object hits it",
     ],
   },
   vibrations: {
@@ -142,8 +142,8 @@ export default {
     ],
     goals: [
       "find the natural frequency of a mass on a spring",
+      "find how large a vibration becomes under a repeating force, and at which speed it is worst",
       "choose a mount that keeps a machine's shaking from the floor",
-      "explain why a machine shakes badly at certain speeds",
     ],
   },
   mechanisms: {
@@ -163,6 +163,7 @@ export default {
     ],
     goals: [
       "count the degrees of freedom of a linkage",
+      "find the speed of a slider from the speed of its crank",
       "find the output speed of a gear train",
       "choose a mechanism for a wanted motion",
     ],
@@ -199,7 +200,7 @@ export default {
     ],
     goals: [
       "draw shear and moment diagrams for common loads",
-      "find the largest stress in a beam",
+      "find the largest bending stress and shear stress in a beam",
       "choose a beam shape that uses less material",
     ],
   },
@@ -216,7 +217,6 @@ export default {
     goals: [
       "find the stress and twist in a shaft",
       "size a shaft for a given power and speed",
-      "explain why a hollow shaft can be a better choice",
     ],
   },
   mom: {
@@ -234,6 +234,7 @@ export default {
     ],
     goals: [
       "find the deflection of a beam from a table",
+      "find the reactions of a beam with one support too many",
       "find the load at which a column buckles",
       "say whether strength, stiffness or buckling controls a design",
     ],
@@ -251,8 +252,7 @@ export default {
     ],
     goals: [
       "find the wall thickness of a simple tank",
-      "explain why a sausage splits along its length",
-      "tell when thin-wall formulas should not be used",
+      "find the pressure that holds a shrunk ring on a shaft",
     ],
   },
   mohr: {
@@ -268,9 +268,8 @@ export default {
       ["Strain gauges and strain at an angle", "finding stress from measurements on a surface", "roylance 5.2 Experimental Solutions"],
     ],
     goals: [
-      "draw Mohr's circle for a given state of stress",
-      "find the worst stress in a shaft that is bent and twisted",
-      "say at what angle the largest stress acts",
+      "find the largest stress and its angle in a shaft that is bent and twisted",
+      "find the main stresses from three strain gauge readings",
     ],
   },
   fatigue: {
@@ -297,7 +296,7 @@ export default {
       ["Thermal failure", "damage caused by heat or by sudden temperature change", "mech 9J thermal failure"],
     ],
     goals: [
-      "decide whether a part under combined stress will yield",
+      "decide whether a part under combined stress will yield or break",
       "estimate how many load cycles a part will survive",
       "find the crack size at which a loaded part will break",
       "name the likely cause of failure from a part's loads, heat and history",
@@ -320,7 +319,7 @@ export default {
     goals: [
       "size a shaft for a given load and life",
       "choose a spring for a wanted force and movement",
-      "explain which part of a design is likely to fail first",
+      "size a brake that stops a moving load in time",
     ],
   },
   gears: {
@@ -339,7 +338,7 @@ export default {
     ],
     goals: [
       "choose a bearing for a load and a life from a catalog",
-      "pick gear sizes for a wanted speed change",
+      "choose a gear pair for a speed change that will not break under the load",
       "compare gears, belts and chains for one job",
     ],
   },
@@ -396,9 +395,9 @@ export default {
       ["Transient conduction", "temperatures that change with time", "ahtt 5.3 Transient conduction in a one-dimensional slab"],
     ],
     goals: [
-      "find the heat lost through a wall with several layers",
-      "choose an insulation thickness",
+      "choose an insulation thickness from the heat a wall may lose",
       "estimate how long a hot part takes to cool",
+      "decide whether fins are worth adding to a hot surface",
     ],
   },
   convection: {
@@ -416,8 +415,8 @@ export default {
       ["Correlations", "formulas from experiments, and when they apply", "ahtt 7.7 Finding and assessing correlations for other configurations"],
     ],
     goals: [
-      "choose the right formula for a given flow",
       "estimate the heat lost from a pipe in the wind",
+      "estimate the heat that boiling water takes from a hot plate",
       "say whether natural or forced convection matters more",
     ],
   },
@@ -437,7 +436,6 @@ export default {
     goals: [
       "find the heat radiated between two surfaces",
       "explain how a thermos bottle keeps drinks hot",
-      "tell when radiation is too large to ignore",
     ],
   },
   heattransfer: {
@@ -453,8 +451,8 @@ export default {
     ],
     goals: [
       "find the heat lost from a house through its walls and windows",
-      "choose a cooling method for an electronic part",
       "estimate a surface temperature with several effects at once",
+      "choose a cooling method for an electronic part",
     ],
   },
   heatex: {
@@ -490,9 +488,8 @@ export default {
       ["Lost work", "what real turbines and pumps waste", "unif 6.5 Irreversibility, Entropy Changes, and ``Lost Work''"],
     ],
     goals: [
-      "draw a cycle on a property diagram",
-      "find the thermal efficiency of an ideal cycle",
-      "suggest one change that improves a power plant",
+      "draw an ideal power cycle on a diagram and find its efficiency",
+      "suggest one change that improves a power plant and show how much it helps",
     ],
   },
   combustion: {
@@ -511,7 +508,7 @@ export default {
     goals: [
       "balance the burning of a fuel with extra air",
       "find the heat released by a known amount of fuel",
-      "explain what too little air does to a flame",
+      "find the highest temperature a flame can reach",
     ],
   },
   hvac: {
@@ -531,7 +528,6 @@ export default {
     ],
     goals: [
       "find how well a refrigerator performs from its cycle",
-      "read humidity and dew point from a chart",
       "find the cooling needed to dry and cool room air",
     ],
   },
@@ -549,8 +545,7 @@ export default {
       ["Oblique shocks", "slanted shocks around wings and inlets", "white 9.9 Two-Dimensional Supersonic Flow"],
     ],
     goals: [
-      "find the Mach number and the stagnation temperature",
-      "tell whether a nozzle is choked",
+      "find the flow through a nozzle and tell whether it is choked",
       "find the pressure after a normal shock",
     ],
   },

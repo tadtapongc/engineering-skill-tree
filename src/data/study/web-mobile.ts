@@ -36,8 +36,8 @@ export default {
       ["Validation of markup", "a tool that checks a page against the rules of the language", "mdn Debugging HTML: validation"],
     ],
     goals: [
-      "mark up an article with one main heading, ordered sections and landmarks",
-      "replace general boxes with elements that carry meaning",
+      "mark up an article with semantic elements, ordered headings and landmarks",
+      "link pages and sections using relative and absolute addresses",
       "build a table whose header cells are linked to their rows and columns",
     ],
   },
@@ -56,6 +56,7 @@ export default {
       ["Custom properties", "named values that many rules can share", "mdn Using CSS custom properties (variables): custom properties"],
     ],
     goals: [
+      "write selectors that pick the intended elements without catching others",
       "work out which of three competing rules wins, using specificity and order",
       "compute the full width of a box from its content, padding, border and margin",
       "style readable text with a font stack, relative sizes and line height",
@@ -78,8 +79,9 @@ export default {
     ],
     goals: [
       "choose between flexbox and grid for a given design and explain why",
+      "align and size a row of items with flexbox",
       "build a page with a header, side menu, main area and footer",
-      "keep a header visible while the page scrolls",
+      "position an element against its container or the window and control overlap",
     ],
   },
   responsive: {
@@ -99,8 +101,8 @@ export default {
     ],
     goals: [
       "turn a fixed-width page into one that works from 320 pixels upward",
-      "choose breakpoints from the content and explain each choice",
-      "decide when a component should follow its container and not the window",
+      "size a component by the space its container gives it",
+      "adapt a page for touch, dark theme and reduced motion preferences",
     ],
   },
   uivisual: {
@@ -122,6 +124,7 @@ export default {
       "mark the first three things a user will notice on a screen and say why",
       "regroup a form using only nearness and alignment",
       "reduce a design to a small set of type sizes and colors with a clear role for each",
+      "spot controls whose purpose is unclear and add clear visual cues",
     ],
   },
   uxresearch: {
@@ -202,9 +205,11 @@ export default {
       ["The word this", "in a method call, the object before the dot; arrow functions use the one around them", "jsinfo Object methods, \"this\": this"],
     ],
     goals: [
+      "predict whether changing a variable or object property affects another reference",
       "predict the result of comparing values of different types",
-      "use a closure to make a counter that other code is unable to change directly",
       "transform a list of records with map, filter and reduce",
+      "use a closure to make a counter that other code is unable to change directly",
+      "predict what this refers to in a method and an arrow function",
     ],
   },
   domevents: {
@@ -223,8 +228,8 @@ export default {
     ],
     goals: [
       "add, change and remove list items with code",
-      "handle clicks on a growing list with one listener",
       "show user text on a page without running any code hidden in it",
+      "handle clicks on a growing list with one listener",
     ],
   },
   jsasync: {
@@ -307,6 +312,7 @@ export default {
     ],
     goals: [
       "use a page with only the keyboard and report where it fails",
+      "write text alternatives for images and accessible names for icon buttons",
       "compute a contrast ratio from two relative luminance values and judge it against level AA",
       "give a custom menu button the right role, name and state",
     ],
@@ -326,7 +332,7 @@ export default {
     ],
     goals: [
       "choose a format for a photo, a logo and a screenshot and defend each choice",
-      "offer three sizes of one image and check which one the browser loads",
+      "add a responsive image with three sizes, reserved dimensions and delayed loading, and check which file loads",
       "add a video with controls and captions",
     ],
   },
@@ -345,9 +351,10 @@ export default {
       ["Reduced motion", "turning off or softening movement for people who ask for it", "mdn prefers-reduced-motion CSS media feature: reduced motion"],
     ],
     goals: [
+      "choose styles, canvas or vector shapes for three given effects",
       "animate a menu with styles alone and respect the reduced motion setting",
       "draw a bar chart on a canvas from a list of numbers",
-      "choose styles, canvas or vector shapes for three given effects",
+      "animate a moving object on a canvas at the same speed on any screen",
     ],
   },
   webstorage: {
@@ -366,9 +373,9 @@ export default {
       ["What not to store", "injected scripts can read local storage, so login tokens are at risk there", "helsinkifs part 5: xss"],
     ],
     goals: [
-      "save and restore a user's settings between visits",
       "choose a store for a login mark, a theme choice and 5,000 records",
-      "write code that still works when storage is full or empty",
+      "save and restore user settings between visits while handling empty or full storage",
+      "explain why login tokens should not be stored in local storage",
     ],
   },
   typescript: {
@@ -389,6 +396,7 @@ export default {
     goals: [
       "add types to a small JavaScript file until the checker reports no errors",
       "describe a loading result as a union and handle each case",
+      "write a generic function that works for any item type",
       "explain why data from a server still needs a check while the program runs",
     ],
   },
@@ -431,6 +439,7 @@ export default {
       "divide a screen design into a tree of components",
       "decide for each value whether it is passed in, stored or calculated",
       "find and fix a list whose rows mix up their contents because of poor keys",
+      "connect a component to a timer or subscription and clean it up when removed",
     ],
   },
   webcomps: {
@@ -506,6 +515,7 @@ export default {
     goals: [
       "build two views with their own addresses and a working back button",
       "explain why refreshing a deep address may give an error and how to fix it",
+      "move focus and update the title after navigation so screen reader users notice",
       "decide whether a given site should be a single-page application",
     ],
   },
@@ -524,9 +534,8 @@ export default {
       ["Blocking and nonblocking servers", "waiting for slow work, or serving others in the meantime", "mdn Express/Node introduction: asynchronous"],
     ],
     goals: [
-      "write a server with routes to list, read and add items",
+      "write a server with routes to list, read and add items, returning fitting error status codes",
       "add a function that logs the method, path and time of each request",
-      "return suitable status codes for missing items and bad input",
     ],
   },
   webtemplates: {
@@ -542,9 +551,9 @@ export default {
       ["Hidden form token", "a secret value that shows a form came from your own site", "mdn Django Tutorial Part 9: Working with forms: csrf"],
     ],
     goals: [
-      "build a base page and two pages that extend it",
-      "show a list from data, with a message when it is empty",
+      "fill a page template with data using loops and conditions, extending a base layout",
       "divide a small feature into model, view and controller",
+      "handle a server form safely with a hidden token and a redirect after submission",
     ],
   },
   webdata: {
@@ -565,6 +574,7 @@ export default {
       "define two linked models and read the related records",
       "write a migration that adds a column without losing data",
       "count the queries behind a page and reduce them",
+      "send values as prepared parameters so input is never run as code",
     ],
   },
   webapi: {
@@ -583,8 +593,8 @@ export default {
       ["Checking a webhook sender", "testing a signature made with a shared secret", "githubdocs Best practices for using webhooks: secret"],
     ],
     goals: [
-      "design paths and methods for a library with books and loans",
-      "choose a status code for five given outcomes",
+      "design paths, methods and status codes for a library with books and loans",
+      "add paging, filtering and sorting to a list endpoint",
       "plan a change to an API so that older apps keep working",
     ],
   },
@@ -604,8 +614,9 @@ export default {
       ["Rules for access to fields", "checking permission in the business code, not in each resolver", "graphqlorg Authorization: business logic"],
     ],
     goals: [
-      "write a schema for authors and books",
-      "write one query that returns an author with book titles only",
+      "write a schema and resolvers for authors and books",
+      "write a query for chosen fields and a mutation with variables",
+      "prevent a nested query from overloading the server with repeated lookups",
       "compare this style with resource addresses for a given app",
     ],
   },
@@ -624,8 +635,9 @@ export default {
       ["Permission checks on each request", "testing whether this user may see or change this record", "mdn Django Tutorial Part 8: User authentication and permissions: permission"],
     ],
     goals: [
-      "draw the messages of a login and of the next request",
+      "create an account and log in while storing passwords as salted hashes",
       "choose cookie settings for a login cookie and explain each one",
+      "check on every request whether this user may see or change the record",
       "compare server sessions with signed tokens for a given app",
     ],
   },
@@ -644,7 +656,7 @@ export default {
       ["Account recovery", "a second registered device or a recovery process, for when the only key is lost", "webauthn account recovery process"],
     ],
     goals: [
-      "explain why a stolen site database does not reveal usable passkeys",
+      "explain why passkeys resist both a stolen site database and a fake phishing site",
       "draw the steps of signing in with another company's account",
       "list what a site must check in an identity token",
     ],
@@ -683,9 +695,8 @@ export default {
       ["File names with a version", "a changed file gets a new name, so its copy can be kept for a long time", "mdn HTTP caching: cache busting"],
     ],
     goals: [
-      "read the headers of a response and say how long it stays fresh",
-      "choose caching rules for a page, a versioned script and a private account page",
       "explain how shared connections shorten the loading of thirty small files",
+      "choose caching rules for a page, a versioned script and a private account page",
     ],
   },
   browserrender: {
@@ -727,6 +738,7 @@ export default {
     goals: [
       "judge three measured values of a page against the good limits",
       "find the longest chain of waiting files in a waterfall chart",
+      "find a long task that freezes a page and move it to a worker",
       "propose three fixes for a slow page in order of expected gain",
     ],
   },
@@ -767,7 +779,6 @@ export default {
     goals: [
       "write a clear title and description for three pages",
       "find out why a page is missing from search results",
-      "explain why the robots file is not a way to protect private pages",
     ],
   },
   webi18n: {
@@ -787,8 +798,9 @@ export default {
       ["Names and addresses", "forms that accept different name orders, letters and address parts", "w3intl Personal names around the world: names"],
     ],
     goals: [
-      "find the parts of a page that will break when text grows by half",
+      "move UI text into translation files using whole sentences and plural rules",
       "format one date, number and price for three places with the browser's own functions",
+      "adapt a page layout for longer translations and right-to-left reading using logical directions",
       "redesign a name and address form for people from several countries",
     ],
   },
@@ -829,9 +841,9 @@ export default {
       ["Correcting data", "people may have wrong personal data about them fixed without undue delay", "gdpr Art. 16 GDPR Right to rectification: rectification"],
     ],
     goals: [
-      "list the outside companies a page contacts and what each one receives",
-      "remove or replace one outside script and explain the effect",
+      "list the outside companies a page contacts and remove or replace one script",
       "write a consent message where accepting and refusing are equally easy",
+      "handle requests to see, correct and delete personal data",
     ],
   },
   webtest: {
@@ -851,7 +863,7 @@ export default {
     goals: [
       "write a component test that does not depend on its inner structure",
       "test a server route for a good request, bad input and a missing login",
-      "choose which journeys deserve a full browser test",
+      "choose one critical user journey and write a browser test that waits for page conditions",
     ],
   },
   webdeploy: {
@@ -890,6 +902,7 @@ export default {
       "draw the parts of a web product and the messages between them",
       "decide what must move out of the program before it can run in several copies",
       "judge whether micro-frontends fit a team of five and a company of five hundred",
+      "design a shared database so one customer can never read another's records",
     ],
   },
   aifeatures: {
@@ -910,8 +923,9 @@ export default {
     ],
     goals: [
       "draw the path of a request from the page to a model and back",
-      "write ten test cases with expected qualities for one AI feature",
       "redesign a feature so that a wrong answer does little harm",
+      "spot a prompt injection risk in a feature and limit what the model can do",
+      "write ten test cases with expected qualities for one AI feature",
     ],
   },
   mobilelang: {
@@ -956,7 +970,7 @@ export default {
     goals: [
       "build and run an app on a virtual and a real device",
       "find the cause of a crash from the log and a breakpoint",
-      "list what an app may not do without the system's help",
+      "explain what the app sandbox blocks and what must be declared in the manifest",
     ],
   },
   mobileui: {
@@ -1037,8 +1051,8 @@ export default {
     ],
     goals: [
       "draw the layers of a notes app and the data that flows between them",
+      "model a screen as one state value updated by events from the interface",
       "move loading code out of a screen into a repository",
-      "design an undo feature for a drawing app",
     ],
   },
   mobilemotion: {
@@ -1057,8 +1071,8 @@ export default {
       ["Other ways to do a gesture", "a button or named action for people who find the movement hard or impossible", "applehig Gestures: gesture"],
     ],
     goals: [
+      "measure and draw a custom view within the space its parent gives",
       "build a control that can be dragged and returns when released early",
-      "list the touch events for a tap and for a drag",
       "give each gesture in an app a second way to do the same thing",
     ],
   },
@@ -1098,7 +1112,6 @@ export default {
     goals: [
       "design compact and expanded versions of one app",
       "keep the selected item when a window is made wider and narrower",
-      "test a layout at three window sizes and note what breaks",
     ],
   },
   appsurfaces: {
@@ -1114,9 +1127,8 @@ export default {
       ["Watch without a phone nearby", "deciding what still works on the watch alone", "androiddev Principles of Wear OS development: offline"],
     ],
     goals: [
-      "choose the one fact that an app's widget should show",
-      "design three widget sizes for a weather app",
-      "say what to hide when a display stays on in public",
+      "design three widget sizes for an app and plan when they refresh",
+      "design a glanceable watch screen for a short task, including its always-on view",
     ],
   },
   mobileaccess: {
@@ -1135,9 +1147,10 @@ export default {
       ["Testing by use", "completing a task with the screen reader on, besides running scanners", "androiddev Test your app's accessibility: talkback"],
     ],
     goals: [
-      "complete one task in an app with a screen reader and record the problems",
       "add names, roles and states to a custom control",
+      "check a screen for small touch targets and low contrast and fix them",
       "fix a screen that breaks at the largest text size",
+      "complete one task in an app with a screen reader and record the problems",
     ],
   },
   mobileasync: {
@@ -1220,8 +1233,8 @@ export default {
     ],
     goals: [
       "design the reading and writing path of a notes app without a connection",
+      "make queued offline writes safe to retry without duplicating data",
       "give two ways to settle a conflict and what each one may lose",
-      "show the user which changes have not been sent",
     ],
   },
   mobilebackground: {
@@ -1262,7 +1275,7 @@ export default {
     goals: [
       "write three notices for one app and choose the urgency of each",
       "draw the path of a push message from the server to the screen",
-      "plan when and how to ask for permission",
+      "design an app so it still gets updates when a push message is lost",
     ],
   },
   apppermission: {
@@ -1321,8 +1334,8 @@ export default {
     ],
     goals: [
       "build a screen that takes a photo and handles a refused permission",
-      "list what a music app does when a call begins and ends",
       "keep the preview smooth while each frame is analyzed",
+      "list what a music app does when a call begins and ends",
     ],
   },
   phonear: {
@@ -1342,7 +1355,6 @@ export default {
     goals: [
       "place an object on a detected surface and keep it in place with an anchor",
       "explain why an object drifts on a plain white table",
-      "write the starting instructions for an augmented reality screen",
     ],
   },
   crossplatform: {
@@ -1360,8 +1372,9 @@ export default {
     ],
     goals: [
       "compare native, shared and web-based choices for a given app",
-      "write one feature with a small difference for each system",
       "list which parts of an app can be shared and which should not",
+      "write one feature with a small difference for each system",
+      "diagnose touch or animation slowdowns caused by script work or the bridge layer",
     ],
   },
   mobiletest: {
@@ -1400,9 +1413,10 @@ export default {
       ["Data from real users", "start times and crash rates collected from many devices", "androiddev Android vitals: crash rate"],
     ],
     goals: [
-      "compute the time for one frame at 60, 90 and 120 pictures a second",
+      "find why a scrolling list misses its frame budget and reduce the work per frame",
       "use a profiler to find the slowest step of a start",
       "find a memory leak and explain which reference caused it",
+      "reduce battery drain caused by wake locks and frequent wakeups",
     ],
   },
   appsecure: {
@@ -1423,7 +1437,7 @@ export default {
     goals: [
       "list what an attacker can read on a lost phone and how to protect it",
       "find a secret inside an app file and move it to a safer place",
-      "review an app against the groups of the mobile standard",
+      "enforce critical rules on the server because checks in the app can be removed",
     ],
   },
   apprelease: {
@@ -1440,7 +1454,7 @@ export default {
       ["Switches for features", "turning a new part on or off without a new version", "fowlersite Feature Toggles (aka Feature Flags): release toggles"],
     ],
     goals: [
-      "prepare a store page and answer its questions about data",
+      "sign a versioned build and prepare its store listing, package and privacy details",
       "plan a staged release with limits for stopping it",
       "read a crash report and find the first line of your own code",
     ],
@@ -1462,9 +1476,9 @@ export default {
       ["Clear offers", "full price, length and renewal shown before the purchase", "appledev Auto-renewable subscriptions: full renewal price"],
     ],
     goals: [
+      "choose the payment route and product type for three items sold in an app",
       "draw the messages between app, store and server for one purchase",
       "list the states of a subscription and what the user can do in each",
-      "check an offer screen for missing price or renewal details",
     ],
   },
 } satisfies Record<string, Study>;

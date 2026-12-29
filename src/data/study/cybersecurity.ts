@@ -39,7 +39,9 @@ export default {
     goals: [
       "find an inverse with the Euclidean algorithm",
       "calculate a large power with remainders by hand",
-      "explain which direction of the sum is hard",
+      "test whether a large number is prime",
+      "add two points on a small elliptic curve",
+      "explain why multiplying primes or raising powers is easy, while reversing it is hard",
     ],
   },
   symcipher: {
@@ -56,9 +58,9 @@ export default {
       ["Chosen-plaintext security", "safe even if the attacker picks some messages", "boneh 5 Chosen plaintext attacks"],
     ],
     goals: [
+      "explain what goes wrong when a starting value is used twice",
       "show why equal blocks must not give equal results",
       "choose a mode for a file and for a video call",
-      "explain what goes wrong when a starting value is used twice",
     ],
   },
   hashmac: {
@@ -75,8 +77,9 @@ export default {
       ["Hash trees", "checking one part of a large file", "csec 4.1 Hash trees"],
     ],
     goals: [
-      "explain why a plain hash does not stop an attacker",
       "choose a hash length for a wanted safety level",
+      "make and check a tag for a message with a shared key",
+      "explain why a plain hash does not stop an attacker",
       "put encryption and a tag in the safe order",
     ],
   },
@@ -95,8 +98,8 @@ export default {
     ],
     goals: [
       "do a key exchange with small numbers",
-      "explain why large files are not encrypted with RSA",
       "show how a person in the middle can cheat both sides",
+      "send a large file safely with a public key and a short secret key",
     ],
   },
   signature: {
@@ -132,6 +135,7 @@ export default {
     ],
     goals: [
       "read a website's certificate and follow its chain",
+      "set up a certificate that renews itself",
       "plan what to do when a private key leaks",
       "write rules for keeping the keys of a small company",
     ],
@@ -153,7 +157,7 @@ export default {
     goals: [
       "describe each step of a TLS connection",
       "choose a protocol for remote work and explain why",
-      "find the weak step in a simple login protocol",
+      "show how an old message can be sent again to cheat a login, and stop it",
     ],
   },
   cryptanalysis: {
@@ -173,7 +177,7 @@ export default {
     goals: [
       "break a letter-swapping cipher by counting letters",
       "compare the work needed for two key lengths",
-      "explain why a home-made cipher is a bad idea",
+      "explain why encrypting twice does not double the safety",
     ],
   },
   pqcrypto: {
@@ -226,6 +230,7 @@ export default {
     goals: [
       "link three small blocks by hand",
       "explain why changing an old block takes huge work",
+      "follow one payment and explain why the same coin cannot be spent twice",
       "decide whether a normal database would be better",
     ],
   },
@@ -246,6 +251,8 @@ export default {
     goals: [
       "explain what a service should store in place of each password",
       "rank four login methods by how they resist a false site",
+      "set the limit of a fingerprint reader and name the two errors it balances",
+      "limit the harm of a stolen login session",
       "design a recovery step that is hard to misuse",
     ],
   },
@@ -267,6 +274,7 @@ export default {
       "follow a login that uses another company's account",
       "write the steps for a person who changes jobs",
       "find accounts that nobody uses any more",
+      "protect the accounts that can change everything",
     ],
   },
   memattack: {
@@ -286,7 +294,8 @@ export default {
     goals: [
       "draw the stack before and after an overflow",
       "find the unsafe line in a short C program",
-      "explain how a wrong length check fails",
+      "show how an integer overflow can bypass a size check",
+      "explain how a program can be made to read past its buffer and leak a secret",
     ],
   },
   memdefense: {
@@ -321,9 +330,9 @@ export default {
       ["Trusted execution environment", "a protected area that even the system cannot read", "iitss Week 6 SGX and Trustzone"],
     ],
     goals: [
+      "list what a photo viewer never needs to do",
       "split a mail program into parts with few rights",
       "compare a container and a virtual machine",
-      "list what a photo viewer never needs to do",
     ],
   },
   vulnfind: {
@@ -343,7 +352,7 @@ export default {
     goals: [
       "run a fuzzer on a small program and study one crash",
       "sort ten warnings into real and false",
-      "write a report that a developer can repeat",
+      "write a bug report that lets a developer reproduce a crash",
     ],
   },
   formalsec: {
@@ -361,6 +370,7 @@ export default {
     goals: [
       "write one security property as a precise statement",
       "find an information leak in ten lines of code",
+      "check a small protocol with a tool and read the attack it finds",
       "say what a proven program can still do wrong",
     ],
   },
@@ -400,8 +410,9 @@ export default {
     ],
     goals: [
       "set up a machine where a sample cannot escape",
-      "write a one-page report about an unknown file",
-      "list signs that others can search for",
+      "check an unknown file's hash, strings and header without running it",
+      "run a sample in the lab and record what it changes",
+      "write a one-page report with the signs that others can search for",
     ],
   },
   hwsec: {
@@ -420,9 +431,9 @@ export default {
       ["Physically unclonable function", "a fingerprint of the chip itself", "cissp 1.11 physically unclonable function"],
     ],
     goals: [
-      "find a test password by timing a check in your own code",
-      "rewrite a comparison so that its time is constant",
+      "find a secret by timing a check, then rewrite it to run in constant time",
       "explain why closing Spectre costs speed",
+      "explain how a computer can prove that it started with the right software",
     ],
   },
   websec: {
@@ -440,9 +451,10 @@ export default {
       ["Telling people from programs", "puzzles that slow down automatic misuse", "cs161 24 CAPTCHAs"],
     ],
     goals: [
+      "explain what one site can and cannot read from another",
       "find and fix a script hole in a test page",
+      "find and fix a database query that trusts user text",
       "explain why a form needs a secret token",
-      "write a content policy for a small site",
     ],
   },
   mobilesec: {
@@ -479,8 +491,9 @@ export default {
     ],
     goals: [
       "see a password in unencrypted test traffic",
-      "explain a false DNS answer step by step",
-      "explain how DNSSEC protects the answer for a name",
+      "trace how ARP spoofing lets an attacker intercept traffic on a local network",
+      "trace a false DNS answer and show how DNSSEC stops it",
+      "explain how false route announcements pull traffic through another network",
     ],
   },
   ddos: {
@@ -496,8 +509,9 @@ export default {
       ["Spare capacity and plans", "room to grow and people to call", "cissp 7.10 System resilience, high availability"],
     ],
     goals: [
-      "calculate how much an amplification attack grows",
       "tell a flood from a normal busy day",
+      "calculate how much an amplification attack grows",
+      "choose defenses for a traffic flood, a SYN flood and a costly-request attack",
       "write a plan for the first hour of an attack",
     ],
   },
@@ -515,7 +529,7 @@ export default {
     ],
     goals: [
       "choose Wi-Fi settings for a home and for an office",
-      "explain why a long password matters here",
+      "explain how an attacker guesses a Wi-Fi password from a recorded handshake",
       "find signs of a false access point",
     ],
   },
@@ -536,7 +550,7 @@ export default {
     goals: [
       "divide a small company's network into zones",
       "write firewall rules that allow only what is needed",
-      "place a trap and say what its alarm means",
+      "choose where to inspect web requests and outgoing traffic",
     ],
   },
   attackers: {
@@ -556,8 +570,7 @@ export default {
     ],
     goals: [
       "describe a likely attacker for a given organization",
-      "sort the steps of a real case into tactics",
-      "name one defense for each step",
+      "sort the steps of an attack into tactics and name a defense for each",
     ],
   },
   secmonitor: {
@@ -575,9 +588,10 @@ export default {
       ["Automatic response", "programs that do the first steps", "ccsp 1.6 Security Orchestration, Automation And Response (SOAR)"],
     ],
     goals: [
+      "choose which logs to keep first",
       "write a rule that finds many failed logins",
       "calculate how many alarms are false when attacks are rare",
-      "choose which logs to keep first",
+      "use a threat report to hunt for signs of an attacker in logs",
     ],
   },
   pentest: {
@@ -595,7 +609,6 @@ export default {
     goals: [
       "write the rules for a test with a client",
       "test a practice machine from scan to report",
-      "rank three findings by real danger",
     ],
   },
   forensics: {
@@ -614,7 +627,8 @@ export default {
       ["Expert report", "clear words for people who are not technical", "cs2023 SEC-Forensics 7 serving as an expert witness"],
     ],
     goals: [
-      "make a copy of a USB stick and prove that it is exact",
+      "save memory before imaging a drive, verify the hash and log custody",
+      "recover a deleted file from a disk image",
       "build a timeline from three kinds of logs",
       "write a finding that separates fact from opinion",
     ],
@@ -635,6 +649,7 @@ export default {
     goals: [
       "write a one-page plan for a stolen laptop",
       "decide whether to switch off an infected server",
+      "plan how to remove an attacker and bring clean systems back",
       "lead a review that ends with three changes",
     ],
   },
@@ -655,7 +670,7 @@ export default {
     goals: [
       "make a risk table for a small office",
       "compare the yearly loss with the price of a control",
-      "explain a risk to a manager in two sentences",
+      "choose whether to avoid, reduce, transfer or accept each risk",
     ],
   },
   sececon: {
@@ -692,6 +707,7 @@ export default {
     ],
     goals: [
       "write a one-page password policy",
+      "classify a company's data and set rules for handling and destroying it",
       "check a small office against ten controls",
       "choose three numbers for a monthly report",
     ],
@@ -710,7 +726,8 @@ export default {
       ["Outside dependencies", "suppliers and services you rely on", "cissp 1.7 External dependencies"],
     ],
     goals: [
-      "set recovery times for three services",
+      "set recovery time and data-loss limits for three services",
+      "choose backups, redundancy and a spare site for a given recovery target",
       "restore a file from a backup and time it",
       "find the weak point in a recovery plan",
     ],
@@ -808,7 +825,7 @@ export default {
     goals: [
       "walk through a building and note its weak points",
       "plan the layers for a small server room",
-      "choose how to destroy ten old disks",
+      "choose fire, power and cooling protection for a server room while keeping people safe",
     ],
   },
   dbsec: {
@@ -826,8 +843,8 @@ export default {
     ],
     goals: [
       "give three roles different views of one table",
-      "find a salary from two allowed averages",
       "choose what to encrypt in a shop's database",
+      "find a salary from two allowed averages",
     ],
   },
   secassure: {
@@ -863,8 +880,9 @@ export default {
       ["Fast repair", "finding everywhere that a bad part is used", "csslp 8.1 Monitoring for changes and vulnerabilities"],
     ],
     goals: [
-      "list all the packages in a small project",
+      "list every package in a project and scan it for known holes",
       "decide whether to add a new package",
+      "verify signed proof of how a release was built",
       "follow a known case and mark where it could have been stopped",
     ],
   },
@@ -885,7 +903,6 @@ export default {
     goals: [
       "mark who is responsible for ten tasks",
       "find an unsafe setting in a small cloud account",
-      "plan how to leave a provider",
     ],
   },
   iotsec: {
@@ -922,8 +939,8 @@ export default {
     ],
     goals: [
       "hide an order in a test document and see what happens",
-      "draw which data can reach a model and which actions it can start",
-      "choose the actions that a model must never do alone",
+      "map which data reaches a model and choose actions it must not do alone",
+      "explain how poisoned training data or tweaked inputs fool a model",
     ],
   },
 } satisfies Record<string, Study>;

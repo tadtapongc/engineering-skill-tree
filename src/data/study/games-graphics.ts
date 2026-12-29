@@ -16,8 +16,9 @@ export default {
     ],
     goals: [
       "build one matrix that turns an object about a point that is not the origin",
-      "show with two matrices that the order of moves matters",
       "change a point from object space to world space and back",
+      "transform normals with the inverse transpose so shading stays correct",
+      "rotate an object with quaternions to avoid gimbal lock",
     ],
   },
   camproj: {
@@ -53,8 +54,7 @@ export default {
       ["Bounds for groups", "a box around a whole branch, for quick tests", "mit837 15 Bounding Box of a Group"],
     ],
     goals: [
-      "draw the tree of a robot arm and give each part a local position",
-      "compute the world position of a part from the matrices above it",
+      "build a scene graph for a jointed object and compute each part's world position",
       "draw a hundred copies of one shape without copying its data",
     ],
   },
@@ -73,8 +73,9 @@ export default {
       ["Bounding box of a triangle", "testing only the pixels near it", "mit837 22 Easy Optimization"],
     ],
     goals: [
+      "clip triangles at the frustum edge and discard back faces before drawing",
       "decide by hand which pixels a triangle covers",
-      "blend a color across a triangle from its three corners",
+      "interpolate color across a triangle with perspective correction",
       "find the visible triangle at a pixel with a depth table",
     ],
   },
@@ -111,9 +112,9 @@ export default {
       ["Draw calls", "each order to draw has a cost for the processor", "godot Draw calls, state changes, and APIs"],
     ],
     goals: [
+      "trace a vertex from the vertex shader through rasterization to a colored pixel in the framebuffer",
       "write a shader that moves corners and one that colors pixels",
-      "trace a triangle through all the stages",
-      "say which steps of a draw belong to the processor and which to the graphics card",
+      "explain why many draw calls slow the processor and batch draws to cut them",
     ],
   },
   texturing: {
@@ -132,8 +133,8 @@ export default {
     ],
     goals: [
       "map an image onto a box and a sphere without visible stretching",
-      "choose the mip level for a surface at a given distance",
-      "tell which details need a normal map and which need real geometry",
+      "pick texture filtering and mip levels to stop blur and shimmer on a tilted floor",
+      "use a normal map to add lighting detail where real geometry is not needed",
     ],
   },
   lightshade: {
@@ -151,8 +152,7 @@ export default {
       ["Normal interpolation", "blending the normals first, then lighting each pixel", "mit837 16 Phong Normal Interpolation"],
     ],
     goals: [
-      "compute the color of a point from one light by hand",
-      "show how the ambient, diffuse and specular parts each change the look of a ball",
+      "compute the color of a point lit by directional, point or spot lights with falloff",
       "compare shading by corner with shading by pixel on a coarse ball",
     ],
   },
@@ -171,9 +171,9 @@ export default {
       ["Exposure", "how much light the camera collects", "filament Exposure value"],
     ],
     goals: [
-      "convert a color between two color spaces",
-      "explain why adding light on encoded values gives a wrong result",
-      "squeeze one bright image into a screen's range in two ways and compare them",
+      "convert a color between spaces and tell whether a screen can display it",
+      "work in linear light by removing gamma, adding lights and encoding the result",
+      "expose and tone map a high dynamic range image to fit the screen",
     ],
   },
   imageproc: {
@@ -213,9 +213,9 @@ export default {
       ["Measured materials", "recording how a real surface reflects", "mit837 16 How do we obtain BRDFs?"],
     ],
     goals: [
-      "describe a material with base color, metallic and roughness values",
+      "set base color, metallic and roughness to make believable metal, plastic or wet stone",
+      "compute reflected light with a microfacet BRDF at normal and grazing angles",
       "test a material for energy conservation in a uniform white room",
-      "explain what each part of a microfacet model does",
     ],
   },
   raytrace: {
@@ -233,8 +233,7 @@ export default {
       ["Soft shadows and glossy surfaces", "many rays spread over a light or a direction", "mit837 14 Soft Shadows"],
     ],
     goals: [
-      "compute where a ray hits a sphere and the normal at that point",
-      "write a small ray tracer with shadows and mirrors",
+      "write a small ray tracer for spheres and triangles with shadows and mirrors",
       "draw the tree of rays for one pixel that sees glass",
     ],
   },
@@ -252,7 +251,6 @@ export default {
     ],
     goals: [
       "build a box hierarchy for eight objects and trace one ray through it",
-      "compare the number of tests with and without a tree",
       "choose a grid or a tree for evenly spread objects and for crowded ones",
     ],
   },
@@ -295,6 +293,7 @@ export default {
     goals: [
       "compute how much light passes through a given depth of fog",
       "write a loop that marches a ray through a grid of densities",
+      "turn a 3D scan into an image with a transfer function",
       "choose between a formula and a stored volume for fog",
     ],
   },
@@ -312,8 +311,8 @@ export default {
       ["Photogrammetry", "building a mesh from photos", "cs2023 GIT-Modeling 6 photogrammetry"],
     ],
     goals: [
-      "list the steps from a set of photos to a new view",
-      "compare a neural field with soft blobs in how they store the scene and how fast they draw",
+      "explain how differentiable rendering adjusts a scene to match training photos",
+      "compare a neural radiance field and Gaussian splats in storage and drawing speed",
       "take photos of an object from many sides and view the fitted scene from a new place",
     ],
   },
@@ -332,7 +331,7 @@ export default {
     ],
     goals: [
       "write the two passes of a shadow map",
-      "remove false stripes without making the shadow drift away",
+      "fix shadow stripes, drifting shadows and jagged edges on a shadow map",
       "choose maps or volumes for a given scene and explain the choice",
     ],
   },
@@ -350,7 +349,8 @@ export default {
     ],
     goals: [
       "choose stored light or live light for a house, a cave and a city",
-      "add light from surroundings to a material",
+      "light a scene with an environment map or spherical harmonics",
+      "darken corners and creases with ambient occlusion",
       "name things that a screen-space reflection will miss in a given view",
     ],
   },
@@ -368,8 +368,8 @@ export default {
       ["Cost of full-screen passes", "each pass touches all pixels", "godot Post-processing and shadows"],
     ],
     goals: [
-      "name five effects and say what each does to the picture",
-      "write a glow effect with a brightness limit and a blur",
+      "draw the scene to a texture and add bloom around bright areas",
+      "grade colors and set exposure for the final image",
       "explain why each full-screen pass costs time on a large screen",
     ],
   },
@@ -387,9 +387,10 @@ export default {
       ["Memory and bandwidth", "large buffers are costly on phones", "filament bandwidth"],
     ],
     goals: [
-      "list what a geometry buffer must store for a given material",
-      "choose forward, deferred or clustered shading for three games",
+      "store position, normal and color in a geometry buffer and light the pixels in a second pass",
       "estimate the memory of the buffers at a given screen size",
+      "group lamps into clusters and assign each view cell only the lights that touch it",
+      "choose forward, deferred or clustered shading for three games",
     ],
   },
   renderopt: {
@@ -407,9 +408,10 @@ export default {
       ["Efficient meshes", "ordering and simplifying triangles for the card", "cs5625 efficient meshes"],
     ],
     goals: [
-      "measure a scene and name its slowest stage",
-      "choose the distances at which models change detail",
-      "cut the drawing time of a scene with two methods and report the gain",
+      "measure whether a frame is bound by geometry, pixels or the processor and pick the fix",
+      "keep a frame inside its time budget by culling objects outside the view or hidden",
+      "replace distant objects with simpler meshes or impostors",
+      "batch alike objects and sort draws by material to cut state changes",
     ],
   },
   stylized: {
@@ -429,6 +431,7 @@ export default {
     goals: [
       "write a shader with three flat tones and an outline",
       "compare lines found in the image with lines found on the shape",
+      "add hatching or brush strokes that stay steady when the camera moves",
       "choose a style for a repair manual and give reasons",
     ],
   },
@@ -449,6 +452,7 @@ export default {
     goals: [
       "find a point on a cubic curve with the halfway construction",
       "join two curves so that the joint looks smooth",
+      "build a B-spline for local control and a NURBS curve for an exact circle",
       "turn a surface patch into triangles at two levels of detail",
     ],
   },
@@ -468,7 +472,8 @@ export default {
     ],
     goals: [
       "list the neighbors of a corner with a half-edge structure",
-      "check whether a mesh is closed and repair a small hole",
+      "check with Euler's formula and manifold tests whether a mesh is closed and valid",
+      "clean a scanned mesh by welding vertices, smoothing noise and closing holes",
       "reduce a mesh to a tenth of its triangles and compare the shapes",
     ],
   },
@@ -485,8 +490,7 @@ export default {
       ["Several levels of detail", "editing the rough shape and the fine shape apart", "cs2023 GIT-Modeling 5 Multi-resolution modeling"],
     ],
     goals: [
-      "apply two rounds of subdivision to a square",
-      "count the faces after each round and state the limit for a game",
+      "apply a subdivision step to a coarse mesh, including an extraordinary corner",
       "choose between a surface patch and a subdivided mesh for a model",
     ],
   },
@@ -504,8 +508,9 @@ export default {
       ["Comparing solid models", "which form is easy to edit, draw or test", "iitcgm Comparison of Representations"],
     ],
     goals: [
-      "write distance formulas for a ball and a box and blend them",
+      "write signed distance formulas for a ball and a box and combine or blend them",
       "make triangles from a small grid of values",
+      "find where a ray meets an implicit surface by marching along it",
       "choose a mesh or a formula for a given shape",
     ],
   },
@@ -526,6 +531,7 @@ export default {
     goals: [
       "make terrain from noise at three scales",
       "write rules that grow a small plant",
+      "generate a dungeon or cave layout that repeats from the same seed",
       "check by program that each generated level can be finished",
     ],
   },
@@ -543,9 +549,9 @@ export default {
       ["Frame rate", "how many pictures are shown each second", "lavalle frame rate"],
     ],
     goals: [
-      "animate a bounce with timing and stretching that show weight",
-      "compare straight and smooth blending between the same keys",
+      "animate a bouncing object with key poses, easing and squash and stretch so it feels weighted",
       "move an object along a curve at an even speed",
+      "interpolate between orientations smoothly with quaternions",
     ],
   },
   skelanim: {
@@ -583,9 +589,9 @@ export default {
       ["Reaching and grasping", "planning the arm and the hand together", "parent 9.2 Reaching and grasping"],
     ],
     goals: [
-      "solve the two angles of an arm for a given target",
+      "solve a two-bone arm for a target and pick a natural pose when two exist",
+      "move a multi-joint arm toward a target step by step while respecting joint limits",
       "keep a foot on uneven ground while the body moves",
-      "choose one of two possible elbow positions and explain why",
     ],
   },
   mocap: {
@@ -603,7 +609,7 @@ export default {
     ],
     goals: [
       "plan camera places so that each marker is seen by at least two cameras",
-      "repair a gap in a recorded path",
+      "repair missing or swapped markers and fit them to skeleton joint angles",
       "fit a recorded walk to a taller character",
     ],
   },
@@ -624,6 +630,7 @@ export default {
     goals: [
       "simulate a fountain and stop particles at the ground",
       "show the difference between two step methods at a large step",
+      "simulate a hanging chain of masses and springs without blowing up",
       "write the three rules of a flock and tune them",
     ],
   },
@@ -643,8 +650,8 @@ export default {
       ["Number errors", "small rounding errors that break tests", "rtcd 11.1 Robustness Problem Types"],
     ],
     goals: [
-      "test two boxes for contact with the separating axis test",
       "choose a broad phase for many small objects of similar size",
+      "test two boxes for contact with the separating axis test",
       "stop a fast ball from passing through a thin wall",
     ],
   },
@@ -663,6 +670,7 @@ export default {
       ["Physics in a game", "which things are simulated and which are animated", "gea 14.5 Integrating a Physics Engine into Your Game"],
     ],
     goals: [
+      "integrate forces and torque over time to update each body's spin, velocity and position",
       "compute the speeds of two boxes after a hit",
       "build a hinge that keeps a door on its frame",
       "find out why a stack of boxes shakes, and calm it",
@@ -684,7 +692,7 @@ export default {
     ],
     goals: [
       "simulate a hanging cloth and make it stable at a normal step",
-      "describe the steps of one update of a grid fluid",
+      "simulate smoke on a grid with advection and pressure projection",
       "choose a water model for a puddle, a lake and a splash",
     ],
   },
@@ -702,8 +710,8 @@ export default {
       ["Waiting for the screen", "drawing in step with the display", "gpp Game Loop: refresh rate of the display"],
     ],
     goals: [
-      "write a loop with fixed updates and smooth drawing",
       "show what goes wrong when physics uses a changing step",
+      "write a loop with fixed updates and smooth drawing",
       "pause the world while the menu still moves",
     ],
   },
@@ -742,9 +750,9 @@ export default {
       ["Leak detection", "finding memory that is not given back", "gea 2.4 Memory Leak and Corruption Detection"],
     ],
     goals: [
+      "choose a stack, a pool or a free list for three kinds of data",
       "replace repeated allocation of bullets with a pool",
       "change a list of objects into arrays and measure the speed",
-      "choose a stack, a pool or a free list for three kinds of data",
     ],
   },
   gameassets: {
@@ -761,7 +769,7 @@ export default {
       ["Large files in version control", "pictures and models are hard to merge", "gea 2.1 Version Control"],
     ],
     goals: [
-      "list the steps from a painted texture to the running game",
+      "convert artist files into game formats and share one loaded copy per asset",
       "plan which areas to load for a player who moves at a given speed",
       "save and restore a small game, and read an older save",
     ],
@@ -783,6 +791,7 @@ export default {
       "design five game things from shared parts",
       "replace a tree of monster classes with data",
       "handle an object that is removed while others still point to it",
+      "store components in arrays by entity ID and update them with separate systems",
     ],
   },
   gamescript: {
@@ -799,9 +808,10 @@ export default {
       ["Engine functions for scripts", "the small set of calls a script may use", "gpp Bytecode: A magical API"],
     ],
     goals: [
+      "choose which parts of a game belong in scripts",
+      "expose safe engine calls to a script and stop it from hanging the game",
       "write a small instruction set for spells and run a spell",
       "add undo to a level editor with command objects",
-      "choose which parts of a game belong in scripts",
     ],
   },
   gameinput: {
@@ -821,7 +831,7 @@ export default {
     ],
     goals: [
       "map one action to a key, a button and a touch",
-      "set a dead zone for a stick",
+      "filter analog stick drift with a dead zone that still feels smooth",
       "find controls that need two buttons at once, and offer another way",
     ],
   },
@@ -861,8 +871,9 @@ export default {
       ["Adjusting to the player", "learning simple habits or changing the difficulty", "aigames Learning"],
     ],
     goals: [
+      "steer a character smoothly around obstacles to follow or flee a target",
+      "find the shortest path through a navigation mesh of walkable areas",
       "write a guard with four states and clear rules between them",
-      "find a shortest path on a grid with walls",
       "make an enemy easier without making it look foolish",
     ],
   },
@@ -882,9 +893,10 @@ export default {
       ["Matchmaking and hosting", "gamer services and servers in the cloud", "mgp gamer services"],
     ],
     goals: [
+      "decide which rules run on the server so players cannot cheat",
       "choose lockstep, snapshots or state updates for three games",
-      "compute the data per second for a given number of players and objects",
       "design a packet that holds a player's input and survives losses",
+      "compute the data per second for a given number of players and objects",
     ],
   },
   netlag: {
@@ -900,9 +912,8 @@ export default {
       ["Same rounding on both sides", "both computers simulate the same shortened values", "gaffer State Synchronization: Quantize Both Sides"],
     ],
     goals: [
-      "add delay and loss on purpose and watch how the game behaves",
       "predict a player's own movement and correct it without a jump",
-      "choose the buffer length for a given jitter",
+      "show other players smoothly with interpolation and a jitter buffer when packets arrive unevenly",
     ],
   },
   gamedesign: {
@@ -941,9 +952,8 @@ export default {
       ["Testers with disabilities", "finding barriers that others miss", "gag Include some people with impairments amongst play-testing participants"],
     ],
     goals: [
-      "write a test plan with one question to answer",
-      "run a test without helping, and list what players did",
-      "choose three important changes from the notes",
+      "plan and run a blind playtest with fresh testers without helping them",
+      "use playtest notes and play data to find trouble spots and pick top fixes",
     ],
   },
   gamebalance: {
@@ -962,9 +972,10 @@ export default {
       ["Dominant strategies", "one plan that beats the rest", "gdc level 16 dominant strategy"],
     ],
     goals: [
-      "set the costs of six items with one curve and test them",
       "compute the average damage of a weapon with a chance to miss",
+      "set the costs of six items with one curve and test them",
       "find a plan that wins too often and change one number to fix it",
+      "balance an in-game economy by controlling where money enters and leaves",
     ],
   },
   gamestory: {
@@ -982,9 +993,9 @@ export default {
       ["Generated stories", "planning methods that build a plot", "pcg Planning with applications to quests and story"],
     ],
     goals: [
-      "draw the story of a known game as a graph of choices",
-      "write a scene in which the place tells the story without words",
       "plot the interest curve of one hour of play and improve it",
+      "branch a story through player choices while controlling cost by rejoining paths",
+      "write a scene in which the place tells the story without words",
     ],
   },
   gameui: {
@@ -1004,6 +1015,7 @@ export default {
     goals: [
       "list what a player must know each second, and remove the rest",
       "design a screen that works on a phone and a television",
+      "teach the game's mechanics through the first level without a separate tutorial",
       "check a game screen for missing captions, color-only signs and hard-to-read text",
     ],
   },
@@ -1044,7 +1056,7 @@ export default {
     ],
     goals: [
       "match a learning goal to an action in a game",
-      "plan how to measure whether players learned",
+      "measure whether players changed with tests before, after and some weeks later",
       "judge a points system for a workplace and name one risk",
     ],
   },
@@ -1064,9 +1076,10 @@ export default {
       ["Real camera and added objects", "placing drawn things in the real scene", "rtr Virtual and Augmented Reality"],
     ],
     goals: [
-      "set up two cameras for the two eyes",
-      "compute the time left for drawing at ninety pictures a second",
+      "render two eye views with correct interpupillary distance, depth cues and lens distortion correction",
+      "budget a 90 Hz frame and use time warp to cut motion-to-picture delay",
       "name the cause of a blurred or swimming picture",
+      "place virtual objects convincingly in a live camera image of the real world",
     ],
   },
   vrtrack: {
@@ -1105,6 +1118,7 @@ export default {
       ["Choices for different bodies", "seated play, one hand and other input", "xaur Motion agnostic interactions"],
     ],
     goals: [
+      "point at, select and grab virtual objects using rays or hands with clear haptic feedback",
       "choose a way to move for a calm and for a fast game",
       "find three causes of sickness in a design and remove them",
       "design a task that works seated and standing",
@@ -1127,8 +1141,8 @@ export default {
     ],
     goals: [
       "choose a chart for a question and defend its marks and channels",
+      "pick color scales that fit groups, order and color-blind readers",
       "redraw a misleading chart so that it is honest",
-      "choose a color scale for groups and another for amounts",
     ],
   },
   visinteract: {
@@ -1148,7 +1162,7 @@ export default {
     goals: [
       "build two linked charts that share a selection",
       "choose filtering or grouping when there are too many points",
-      "write three tasks and test whether people can do them with your view",
+      "compare many groups or columns using small multiples or parallel axes",
     ],
   },
 } satisfies Record<string, Study>;

@@ -15,8 +15,8 @@ export default {
       ["SIPOC map", "one page with suppliers, inputs, process, outputs and customers", "iitsix Lecture 17 Process Mapping: SIPOC"],
     ],
     goals: [
-      "group twenty ideas from a team into a few themes",
       "choose the right drawing for a planning problem",
+      "group twenty ideas from a team into a few themes",
       "write a one-page map of a process before a project starts",
     ],
   },
@@ -32,9 +32,8 @@ export default {
       ["Failure reporting system (FRACAS)", "a closed loop that records each failure, its cause and its fix", "cre III.B.6 Failure reporting, analysis, and corrective action system (FRACAS)"],
     ],
     goals: [
-      "write a clear statement for a repeated defect",
-      "find a cause that can be fixed, not a person to blame",
-      "plan how to show that a fix worked",
+      "contain a repeated defect and trace it to a fixable root cause",
+      "design a corrective action and prove with data that the defect stays gone",
     ],
   },
   qms: {
@@ -50,8 +49,7 @@ export default {
     ],
     goals: [
       "write a simple procedure that a new worker can follow",
-      "plan an internal audit of one process",
-      "write an audit finding with its evidence",
+      "audit one process against its procedure and write a finding with evidence",
     ],
   },
   supplierq: {
@@ -66,9 +64,9 @@ export default {
       ["Material review board", "a group that decides to use, repair, return or scrap bad material", "cqe III.B.4 Material Review Board (MRB)"],
     ],
     goals: [
+      "list the proof you need before approving a new supplier",
       "design a scorecard for two suppliers of the same part",
       "decide what to do with a batch that fails its check",
-      "list the proof you need before approving a new supplier",
     ],
   },
   measlab: {
@@ -102,9 +100,8 @@ export default {
       ["Share of the tolerance", "how much of the allowed range the gauge error uses up", "montgomery Chapter 8 Process and Measurement System Capability Analysis"],
     ],
     goals: [
-      "plan a study with parts, people and repeats",
-      "separate repeatability from reproducibility in the results",
-      "decide whether to fix the gauge or train the people",
+      "run a gauge study to separate repeatability from reproducibility and decide whether to fix the gauge or train people",
+      "check whether a gauge has the same error for small and large parts",
     ],
   },
   capab: {
@@ -119,9 +116,8 @@ export default {
       ["Non-normal data", "what to do when the data does not follow a bell curve", "iitsix Lecture 27 Non-normal process capability analysis"],
     ],
     goals: [
-      "check that a process is stable before you calculate an index",
-      "calculate Cp and Cpk and explain the difference",
-      "estimate the share of bad parts from an index",
+      "check that a process is stable, calculate Cp and Cpk and estimate the share of bad parts",
+      "find the capability of a process whose data are not normal",
     ],
   },
   spcadv: {
@@ -135,9 +131,9 @@ export default {
       ["Autocorrelation", "when each value depends on the ones before it, which causes false alarms", "montgomery Chapter 10 Other Univariate Statistical Process Monitoring and Control Techniques"],
     ],
     goals: [
-      "explain how two values can each look normal but be wrong together",
-      "set up one chart for five small batches of different sizes",
       "choose a chart for a line with many linked sensors",
+      "set up a chart that watches two linked values together",
+      "set up one chart for five small batches of different products",
     ],
   },
   samplans: {
@@ -158,7 +154,7 @@ export default {
     goals: [
       "find the sample size and limit for a batch in a table",
       "draw how the chance of accepting falls as quality gets worse",
-      "explain when sampling is a poor replacement for a better process",
+      "find the worst average quality that leaves the check when bad batches are sorted",
     ],
   },
   robustdoe: {
@@ -190,8 +186,8 @@ export default {
     ],
     goals: [
       "decide whether a problem needs an improved process or a new one",
-      "turn customer words into targets you can measure",
       "review a drawing for ease of assembly and service",
+      "predict whether a new design will meet its customer quality targets before launch",
     ],
   },
   lifedist: {
@@ -227,7 +223,7 @@ export default {
     goals: [
       "plot test data with unfailed items and read the model values",
       "give the life that 90 percent of items will reach, with a range",
-      "explain why ignoring unfailed items gives a wrong answer",
+      "find the life for one type of failure when parts fail in several ways",
     ],
   },
   sysrel: {
@@ -245,6 +241,7 @@ export default {
     goals: [
       "draw the block diagram of a system with one spare",
       "calculate the chance that two of three pumps work",
+      "show how one shared cause can defeat two backups",
       "find the part that is most worth improving",
     ],
   },
@@ -277,7 +274,6 @@ export default {
     ],
     goals: [
       "calculate the chance that a load is higher than a strength",
-      "show why less variation can help as much as more strength",
       "choose a derated part for a hot place",
     ],
   },
@@ -295,6 +291,7 @@ export default {
     ],
     goals: [
       "link a failed part to the most likely mechanism",
+      "estimate how many heat cycles a solder joint survives",
       "choose a test that shows the damage inside a part",
       "suggest a design change that slows the damage",
     ],
@@ -312,9 +309,9 @@ export default {
       ["Life at normal use", "carrying the test result back to real conditions", "nist 8.4.3 How do you project reliability at use conditions"],
     ],
     goals: [
+      "choose three test levels for a heat test without changing how the part fails",
       "calculate how many test hours equal one year of use",
-      "choose three test levels for a heat test",
-      "explain why too much load can give a useless result",
+      "push a product until it breaks to find its weak points",
     ],
   },
   reltest: {
@@ -331,7 +328,6 @@ export default {
     goals: [
       "find how many items must pass to show 95 percent reliability with a chosen confidence",
       "decide whether burn-in is worth its cost",
-      "explain what a test with no failures does and does not prove",
     ],
   },
   degrad: {
@@ -346,9 +342,8 @@ export default {
       ["Physics-based and data-based methods", "predicting from the known damage, from past data, or from both", "hbni Week 11 Data driven, Physics-of-Failure and Fusion approach"],
     ],
     goals: [
-      "predict when a tire reaches its limit from a few wear readings",
       "choose a signal that shows damage early",
-      "give a range, not one date, for the remaining life",
+      "predict a range for a tire's remaining life from a few wear readings",
     ],
   },
   relgrow: {
@@ -362,9 +357,8 @@ export default {
       ["Failure rate at the end of the test", "the rate now, not the average over the whole test", "nist 8.4.5.2 Power law (Duane) model"],
     ],
     goals: [
-      "plot failures during development and read the trend",
+      "plot development failures to see whether fixes are improving reliability",
       "estimate the test time needed to reach a target",
-      "decide whether the fixes are working",
     ],
   },
   reldesign: {
@@ -382,6 +376,7 @@ export default {
     goals: [
       "write a reliability target that can be tested",
       "divide a system target among four parts",
+      "predict the failure rate of a small circuit from its parts",
       "choose between a better part and a spare part",
     ],
   },
@@ -401,6 +396,7 @@ export default {
       "draw an event tree for a fire with an alarm and sprinklers",
       "calculate the chance of the top event of a small fault tree",
       "find which safety step lowers the risk most",
+      "decide whether a calculated risk is acceptable or needs more reduction",
     ],
   },
   maintopt: {
@@ -416,9 +412,9 @@ export default {
       ["Spare parts planning", "how many spares to keep for expected failures", "cre V.C.1 spare parts analysis / forecasting"],
     ],
     goals: [
-      "find the best age to replace a part from its life model",
       "choose a maintenance type for three machines",
-      "show why replacing early does not help with random failures",
+      "find the best age to replace a part from its life model",
+      "decide how many spare parts to keep",
     ],
   },
   warranty: {

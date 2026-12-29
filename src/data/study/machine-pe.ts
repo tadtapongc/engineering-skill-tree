@@ -18,9 +18,8 @@ export default {
       ["Anchors without threads", "fixings held in a wall or floor by shape or friction", "machine-pe 3B anchors"],
     ],
     goals: [
-      "choose a fastener for a joint that you can reach from one side only",
+      "choose a pin, rivet or retaining ring for a given joint",
       "check a pinned joint for shear, bearing and tearing",
-      "explain when a rivet is better than a bolt",
     ],
   },
   belts: {
@@ -34,10 +33,9 @@ export default {
       ["Roller chain", "metal links on toothed wheels", "shigley 17-5 Roller Chain"],
     ],
     goals: [
-      "find the speed and torque of the driven shaft",
-      "find the pull on both sides of a belt",
       "choose a belt or chain from the power and speed",
-      "explain why a loose belt slips",
+      "find the speed, torque and belt length of a drive",
+      "find the pull on both sides of a belt and tell whether it will slip",
     ],
   },
   brakes: {
@@ -56,9 +54,7 @@ export default {
     ],
     goals: [
       "find the torque of a plate clutch",
-      "find the energy a brake must absorb in one stop",
-      "estimate how hot a brake gets",
-      "explain why brakes fade on a long hill",
+      "find the energy of one stop and how hot the brake gets",
     ],
   },
   shafts: {
@@ -75,10 +71,9 @@ export default {
       ["Choosing keys and rings", "standard sizes that suit the shaft", "shigley 18-11 Key and Retaining Ring Selection"],
     ],
     goals: [
-      "find the most stressed place on a shaft",
       "size a shaft for repeated bending and steady torque",
       "size a key for a given torque",
-      "explain why a shaft should not run near its critical speed",
+      "check that a shaft does not bend too much or run near its critical speed",
     ],
   },
   springs: {
@@ -98,10 +93,8 @@ export default {
       ["Disc springs", "cone-shaped washers with high force in a small space", "shigley 10-13 Belleville Springs"],
     ],
     goals: [
-      "find the stiffness and stress of a coil spring",
       "design a spring that fits a given space and force",
       "check a spring for repeated loading",
-      "name two ways a spring can fail",
     ],
   },
   fluidpower: {
@@ -121,10 +114,9 @@ export default {
       ["Springy air", "air shrinks under load, so movement is less steady than with oil", "navyair Compressibility and Expansion of Gases"],
     ],
     goals: [
-      "find the force and speed of a cylinder",
-      "read a simple hydraulic circuit drawing",
       "choose oil or air for a job and explain why",
-      "explain what an accumulator does",
+      "find the force and speed of a cylinder",
+      "draw a circuit that moves a cylinder both ways and limits the pressure",
     ],
   },
   fea: {
@@ -144,9 +136,9 @@ export default {
     ],
     goals: [
       "solve a model of two or three bars by hand",
+      "choose the elements, loads and supports for a model of a bracket",
       "check a result against a hand calculation",
       "show that a finer mesh no longer changes the answer",
-      "find a wrong support in a model",
     ],
   },
   ndt: {
@@ -162,8 +154,7 @@ export default {
       ["Calibration blocks", "samples with known defects to check the method", "nde Reference Standards; Calibration Methods"],
     ],
     goals: [
-      "choose a test for a surface crack and for a hidden one",
-      "explain why magnetic particles do not work on aluminum",
+      "choose a test for a surface crack and one for a hidden crack, and say how each finds it",
       "decide where to look first on a welded part",
     ],
   },

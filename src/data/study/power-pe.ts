@@ -17,7 +17,8 @@ export default {
     goals: [
       "estimate the highest demand of a small building",
       "calculate a load factor from a day of meter readings",
-      "find which loads could move away from the peak hour",
+      "find which loads can move away from the peak hour and what that saves",
+      "find how long an efficiency upgrade takes to pay back",
     ],
   },
   lighting: {
@@ -37,9 +38,8 @@ export default {
       ["Outdoor lighting", "lighting streets and yards without lighting the sky", "meeb 17.33 Street Lighting; 17.34 Light Pollution"],
     ],
     goals: [
-      "estimate how many fixtures a classroom needs",
+      "plan the lights for a classroom that is bright enough and free of glare",
       "compare the yearly energy of two lamp types",
-      "explain why more light is not always better",
     ],
   },
   wiring: {
@@ -58,9 +58,8 @@ export default {
       ["Wiring design steps", "loads first, then circuits, panels, feeders and drawings", "meeb 28.6 Electrical Wiring Design Procedure"],
     ],
     goals: [
-      "choose a wire size from the load current and an ampacity table",
-      "check that a long wire does not lose too much voltage",
-      "trace the path from the service to one outlet",
+      "choose a wire size from the load, the temperature and the voltage drop",
+      "lay out the circuits and panel for a small house",
     ],
   },
   hazloc: {
@@ -79,7 +78,6 @@ export default {
     goals: [
       "classify the areas around a fuel pump",
       "choose a protection method for a sensor in a gas area",
-      "explain why an explosion-proof box does not have to be airtight",
     ],
   },
   grounding: {
@@ -116,9 +114,9 @@ export default {
       ["Solar panel wiring", "panels stay live whenever the sun shines", "osha1910 1910.308 Solar photovoltaic systems"],
     ],
     goals: [
+      "find the part of a wiring code that covers a special place",
       "list the extra protection a swimming pool needs",
       "explain which loads in a hospital need backup power",
-      "find the part of a wiring code that covers a special place",
     ],
   },
   surge: {
@@ -136,9 +134,8 @@ export default {
       ["Insulation coordination", "the arrester must act before the insulation fails", "glover 14.8 Insulation Coordination"],
     ],
     goals: [
-      "sketch a lightning protection system for a small building",
-      "choose where to place surge devices in a building",
-      "explain why an arrester should be close to a transformer",
+      "place the rods and down conductors for a small building",
+      "choose surge devices and decide where each one goes",
     ],
   },
   metering: {
@@ -156,8 +153,8 @@ export default {
     ],
     goals: [
       "choose a current transformer ratio for a feeder",
-      "find the real current from a meter reading and the ratio",
-      "explain why a current transformer must never be left open",
+      "wire a meter through its transformers safely",
+      "find the power and energy a load uses from meter readings",
     ],
   },
   equiptest: {
@@ -177,8 +174,9 @@ export default {
     ],
     goals: [
       "choose the tests for a new transformer",
-      "calculate a polarization index and say what it means",
       "plan safe steps before testing a cable",
+      "judge from test results whether insulation is still good",
+      "judge the condition of a transformer from its oil and winding tests",
     ],
   },
   ladder: {
@@ -198,9 +196,8 @@ export default {
       ["Operator screens", "panels where people see and control the machine", "liii 12.9 Human-Machine Interfaces"],
     ],
     goals: [
-      "draw a start and stop circuit with a seal-in contact",
-      "turn a simple rule into a ladder diagram",
-      "add an interlock so a motor cannot run both ways at once",
+      "turn a control rule with a start-stop seal-in into a ladder diagram",
+      "program a machine that stops safely when a wire breaks or two commands clash",
     ],
   },
   motorstart: {
@@ -220,7 +217,7 @@ export default {
     goals: [
       "estimate the voltage dip when a large motor starts",
       "choose a starting method for a loaded conveyor",
-      "read the wiring diagram of a motor starter",
+      "draw a motor starter with overload protection",
     ],
   },
   drives: {
@@ -237,9 +234,9 @@ export default {
       ["Drive problems", "fast pulses can hurt motor insulation and bearings", "doemotor Using Variable Frequency Drives"],
     ],
     goals: [
-      "estimate the energy a drive saves on a fan",
-      "choose a braking method for a crane",
       "explain why voltage must change with frequency",
+      "estimate the energy a drive saves on a fan",
+      "choose a braking method for a crane or hoist",
     ],
   },
   renewables: {
@@ -259,9 +256,9 @@ export default {
       ["Energy estimate", "expected yearly output from sun or wind data", "mastersre 6.3 Predicting Performance; 7.7 Estimating Wind Turbine Energy Production"],
     ],
     goals: [
-      "estimate the yearly energy of a solar roof",
       "choose how many panels to join in one string",
-      "read a wind turbine power curve",
+      "estimate the yearly energy of a solar roof",
+      "find a wind turbine's yearly energy from its power curve and the wind records",
     ],
   },
   gridstorage: {
@@ -283,7 +280,7 @@ export default {
     goals: [
       "choose a storage type for ten seconds, four hours and one season",
       "size a battery to carry a load for a given time",
-      "list the main safety risks of a large battery",
+      "list the main fire risks of a large battery and what monitoring limits them",
     ],
   },
   xfmrconn: {
@@ -342,7 +339,7 @@ export default {
     goals: [
       "name the power problem shown in a recorded wave",
       "calculate voltage unbalance from three readings",
-      "suggest a fix for a hot neutral wire",
+      "find the distortion of a current and explain what makes a neutral wire hot",
     ],
   },
   powerflow: {
@@ -359,9 +356,9 @@ export default {
       ["Economic dispatch", "sharing load among plants at the lowest cost", "glover 7.2 Economic Dispatch"],
     ],
     goals: [
-      "label each bus of a small network with its type",
-      "do two steps of a power flow by hand",
+      "label each bus with its type and do two steps of a power flow by hand",
       "find an overloaded line in a study result",
+      "share a load between two generators at the lowest cost",
     ],
   },
   faults: {
@@ -379,8 +376,7 @@ export default {
     ],
     goals: [
       "calculate the fault current at the end of a transformer",
-      "draw the sequence networks for a line-to-earth fault",
-      "explain why a fault is largest near the source",
+      "find the current of a line-to-earth fault with sequence networks",
     ],
   },
   powerstab: {
@@ -398,9 +394,8 @@ export default {
       ["Load shedding", "cutting some customers to save the grid", "blackburn Stability, Reclosing, Load Shedding, and Trip Circuit Design"],
     ],
     goals: [
-      "use equal areas to test one generator after a fault",
-      "explain why faster breakers keep a grid stable",
-      "describe what happens to frequency when a plant trips",
+      "find how fast a fault must be cleared to keep a generator in step",
+      "predict how far the frequency falls when a plant trips, and how to stop it",
     ],
   },
   overcurrent: {
@@ -419,8 +414,7 @@ export default {
     ],
     goals: [
       "choose a breaker for a circuit and check its interrupting rating",
-      "explain why a motor circuit needs two kinds of protection",
-      "describe what a recloser does after a branch touches a line",
+      "check that a fuse or breaker clears an overload before wire insulation burns",
     ],
   },
   relaying: {
@@ -443,6 +437,7 @@ export default {
       "choose relays for a line, a bus and a transformer",
       "read the relay numbers on a single-line diagram",
       "explain how a differential relay ignores faults outside its zone",
+      "set the zones of a distance relay for a line",
     ],
   },
   coordination: {
@@ -458,9 +453,7 @@ export default {
       ["Coordination study", "drawing all curves together and checking the gaps", "tm694 Short-circuit coordination study"],
     ],
     goals: [
-      "draw two device curves and check that the time gap is large enough at every fault current",
-      "choose relay settings for a simple radial line",
-      "explain the trade between fast tripping and selectivity",
+      "choose relay settings for a radial line and check the time gap between curves at every fault current",
     ],
   },
   arcflash: {
@@ -479,9 +472,9 @@ export default {
       ["Emergency response", "switch off first, then help the person", "kuphdc 3 Emergency response"],
     ],
     goals: [
-      "list the steps to make a panel safe to work on",
-      "explain why slower protection makes an arc more harmful",
       "estimate the shock current from voltage and body resistance",
+      "estimate the energy of an arc and choose the distance and clothing",
+      "list the steps to make a panel safe to work on",
     ],
   },
 } satisfies Record<string, Study>;

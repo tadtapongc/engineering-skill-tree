@@ -32,9 +32,9 @@ export default {
       ["Typical sources", "fuel tanks, dry cleaners, landfills, farms, mines and factories", "canton III Sources and Types of Contamination"],
     ],
     goals: [
-      "list the records to check for an old fuel station",
+      "check records and site signs to decide whether an old fuel station needs sampling",
       "draw a simple site model with a source, a path and a person",
-      "decide whether a site needs sampling",
+      "plan the samples that show how far the pollution goes",
     ],
   },
   contam: {
@@ -71,8 +71,9 @@ export default {
       ["Oil-water interface", "finding where floating product ends and water starts in a well", "gatech test for oil/water interface in a monitoring well"],
     ],
     goals: [
-      "design a well for the top of a water table",
       "plan sample points around a leaking tank",
+      "design a well for the top of a water table",
+      "take a water sample without losing vapors",
       "use water levels in three wells to find the flow direction",
     ],
   },
@@ -94,6 +95,7 @@ export default {
     goals: [
       "sketch where gasoline and TCE go after a spill",
       "estimate how much liquid stays trapped in a block of soil",
+      "choose a way to pump out floating fuel",
       "explain why a small amount of solvent can pollute water for decades",
     ],
   },
@@ -110,7 +112,7 @@ export default {
     ],
     goals: [
       "find the vapor concentration above gasoline in soil",
-      "list the evidence that indoor vapor comes from the ground",
+      "explain how wet soil and building pressure change how fast vapor enters a house",
       "choose a way to protect a house above a solvent plume",
     ],
   },
@@ -128,6 +130,7 @@ export default {
     ],
     goals: [
       "choose boundaries for a simple site model",
+      "adjust a model until it matches the wells",
       "estimate when a plume will reach a well",
       "explain two reasons why a model can fit the data and still be wrong",
     ],
@@ -145,8 +148,7 @@ export default {
       ["Remedial action objectives", "statements that name the media, the chemical and the goal", "epari 4.2.1 Develop Remedial Action Objectives"],
     ],
     goals: [
-      "calculate a soil goal for a park from an accepted risk",
-      "explain why the goal for a home and a factory differ",
+      "calculate risk-based soil cleanup goals for a home and for a factory",
       "write one clear cleanup objective for groundwater",
     ],
   },
@@ -160,9 +162,8 @@ export default {
       ["Checks over time", "someone must confirm that the rules are followed", "iitland IV.B Administrative Options"],
     ],
     goals: [
-      "choose suitable limits for a capped site",
+      "choose limits for a capped site and say who checks them, and how often",
       "explain why a rule alone may fail after many years",
-      "say who should check the limits, and how often",
     ],
   },
   barrier: {
@@ -196,8 +197,7 @@ export default {
       ["Pore volumes", "how many times the water in the plume must be replaced", "frtr Groundwater Pump and Treat"],
     ],
     goals: [
-      "find the pumping rate that captures a plume of known width",
-      "place two wells so that nothing passes between them",
+      "choose pumping rates and spacing for extraction wells to capture a plume",
       "explain why a well may never reach the cleanup goal",
     ],
   },
@@ -234,9 +234,9 @@ export default {
       ["Trenching and injection", "ways to put the wall in the ground", "frtr Permeable Reactive Barriers"],
     ],
     goals: [
-      "find the wall thickness from the water speed and the reaction rate",
       "choose a filling for solvents, chromium and acid water",
-      "draw where the monitoring wells should be",
+      "find the wall thickness from the water speed and the reaction rate",
+      "choose between a continuous wall and a funnel-and-gate wall for a plume",
     ],
   },
   sve: {
@@ -255,6 +255,7 @@ export default {
     ],
     goals: [
       "decide whether vapor extraction suits a given soil and chemical",
+      "use a pilot test to find how far apart to place vapor wells",
       "estimate how long it takes to remove 500 kg of gasoline",
       "explain why sparging is normally joined with vapor wells",
     ],
@@ -273,9 +274,10 @@ export default {
       ["Oxidant hazards", "heat, gas, fire, and liquid that comes up to the surface", "frtr In Situ Chemical Oxidation"],
     ],
     goals: [
-      "calculate the oxidant needed from a soil test",
       "choose between oxidation and reduction for three pollutants",
-      "list the dangers of storing and injecting strong chemicals",
+      "calculate the oxidant needed from a soil test",
+      "plan injection spacing and repeat rounds to contact pollution in tight soil",
+      "plan safety measures for storing and injecting a strong oxidant",
     ],
   },
   stabil: {
@@ -292,9 +294,8 @@ export default {
       ["Unsuitable wastes", "some organic chemicals weaken cement, and volatile ones are not held well", "frtr Solidification and Stabilization"],
     ],
     goals: [
-      "tell the difference between making soil hard and changing the chemistry",
+      "choose a binder for a waste, or say that no binder suits it",
       "judge from a leaching test whether a mix works",
-      "say which pollutants do not suit cement",
     ],
   },
   biorem: {
@@ -313,9 +314,9 @@ export default {
       ["In situ respiration test", "oxygen falling in the soil gas shows that microbes are eating fuel", "frtr Bioventing"],
     ],
     goals: [
-      "calculate the oxygen needed to break down a mass of benzene",
       "choose between adding oxygen and adding food for a given pollutant",
-      "list the tests that show microbes are doing the work",
+      "calculate the oxygen needed to break down a mass of benzene",
+      "find what the microbes lack from a set of water tests",
     ],
   },
   mna: {
@@ -351,7 +352,6 @@ export default {
     goals: [
       "match a plant method with lead, fuel and a shallow plume",
       "estimate how many trees can control a small flow",
-      "explain what must happen to plants that are full of metal",
     ],
   },
   thermal: {
@@ -367,9 +367,9 @@ export default {
       ["Groundwater cooling", "fast water carries the heat away, so the flow may need a barrier", "frtr In Situ Thermal Treatment"],
     ],
     goals: [
-      "estimate the energy needed to boil the water in a block of soil",
       "choose a heating method for sand with fast water, and for clay",
-      "explain why the vapor wells must work before the heating starts",
+      "estimate the energy needed to boil the water in a block of soil",
+      "decide whether dug soil should be heated or burned",
     ],
   },
   washing: {
@@ -385,9 +385,8 @@ export default {
       ["Suitable soils", "sand and gravel work; much silt and clay does not", "iitland IV.D.11 Design Considerations"],
     ],
     goals: [
-      "decide from a grain size curve whether washing makes sense",
-      "find how much soil is left to dispose of after washing",
-      "explain the dangers of soap in the ground near a river",
+      "use a grain-size curve to decide whether washing works and how much soil needs disposal",
+      "plan a flush that does not push the pollution past the wells",
     ],
   },
   electro: {
@@ -403,7 +402,7 @@ export default {
     goals: [
       "predict which way chromate and lead ions will move",
       "explain why this method suits clay better than sand",
-      "list site conditions, such as buried metal, that cause trouble",
+      "explain how acid and base forming at the electrodes affect metal movement",
     ],
   },
   excav: {
@@ -419,7 +418,7 @@ export default {
       ["Backfill", "clean, compacted soil fills the hole", "iitland IV.D.1 Techniques"],
     ],
     goals: [
-      "calculate the truckloads needed for a given volume of loose soil",
+      "plan a dig that keeps the walls safe and the dust and vapor low",
       "plan samples that prove the pit is clean",
       "compare digging with treatment in place for a small source",
     ],
@@ -494,7 +493,7 @@ export default {
     ],
     goals: [
       "compare the carbon of digging and of treating in place",
-      "list five ways to lower the footprint of a pumping system",
+      "find changes that lower the footprint of a pumping system",
       "check how a flood could damage a capped site",
     ],
   },

@@ -1,3 +1,4 @@
+import "@fontsource-variable/ibm-plex-sans";
 import "./style.css";
 import { createCamera } from "./camera.ts";
 import { learningPath, MAJORS, nodes, requiredFor, specializations, topics, type Node, type Specialization } from "./data/index.ts";
@@ -80,6 +81,7 @@ const places = new Map<Specialization, Place>();
 /** Six names at the top stand in two rows: how far along the sector each one is. */
 const sixAtTop = [-0.38, -0.35, 0, 0, 0.335, 0.38];
 const badges: { x: number; y: number; width: number; height: number }[] = [];
+const alignBadges: (() => void)[] = [];
 for (const [i, major] of MAJORS.entries()) {
   const own = specializations.filter((specialization) => specialization.major === major.id);
   own.forEach((specialization, k) => {
@@ -137,15 +139,20 @@ for (const [i, major] of MAJORS.entries()) {
     spans.forEach((span, n) => (span.textContent = lines[n]));
     // Wrapped lines start under the first word, after the plus. Names at the sides stand against the rim.
     const indent = 60;
-    const long = Math.max(...spans.map((span, n) => span.getComputedTextLength() + (n ? indent : 0)));
     const side = Math.abs(ux) < 0.5 ? 0 : Math.sign(ux);
-    const start = side > 0 ? 35 - width / 2 : side < 0 ? width / 2 - 35 - long : -long / 2;
-    spans.forEach((span, n) => span.setAttribute("x", String(start + (n ? indent : 0))));
+    const align = () => {
+      const long = Math.max(...spans.map((span, n) => span.getComputedTextLength() + (n ? indent : 0)));
+      const start = side > 0 ? 35 - width / 2 : side < 0 ? width / 2 - 35 - long : -long / 2;
+      spans.forEach((span, n) => span.setAttribute("x", String(start + (n ? indent : 0))));
+    };
+    align();
+    alignBadges.push(align);
 
     const middle = inner - 110 + h / 2;
     places.set(specialization, { group, badge, x: middle * ux, y: middle * uy, radius: Math.max(w, h / 2 + 60) });
   });
 }
+document.fonts?.ready.then(() => alignBadges.forEach((align) => align()));
 
 const links = all.flatMap((node) =>
   node.needs.map((need) => {
@@ -613,11 +620,12 @@ function open(node: Node) {
     ...(study ? [
       el("details", { ontoggle: placeFind }, el("summary", { textContent: `What to learn: ${study.learn.length} items` }),
         el("ul", { className: "learn" }, ...study.learn.map(([term, meaning]) => el("li", {}, el("strong", { textContent: term }), `: ${meaning}`)))),
-      el("details", { ontoggle: placeFind }, el("summary", { textContent: `You know it when you can: ${study.goals.length} skills` }),
+      el("details", { ontoggle: placeFind }, el("summary", { textContent: `You know it when you can: ${study.goals.length} ${study.goals.length === 1 ? "skill" : "skills"}` }),
+        el("p", { className: "note", textContent: "Self-check examples written for this app, not official exam criteria." }),
         el("ul", { className: "learn" }, ...study.goals.map((goal) => el("li", { textContent: goal })))),
     ] : []),
     ...(steps.length > 1 ? [el("details", { ontoggle: placeFind }, el("summary", { textContent: `Learning path: ${steps.flat().length} topics in ${steps.length} steps` }), pathList(steps))] : []),
-    el("details", { ontoggle: placeFind }, el("summary", { textContent: "More" }),
+    el("details", { ontoggle: placeFind }, el("summary", { textContent: "Majors and sources" }),
       el("h3", { textContent: majors.length === MAJORS.length ? "Used in all seven majors" : "Used in" }),
       ...(majors.length === MAJORS.length ? [] : [el("ul", { className: "used" }, ...majors)]),
       ...(study ? [basis(study)] : []),

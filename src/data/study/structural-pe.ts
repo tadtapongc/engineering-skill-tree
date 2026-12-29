@@ -17,7 +17,7 @@ export default {
     goals: [
       "calculate the wind force on a simple building",
       "calculate the earthquake force and share it between floors",
-      "decide which of the two controls the design",
+      "check that the sideways movement between two floors is within the limit",
     ],
   },
   combos: {
@@ -35,7 +35,7 @@ export default {
     goals: [
       "find the worst combination for a column",
       "check a light roof against uplift",
-      "explain why loads have different factors",
+      "find which spans to load for the worst force in a continuous beam",
     ],
   },
   moving: {
@@ -51,9 +51,8 @@ export default {
       ["Response to a short load", "how a structure reacts to a sudden push", "chopra Response to Arbitrary, Step, and Pulse Excitations"],
     ],
     goals: [
-      "find the worst truck position on a beam",
-      "calculate the force with impact",
-      "explain why a crane beam needs a fatigue check",
+      "find the worst load from a moving truck on a beam, including impact",
+      "check a bridge detail for fatigue",
     ],
   },
   prestress: {
@@ -73,7 +72,8 @@ export default {
     goals: [
       "draw the stress in a beam before and after loading",
       "estimate how much force is lost",
-      "choose a cable shape for a simple beam",
+      "choose the force and cable shape for a simple beam",
+      "find the bending strength of a prestressed beam",
     ],
   },
   timber: {
@@ -115,6 +115,7 @@ export default {
     goals: [
       "choose steel for a block wall under wind",
       "design a lintel over a door",
+      "check a block shear wall for a sideways force",
       "find why a brick wall is cracking",
     ],
   },
@@ -132,8 +133,7 @@ export default {
       ["Composite column", "steel inside concrete, or concrete inside steel", "segui Composite Columns"],
     ],
     goals: [
-      "calculate the strength of a composite beam",
-      "choose the number of studs",
+      "find the strength of a composite beam and the studs it needs",
       "check the beam while the concrete is still wet",
     ],
   },
@@ -152,8 +152,7 @@ export default {
       ["Anchor reinforcement", "steel bars that hold the cone in place", "aci355 anchor reinforcement"],
     ],
     goals: [
-      "list every failure mode for one anchor",
-      "find which mode controls",
+      "check an anchor for every failure mode and find which one controls",
       "improve a weak detail without a larger bolt",
     ],
   },
@@ -175,6 +174,8 @@ export default {
       "trace a wind force from the wall to the ground",
       "share the force between several walls",
       "choose a system for an open ground floor",
+      "design a braced frame for a wind force",
+      "draw a detail that lets a joint bend in an earthquake without breaking",
     ],
   },
   collapse: {
@@ -191,7 +192,6 @@ export default {
       ["Structural integrity steel", "continuous bars that hold a slab after damage", "wight 8-8 Reinforcement Continuity and Structural Integrity Requirements"],
     ],
     goals: [
-      "explain how a local failure can spread",
       "check a simple frame with one column removed",
       "suggest details that keep a floor hanging",
     ],

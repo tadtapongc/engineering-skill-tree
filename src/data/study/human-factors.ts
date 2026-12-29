@@ -17,6 +17,7 @@ export default {
     goals: [
       "plan a fair test of two designs with twelve people",
       "write five questions that do not lead the answer",
+      "write a consent form that protects the people in a study",
       "find a reason why a study's result may be wrong",
     ],
   },
@@ -34,7 +35,7 @@ export default {
     ],
     goals: [
       "write a task analysis for refilling a printer",
-      "mark the steps where a mistake would matter most",
+      "decide which steps a person should do and which a machine should do",
       "list the information that an operator needs at each decision",
     ],
   },
@@ -68,9 +69,10 @@ export default {
       ["User experience", "feelings and trust before, during and after use", "bridger 14 Usability and User Experience"],
     ],
     goals: [
-      "run a test with five users and record each problem",
-      "rank the problems by how much they hurt the user",
       "choose between an expert check and a user test",
+      "run a test with five users and record each problem",
+      "check a screen against a list of design rules",
+      "measure how often users finish a task, how long it takes and how satisfied they feel",
     ],
   },
   vispercep: {
@@ -124,8 +126,8 @@ export default {
       ["Human inspection", "using the theory to improve checks for defects", "lehto 16 Human Inspection"],
     ],
     goals: [
-      "sort inspection results into the four outcomes",
       "calculate sensitivity from hits and false alarms",
+      "predict how higher miss costs change an inspector's false alarms",
       "suggest two ways to keep a guard or an inspector alert",
     ],
   },
@@ -163,7 +165,7 @@ export default {
     goals: [
       "shorten a code or message so that people can hold it in mind",
       "find the place in a task where memory will fail",
-      "plan practice for a skill that is rarely used",
+      "plan practice and refreshers for a skill that is rarely used",
     ],
   },
   hdecision: {
@@ -254,9 +256,9 @@ export default {
       ["Risk perception", "how dangerous people believe something is", "iitgerg Lecture 27 Human error and risk perception"],
     ],
     goals: [
+      "suggest a design change that makes a warning unnecessary",
       "rewrite a weak warning label",
       "test whether ten people understand a symbol",
-      "suggest a design change that makes a warning unnecessary",
     ],
   },
   controldes: {
@@ -291,6 +293,7 @@ export default {
       ["Representation design", "showing the limits and relations of the real work on the screen", "hfe 36 Representation design"],
     ],
     goals: [
+      "arrange the pages of a site so that people find what they need",
       "draw the screens for one task from start to end",
       "find a place where the user cannot tell what happened",
       "shorten a form without losing needed data",
@@ -362,7 +365,6 @@ export default {
     ],
     goals: [
       "watch a team and note where messages get lost",
-      "write a message and its repeated-back answer for a risky step",
       "plan a practice session for a rare emergency",
     ],
   },
@@ -379,8 +381,9 @@ export default {
       ["Training evaluation", "testing skill later and at work, not only on the last day", "uthf Week 8 Training System Developing & Evaluation"],
     ],
     goals: [
-      "write an objective that can be tested",
       "choose between training, a job aid and a design change",
+      "write an objective that can be tested",
+      "choose a training method and simulator fidelity for a job",
       "plan a check of skill three months after a course",
     ],
   },
@@ -398,8 +401,7 @@ export default {
     ],
     goals: [
       "estimate the time for a routine computer task",
-      "compare a model's time with real users",
-      "say what a model leaves out",
+      "compare a model's prediction with real users and explain the difference",
     ],
   },
   humerror: {
@@ -415,9 +417,7 @@ export default {
       ["Checklist", "a short list that protects steps that are easy to forget", "lehto 21 Job Aids"],
     ],
     goals: [
-      "classify five real errors by type",
-      "choose a design fix that suits each type",
-      "write a short checklist for a task with many steps",
+      "classify real errors by type and choose a matching design fix",
     ],
   },
   hreliab: {
@@ -490,9 +490,8 @@ export default {
       ["Body scanning", "measuring shape in three dimensions", "hfe 11 Three-Dimensional (3D) Anthropometry"],
     ],
     goals: [
-      "calculate a seat height range that fits most adults",
       "choose the right percentile for a door and for a shelf",
-      "check a design with a table from the right population",
+      "calculate a seat height range that fits most adults",
     ],
   },
   divusers: {
@@ -510,7 +509,6 @@ export default {
     goals: [
       "check a room or website for people it leaves out",
       "change a job for a worker with one weak hand",
-      "find a symbol that means something else in another country",
     ],
   },
   biomechoc: {
@@ -528,7 +526,6 @@ export default {
     ],
     goals: [
       "calculate the moment on the back for a held box",
-      "show how moving a load closer changes the force",
       "compare a job's demand with the strength of the workers",
     ],
   },
@@ -566,7 +563,7 @@ export default {
     goals: [
       "calculate the lifting index of a real task",
       "find the change that lowers the risk the most",
-      "decide when a job needs a machine",
+      "check a pushing job against a table of limits",
     ],
   },
   reptask: {
@@ -639,6 +636,7 @@ export default {
       "set a work and rest plan from the WBGT and the work level",
       "plan the first week for a new worker in summer",
       "name the signs of heat stroke and the first action",
+      "choose clothing and work times for a cold, windy day",
     ],
   },
   lightvis: {
@@ -693,7 +691,6 @@ export default {
     goals: [
       "compare the daily exposure of two tools",
       "choose a seat or tool change that lowers vibration",
-      "list the early signs of harm in the hands",
     ],
   },
   sociotech: {
@@ -709,8 +706,8 @@ export default {
     ],
     goals: [
       "map the people, tools and rules around one task",
-      "lead a short session where workers suggest changes",
       "predict who will be affected by a new machine",
+      "lead a short session where workers suggest changes",
     ],
   },
   ergoprog: {

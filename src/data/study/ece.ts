@@ -33,9 +33,9 @@ export default {
       ["Delta-Y conversions", "changing a triangle of resistors into a star", "dcf 6.7 Delta-Y Conversions"],
     ],
     goals: [
-      "reduce a circuit to one source and one resistor",
-      "predict the voltage when a new load is connected",
-      "check your answer by solving the full circuit",
+      "reduce a circuit to one source and one resistor, then predict the voltage across a new load",
+      "find a branch current by taking one source at a time",
+      "choose the load that draws the most power from a source",
     ],
   },
   phasors: {
@@ -52,9 +52,8 @@ export default {
       ["Parallel AC circuits", "sharing current between impedances", "acf 3.4 Parallel Circuit Analysis"],
     ],
     goals: [
-      "write a sine wave as a phasor and turn it back",
-      "find the current in a circuit with a resistor and a capacitor",
-      "say whether the current leads or lags the voltage",
+      "find the RMS value and frequency of a wave on a screen",
+      "find the current in a circuit with a resistor and a capacitor, and say whether it leads the voltage",
     ],
   },
   circuits: {
@@ -75,6 +74,7 @@ export default {
       "solve a circuit with two loops and two sources",
       "sketch how a capacitor's voltage changes after a switch closes",
       "find the frequency at which a circuit resonates",
+      "find the real and reactive power of a load",
     ],
   },
   semiconductors: {
@@ -91,7 +91,6 @@ export default {
     goals: [
       "explain how doping changes conductivity",
       "draw a junction and show which way current can flow",
-      "explain why heat changes how a semiconductor behaves",
     ],
   },
   transistors: {
@@ -110,6 +109,7 @@ export default {
       ["Data sheets", "reading the limits and typical values of a part", "semif 4.4 BJT Data Sheet Interpretation"],
     ],
     goals: [
+      "design a circuit that turns AC into rough DC",
       "find the operating point of a transistor circuit",
       "design a transistor switch for a small motor",
       "read the important limits from a data sheet",
@@ -133,7 +133,8 @@ export default {
     ],
     goals: [
       "design an amplifier with a chosen gain",
-      "explain why an op amp output stops at the supply voltage",
+      "find the gain of a one-transistor amplifier",
+      "amplify the small difference between two signals",
       "choose an op amp that is fast enough for a signal",
     ],
   },
@@ -156,7 +157,9 @@ export default {
     goals: [
       "design a small regulated power supply",
       "choose a filter that removes an unwanted hum",
-      "explain why a power amplifier needs a heat sink",
+      "join two amplifier stages and predict the total gain",
+      "design an oscillator for a chosen frequency",
+      "choose how many bits a sensor signal needs",
     ],
   },
   powerelec: {
@@ -174,9 +177,10 @@ export default {
       ["Converter control", "holding the output steady as the load changes", "m6334 Modeling and control"],
     ],
     goals: [
-      "choose the on-time needed to change 12 V into 5 V",
-      "explain where the losses in a converter come from",
       "choose a converter type for a phone, a motor or a solar panel",
+      "choose the on-time needed to change 12 V into 5 V",
+      "explain how switches turn DC into AC for a motor",
+      "explain where the losses in a converter come from",
     ],
   },
   fourier: {
@@ -231,8 +235,8 @@ export default {
       ["Analog filters", "circuits that keep only the wanted frequencies", "ece 8B analog filters"],
     ],
     goals: [
-      "find the output of a system from its impulse response",
       "tell whether a system is linear and time-invariant",
+      "find the output of a system from its impulse response",
       "choose a filter type to keep a voice and remove a hum",
     ],
   },
@@ -254,6 +258,7 @@ export default {
     goals: [
       "choose a sampling rate for an audio signal",
       "write a simple smoothing filter in code",
+      "predict from a filter's equation which frequencies it keeps",
       "find the main frequencies in recorded data",
     ],
   },
@@ -272,6 +277,7 @@ export default {
     goals: [
       "draw the feedback loop of a real device",
       "reduce a block diagram to one transfer function",
+      "find how much a closed loop still changes when one part drifts",
       "explain what feedback improves and what it can make worse",
     ],
   },
@@ -286,7 +292,6 @@ export default {
       ["Time delay", "waiting that makes a loop less stable", "mit1606 time delay"],
     ],
     goals: [
-      "decide whether a system is stable from its poles",
       "find the largest gain that keeps a loop stable",
       "explain why delay can make a good controller unstable",
     ],
@@ -312,10 +317,10 @@ export default {
       ["Digital control", "control by a computer that measures and acts at fixed time steps", "iqbal 7 Design of Sampled-Data Systems"],
     ],
     goals: [
+      "write a transfer function for a motor or a heated tank",
       "read the overshoot, settling time and steady-state error from a response graph",
       "read the gain and phase margins from a Bode plot",
-      "choose a gain that meets a limit on overshoot",
-      "explain why more gain can make a system faster but less stable",
+      "design a controller that meets a speed target and an overshoot limit",
     ],
   },
   pid: {
@@ -330,7 +335,6 @@ export default {
       ["PID in code", "running the controller at fixed time steps", "mit1606 design by emulation"],
     ],
     goals: [
-      "say which action to change when a system overshoots",
       "tune a controller for a heater or a motor",
       "write a basic PID loop in code",
     ],
@@ -353,7 +357,8 @@ export default {
     goals: [
       "choose a sensor for a given range and accuracy",
       "calibrate a sensor from a few known points",
-      "explain why two sensors can disagree",
+      "turn the tiny change of a strain gauge into a voltage a computer can read",
+      "check that a sensor is fast enough for a changing signal",
     ],
   },
   threephase: {
@@ -371,7 +376,6 @@ export default {
     goals: [
       "find line current and power for a balanced load",
       "size a capacitor that improves the power factor",
-      "explain why power companies use three phases instead of one",
     ],
   },
   transformers: {
@@ -388,8 +392,8 @@ export default {
     ],
     goals: [
       "find voltages and currents on both sides of a transformer",
-      "estimate the losses of a transformer at a given load",
-      "explain why the output voltage drops when the load grows",
+      "find the efficiency and voltage drop of a loaded transformer",
+      "choose a wye or delta connection for a three-phase transformer",
     ],
   },
   motors: {
@@ -407,10 +411,10 @@ export default {
       ["Torque-speed curve", "what a motor can deliver at each speed", "kirt 10.2 Operation- Energy Balance"],
     ],
     goals: [
-      "choose a motor type for a fan, a crane or a robot",
-      "explain why three-phase motors run smoothly",
       "find an induction motor's speed from its slip",
+      "predict how a DC motor's speed changes with its load",
       "explain why a motor draws a large current when it starts",
+      "choose a motor type for a fan, a crane or a robot",
     ],
   },
   power: {
@@ -427,8 +431,8 @@ export default {
     ],
     goals: [
       "find the voltage drop and loss on a power line",
+      "find the voltages in a small network with load flow",
       "calculate a fault current in a small system",
-      "explain why power lines use very high voltage",
     ],
   },
   maxwell: {
@@ -449,7 +453,7 @@ export default {
     goals: [
       "say in words what each of Maxwell's equations means",
       "find the wavelength of a signal in air or in a material",
-      "explain why a metal box blocks radio waves",
+      "find how much power a plane wave carries through an area",
     ],
   },
   txlines: {
@@ -489,6 +493,8 @@ export default {
     ],
     goals: [
       "compare two kinds of modulation for a given job",
+      "find how much bandwidth a signal needs",
+      "choose time, frequency or code sharing to carry several signals over one channel",
       "explain how adding bits can reduce errors",
       "estimate how the error rate changes when noise grows",
     ],
@@ -505,9 +511,8 @@ export default {
       ["Universal gates", "building everything from one gate type", "kahn 2.2 A Universal Set of Boolean Operations"],
     ],
     goals: [
-      "turn a written rule into a truth table and a circuit",
-      "simplify logic with a Karnaugh map",
       "convert numbers between binary, decimal and hexadecimal",
+      "turn a written rule into a truth table and a simplified gate circuit",
     ],
   },
   statemachines: {
@@ -523,8 +528,7 @@ export default {
       ["Asynchronous inputs", "signals that arrive at any time and need care", "ece 15H asynchronous inputs"],
     ],
     goals: [
-      "draw the states of a vending machine",
-      "build a counter from flip-flops",
+      "turn the states of a vending machine into flip-flops and gates",
       "explain why a push button needs cleaning up before use",
     ],
   },
@@ -546,6 +550,7 @@ export default {
       "design a small adder or a display driver",
       "read a timing diagram and find a mistake",
       "find the fastest safe clock for a circuit",
+      "explain how a short glitch can appear at a gate's output",
     ],
   },
   fpga: {
@@ -561,7 +566,7 @@ export default {
     ],
     goals: [
       "describe a counter in a hardware language",
-      "explain how hardware code differs from a normal program",
+      "join several blocks into one design and check its timing",
       "decide when an FPGA is better than a processor",
     ],
   },
@@ -581,9 +586,11 @@ export default {
       ["Parallel processors", "several cores sharing the work", "m6004 21 Parallel Processing"],
     ],
     goals: [
-      "follow one instruction from memory to its result",
+      "write a short assembly program with a loop",
       "explain why two processors with the same clock can differ in speed",
       "show how the order of memory use changes a program's speed",
+      "find where a pipeline must wait",
+      "explain what the stack holds during a function call",
     ],
   },
   embedded: {
@@ -605,6 +612,7 @@ export default {
       "blink a light without blocking the rest of the program",
       "read a sensor and control a motor with the result",
       "find why a device misses an event",
+      "show that every task finishes before its deadline",
     ],
   },
 } satisfies Record<string, Study>;

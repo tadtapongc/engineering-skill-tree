@@ -14,8 +14,8 @@ export default {
       ["Very large models", "keeping data and model apart so that a big model stays easy to check", "hillier9 3.6 Formulating Very Large Linear Programming Models"],
     ],
     goals: [
-      "write the variables, limits and goal for a short staffing problem",
       "build and solve a small blending model in a spreadsheet",
+      "write one general model that still works when you plug in a larger data table",
       "find a missing limit from an answer that makes no sense",
     ],
   },
@@ -34,6 +34,7 @@ export default {
     goals: [
       "do one step of the revised simplex method on a small problem",
       "use the dual simplex method after a new limit is added",
+      "use the dual prices to prove that a plan is the best",
       "explain when an interior-point method can beat the simplex method",
     ],
   },
@@ -48,9 +49,8 @@ export default {
       ["Hungarian algorithm", "a special method that finds the best one-to-one match", "iise 2.4 The Hungarian algorithm"],
     ],
     goals: [
-      "find the cheapest shipping plan for three factories and four stores",
+      "turn a shipping problem with too much supply into a balanced one and solve it",
       "match five workers to five jobs with the Hungarian algorithm",
-      "turn a problem with too much supply into a balanced one",
     ],
   },
   netflow: {
@@ -66,6 +66,7 @@ export default {
     ],
     goals: [
       "find the shortest route through a small road map by hand",
+      "connect ten towns with the least cable",
       "find the largest flow through a pipe network and its narrowest cut",
       "write a delivery problem as a minimum cost flow",
     ],
@@ -118,7 +119,7 @@ export default {
     goals: [
       "build a tour of ten places and then improve it",
       "divide stops between two trucks with limited room",
-      "tell a problem of visiting places from one of covering streets",
+      "find the shortest trip that covers every street and returns to the start",
     ],
   },
   decomp: {
@@ -132,9 +133,8 @@ export default {
       ["Lagrangian dual", "searching for the prices that give the tightest limit", "gtisye ISYE 6662 Lagrangean duality"],
     ],
     goals: [
-      "explain how new cutting patterns are found without listing them all",
-      "choose a limit to relax so that a problem splits into easy parts",
-      "use the relaxed answer to judge how good a known plan is",
+      "find a new cutting pattern that lowers the waste, without listing them all",
+      "relax a hard limit and use the answer to judge how good a known plan is",
     ],
   },
   metaheur: {
@@ -152,7 +152,7 @@ export default {
     goals: [
       "improve a job schedule with simulated annealing",
       "choose an escape rule for a search that gets stuck",
-      "explain how simulated annealing decides to accept a worse answer",
+      "solve a routing problem with a genetic algorithm and compare it with a simple search",
     ],
   },
   dynprog: {
@@ -167,9 +167,9 @@ export default {
       ["Decisions with chance", "choosing when the next state is not certain", "hillier9 10.4 Probabilistic Dynamic Programming"],
     ],
     goals: [
-      "solve a small packing problem with a table",
       "write the states and choices of a machine replacement plan",
-      "explain why too many states make the method slow",
+      "solve a small packing problem with a table",
+      "solve a stage problem where the outcome depends on chance",
     ],
   },
   uncopt: {
@@ -221,9 +221,9 @@ export default {
       ["Renewal process", "events whose waiting times are independent and follow the same random pattern", "gtisye ISYE 6761 Poisson and renewal processes"],
     ],
     goals: [
-      "build a transition matrix from a short story",
-      "calculate the long-run share of customers for two brands",
+      "build a transition matrix from a story and find the long-run share in each state",
       "find the average number of steps until a machine fails",
+      "find the long-run share of time in each state when changes happen at any moment",
     ],
   },
   queuemod: {
@@ -238,9 +238,9 @@ export default {
       ["Jackson networks", "networks where each station can be studied almost alone", "gtisye ISYE 4232 Jackson Networks"],
     ],
     goals: [
-      "draw the states and rates of a small queue",
+      "draw the states of a small queue and find how often it is full",
       "compare waits with and without a priority class",
-      "find the slowest station in a line of queues",
+      "find the slowest station and the total wait in a line of queues",
     ],
   },
   stochopt: {
@@ -272,8 +272,7 @@ export default {
     ],
     goals: [
       "find the best repair policy for a machine with three conditions",
-      "do two rounds of value iteration by hand",
-      "explain how the discount changes the best policy",
+      "show how changing the discount factor changes the best policy",
     ],
   },
   adp: {
@@ -291,7 +290,7 @@ export default {
     goals: [
       "do one Q-learning update by hand",
       "choose features that describe a state in few numbers",
-      "explain why a learner must sometimes try a worse action",
+      "train a program to play a simple game and choose how often it explores",
     ],
   },
   gamemod: {
@@ -308,9 +307,9 @@ export default {
       ["Auctions", "rules for bidding, and how they change what people bid", "gtisye ISYE 6230 auction mechanisms"],
     ],
     goals: [
-      "remove dominated choices from a table",
       "find the best mix for a game with two choices each",
-      "write a game as a linear program",
+      "find the choices that no player wants to change alone",
+      "compare what bidders do in two kinds of auction",
     ],
   },
   mcda: {
@@ -324,9 +323,9 @@ export default {
       ["Efficient solutions", "options where no goal can improve without hurting another", "hillier11 16.7 Multiple Criteria Decision Analysis, Including Goal Programming"],
     ],
     goals: [
-      "rank three suppliers with pairwise comparisons",
-      "write a plan with cost and pollution targets as a goal program",
       "remove options that are worse on every goal",
+      "rank three suppliers with pairwise comparisons and check that the answers agree",
+      "write a plan with cost and pollution targets as a goal program",
     ],
   },
   simbuild: {
@@ -343,6 +342,7 @@ export default {
     goals: [
       "list what to include and leave out for a clinic model",
       "test whether a pattern fits a set of service times",
+      "check that the program does what you planned",
       "compare a model's waiting times with measured ones",
     ],
   },
@@ -358,8 +358,8 @@ export default {
       ["Simulation optimization", "searching many designs for the best one", "hillier11 20.5 simulation optimization"],
     ],
     goals: [
-      "choose the number of runs for a given precision",
       "remove the warm-up period from a set of results",
+      "choose the number of runs for a given precision",
       "decide from data which of two layouts is faster",
     ],
   },
@@ -377,8 +377,7 @@ export default {
     ],
     goals: [
       "draw the loops behind a traffic jam that returns after a road is widened",
-      "tell a stock from a flow in a short story",
-      "explain why orders swing more than sales in a supply chain",
+      "build a small stock-and-flow model with a delay and explain why it swings",
     ],
   },
 } satisfies Record<string, Study>;

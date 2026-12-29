@@ -16,8 +16,7 @@ export default {
     ],
     goals: [
       "list what a stub does between a call and its answer",
-      "explain why a missing answer does not show whether the function ran",
-      "choose between at-least-once and at-most-once behavior for a payment request",
+      "choose at-least-once or at-most-once for a payment request when an answer goes missing and explain the risk",
     ],
   },
   faultmodel: {
@@ -54,8 +53,8 @@ export default {
       ["Monotonic clocks", "clocks that only move forward, used to measure how long something took", "camds section 3.2: monotonic clock"],
     ],
     goals: [
-      "estimate the offset between two clocks from four timestamps",
       "compute how far two clocks may drift apart in a day",
+      "estimate the offset between two clocks from four timestamps",
       "choose the right kind of clock for measuring a duration and for recording a date",
     ],
   },
@@ -71,8 +70,7 @@ export default {
       ["Comparing vector timestamps", "one is earlier only if no entry is larger and at least one is smaller", "camds section 4.1: vector timestamps"],
     ],
     goals: [
-      "mark which events in a message diagram are concurrent",
-      "assign Lamport and vector timestamps to the events in a diagram",
+      "assign Lamport and vector timestamps to a message diagram and mark concurrent events",
       "show an example where Lamport timestamps suggest an order that has no cause behind it",
     ],
   },
@@ -145,8 +143,7 @@ export default {
       ["Split brain", "two nodes both act as leader, and data may be damaged", "camds section 6.1: split brain"],
     ],
     goals: [
-      "run the ring and bully algorithms by hand after a crash",
-      "count the messages that an election needs in the worst case",
+      "trace ring and bully elections to find the winner and compare their message costs",
       "explain how term numbers stop an old leader from causing harm",
     ],
   },
@@ -182,7 +179,7 @@ export default {
     goals: [
       "decide which orders of delivery are allowed under each kind of broadcast",
       "deliver a set of messages in causal order by using vector timestamps",
-      "explain why a single leader makes total order simple but fragile",
+      "decide whether a delivery history satisfies reliable broadcast when a sender crashes halfway",
     ],
   },
   groupcomm: {
@@ -198,9 +195,8 @@ export default {
       ["Atomic multicast", "messages reach all correct members in the same order, or none of them", "vansteen section 8.4: atomic multicast"],
     ],
     goals: [
-      "draw a view change and mark which messages belong to which view",
       "decide whether a given history respects virtual synchrony",
-      "explain what surviving members do with messages from a crashed sender",
+      "trace a view change that flushes unstable messages so survivors agree on what was delivered",
     ],
   },
   replproto: {
@@ -216,9 +212,10 @@ export default {
       ["Synchronous and asynchronous copying", "waiting for the copies, or answering first and risking a loss", "vansteen section 7.5: blocking"],
     ],
     goals: [
-      "choose read and write group sizes for a given number of copies",
       "trace a write through a chain and through a primary with two backups",
       "explain why commands must give the same result on each copy",
+      "choose read and write group sizes for a given number of copies",
+      "compare synchronous and asynchronous copying by delay and risk of lost writes",
     ],
   },
   linearize: {
@@ -257,8 +254,8 @@ export default {
     ],
     goals: [
       "compute how many crashes a group of a given size survives",
+      "trace a Paxos proposal through prepare and accept when two proposers compete",
       "trace a Raft election and one log entry until it is committed",
-      "explain why an old leader fails to commit new entries",
     ],
   },
   byzantine: {
@@ -274,9 +271,8 @@ export default {
       ["Client waiting for matching replies", "a client accepts an answer after f + 1 equal replies", "pbft replies"],
     ],
     goals: [
-      "compute the number of nodes needed to survive a given number of liars",
-      "show with three generals why one liar can prevent agreement",
-      "trace a request through the three phases of the practical method",
+      "compute the nodes needed for a given number of liars and show why three fail with one",
+      "trace a PBFT request through pre-prepare, prepare and commit",
     ],
   },
   crdt: {
@@ -293,8 +289,8 @@ export default {
     ],
     goals: [
       "merge two copies of a shared map and check that both orders agree",
-      "show an edit that is lost when the last writer wins",
       "compare operation-based and state-based types by what they send",
+      "merge two concurrent edits to the same sentence using unique character positions",
     ],
   },
   geotxn: {
@@ -350,9 +346,9 @@ export default {
       ["Talking to the outside world", "printed paper or paid money is not undone by going back", "iitpcloud Interaction with outside world"],
     ],
     goals: [
-      "find the recovery line in a diagram of messages and saved states",
-      "show an example of the domino effect with two processes",
+      "find the recovery line in a message diagram and spot when independent checkpoints cause a domino effect",
       "compare the cost of independent and coordinated saving",
+      "recover a crashed node from a checkpoint and message log and spot any orphan process",
     ],
   },
   dht: {
@@ -370,7 +366,7 @@ export default {
       ["Parallel download", "getting pieces of one file from many peers at once", "vansteen section 2.3: BitTorrent"],
     ],
     goals: [
-      "place keys and nodes on a ring and state which node keeps each key",
+      "place keys and nodes on a ring and show which keys move when a node joins",
       "trace a lookup that uses a finger table",
       "compare flooding and a finger table by the number of messages for one search",
     ],
@@ -408,7 +404,7 @@ export default {
     ],
     goals: [
       "run a coloring algorithm for a few rounds on a small network",
-      "count the rounds and messages needed to build a tree",
+      "build a distributed breadth-first tree by flooding and echo, and count rounds and messages",
       "show how a self-stabilizing token ring recovers from two tokens",
     ],
   },
@@ -447,7 +443,6 @@ export default {
     goals: [
       "trace the lookup of an internet name step by step",
       "compare client-side and server-side discovery for a small system",
-      "predict how long callers may use an old address",
     ],
   },
   taillatency: {
@@ -464,8 +459,8 @@ export default {
       ["Hedged requests", "sending a second copy to another server when the first is slow", "grpc Request hedging: hedging"],
     ],
     goals: [
-      "compute the chance that a page with many calls meets a slow one",
       "read the median and the 99th percentile from a set of times",
+      "compute the chance that a page with many calls meets a slow one",
       "estimate how waiting changes when a server goes from half to almost full use",
     ],
   },
@@ -484,8 +479,9 @@ export default {
     ],
     goals: [
       "estimate the load on a database from the hit rate of its cache",
-      "show an order of events that leaves an old value in the cache",
       "choose an expiry time for prices and for profile pictures",
+      "show an order of events that leaves an old value in the cache",
+      "explain how a thundering herd or a hot key overloads a cached system",
     ],
   },
   cloudmodel: {
@@ -523,8 +519,8 @@ export default {
       ["Capital and operating costs", "the price of building it, and the price of running it", "barroso operational costs"],
     ],
     goals: [
-      "compute power usage effectiveness from meter readings",
       "compare reading data from the same rack, another rack and another building",
+      "compute power usage effectiveness from meter readings",
       "place copies so that one broken switch does not remove them all",
     ],
   },
@@ -544,7 +540,6 @@ export default {
     goals: [
       "compare a virtual machine with a normal process",
       "list the steps of moving a running machine to another server",
-      "choose between the two hypervisor types for a laptop and for a data center",
     ],
   },
   containerimg: {
@@ -562,9 +557,9 @@ export default {
       ["Replacing in place of repairing", "a new image is built and started, and the old container is not changed", "nistcont immutable"],
     ],
     goals: [
-      "write a build file for a small web program",
-      "order build steps so that a small code change reuses earlier layers",
       "explain which parts of a system a container shares and which it does not",
+      "write a build file for a small web program that reuses cached layers after a code change",
+      "explain what happens to files changed inside a running container when you replace it",
     ],
   },
   sdn: {
@@ -581,8 +576,7 @@ export default {
     ],
     goals: [
       "separate the control work from the forwarding work in a small network",
-      "trace a packet between two virtual machines on different servers",
-      "explain why customers can use the same private addresses without conflict",
+      "trace a wrapped packet between two virtual machines on different servers and explain why private addresses do not conflict",
     ],
   },
   cloudnet: {
@@ -603,6 +597,7 @@ export default {
       "plan address ranges for two regions and an office without overlap",
       "draw a network with a web part, an application part and a database part",
       "find the rule or route that blocks a given connection",
+      "choose how to connect a cloud network to an office, another cloud network or a provider service",
     ],
   },
   loadbalance: {
@@ -620,7 +615,7 @@ export default {
       ["Anycast", "one address is announced in many places, and the network picks a near one", "srework chapter 11: anycast"],
     ],
     goals: [
-      "choose a balancing method when requests need very different amounts of work",
+      "choose a balancer layer and distribution method for a service with uneven request sizes",
       "plan how to take a server out without losing requests",
       "decide which parts of a site can be served from edge locations",
     ],
@@ -660,8 +655,8 @@ export default {
     ],
     goals: [
       "choose a storage type for videos, a database disk and shared documents",
-      "estimate a monthly bill from size, reads and data sent out",
       "write a rule that moves old files to a cheaper class and later deletes them",
+      "estimate a monthly bill from size, reads and data sent out",
     ],
   },
   cloudgovern: {
@@ -698,8 +693,7 @@ export default {
     ],
     goals: [
       "move a password from code into a secret store and rotate it",
-      "list settings that differ between test and live systems",
-      "explain why a setting change can be as risky as a code change",
+      "validate a configuration change and roll it out gradually with a way back",
     ],
   },
   iacstate: {
@@ -756,8 +750,8 @@ export default {
     ],
     goals: [
       "choose between functions and long-running servers for a given workload",
+      "write an event-triggered function that keeps lasting state in an external store",
       "estimate how many calls run at once from their rate and duration",
-      "list ways to reduce the delay of the first call",
     ],
   },
   edgefog: {
@@ -775,7 +769,6 @@ export default {
     goals: [
       "divide the tasks of a smart camera between device, nearby node and cloud",
       "estimate the network traffic saved by filtering data near its source",
-      "plan what a local node does while its link to the cloud is down",
     ],
   },
   orchestration: {
@@ -795,6 +788,7 @@ export default {
       "write a description that runs three copies of a web program",
       "predict what the cluster does when a node fails",
       "choose the workload type for a database, a nightly job and a log collector",
+      "set liveness and readiness probes to restart unhealthy containers or stop their traffic",
     ],
   },
   clustersched: {
@@ -811,9 +805,10 @@ export default {
       ["Bin packing", "filling machines tightly, so that others can be turned off", "k8s Scheduling: bin packing"],
     ],
     goals: [
-      "place a list of containers on machines by hand and find wasted space",
-      "compute a fair share for two users with different needs",
       "set requests and limits from measured use",
+      "place a list of containers on machines by hand and find wasted space",
+      "write placement rules that keep replicas apart or reserve a machine for special work",
+      "compute a fair share for two users with different needs",
     ],
   },
   containernet: {
@@ -831,6 +826,7 @@ export default {
     ],
     goals: [
       "trace a request from a browser to a container",
+      "route web traffic to two services by host name or path with an ingress",
       "write rules so that only the web pods can reach the database pods",
       "find the fault when a service has no ready pods behind it",
     ],
@@ -851,7 +847,7 @@ export default {
     goals: [
       "write a claim for a database and connect it to a container",
       "predict which data remains after a pod, a claim or a node is removed",
-      "decide whether a given database should run inside the cluster",
+      "give each copy a stable name and its own persistent volume",
     ],
   },
   svcboundary: {
@@ -868,8 +864,8 @@ export default {
       ["Costs of splitting", "more networks, more things to run and harder data changes", "msio Microservices: drawbacks"],
     ],
     goals: [
-      "propose services for a library system and defend each boundary",
       "decide whether a small team should split its application",
+      "propose services for a library system and defend each boundary",
       "plan the first piece to take out of an old system",
     ],
   },
@@ -887,9 +883,9 @@ export default {
       ["Chatty calls", "many small calls that should become fewer larger ones", "azurearch API design: chatty"],
     ],
     goals: [
+      "choose direct calls or messages for three parts of a shop",
       "design the requests and answers for a booking service",
       "decide which changes in a list would break existing users",
-      "choose direct calls or messages for three parts of a shop",
     ],
   },
   svctest: {
@@ -905,8 +901,8 @@ export default {
       ["Testing in production", "careful checks on the live system, such as artificial users", "srebook chapter 17: probes"],
     ],
     goals: [
+      "test one service with its neighbors replaced by simple stand-ins",
       "write a contract for one call between two services",
-      "choose the smallest test that would find a given fault",
       "plan tests for a change that touches three services",
     ],
   },
@@ -924,9 +920,10 @@ export default {
       ["Outbox table", "saving the change and the message together, then sending the message", "msio Transactional outbox: outbox"],
     ],
     goals: [
+      "choose between a queue and a topic for a given need",
       "draw the events between ordering, payment and delivery",
       "make a message handler safe when a message arrives twice",
-      "choose between a queue and a topic for a given need",
+      "save a database change and its outgoing message together with an outbox table",
     ],
   },
   saga: {
@@ -943,9 +940,9 @@ export default {
       ["Workflow state", "recording progress, so the task continues after a crash", "azpat Compensating transaction: resume"],
     ],
     goals: [
-      "write the steps and the undo steps for a travel booking",
+      "design a travel-booking saga with undo steps and a well-placed pivot step",
       "compare a central coordinator with services that react to events",
-      "find a step with no way to undo it, and place it well in the order",
+      "protect users from half-finished work with pending marks and checks",
     ],
   },
   eventsource: {
@@ -982,7 +979,7 @@ export default {
     ],
     goals: [
       "decide which duties belong in a gateway and which in a service",
-      "design the calls behind one screen of a mobile app",
+      "design how a gateway combines calls to several services for one mobile screen",
       "decide whether a system with five services needs a mesh",
     ],
   },
@@ -1002,6 +999,7 @@ export default {
     goals: [
       "choose time limits and the number of retries for a chain of calls",
       "trace the states of a circuit breaker through a failure and recovery",
+      "separate connection pools so one slow service cannot block the rest",
       "plan what a page shows when one of its services does not answer",
     ],
   },
@@ -1022,7 +1020,7 @@ export default {
     ],
     goals: [
       "compute the largest number of requests when three layers each try three times",
-      "set limits for each customer from the total capacity",
+      "set per-customer rate limits and drop low-priority requests first when overloaded",
       "plan the steps to bring back a service that keeps crashing under load",
     ],
   },
@@ -1060,7 +1058,7 @@ export default {
     ],
     goals: [
       "choose a recovery plan from two time targets and a budget",
-      "write the steps to restore a service in another region",
+      "explain why replication alone cannot undo a mistaken deletion and choose a safeguard",
       "plan a test that proves a backup can be used",
     ],
   },
@@ -1096,9 +1094,9 @@ export default {
       ["Dashboards", "a small set of charts that answer common questions", "srebook chapter 6: dashboard"],
     ],
     goals: [
-      "find the slow step in a trace",
       "choose measurements for a queue, a web server and a database",
       "follow one failed request through the logs of several services",
+      "find the slow step in a trace",
     ],
   },
   sloalert: {
@@ -1115,8 +1113,8 @@ export default {
       ["Budget policy", "agreed actions when the allowed failure is used up", "srework chapter 2: error budget policy"],
     ],
     goals: [
-      "turn a target and a number of requests into an allowed number of errors",
       "choose a measurement that reflects what users notice",
+      "compute an error budget from a target and decide when a team should pause feature releases",
       "decide which of several alerts should wake a person",
     ],
   },
@@ -1153,9 +1151,8 @@ export default {
       ["Running tests automatically", "repeating experiments, because systems keep changing", "chaos automate"],
     ],
     goals: [
-      "write a hypothesis and a stopping rule for one planned failure",
       "choose the first experiment for a shop with three services",
-      "turn the result of a test into a list of repairs",
+      "write a hypothesis and a stopping rule for one planned failure",
     ],
   },
   cloudcost: {
@@ -1172,6 +1169,7 @@ export default {
       ["Carbon effect", "less waste often lowers energy use and emissions too", "finops Sustainability: carbon"],
     ],
     goals: [
+      "assign shared and direct cloud costs to teams or products",
       "find the three largest savings in a sample bill",
       "compare on-demand, committed and spot prices for a given workload",
       "compute the cloud cost of one order in a web shop",

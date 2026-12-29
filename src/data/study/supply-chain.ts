@@ -66,6 +66,7 @@ export default {
       ["Predictable variability", "known peaks, such as holidays, that need a plan for both supply and demand", "chopscm 9 Responding to Predictable Variability in the Supply Chain"],
     ],
     goals: [
+      "build a forecast for a product group and split it by product",
       "forecast the first months of a new product and state your doubts",
       "tell whether a promotion created new demand or only moved it",
       "choose between building stock and moving a seasonal peak",
@@ -85,9 +86,9 @@ export default {
       ["Slow-moving items", "products sold so rarely that the normal curve does not fit", "chopscm 12 Evaluating Safety Inventory For SlowMoving Items"],
     ],
     goals: [
-      "set a reorder level for a target fill rate",
+      "choose between a fixed order size and a fixed order day",
+      "set a reorder level for a target fill rate when both demand and delivery time vary",
       "explain why cycle service level and fill rate give different answers",
-      "show how a shorter or steadier lead time cuts stock",
     ],
   },
   lotdyn: {
@@ -103,8 +104,7 @@ export default {
     ],
     goals: [
       "choose which items to order together on one truck",
-      "plan orders for ten weeks of changing demand",
-      "compare a quick rule with the cheapest plan",
+      "find the cheapest order plan for ten weeks of changing demand and compare it with a quick rule",
     ],
   },
   availpost: {
@@ -124,6 +124,7 @@ export default {
       "calculate the best order for one season and its expected profit",
       "estimate what a second order in mid-season is worth",
       "find the step in a process that could be postponed",
+      "share one budget between several seasonal products",
     ],
   },
   multiech: {
@@ -138,9 +139,8 @@ export default {
       ["Square-root law", "for similar, independent places, one shared safety stock grows only with the square root of the number of places", "mit260 Session 26 Risk pooling strategies and approaches"],
     ],
     goals: [
-      "draw the levels of a chain and the stock at each one",
       "compare safety stock held at one level with stock held at all levels",
-      "explain why total stock can fall while service stays the same",
+      "estimate how much stock you save by combining ten local warehouses into one",
     ],
   },
   drp: {
@@ -154,9 +154,8 @@ export default {
       ["Link to the master schedule", "total branch needs tell the factory what to make", "cpim VII.A.3 distribution plans and master schedules"],
     ],
     goals: [
-      "fill in a planning table for two branches and one central warehouse",
+      "fill in a distribution plan for two branches and a warehouse to find when the factory must start",
       "divide a short supply between branches and defend your choice",
-      "find when the factory must start so that goods arrive on time",
     ],
   },
   sccoord: {
@@ -173,7 +172,7 @@ export default {
       ["Supply chain integration", "joining the decisions of several stages into one", "mit762 Session 8 Supply Chain Integration"],
     ],
     goals: [
-      "play the beer game and explain why the orders swing",
+      "diagnose why orders swing more than real sales along a supply chain",
       "list the data that two partners should share, and the risk of sharing",
       "write the first steps of a CPFR plan for a shop and its supplier",
     ],
@@ -209,6 +208,7 @@ export default {
     goals: [
       "compare a near and a far supplier by total cost",
       "decide which parts should have two suppliers",
+      "decide whether to give a piece of work to another company",
       "decide when an auction would hurt a good supplier relationship",
     ],
   },
@@ -244,9 +244,9 @@ export default {
       ["Design under uncertainty", "testing a network against several possible futures", "iitscm evaluation of supply chain design decisions under uncertainty"],
     ],
     goals: [
-      "build a small model that chooses which warehouses to open",
+      "find a good place for one warehouse from distances and amounts",
+      "build a small model to choose which warehouses to open and test it under higher fuel prices",
       "show how total cost changes with the number of warehouses",
-      "test the chosen network with higher fuel prices",
     ],
   },
   distchan: {
@@ -261,9 +261,9 @@ export default {
       ["E-commerce demand", "small orders to many homes, often with returns", "cpim III.C.1 e-commerce"],
     ],
     goals: [
-      "compare home delivery with pickup for one product",
       "choose a channel for a rare, expensive item and for daily food",
       "suggest three ways to cut last-mile cost",
+      "plan how a shop and its website can share the same stock",
     ],
   },
   globalsc: {
@@ -298,6 +298,7 @@ export default {
     ],
     goals: [
       "map three levels of suppliers for one product",
+      "rank the risks of a chain by chance and harm",
       "compare the cost of a backup supplier with the cost of a stop",
       "write a recovery plan for the loss of one key site",
     ],
@@ -354,8 +355,9 @@ export default {
       ["Slotting", "choosing the exact shelf place for each case, to save space and make picking easy", "gtware 9 Detailed slotting"],
     ],
     goals: [
-      "place ten products by how often they are picked",
       "calculate how many pallet positions a building needs",
+      "choose racks or floor stacks and draw the aisles",
+      "place ten products by how often they are picked",
       "decide which products belong in a fast-pick area",
     ],
   },
@@ -373,7 +375,6 @@ export default {
       ["Kitting", "packing the parts for one job together", "iise 8.5.3 Kitting"],
     ],
     goals: [
-      "compare picking one order at a time with batch picking",
       "draw a short route for a list of items",
       "choose a picking method for many small online orders",
     ],
@@ -426,7 +427,6 @@ export default {
     ],
     goals: [
       "profile a month of order data and find the busiest products",
-      "explain why one ratio can give an unfair ranking",
       "compare three warehouses with DEA",
     ],
   },
@@ -462,8 +462,8 @@ export default {
     ],
     goals: [
       "draw the steps for a returned phone",
-      "choose the best use for returned goods by value and condition",
-      "compare the cost of repair with the cost of a new item",
+      "choose whether to resell, repair, recycle or discard returned goods by condition and cost",
+      "choose return drop-off locations and size a center for uncertain return volumes",
     ],
   },
   greensc: {
@@ -480,7 +480,7 @@ export default {
     ],
     goals: [
       "estimate the carbon footprint of two transport choices",
-      "find where in a chain most of the harm happens",
+      "find where in a chain most of the harm happens and suggest a change",
       "choose three measures for a yearly sustainability report",
     ],
   },
@@ -498,7 +498,7 @@ export default {
     goals: [
       "redesign a package so that more units fit on a pallet",
       "find parts that two products could share",
-      "show how one design change lowers stock",
+      "plan how to replace an old product with a new one without old stock left over",
     ],
   },
   scfinance: {
@@ -514,8 +514,8 @@ export default {
     ],
     goals: [
       "calculate the cash freed by cutting stock by ten days",
+      "show how a company with a profit can run out of cash",
       "compare a discount for early payment with a bank loan",
-      "show how late payment can hurt a small supplier",
     ],
   },
 } satisfies Record<string, Study>;

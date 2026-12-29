@@ -22,6 +22,7 @@ export default {
       "plan a test with two or three factors",
       "find the main effects and interactions from the results",
       "choose a smaller design when runs are expensive",
+      "find the best settings when the response is curved",
     ],
   },
   lp: {
@@ -40,6 +41,7 @@ export default {
       "turn a word problem into an objective and constraints",
       "solve a two-variable problem on a graph",
       "solve a larger problem with software and explain the result",
+      "find how much one more hour of machine time is worth",
     ],
   },
   queues: {
@@ -85,7 +87,10 @@ export default {
     ],
     goals: [
       "choose a model that fits a decision problem",
-      "solve a routing or assignment problem with software",
+      "find the cheapest way to ship goods from three plants to four shops",
+      "find the shortest route or largest flow in a network",
+      "write a model with yes-or-no choices",
+      "solve a decision that has several stages",
       "explain what a model leaves out",
     ],
   },
@@ -103,9 +108,10 @@ export default {
       ["Output analysis", "using many runs to judge how sure the result is", "hillier Regenerative Method of Statistical Analysis"],
     ],
     goals: [
+      "decide whether a problem needs a simulation or only a formula",
       "build a simple waiting-line simulation",
-      "compare two layouts using repeated runs",
       "check that a model behaves like the real system",
+      "decide how many runs are needed to compare two layouts",
     ],
   },
   forecasting: {
@@ -123,8 +129,8 @@ export default {
       ["Tracking signal", "a warning that forecasts keep missing in one direction", "ind 8C tracking signal"],
     ],
     goals: [
+      "split past sales into trend, season and noise",
       "forecast the next period in two ways and compare the errors",
-      "adjust a forecast for the season",
       "notice when a method needs to be changed",
     ],
   },
@@ -145,9 +151,10 @@ export default {
       ["Periodic review", "ordering at fixed times instead of fixed levels", "heizer Fixed-Period (P) Systems"],
     ],
     goals: [
-      "calculate an order size and a reorder point",
-      "set safety stock for a chosen service level",
-      "explain which costs rise when orders get larger",
+      "choose which items in a store need the closest control",
+      "calculate an order size that gives the lowest total cost",
+      "set a reorder point with safety stock for a chosen service level",
+      "choose how many newspapers to order for one day",
     ],
   },
   mfg: {
@@ -169,8 +176,7 @@ export default {
     ],
     goals: [
       "suggest a process for a given part and quantity",
-      "explain how a common product was made",
-      "compare processes by cost, accuracy and speed",
+      "plan the steps that turn raw metal into a finished part",
     ],
   },
   prodplanning: {
@@ -191,6 +197,7 @@ export default {
     goals: [
       "make a plan for several months of changing demand",
       "work out part orders from a bill of materials",
+      "check whether a plan fits the machines you have",
       "order a list of jobs and calculate how late each one is",
     ],
   },
@@ -210,9 +217,9 @@ export default {
       ["Center of gravity", "finding a central point between places you serve", "heizer Center-of-Gravity Method"],
     ],
     goals: [
-      "draw the flow between areas and find long trips",
-      "compare two layouts by total distance moved",
+      "draw the flow between areas and compare two layouts by distance moved",
       "choose handling equipment for a given flow",
+      "choose a place for a new warehouse",
     ],
   },
   production: {
@@ -255,9 +262,11 @@ export default {
       ["Sustainable supply chain", "reducing harm to people and nature", "heizer Establishing Sustainability in Supply Chains"],
     ],
     goals: [
-      "draw the chain for a product you use",
+      "decide whether to make a part or buy it",
       "compare one central warehouse with several local ones",
+      "plan delivery routes for a few trucks",
       "explain how sharing demand data reduces stock",
+      "plan for the loss of a main supplier",
     ],
   },
   methods: {
@@ -274,9 +283,8 @@ export default {
       ["Installing the new method", "training people and checking the change works", "niebel 9.2 Installation"],
     ],
     goals: [
-      "chart a simple job step by step",
-      "suggest steps to remove, join or reorder",
-      "compare the old and new method fairly",
+      "chart a simple job, cut or reorder wasted steps and compare the new method with the old",
+      "arrange a workstation and tools so a task takes shorter, smoother motions",
     ],
   },
   timestudy: {
@@ -315,8 +323,9 @@ export default {
       ["Value engineering", "keeping the function while lowering the cost", "ind 8E value engineering"],
     ],
     goals: [
-      "find waste in an everyday process",
       "draw a simple map of a process with its waiting times",
+      "design a simple signal that stops people from making too much",
+      "change a process so that a common mistake cannot happen",
       "suggest one small change and check its effect",
     ],
   },
@@ -335,8 +344,9 @@ export default {
     ],
     goals: [
       "design a workstation for people of different sizes",
+      "plan shifts that cover the work and still let people rest",
       "improve a boring or tiring job",
-      "work out how many people a task needs",
+      "compare jobs to set fair pay",
     ],
   },
   ergonomics: {
@@ -357,6 +367,7 @@ export default {
       "spot harmful postures in a task",
       "choose a desk or reach size from body data",
       "suggest changes that make lifting safer",
+      "check a workplace for harmful noise, heat or light",
     ],
   },
   humanfactors: {
@@ -373,9 +384,9 @@ export default {
       ["Design for usability", "including users from the first design steps", "blanchard Design For Usability (Human Factors)"],
     ],
     goals: [
-      "find a confusing control or screen and explain why",
+      "spot why a control or display confuses users and redesign it to prevent errors",
       "watch someone use a device and note where they go wrong",
-      "redesign a display so mistakes are less likely",
+      "find the design cause of an accident that was blamed on a person",
     ],
   },
   controlcharts: {
@@ -392,8 +403,7 @@ export default {
       ["Out-of-control signals", "patterns that mean you should look for a cause", "nist What to do if the process is \"Out of Control\""],
     ],
     goals: [
-      "choose the right chart for your data",
-      "draw a chart with its limits",
+      "choose the right chart for your data and draw it with its limits",
       "decide whether to act or leave the process alone",
     ],
   },
@@ -414,9 +424,10 @@ export default {
       ["Quality standards", "systems such as ISO 9000", "grooverauto ISO 9000"],
     ],
     goals: [
-      "calculate process capability and explain it",
+      "turn customer wishes into targets you can measure",
       "find the likely cause of a defect",
-      "choose a sampling plan for incoming parts",
+      "calculate process capability and explain it",
+      "choose a sampling plan and find the risk of accepting a bad batch",
     ],
   },
   sixsigma: {
@@ -431,8 +442,8 @@ export default {
       ["Employee involvement", "training people to lead improvement projects", "heizer Employee Empowerment"],
     ],
     goals: [
-      "write a clear problem statement with a number",
-      "choose the right tool for each step",
+      "find the sigma level of a process from its defects",
+      "choose the right tool for each step of a DMAIC improvement project",
       "show with data that a change worked",
     ],
   },
@@ -451,9 +462,10 @@ export default {
       ["Resource allocation", "assigning the available people and machines to tasks", "civil 14C allocation of resources"],
     ],
     goals: [
-      "find the critical path of a small project",
-      "say how much each task can slip",
+      "find the critical path of a small project and how much each task can slip",
       "choose which task to speed up first",
+      "estimate the chance of finishing on time",
+      "plan the work when two tasks need the same machine",
     ],
   },
   projmgmt: {
@@ -476,6 +488,7 @@ export default {
       "break a project into tasks with owners",
       "tell from the numbers whether a project is late or over budget",
       "list the main risks and a response for each",
+      "choose between a fixed plan and an agile one for a project",
     ],
   },
   depreciation: {
@@ -497,6 +510,7 @@ export default {
       "make a depreciation table for a machine",
       "calculate cash flow after tax",
       "explain why faster depreciation can be worth more",
+      "find the tax when a machine is sold for more than its book value",
     ],
   },
   decisions: {
@@ -513,9 +527,10 @@ export default {
       ["Decision mistakes", "habits of thinking that lead people wrong", "oxmgmt 2.4 Barriers to Effective Decision-Making"],
     ],
     goals: [
-      "draw and solve a decision tree",
-      "find the most you should pay for more information",
-      "show how the best choice changes when the chances change",
+      "choose between options from a payoff table when the chances are not known",
+      "draw and solve a decision tree, then find the most you should pay for more information",
+      "explain why a cautious person may reject a bet with a positive average payoff",
+      "compare options that differ in several ways with weights",
     ],
   },
   reliability: {
@@ -534,9 +549,9 @@ export default {
       ["Maintainability", "designing things that are quick to repair", "blanchard Design for Maintainability"],
     ],
     goals: [
-      "calculate the reliability of a small system",
       "estimate failure rate from test data",
-      "decide where a backup helps the most",
+      "calculate the reliability of a small system and decide where a backup helps the most",
+      "find how much of the time a repaired machine is ready",
     ],
   },
   fmea: {
@@ -552,9 +567,8 @@ export default {
       ["Risk monitoring", "returning to the list as the design changes", "nasa6 Monitor the Status of Each Technical Risk Periodically"],
     ],
     goals: [
-      "make a failure table for a simple product",
+      "make a failure table for a simple product and rank which failures to fix first",
       "draw a fault tree for one accident",
-      "choose which failures to fix first and why",
     ],
   },
   systems: {
@@ -573,6 +587,7 @@ export default {
       ["Systems thinking", "seeing how one change affects the whole", "board Systems Thinking"],
     ],
     goals: [
+      "turn a user need into functions and requirements",
       "draw a system with its parts and interfaces",
       "trace one requirement down to a test",
       "compare two designs over their whole life",
@@ -599,8 +614,9 @@ export default {
       ["Work stress", "causes of strain at work, and ways to reduce it", "oxob 18.2 Organizational Influences on Stress; 18.3 Buffering Effects of Work related Stress; 18.4 Coping with Work related Stress"],
     ],
     goals: [
-      "compare two ways to organize a company",
       "suggest why a team has lost motivation and what could help",
+      "choose how a group should make a decision",
+      "compare two ways to organize a company",
       "plan how to introduce a new method to workers who doubt it",
     ],
   },
@@ -624,8 +640,10 @@ export default {
       ["Standard costs and variances", "the planned cost of one unit, and how far the actual cost is from it", "oxma 8.1 Standard Cost; 8.5 Variance Analysis"],
     ],
     goals: [
-      "read a balance sheet and an income statement",
+      "record a month of transactions and prepare the statements",
+      "tell from its statements whether a company can pay its bills",
       "calculate the full cost of one product, with overhead",
+      "explain why actual costs differ from the budget",
       "explain how a company with a profit can run out of cash",
     ],
   },

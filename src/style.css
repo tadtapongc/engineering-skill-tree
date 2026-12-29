@@ -7,10 +7,9 @@
   --region: #434d57;
   --learned: #b98500;
   --ready: #0b84cc;
-  /* DIN is the lettering of engineering drawings. Windows and Apple devices have a version of it. */
-  --din: Bahnschrift, "DIN Alternate", "Segoe UI", system-ui, sans-serif;
+  --font: "IBM Plex Sans Variable", system-ui, sans-serif;
   color-scheme: light;
-  font: 15px/1.5 "Segoe UI Variable Text", "Segoe UI", system-ui, sans-serif;
+  font: 15px/1.5 var(--font);
   color: var(--ink);
   background: var(--bg);
   scrollbar-color: #a9b3bb transparent;
@@ -39,8 +38,6 @@ body {
 button, input { font: inherit; color: inherit; }
 button { padding: 0; border: 0; background: none; cursor: pointer; }
 :focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
-
-h1, h2, h3, summary, #majors, #specializations, #go, .mark button, .kind { font-family: var(--din); }
 
 /* ---- Header ---- */
 
@@ -150,7 +147,7 @@ h1 { align-self: center; margin: 0; font-size: 20px; font-weight: 600; line-heig
 
 .path ol { margin: 10px 0 0; padding: 0; list-style: none; }
 .path li { padding: 8px 0; border-top: 1px solid var(--line); }
-.path li > strong { display: block; margin-bottom: 2px; font: 600 14px/1.4 var(--din); }
+.path li > strong { display: block; margin-bottom: 2px; font: 600 14px/1.4 var(--font); }
 
 /* ---- The tree ---- */
 
@@ -162,7 +159,7 @@ main { position: relative; min-height: 0; overflow: hidden; }
 .wedge > path:first-child { fill: var(--panel); }
 .wedge .rim { fill: var(--region); }
 .wedge .arc { fill: none; }
-.region-name { fill: #fff; font: 600 112px var(--din); text-anchor: middle; }
+.region-name { fill: #fff; font: 600 112px var(--font); text-anchor: middle; }
 .wedge.dim :is(.rim, .leader) { opacity: 0.35; }
 
 .specialization:not(.open) { display: none; }
@@ -170,7 +167,7 @@ main { position: relative; min-height: 0; overflow: hidden; }
 .badge { cursor: pointer; outline: none; }
 .wedge .leader { stroke: var(--region); stroke-width: 7; }
 .badge rect { fill: var(--bg); }
-.badge text { fill: var(--region); font: 600 75px var(--din); }
+.badge text { fill: var(--region); font: 600 75px var(--font); }
 .badge:hover text { text-decoration: underline; }
 .badge[aria-pressed="true"] rect { fill: var(--region); }
 .badge[aria-pressed="true"] text { fill: #fff; }
@@ -237,6 +234,7 @@ main { position: relative; min-height: 0; overflow: hidden; }
 #popup p { margin: 0 0 8px; }
 #popup .kind { margin: 0 0 2px; font-size: 15px; }
 #popup .topics p { color: var(--muted); font-size: 14px; }
+#popup .note { margin: 8px 0; color: var(--muted); font-size: 13px; }
 #popup .learn { margin: 0; padding: 0; list-style: none; font-size: 14px; }
 #popup summary + .learn { margin-top: 10px; }
 #popup .learn li { padding: 6px 0; border-top: 1px solid var(--line); }

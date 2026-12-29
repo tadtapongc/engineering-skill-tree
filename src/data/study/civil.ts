@@ -15,7 +15,8 @@ export default {
     goals: [
       "say which truss members are pulled and which are pushed",
       "tell whether a frame is stable",
-      "explain why trusses use less material than solid beams",
+      "find the forces and moments inside the members of a simple frame",
+      "find the forces in a cable that carries a load",
     ],
   },
   loads: {
@@ -31,8 +32,9 @@ export default {
       ["Snow, wind and other environmental loads", "loads from weather and nature", "mccormac 2.5 Environmental Loads"],
     ],
     goals: [
+      "find the worst combined dead, live and snow load on a beam from a floor plan",
+      "estimate the wind load on a small building",
       "follow a load from a floor to the foundation",
-      "find the load on one beam from a floor plan",
       "find where a truck causes the largest moment on a bridge",
     ],
   },
@@ -47,9 +49,8 @@ export default {
       ["Deflection limits", "the most movement allowed for comfort and safety", "wight 9-5 Consideration of Deflections in Design"],
     ],
     goals: [
-      "find the largest deflection of a simple beam",
-      "choose a method that suits the problem",
-      "check a beam against a deflection limit",
+      "find the largest deflection of a simple beam and check it against a limit",
+      "find how far a loaded frame moves sideways",
     ],
   },
   buckling: {
@@ -65,8 +66,7 @@ export default {
       ["Bracing against buckling", "supports that shorten the free length", "civil 11C buckling"],
     ],
     goals: [
-      "find the buckling load of a column",
-      "say in which direction a column will buckle",
+      "find the buckling load of a column and the direction it will bend",
       "suggest how to make a slender column safer",
     ],
   },
@@ -99,8 +99,8 @@ export default {
     ],
     goals: [
       "find the moments in a continuous beam",
-      "explain how extra supports change the forces",
       "say what happens when one support sinks",
+      "model a frame on a computer and check that its results make sense",
     ],
   },
   steel: {
@@ -121,7 +121,8 @@ export default {
     goals: [
       "choose a steel beam for a given load",
       "check every way a tension member can fail",
-      "use the tables in a steel manual",
+      "choose a steel column for a given load",
+      "design a bolted connection that will not tear",
     ],
   },
   concretemix: {
@@ -142,8 +143,8 @@ export default {
     ],
     goals: [
       "design a simple concrete mix for a needed strength",
-      "explain what too much water does",
-      "choose an admixture for hot or cold weather",
+      "test fresh concrete and decide whether to accept it",
+      "plan how to protect new concrete in hot or cold weather",
     ],
   },
   concrete: {
@@ -198,8 +199,7 @@ export default {
       ["Layered ground", "adding up stress through different soils", "coduto 9.10 Stresses in Layered Strata"],
     ],
     goals: [
-      "draw stress with depth for layered ground",
-      "find what happens when the water table changes",
+      "draw effective stress with depth in layered ground and show how a water table change shifts it",
       "explain why soil can lose its strength in flowing water",
     ],
   },
@@ -218,8 +218,7 @@ export default {
     ],
     goals: [
       "find friction angle and cohesion from test data",
-      "choose drained or undrained strength for a problem",
-      "explain why slow and fast loading give different results",
+      "choose drained or undrained strength for fast or slow loading and say why",
     ],
   },
   consolidation: {
@@ -239,10 +238,8 @@ export default {
       ["Tolerable settlement", "how much sinking a building can take before it is damaged", "kouretzis 4.3 Tolerable settlement"],
     ],
     goals: [
-      "explain why clay sinks more slowly than sand",
       "calculate how much a clay layer will sink under a new load",
       "estimate how long half of that sinking will take",
-      "explain why uneven sinking is worse for a building than even sinking",
     ],
   },
   geotech: {
@@ -257,9 +254,10 @@ export default {
       ["Uncertainty in soil data", "why results are estimates", "coduto 12.11 Uncertainties in Shear Strength Assessments"],
     ],
     goals: [
+      "plan the borings and tests for a building site",
       "read a boring log and describe the ground",
       "name the main ground risks for a project",
-      "choose which soil tests a project needs",
+      "suggest a way to improve weak ground",
     ],
   },
   foundations: {
@@ -275,9 +273,9 @@ export default {
       ["Structural design of footings", "thickness and steel for the concrete", "wight 15-5 Spread Footings"],
     ],
     goals: [
-      "size a spread footing for a column",
       "choose between footings, a mat and piles",
-      "check both strength and settlement",
+      "size a spread footing for strength and settlement",
+      "find the steel a concrete footing needs",
     ],
   },
   slopes: {
@@ -296,8 +294,8 @@ export default {
     ],
     goals: [
       "find the safety factor of a simple slope",
-      "find the push of soil and water on a wall",
       "suggest how to make a risky slope safer",
+      "check that a retaining wall will not slide, tip or sink",
     ],
   },
   leveling: {
@@ -315,9 +313,8 @@ export default {
       ["Field notes", "clear records made on site", "ghilani 2.6 Field Notes"],
     ],
     goals: [
-      "find the height of a new point from a benchmark",
-      "check whether a level circuit is good enough",
-      "find the slope between two points",
+      "find a new point's height from a benchmark and check the level loop for error",
+      "set out points for a pipe with a given slope",
     ],
   },
   surveying: {
@@ -337,7 +334,7 @@ export default {
       ["Property surveys", "describing the borders of land", "ghilani 21.4 Property Description by Metes and Bounds"],
     ],
     goals: [
-      "find coordinates from a set of angles and distances",
+      "find corner coordinates and land area from a closed set of angles and distances",
       "read the shape of land from contour lines",
       "choose a survey method for a job",
     ],
@@ -355,8 +352,7 @@ export default {
       ["Earthmoving equipment", "machines that dig, carry and pack", "coduto 6.2 Construction Methods and Equipment"],
     ],
     goals: [
-      "find the cut and fill volume of a road",
-      "say how many truckloads a job needs",
+      "find the cut and fill volume of a road and the truckloads it needs",
       "place a road so that cut and fill nearly balance",
     ],
   },
@@ -376,7 +372,7 @@ export default {
     goals: [
       "find the stopping distance for a speed and slope",
       "design a simple curve for a given speed",
-      "find the highest or lowest point on a vertical curve",
+      "design a vertical curve that drivers can see over",
     ],
   },
   traffic: {
@@ -392,9 +388,9 @@ export default {
       ["Random vehicle arrivals", "using probability for traffic", "mannering 5.4.1 Poisson Model"],
     ],
     goals: [
-      "find flow from speed and density",
-      "explain why a jam can form without an accident",
+      "find a road's capacity from how speed drops as traffic gets denser",
       "estimate how long a queue will be",
+      "explain why a jam can form without an accident",
     ],
   },
   transport: {
@@ -412,7 +408,9 @@ export default {
     ],
     goals: [
       "estimate the trips from a new shopping center",
-      "compare two ways to reduce traffic",
+      "plan a bus route and how often the bus should come",
+      "set the signal times for a simple crossing",
+      "use crash records to choose a safety improvement",
       "explain how a new road can change people's choices",
     ],
   },
@@ -435,6 +433,7 @@ export default {
     ],
     goals: [
       "choose layer thicknesses for a traffic level",
+      "choose an asphalt mix from test results",
       "say what caused a type of pavement damage",
       "compare asphalt and concrete for a road",
     ],
@@ -454,9 +453,9 @@ export default {
       ["Channel lining", "concrete, stone or grass that protects the bed", "chin 5.3 Design of Channels with Rigid Linings"],
     ],
     goals: [
-      "find the depth of flow in a channel",
       "design a simple drain that will not wash away",
       "tell where a hydraulic jump may form",
+      "check whether a culvert can carry a storm",
     ],
   },
   waterdist: {
@@ -472,9 +471,10 @@ export default {
       ["Pipe sizing", "balancing pipe cost and pumping cost", "mihelcic 7.6.3 Design Flow Velocities and Pipe"],
     ],
     goals: [
-      "find the flow in a simple pipe loop",
-      "check whether a building gets enough pressure",
-      "explain why cities use water towers",
+      "estimate the average, peak and fire demand of a small town",
+      "find the flows in a simple pipe loop and check that buildings get enough pressure",
+      "size a storage tank for a town",
+      "predict what happens when a valve closes too fast",
     ],
   },
   stormwater: {
@@ -490,9 +490,9 @@ export default {
       ["Low-impact design", "letting water soak in near where it falls", "chin 12.3 Site Planning and Design"],
     ],
     goals: [
-      "size a small detention pond",
       "choose inlets and pipes for a street",
-      "explain how building a city changes floods",
+      "size a small detention pond",
+      "choose green measures that lower runoff on a street",
     ],
   },
   waterres: {
@@ -510,6 +510,7 @@ export default {
     ],
     goals: [
       "estimate how much storage a town needs",
+      "decide how much groundwater a town can pump each year",
       "compare new supply with saving water",
       "explain who gains and who loses from a dam",
     ],
@@ -549,7 +550,9 @@ export default {
       ["Temporary erosion control", "keeping soil on the site during work", "civil 14B temporary erosion control"],
     ],
     goals: [
+      "choose how a project is bid and who carries the risk",
       "plan the order of work for a small building",
+      "choose equipment for a job on site",
       "explain what a change in design does to cost and time",
       "name the main dangers on a site and how to reduce them",
     ],
@@ -575,6 +578,7 @@ export default {
     goals: [
       "name common rocks and say how each one formed",
       "tell from a sketch of layers which rock is oldest",
+      "measure and describe how a rock layer is tilted",
       "list the ground dangers at a site before building",
     ],
   },

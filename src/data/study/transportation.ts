@@ -15,9 +15,8 @@ export default {
       ["Design traffic volume", "choosing which busy hour to design for", "mannering 6.7 Design Traffic Volumes"],
     ],
     goals: [
-      "find the level of service of a freeway",
-      "decide how many lanes a road needs",
-      "explain why adding trucks lowers the grade",
+      "turn a traffic count into a freeway's level of service and the lanes it needs",
+      "find how much a merge or weaving area slows a freeway",
     ],
   },
   studies: {
@@ -33,9 +32,10 @@ export default {
       ["Counting equipment", "tubes, sensors and cameras", "roess Traffic Data Collection and Reduction Methodologies"],
     ],
     goals: [
-      "plan a count for one intersection",
+      "plan a count and estimate the average daily traffic from it",
       "find the average and 85th-percentile speeds",
-      "list the questions that a traffic impact study must answer",
+      "drive a route and find where the time is lost",
+      "estimate the traffic a new shop adds to nearby roads",
     ],
   },
   demand: {
@@ -54,8 +54,10 @@ export default {
     ],
     goals: [
       "estimate trips for a small area",
+      "share trips between areas with a gravity model",
       "calculate the share of people using each mode",
-      "explain where a forecast can be wrong",
+      "load trips onto two routes until neither is faster",
+      "check a forecast against real counts and say where it can be wrong",
     ],
   },
   roadsafety: {
@@ -71,7 +73,7 @@ export default {
       ["Human factors on the road", "what drivers see, expect and miss", "roess Road-User, Vehicle, and Roadway Characteristics"],
     ],
     goals: [
-      "calculate a crash rate and compare sites",
+      "rank dangerous road sites using crash rates and expected crashes",
       "find a pattern in a collision diagram",
       "choose a change and estimate the crashes it prevents",
     ],
@@ -91,9 +93,9 @@ export default {
       ["Roundabout capacity", "how circling traffic limits entering traffic", "transportation 2C roundabout"],
     ],
     goals: [
-      "find the capacity of a lane group",
-      "calculate average delay and its grade",
-      "find which movement causes the long line",
+      "find the capacity, delay and level of service of a signalized intersection",
+      "find the capacity and delay of a side street with a stop sign",
+      "find how much traffic a roundabout can carry",
     ],
   },
   signaltime: {
@@ -111,9 +113,8 @@ export default {
       ["Railroad preemption", "clearing the track when a train comes", "transportation 7A railroad preemption"],
     ],
     goals: [
-      "make a timing plan for a simple intersection",
-      "check the crossing time for people on foot",
-      "explain the effect of a cycle that is too long",
+      "make a signal timing plan with safe yellow, all-red and walking times",
+      "time a row of signals so that cars meet a green wave",
     ],
   },
   signaldesign: {
@@ -128,9 +129,8 @@ export default {
       ["Accessible pedestrian signal", "sounds and touch for people who cannot see", "prowag Accessible Pedestrian Signal Walk Indications"],
     ],
     goals: [
-      "test a site against the warrants",
+      "test a site against signal warrants and recommend a signal or a better option",
       "draw where signals and sensors go",
-      "recommend a signal or a better option",
     ],
   },
   crosssec: {
@@ -146,9 +146,7 @@ export default {
       ["Complete street", "one street that works for every kind of user", "roess Complete Streets"],
     ],
     goals: [
-      "draw a cross-section for a given street",
-      "share a limited width between users",
-      "explain how the choice changes speed and safety",
+      "draw a street cross-section that shares space between users and drains water",
     ],
   },
   roadside: {
@@ -164,8 +162,7 @@ export default {
       ["Crash cushion", "a soft block in front of a hard object", "transportation 3B crash cushions"],
     ],
     goals: [
-      "find the clear zone for a road",
-      "decide whether a barrier is needed",
+      "find the clear zone and decide whether to remove, move or shield a roadside hazard",
       "choose a barrier type for a site",
     ],
   },
@@ -186,6 +183,7 @@ export default {
       "check a sidewalk against the access rules",
       "choose a bike facility for a given street",
       "improve a crossing near a school",
+      "choose a way to slow cars on a street where children walk",
     ],
   },
   superelev: {
@@ -201,8 +199,7 @@ export default {
       ["Axis of rotation", "the line that the road turns around", "transportation 4C components"],
     ],
     goals: [
-      "find the tilt for a curve and a speed",
-      "find the smallest safe radius",
+      "find the smallest safe radius and road tilt for a curve at a given speed",
       "draw how the road edges rise before a curve",
     ],
   },
@@ -219,8 +216,8 @@ export default {
     ],
     goals: [
       "calculate the parts of a compound curve",
-      "decide when a spiral is needed",
-      "find a hidden or surprising bend in a design",
+      "decide when a curve needs a spiral and find its length",
+      "find how much wider a curve must be for long trucks",
     ],
   },
   intdesign: {
@@ -237,6 +234,7 @@ export default {
     ],
     goals: [
       "check the sight triangles at a corner",
+      "check that a long truck can make the turn",
       "size a turn lane",
       "sketch a roundabout and compare it with a signal",
     ],
@@ -288,8 +286,7 @@ export default {
       ["Temporary walking route", "a safe path for people on foot", "prowag Alternate Pedestrian Access Routes"],
     ],
     goals: [
-      "draw a lane closure for a two-lane road",
-      "calculate the length of a taper",
+      "draw a lane closure plan with the right taper length and traffic barriers",
       "check that walkers and wheelchair users can pass",
     ],
   },
@@ -306,7 +303,7 @@ export default {
       ["Soil treatment with lime or cement", "making weak soil usable", "transportation 9A soil stabilization"],
     ],
     goals: [
-      "choose a test for a road project",
+      "plan how many soil samples a new road needs and how deep",
       "read a strength value from test results",
       "decide whether the soil needs treatment",
     ],
@@ -325,7 +322,7 @@ export default {
       ["Life-cycle comparison", "comparing treatments over many years", "transportation 1C lifecycle costs"],
     ],
     goals: [
-      "read the cause of damage from its pattern",
+      "rate the condition of a pavement from a survey",
       "choose between sealing, an overlay and a rebuild",
       "compare two repair plans by long-term cost",
     ],

@@ -37,9 +37,8 @@ export default {
       ["Immobilized cell reactors", "tanks and columns that hold living cells on a support", "shuler 9.3 Immobilized Cell Systems"],
     ],
     goals: [
-      "say whether the reaction or the transfer limits a given bead",
       "choose a way to fix an enzyme and give its main drawback",
-      "explain why grinding beads finer can raise the output",
+      "tell whether reaction or transfer limits a bead and suggest how to raise its output",
     ],
   },
   growthstoich: {
@@ -58,7 +57,7 @@ export default {
     ],
     goals: [
       "balance a growth equation with an unknown amount of oxygen",
-      "find the most product that a gram of sugar could give",
+      "find how much sugar goes into cells, product and staying alive",
       "calculate how much heat a growing culture releases",
     ],
   },
@@ -79,8 +78,9 @@ export default {
     ],
     goals: [
       "find the growth rate from measurements of cell mass over time",
-      "calculate the flow at which a continuous tank washes out",
+      "predict how a batch grows until the food runs out",
       "say from a graph whether a product is linked to growth",
+      "calculate the flow at which a continuous tank washes out",
     ],
   },
   media: {
@@ -96,7 +96,7 @@ export default {
       ["Media preparation", "weighing, dissolving in the right order, setting the pH and sterilizing", "ncsu BEC 426 media preparation"],
     ],
     goals: [
-      "calculate the nitrogen needed for a target amount of cells",
+      "write a recipe that covers what the cells need",
       "choose between a defined and a complex medium for a given product",
       "plan a small set of tests that finds the limiting nutrient",
     ],
@@ -164,7 +164,7 @@ export default {
     goals: [
       "choose a way of running the tank for a given cell and product",
       "calculate the yearly output of a batch reactor, with cleaning time included",
-      "sketch how food, cells and product change during a fed-batch run",
+      "plan the feeding of a fed-batch run and sketch how the cells and product change",
     ],
   },
   bioscale: {
@@ -202,9 +202,9 @@ export default {
       ["Feed control", "changing the feed from a signal such as oxygen or pH", "doran 14.4 Monitoring and Control of Bioreactors"],
     ],
     goals: [
+      "choose what to measure inside the tank and what to test in the lab",
       "calculate the oxygen used from the gas flows in and out",
       "draw a control loop that keeps oxygen steady as cells grow",
-      "say what a sudden rise in dissolved oxygen may mean",
     ],
   },
   recdna: {
@@ -223,9 +223,8 @@ export default {
       ["Genomics", "reading and comparing all the genes of an organism", "shuler 8.4 Genomics"],
     ],
     goals: [
-      "draw the steps from a gene to a cell that makes its protein",
-      "explain what a promoter and a selectable marker each do in a plasmid",
-      "explain why only some cells survive on the selection plate",
+      "design a plasmid and plan the steps to put a gene into a host cell",
+      "explain how to select and screen for cells that took up the gene",
     ],
   },
   hostsys: {
@@ -262,8 +261,7 @@ export default {
     ],
     goals: [
       "choose between rational design and directed evolution for a given case",
-      "compare a changed enzyme with the original one, using its rate constants",
-      "describe a screening test for heat stability",
+      "plan a fast test that finds the best of a thousand variants",
     ],
   },
   metaeng: {
@@ -283,7 +281,6 @@ export default {
     goals: [
       "calculate the unknown flows in a small network of reactions",
       "suggest which genes to remove or add for a given product",
-      "compare the real yield with the highest one possible",
     ],
   },
   animalcell: {
@@ -300,8 +297,8 @@ export default {
       ["Improving reactor performance", "raising cell number, cell life and product per cell", "ncsu BEC 488 optimizing bioreactor performance"],
     ],
     goals: [
+      "choose how to grow cells that need a surface and cells that float",
       "explain why an animal cell culture needs gentler mixing than a bacterial one",
-      "choose a reactor for cells that need a surface",
       "find the likely cause when living cells fall too early",
     ],
   },
@@ -340,7 +337,6 @@ export default {
     goals: [
       "predict which of two species wins in a simple continuous tank",
       "name the type of interaction from a graph of two species",
-      "give one product or service that needs more than one species",
     ],
   },
   therapy: {
@@ -356,9 +352,8 @@ export default {
       ["Making viral vectors", "growing cells that produce the virus, then purifying it", "ncsu BEC 488 the production of gene therapy vectors"],
     ],
     goals: [
-      "explain why skin was easier to grow than a whole organ",
-      "list what a scaffold must do",
-      "draw the steps from a cell culture to a dose of viral vector",
+      "list what a scaffold and reactor need to keep thick tissue alive",
+      "plan the steps from a cell culture to a dose of viral vector",
     ],
   },
   downstream: {
@@ -375,7 +370,6 @@ export default {
       ["Reaction with separation", "taking the product out while the cells still make it", "shuler 11.6 Integration of Reaction and Separation"],
     ],
     goals: [
-      "calculate the overall yield of a chain of steps",
       "put the steps for a given product in a sensible order",
       "fill in the yield and purification factor columns of a purification table",
     ],
@@ -394,9 +388,9 @@ export default {
       ["Filter scale-up", "finding the area of a large filter from a small test", "harrison 4.5.1 Conventional Filtration"],
     ],
     goals: [
-      "find the cake resistance from a small filter test",
-      "calculate the flow that a centrifuge can clear",
       "choose a filter or a centrifuge for yeast and for bacteria",
+      "size a large filter from a small filter test",
+      "calculate the flow that a centrifuge can clear",
     ],
   },
   disrupt: {
@@ -415,7 +409,7 @@ export default {
     goals: [
       "choose a method for bacteria, yeast and animal cells",
       "calculate the number of passes needed to release 90% of a protein",
-      "explain why refolding is done in a thin solution",
+      "plan how to turn clumps of protein into active protein",
     ],
   },
   bioextract: {
@@ -434,7 +428,7 @@ export default {
     goals: [
       "find the amount of salt that brings out most of a protein",
       "calculate how much product moves into the second liquid",
-      "say why an organic solvent suits an antibiotic but not most enzymes",
+      "choose between salt, acid and a solvent for a given product",
     ],
   },
   memfilt: {
@@ -452,8 +446,8 @@ export default {
     ],
     goals: [
       "choose a membrane for a protein of known size",
-      "calculate the liquid needed to wash out 99% of a salt",
       "find the area needed to concentrate a batch in four hours",
+      "calculate the liquid needed to wash out 99% of a salt",
     ],
   },
   biochrom: {
@@ -475,6 +469,7 @@ export default {
       "choose the order of three columns for a given mixture",
       "calculate the column size for one batch from its binding capacity",
       "read a chromatogram and say which fractions to keep",
+      "change the salt gradient to separate two peaks that overlap",
     ],
   },
   finishing: {
@@ -492,7 +487,7 @@ export default {
     ],
     goals: [
       "choose a dryer for a vaccine and for a detergent enzyme",
-      "explain how sugars and salts in a formulation keep the product stable",
+      "explain how sugars and salts in a formulation keep a protein stable",
       "estimate a shelf life from storage test results",
     ],
   },
@@ -513,7 +508,8 @@ export default {
     goals: [
       "choose tests for amount, purity, activity and safety of a protein",
       "read a gel and point out the impurities",
-      "explain why a sterile product can still cause fever",
+      "judge from validation data whether an assay is accurate, precise and specific enough",
+      "decide from test results whether a batch is safe to inject",
     ],
   },
   gmp: {
@@ -534,6 +530,7 @@ export default {
     ],
     goals: [
       "write one page of a batch record for a simple step",
+      "plan the tests that prove a process gives the same good product every batch",
       "plan the proof that a cleaned tank is clean",
       "decide what must happen when a filter supplier changes",
     ],
