@@ -6,7 +6,7 @@ export default {
     learn: [
       ["Translation, rotation and scaling", "the basic moves, each written as a matrix", "iitcgm Three-Dimensional Transformations"],
       ["Homogeneous coordinates", "one extra number that lets a matrix also move points", "mit837 4 Homogeneous Coordinates"],
-      ["Points and vectors", "a move changes places but not directions", "mit837 4 Points vs. Vectors"],
+      ["Points and vectors", "a point is a place, and a vector is a move between places", "mit837 4 Points vs. Vectors"],
       ["Composing transformations", "joining several moves into one matrix, where order matters", "mit837 4 Non-commutative Composition"],
       ["Coordinate frames", "object, world and camera space, and changes between them", "mit837 4 Frames & transformations"],
       ["Transforming normals", "normals need the inverse transpose, or shading goes wrong", "mit837 4 How do we transform normals?"],
@@ -32,7 +32,7 @@ export default {
       ["Canonical view volume", "a standard box that the frustum is mapped to", "mit837 22 The Canonical View Volume"],
       ["Perspective divide", "dividing by depth to get screen positions", "mit837 22 store 1/z"],
       ["Viewport transformation", "from the standard box to pixels", "iitcgm Window-to-Viewport Transformations"],
-      ["Depth of field", "a real lens is sharp at one distance only", "rtow Defocus Blur"],
+      ["Depth of field", "a lens is sharp near one distance, and blur grows away from it", "rtow Defocus Blur"],
     ],
     goals: [
       "compute where a point in the scene lands on the screen",
@@ -100,8 +100,8 @@ export default {
     what: "A graphics card runs small programs on thousands of points and pixels at once. Good code feeds it large, even batches.",
     learn: [
       ["Graphics pipeline stages", "from corners to triangles to pixels to the image", "mit837 23 Modern Graphics Pipeline"],
-      ["Vertex shaders", "a program for each corner point", "cs184 Shaders"],
-      ["Pixel shaders", "a program for each pixel piece", "mit837 22 Pixel Shaders"],
+      ["Vertex shaders", "a program for each corner point", "gea 11.4 Programming the 3D Graphics Pipeline"],
+      ["Pixel shaders", "a program that gives each covered pixel its color", "mit837 22 Pixel Shaders"],
       ["Shader languages", "small languages such as HLSL and GLSL", "cs2023 SPD-Game 3 Shader Languages"],
       ["Graphics APIs", "libraries such as Vulkan, DirectX and Metal", "cs2023 SPD-Game 3 DirectX; SDL; OpenGL; Metal; Vulkan; WebGL"],
       ["Shader inputs", "values for each corner, and constants for a whole draw", "gea 11.4 Programming the 3D Graphics Pipeline"],
@@ -113,7 +113,7 @@ export default {
     goals: [
       "write a shader that moves corners and one that colors pixels",
       "trace a triangle through all the stages",
-      "find whether the processor or the graphics card is the slow part",
+      "say which steps of a draw belong to the processor and which to the graphics card",
     ],
   },
   texturing: {
@@ -139,7 +139,7 @@ export default {
   lightshade: {
     what: "Shading turns a surface direction and some lights into a color. Simple models look good enough for many games.",
     learn: [
-      ["Surface normals", "the direction a surface faces", "mit837 16 Phong Normal Interpolation"],
+      ["Surface normals", "the direction a surface faces", "mit837 4 Surface Normal"],
       ["Diffuse reflection", "light spreads evenly, as on chalk", "mit837 16 Ideal Diffuse Reflectance"],
       ["Specular reflection", "a bright spot near the mirror direction", "mit837 16 Ideal Specular Reflectance"],
       ["Ambient light", "a constant that stands in for light from all around", "mit837 16 Ambient Illumination"],
@@ -147,7 +147,8 @@ export default {
       ["Blinn-Torrance half vector", "using the direction halfway between light and eye", "mit837 16 Blinn-Torrance Variation of Phong"],
       ["Point, spot and directional lights", "lamps, torches and the sun", "mit837 16 Directional Lights"],
       ["Falloff with distance", "light weakens with the square of the distance", "mit837 16 Intensity as Function of Distance"],
-      ["Gouraud and Phong shading", "blend colors between corners, or blend normals", "iitcgm Gouraud shading"],
+      ["Gouraud shading", "blending colors between the corners", "iitcgm Gouraud shading"],
+      ["Normal interpolation", "blending the normals first, then lighting each pixel", "mit837 16 Phong Normal Interpolation"],
     ],
     goals: [
       "compute the color of a point from one light by hand",
@@ -162,7 +163,7 @@ export default {
       ["Metamers", "different spectra that look the same", "mit837 6 Metamers"],
       ["CIE XYZ", "a standard way to give a color as three numbers", "mit837 6 CIE XYZ"],
       ["Color gamut", "the colors a device can show", "mit837 6 Color gamut"],
-      ["RGB, CMYK and HSV", "mixing light, mixing ink, or naming hue and strength", "cs2023 GIT-Fundamentals 6 HSV"],
+      ["RGB, CMYK and HSV", "mixing light, mixing ink, or giving hue, saturation and brightness", "cs2023 GIT-Fundamentals 6 HSV"],
       ["Gamma encoding", "storing dark tones with more steps", "mit837 6 Gamma encoding"],
       ["High dynamic range images", "pictures that store real brightness, not only 0 to 255", "cs4620 HDR images"],
       ["Tone mapping", "squeezing bright scenes into the screen's range", "fcg Tone Reproduction"],
@@ -172,7 +173,7 @@ export default {
     goals: [
       "convert a color between two color spaces",
       "explain why adding light on encoded values gives a wrong result",
-      "apply two tone curves to one image and compare them",
+      "squeeze one bright image into a screen's range in two ways and compare them",
     ],
   },
   imageproc: {
@@ -248,12 +249,11 @@ export default {
       ["Surface area heuristic", "choosing splits by the chance that a ray enters a box", "pbrt 7.3.2 The Surface Area Heuristic"],
       ["Early termination", "stopping when no nearer hit is possible", "mit837 15 Early termination"],
       ["Fast parallel building", "sorting triangles along a curve to build quickly", "pbrt 7.3.3 Linear Bounding Volume Hierarchies"],
-      ["Updating for motion", "refitting boxes or building again", "rtcd 6.6 Efficient Tree Representation and Traversal"],
     ],
     goals: [
       "build a box hierarchy for eight objects and trace one ray through it",
       "compare the number of tests with and without a tree",
-      "choose a structure for a still scene and for a moving one",
+      "choose a grid or a tree for evenly spread objects and for crowded ones",
     ],
   },
   pathtrace: {
@@ -284,12 +284,13 @@ export default {
       ["Scattering", "light that turns inside the medium", "pbrt 11.1.4 In Scattering"],
       ["Transmittance", "the share of light that gets through", "pbrt 11.2 Transmittance"],
       ["Phase functions", "in which direction the light turns", "pbrt 11.3 Phase Functions"],
-      ["Constant and varying density", "even fog, or a cloud stored in a grid", "rtnw Constant Density Mediums"],
+      ["Constant density", "even fog, the same at all places", "rtnw Constant Density Mediums"],
+      ["Varying density", "a cloud stored as a grid of values", "pbrt 11.4 GridMedium"],
       ["Ray marching", "taking small steps and adding up the light", "cs184 lecture 19 How much light is contributed by ray segment"],
-      ["Voxels and sparse volumes", "cells of space, stored only where something is", "cs2023 GIT-Modeling 3 Sparse Volumes"],
+      ["Voxels and sparse volumes", "a grid of cells, and grids that store only the cells in use", "cs2023 GIT-Modeling 3 Sparse Volumes"],
       ["Transfer functions for scans", "giving colors and clearness to measured values", "cs2023 GIT-Visualization 2 Direct volume rendering"],
       ["Subsurface scattering", "light that enters skin or wax and leaves nearby", "cs2023 GIT-Shading 6 Subsurface scattering"],
-      ["Fog in games", "cheap formulas that use distance and height", "filament Exponential height fog"],
+      ["Fog in games", "cheap formulas that use distance and height", "godot Height Fog"],
     ],
     goals: [
       "compute how much light passes through a given depth of fog",
@@ -312,8 +313,8 @@ export default {
     ],
     goals: [
       "list the steps from a set of photos to a new view",
-      "compare a neural field with soft blobs in speed, memory and editing",
-      "take a set of photos that covers an object well, and check the result",
+      "compare a neural field with soft blobs in how they store the scene and how fast they draw",
+      "take photos of an object from many sides and view the fitted scene from a new place",
     ],
   },
   shadowmap: {
@@ -321,7 +322,7 @@ export default {
     learn: [
       ["Two-pass shadows", "depth from the light first, then a compare for each pixel", "mit837 24 Shadow Mapping"],
       ["Light space", "the scene as the light sees it", "mit837 24 Shadow/View Duality"],
-      ["Shadow bias", "a small shift that stops false stripes", "mit837 24 The Bias (Epsilon) Nightmare"],
+      ["Shadow bias", "a small shift that stops false stripes, though too much moves the shadow away", "mit837 24 Way too much bias"],
       ["Jagged shadow edges", "too few map points for the screen", "mit837 24 Shadow Map Aliasing"],
       ["Percentage closer filtering", "averaging the tests, not the depths", "mit837 24 Percentage Closer Filtering"],
       ["Lamps that shine all around", "six maps on the faces of a cube", "mit837 24 Field of View Problem"],
@@ -338,20 +339,19 @@ export default {
   rtglobal: {
     what: "Full path tracing is too slow for many games. Tricks store light ahead of time or guess it from what is on the screen.",
     learn: [
-      ["Baked light maps", "light computed ahead and stored in images", "cs148 Light Maps"],
-      ["Precomputed lighting", "slow work done once, before the game runs", "cs248a precomputed lighting"],
+      ["Baked light maps", "slow light computed once, before the game runs, and stored in images", "cs148 Light Maps"],
       ["Environment maps", "a picture of the surroundings used as a light", "filament Image based lights"],
       ["Light probes", "stored light at points in the scene", "filament Processing light probes"],
       ["Spherical harmonics", "a few numbers that hold soft light from all sides", "filament Spherical Harmonics"],
       ["Ambient occlusion", "corners get less light", "cs5625 ambient occlusion"],
-      ["Screen-space reflections", "reflections found in the image already drawn", "godot Screen-Space Reflections (SSR)"],
+      ["Screen-space reflections", "reflections found in the image already drawn, so things off the screen are missing", "godot Screen-Space Reflections (SSR)"],
       ["Hardware ray tracing in games", "a few rays per pixel, then cleaning", "cs248a hardware acceleration"],
       ["Radiosity", "soft light passed between surface patches", "cs148 Radiosity"],
     ],
     goals: [
       "choose stored light or live light for a house, a cave and a city",
       "add light from surroundings to a material",
-      "name the errors of a screen-space method and where they show",
+      "name things that a screen-space reflection will miss in a given view",
     ],
   },
   postfx: {
@@ -359,17 +359,18 @@ export default {
     learn: [
       ["Rendering to a texture", "drawing to an image that later steps can read", "cs5625 image processing in shaders"],
       ["Bloom", "bright areas leak light around them", "cs5625 viewing flare and bloom"],
+      ["Glow steps", "keep pixels above a brightness limit, blur them, then add them back", "godot HDR Threshold"],
       ["Motion blur", "smearing things that move fast", "mit837 14 Motion Blur"],
       ["Lens blur", "soft near and far areas", "godot Depth of Field / Far Blur"],
-      ["Color grading", "shifting the colors of the whole picture", "filament Color grading"],
-      ["Lens flares and vignetting", "copying the faults of real lenses", "filament Lens flares"],
+      ["Color grading", "shifting the colors of the whole picture", "godot Color correction"],
+      ["Lens flares and vignetting", "copying the faults of real lenses", "rtr vignetting"],
       ["Auto exposure", "slowly adapting to bright and dark rooms", "filament Automatic exposure"],
       ["Cost of full-screen passes", "each pass touches all pixels", "godot Post-processing and shadows"],
     ],
     goals: [
-      "put five effects in a sensible order and explain it",
-      "write a glow effect with a bright pass and a blur",
-      "measure the time of each pass and drop the least useful one",
+      "name five effects and say what each does to the picture",
+      "write a glow effect with a brightness limit and a blur",
+      "explain why each full-screen pass costs time on a large screen",
     ],
   },
   defershade: {
@@ -417,7 +418,7 @@ export default {
       ["Toon shading", "a few flat tones in place of smooth light", "npr Toon shading"],
       ["Silhouettes", "the outline between object and background", "npr Silhouettes"],
       ["Occluding contours", "lines where the surface turns away from the eye", "npr Occluding contours"],
-      ["Creases and ridges", "lines on sharp folds of the shape", "npr Ridges and valleys"],
+      ["Creases and ridges", "lines on sharp folds, and along the tightest bends of a smooth shape", "npr Ridges and valleys"],
       ["Image-space lines", "edges found in the finished image", "npr Image-Space Lines"],
       ["Hatching", "strokes that get denser in the dark", "npr Hatching"],
       ["Painterly rendering", "brush strokes placed over the image", "npr Painterly rendering"],
@@ -456,13 +457,13 @@ export default {
     learn: [
       ["Triangle meshes", "shared corners and lists of faces", "pbrt 6.5 Triangle Meshes"],
       ["Half-edge structure", "links that lead from a face to its neighbors", "cs248a Half-edge mesh structures"],
-      ["Manifold surfaces", "each edge touches one or two faces", "cs248a manifold"],
+      ["Manifold surfaces", "each edge touches one or two faces, and faces fan neatly around each corner", "cs248a manifold"],
       ["Mesh simplification", "removing triangles with little change in shape", "cs248a tessellation and simplification"],
       ["Remeshing and triangulation", "making even triangles from points or bad meshes", "cs2023 GIT-Modeling 2 Delaunay triangulation"],
       ["Mesh smoothing", "moving corners to remove noise", "cs2023 GIT-Modeling 2 mesh fairing"],
       ["Hole and crack repair", "finding gaps and closing them", "rtcd 12.3 Holes, Cracks, Gaps and T-Junctions"],
       ["Vertex welding", "joining corners that should be one", "rtcd 12.1 Vertex Welding"],
-      ["Euler's formula check", "corners minus edges plus faces shows if a mesh is closed", "rtcd 12.6 Consistency Testing using Euler's Formula"],
+      ["Euler's formula check", "corners minus edges plus faces is 2 for a closed mesh without tunnels", "rtcd 12.6 Consistency Testing using Euler's Formula"],
       ["3D scanning", "turning measured points into a surface", "cs2023 GIT-Modeling 6 3D scanning"],
     ],
     goals: [
@@ -495,7 +496,7 @@ export default {
       ["Implicit functions", "a surface is where a formula equals zero", "fcg Implicit Modeling"],
       ["Signed distance fields", "how far each place is from the surface, inside or outside", "cs2023 GIT-Modeling 3 Signed Distance Fields"],
       ["Blobby shapes", "soft fields that add up and merge", "parent 12.1 Implicit surfaces"],
-      ["Constructive solid geometry", "joining, cutting and overlapping solids", "mit837 13 Constructive Solid Geometry (CSG)"],
+      ["Constructive solid geometry", "joining solids, cutting one from another, or keeping the shared part", "mit837 13 Constructive Solid Geometry (CSG)"],
       ["Marching cubes", "making triangles from a grid of values", "cs148 Marching Cubes"],
       ["Octrees for solids", "small cells near the surface, large cells elsewhere", "iitcgm Octree representation"],
       ["Rays against implicit shapes", "finding where a ray first meets the zero level", "mit837 12 Explicit vs. Implicit?"],
@@ -539,7 +540,7 @@ export default {
       ["Interpolation of orientations", "turning smoothly from one direction to another", "parent 3.3 Interpolation of orientations"],
       ["Deforming objects", "bending or twisting a whole shape", "parent 4.3 Deforming objects"],
       ["Shape morphing", "changing one shape into another", "parent 4.4 Three-dimensional shape interpolation"],
-      ["Frame rate", "how many pictures make motion look smooth", "lavalle frame rate"],
+      ["Frame rate", "how many pictures are shown each second", "lavalle frame rate"],
     ],
     goals: [
       "animate a bounce with timing and stretching that show weight",
@@ -564,7 +565,7 @@ export default {
     ],
     goals: [
       "compute the place of a skin point from two bones and their weights",
-      "blend a walk and a run without sliding feet",
+      "blend a walk and a run as the speed changes",
       "draw the states and the changes between them for a simple character",
     ],
   },
@@ -574,7 +575,7 @@ export default {
       ["Inverse kinematics", "finding joint angles that reach a target", "mit837 5 Inverse Kinematics"],
       ["Many or no answers", "a problem with too few rules, or a target too far away", "mit837 5 It's Underconstrained"],
       ["Two-bone solution", "a triangle formula for an arm or a leg", "parent 5.3 Inverse kinematics"],
-      ["Jacobian methods", "small angle changes that move the hand the right way", "lavalle 9.4 Tracking Attached Bodies"],
+      ["Jacobian methods", "small angle changes that move the hand the right way", "mit837 5 Compute Jacobian matrix"],
       ["Solving joint by joint", "turning one bone at a time toward the target", "gea 13.7 Post-Processing"],
       ["Kinds of joints", "hinges, sliders and balls, which limit how a part can move", "lavalle revolute joint"],
       ["Constraints in animation", "a hand that stays on a wheel, or a foot on the ground", "gea 13.11 Constraints"],
@@ -603,7 +604,7 @@ export default {
     goals: [
       "plan camera places so that each marker is seen by at least two cameras",
       "repair a gap in a recorded path",
-      "fit a recorded walk to a taller character without sliding feet",
+      "fit a recorded walk to a taller character",
     ],
   },
   partsim: {
@@ -654,7 +655,7 @@ export default {
       ["Integration of motion", "new speed and place from forces at each step", "gpe The Rigid-Body Integration"],
       ["Contact generation", "points, directions and depth where bodies touch", "gpe Contact Generation"],
       ["Collision impulses", "a sudden change of speed at a hit", "gpe Collision Impulses"],
-      ["Bounciness", "how much speed is left after a hit", "gpe Collision Resolution"],
+      ["Bounciness", "the share of the approach speed that comes back after a hit", "gpe Collision Resolution"],
       ["Friction at contacts", "a sideways force that depends on the push", "gpe Resting Contacts and Friction"],
       ["Resolving interpenetration", "moving bodies apart that overlap", "gpe Resolving Interpenetration"],
       ["Constraints and joints", "hinges, springs and ropes between bodies", "parent 7.6 Enforcing soft and hard constraints"],
@@ -698,7 +699,7 @@ export default {
       ["Catching up", "several updates in one frame, and a limit on them", "gpp Game Loop: Play catch up"],
       ["Pausing and slow motion", "a game clock apart from the real clock", "gea 8.4 Abstract Timelines"],
       ["Splitting work between cores", "jobs that run at the same time in a frame", "gea 8.6 Multiprocessor Game Loops"],
-      ["Waiting for the screen", "drawing in step with the display", "gpp Game Loop: Take a little nap"],
+      ["Waiting for the screen", "drawing in step with the display", "gpp Game Loop: refresh rate of the display"],
     ],
     goals: [
       "write a loop with fixed updates and smooth drawing",
@@ -715,7 +716,8 @@ export default {
       ["Subsystem start-up and shut-down", "starting parts in the right order", "gea 6.1 Subsystem Start-Up and Shut-Down"],
       ["Existing engines", "what common engines offer, and their limits", "gea 1.4 Game Engine Survey"],
       ["Engine settings", "options for players, builds and testing", "gea 6.5 Engine Configuration"],
-      ["Logging and debug drawing", "lines, text and shapes that show hidden state", "gea 10.2 Debug Drawing Facilities"],
+      ["Logging", "written records of what the game did, for later study", "gea 10.1 Logging and Tracing"],
+      ["Debug drawing", "lines, text and shapes that show hidden state", "gea 10.2 Debug Drawing Facilities"],
       ["In-game console", "typing commands while the game runs", "gea 10.4 In-Game Console"],
       ["Platform differences", "computers, consoles and phones with different limits", "cs2023 SPD-Game 1 Characteristics and Constraints of Different Game Platforms"],
     ],
@@ -736,13 +738,13 @@ export default {
       ["Contiguous arrays", "parts in a row instead of pointers to parts", "gpp Data Locality: Contiguous arrays"],
       ["Hot and cold splitting", "moving seldom-used fields away", "gpp Data Locality: Hot/cold splitting"],
       ["Alignment and padding", "how fields are placed in memory", "gea 3.3 Data, Code and Memory Layout"],
-      ["Vector instructions", "one instruction on four or more numbers", "gea 4.10 SIMD/Vector Processing"],
+      ["Vector instructions", "one instruction on several numbers at once", "gea 4.10 SIMD/Vector Processing"],
       ["Leak detection", "finding memory that is not given back", "gea 2.4 Memory Leak and Corruption Detection"],
     ],
     goals: [
       "replace repeated allocation of bullets with a pool",
       "change a list of objects into arrays and measure the speed",
-      "set a memory budget for each part of a game",
+      "choose a stack, a pool or a free list for three kinds of data",
     ],
   },
   gameassets: {
@@ -750,7 +752,6 @@ export default {
     learn: [
       ["Asset pipeline", "from the artist's file to a file the game can read", "gea 1.6 Tools and the Asset Pipeline"],
       ["Resource manager", "one copy of each file, shared by its users", "gea 7.2 The Resource Manager"],
-      ["Compression of assets", "smaller textures, sound and motion", "gea 13.8 Compression Techniques"],
       ["File formats for world parts", "how pieces of a level are stored", "gea 17.3 World Chunk Data Formats"],
       ["Loading in the background", "reading files while the game runs", "godot Background loading"],
       ["World streaming", "loading near areas and dropping far ones", "gea 17.4 Loading and Streaming Game Worlds"],
@@ -772,7 +773,7 @@ export default {
       ["Problem of deep class trees", "abilities that do not fit one branch", "gpp Component: The Gordian knot"],
       ["Components", "small parts for drawing, physics and input", "gpp Component: Cutting the knot"],
       ["Talk between components", "shared state, direct links or messages", "gpp Component: How do components communicate with each other?"],
-      ["Update method", "each object moves one frame at a time", "gpp Update Method: The Pattern"],
+      ["Update method", "each object runs its own behavior once per frame", "gpp Update Method: The Pattern"],
       ["Type objects", "kinds of monsters as data, not as classes", "gpp Type Object: A class for a class"],
       ["Events between objects", "sending news without knowing the readers", "gpp Event Queue: Motivation"],
       ["Object references", "safe links to things that may be gone", "gea 17.5 Object References and World Queries"],
@@ -794,7 +795,7 @@ export default {
       ["Event handlers", "code that runs when something happens", "gea 17.8 Events and Message-Passing"],
       ["Triggers in the world", "areas that start an action", "gea 17.10 High-Level Game Flow"],
       ["Visual scripting", "joining boxes instead of writing text", "gpp Bytecode: Spellcasting tools"],
-      ["Limits for scripts", "stopping endless loops and unsafe calls", "gpp Bytecode: The Interpreter pattern"],
+      ["Limits for scripts", "stopping endless loops and unsafe calls", "gpp Bytecode: A virtual machine"],
       ["Engine functions for scripts", "the small set of calls a script may use", "gpp Bytecode: A magical API"],
     ],
     goals: [
@@ -816,11 +817,12 @@ export default {
       ["Vibration and other outputs", "feedback through the device", "gea 9.4 Types of Outputs"],
       ["Remapping controls", "players choose their own buttons", "gag Allow controls to be remapped / reconfigured"],
       ["Touch and gestures", "taps, swipes and pinches", "cs2023 GIT-Interaction 4 Touch screen gestures"],
+      ["One action at a time", "another way to play when two buttons at once are too hard", "gag Ensure that multiple simultaneous actions"],
     ],
     goals: [
       "map one action to a key, a button and a touch",
-      "set a dead zone and a response curve for a stick",
-      "find controls that a player with one hand could not use, and fix them",
+      "set a dead zone for a stick",
+      "find controls that need two buttons at once, and offer another way",
     ],
   },
   gameaudio: {
@@ -860,15 +862,15 @@ export default {
     ],
     goals: [
       "write a guard with four states and clear rules between them",
-      "find a path on a grid with walls and smooth it",
+      "find a shortest path on a grid with walls",
       "make an enemy easier without making it look foolish",
     ],
   },
   netgame: {
     what: "Each player's computer sees the world a little late. The design decides who holds the truth and what is sent.",
     learn: [
-      ["Peer-to-peer and client-server", "equal computers, or one that decides", "gaffer What Every Programmer Needs To Know About Game Networking: Peer-to-Peer Lockstep"],
-      ["TCP or UDP", "ordered and safe, or quick with losses", "gaffer Deterministic Lockstep: Is TCP good enough?"],
+      ["Peer-to-peer and client-server", "equal computers, or one that decides", "gaffer What Every Programmer Needs To Know About Game Networking: Client/Server"],
+      ["TCP or UDP", "ordered and safe but pausing after a loss, or quick with losses left to you", "gaffer Deterministic Lockstep: Is TCP good enough?"],
       ["Lockstep", "sending only inputs and running the same steps", "gaffer Deterministic Lockstep: Determinism"],
       ["Snapshots of the world", "sending the visible state many times a second", "gaffer Snapshot Interpolation: Snapshots"],
       ["State updates", "sending part of the state, the urgent part first", "gaffer State Synchronization: Priority Accumulator"],
@@ -893,8 +895,7 @@ export default {
       ["Correction and replay", "going back to the server's state, then repeating later inputs", "gaffer What Every Programmer Needs To Know About Game Networking: rewind"],
       ["Interpolation of others", "showing other players slightly in the past", "gaffer Snapshot Interpolation: Linear Interpolation"],
       ["Extrapolation", "guessing forward when messages are late", "gaffer Snapshot Interpolation: extrapolation"],
-      ["Jitter buffer", "waiting a little to even out arrivals", "gaffer State Synchronization: Jitter Buffer"],
-      ["Playout delay", "the price of smooth motion", "gaffer Deterministic Lockstep: Playout Delay Buffer"],
+      ["Jitter buffer", "waiting a little to even out arrivals, at the price of more delay", "gaffer State Synchronization: Jitter Buffer"],
       ["Visual smoothing", "hiding small corrections over some frames", "gaffer State Synchronization: Visual Smoothing"],
       ["Same rounding on both sides", "both computers simulate the same shortened values", "gaffer State Synchronization: Quantize Both Sides"],
     ],
@@ -907,8 +908,8 @@ export default {
   gamedesign: {
     what: "A designer makes rules, but the player gets an experience. Small tests of rules show the difference early.",
     learn: [
-      ["Formal elements", "players, goals, rules, resources and conflict", "gdc level 3 Formal Elements of Games"],
-      ["Core mechanic", "the action a player repeats", "gdc level 4 core mechanic"],
+      ["Formal elements", "players, goals, rules, resources, conflict and what each player knows", "gdc level 3 Formal Elements of Games"],
+      ["Mechanics", "the rules, the setup and the actions that players may take", "gdc level 5 mechanics"],
       ["Mechanics, dynamics and aesthetics", "rules, the behavior they cause, and the feeling", "mda aesthetics"],
       ["Meaningful decisions", "choices with results the player can judge", "gdc level 7 Decision-Making"],
       ["Flow", "challenge that grows with skill", "gdc level 7 flow"],
@@ -948,7 +949,7 @@ export default {
   gamebalance: {
     what: "If one choice beats the rest, the others are wasted. Numbers, tests and data show which one to change.",
     learn: [
-      ["Kinds of balance", "between players, between choices, and against the game", "gbc level 1 Intro to Game Balance"],
+      ["Kinds of balance", "between players, between choices, and against the game", "gdc level 16 Balance between Strategies in a Game"],
       ["Cost curves", "a stronger thing should cost more", "gbc level 3 cost curve"],
       ["Numbers and their relations", "linear, exponential and other growth", "gbc level 2 Numeric Relationships"],
       ["Expected value of a choice", "the average result when luck is involved", "gbc level 4 expected value"],
@@ -991,19 +992,19 @@ export default {
     learn: [
       ["Information on the screen", "what to show now, later or not at all", "gea 12.8 Overlays and User Interfaces"],
       ["Loop of input and feedback", "each action gets a clear answer", "schell Information flows in a loop"],
-      ["Inside or outside the world", "a gauge on the gun, or a bar on the screen", "gdc level 17 User Interfaces"],
       ["Mapping of controls to actions", "controls that match what players expect", "gdc level 17 user model"],
       ["Menus and flow", "few steps from start to play", "gea 10.3 In-Game Menus"],
       ["Layouts for many screens", "sizes and anchors that adapt", "godot Size and anchors"],
       ["Teaching by play", "the first level as a lesson", "gag Include interactive tutorials"],
       ["Subtitles and captions", "speech and sounds as readable text", "gag Provide subtitles for all important speech"],
       ["Color is not enough", "shape or text beside color", "gag Ensure no essential information is conveyed by a fixed colour alone"],
+      ["Readable text", "letters that are large enough and stand out from the background", "gag Provide high contrast between text/UI and background"],
       ["Translation", "longer words, other scripts and other number forms", "godot Internationalizing games"],
     ],
     goals: [
       "list what a player must know each second, and remove the rest",
       "design a screen that works on a phone and a television",
-      "check a game screen against ten accessibility points",
+      "check a game screen for missing captions, color-only signs and hard-to-read text",
     ],
   },
   gameprod: {

@@ -2,7 +2,7 @@ import type { Study } from "../study.ts";
 
 export default {
   sqladv: {
-    what: "A few small operations can be combined into any report. Knowing them makes long queries easier to read, check and speed up.",
+    what: "Many reports can be built from a few small operations. Knowing them makes long queries easier to read, check and speed up.",
     learn: [
       ["Relational operations", "select rows, project columns, and combine whole tables", "dscbook 2 Composition of Relational Operations"],
       ["Cartesian product", "pairing the rows of two tables in all possible ways", "dscbook 2 Cartesian-Product Operation"],
@@ -23,16 +23,16 @@ export default {
     ],
   },
   schemadep: {
-    what: "Bad tables store the same fact many times, and the copies drift apart. Dependencies show exactly where to split.",
+    what: "Bad tables store the same fact many times, and the copies drift apart. Dependencies show where a split removes repeated facts.",
     learn: [
       ["Functional dependencies", "the value of one column fixes the value of another", "dscbook 7 Functional Dependencies"],
       ["Closure of attributes", "all columns that a given set of columns decides", "dscbook 7 Closure of Attribute Sets"],
-      ["Candidate keys and superkeys", "sets of columns that identify a row", "cs2023 DM-Relational 1 Candidate key, superkeys"],
+      ["Candidate keys and superkeys", "the fewest columns that identify a row, and any larger set that contains them", "dscbook 7 superkey for"],
       ["Lossless decomposition", "a split that can be joined back without wrong extra rows", "dscbook 7 Lossless Decomposition"],
       ["Dependency preservation", "each rule can still be checked inside one table after the split", "dscbook 7 Dependency Preservation"],
       ["Boyce-Codd normal form", "the left side of each dependency that matters is a superkey", "dscbook 7 Boyce-Codd Normal Form"],
       ["Third normal form", "a slightly weaker form that keeps the dependencies checkable", "dscbook 7 Third Normal Form"],
-      ["Canonical cover", "a smallest set of dependencies with the same meaning", "dscbook 7 Canonical Cover"],
+      ["Canonical cover", "an equal set of rules with nothing extra and no repeated left sides", "dscbook 7 Canonical Cover"],
       ["Multivalued dependencies", "two independent lists about one thing, which call for fourth normal form", "dscbook 7 Multivalued Dependencies"],
       ["Denormalization", "keeping some copies on purpose, so that reads need fewer joins", "cs2023 DM-Relational 6 Denormalization"],
     ],
@@ -85,7 +85,7 @@ export default {
   colstore: {
     what: "A report often needs a few columns from many rows. Storing columns apart lets it skip the rest and compress well.",
     learn: [
-      ["Row and column layout", "rows together for single records, columns together for totals", "dscbook 13 Column-Oriented Storage"],
+      ["Row and column layout", "rows together for whole records, columns together for reading a few fields of many rows", "dscbook 13 Column-Oriented Storage"],
       ["Row groups", "a file is cut into blocks of rows, and each block stores its columns apart", "parquet row group"],
       ["Dictionary encoding", "replacing repeated values with small codes", "parquet Dictionary Encoding"],
       ["Run-length encoding", "storing a repeated value once, with a count", "parquet Run Length Encoding"],
@@ -185,7 +185,7 @@ export default {
   replica: {
     what: "Copies keep a service alive when a machine dies, and they speed up reading. They also raise a hard question: which copy is right?",
     learn: [
-      ["Leader and followers", "one copy takes the writes and passes them to the others", "dscbook 23 Raft Leader Election"],
+      ["Leader and followers", "one copy takes the writes and passes them to the others", "dscbook 23 Raft Log Replication"],
       ["Synchronous and asynchronous copying", "wait for the copies, or answer first and copy later", "dscbook 23 Asynchronous Replication"],
       ["Replication lag", "the delay before a change shows up in a copy", "kafka replica.lag.time.max.ms"],
       ["Failover", "a copy takes over when the main one fails", "gpde 5.5 Data replication and failover"],
@@ -226,7 +226,7 @@ export default {
     learn: [
       ["Two-phase commit", "ask all machines to prepare, then tell them all to commit or abort", "cs186n 16 Two Phase Commit"],
       ["Coordinator failure", "machines that voted yes may be stuck waiting", "dscbook 23 Handling of Failures- Coordinator Failure"],
-      ["Distributed deadlock", "a waiting circle that no single machine can see", "dscbook 23 Distributed Deadlocks"],
+      ["Distributed deadlock", "a waiting circle across machines, which each machine alone misses", "dscbook 23 Distributed Deadlocks"],
       ["Consensus", "a group settles on one value although some members fail", "cs186n 20 Consenus Definition"],
       ["Paxos", "agreement by a majority through numbered proposals", "cs186n 20 Paxos Summary"],
       ["Raft", "an elected leader copies a log to the group", "dscbook 23 The Raft Consensus Protocol"],
@@ -253,7 +253,7 @@ export default {
       ["Aggregation queries", "steps that filter, group and reshape documents", "data101 6.2 Aggregation Queries"],
       ["BASE properties", "a looser promise than strict transactions", "iitdbk NoSQL: CAP Theorem and BASE Properties"],
       ["Limits of transactions", "many stores promise them for one record only", "dscbook 21 Transactions in Key-Value Stores"],
-      ["When not to use them", "cases where a relational database fits better", "cs2023 DM-NoSQL 8 When not to use NoSQL"],
+      ["When not to use them", "when data needs many joins or one strict structure", "cs2023 DM-NoSQL 8 When not to use NoSQL"],
     ],
     goals: [
       "choose a kind of store for three different applications and give reasons",
@@ -268,7 +268,7 @@ export default {
       ["Triples", "facts written as subject, predicate and object", "dscbook 8 Triple View of RDF Data"],
       ["Labels and link types", "names that say what kind of node or link it is", "dscbook 10 Graph Data Model"],
       ["Path queries", "searches that follow links over several steps", "data101 12.1 Path Traversal Queries in SQL"],
-      ["Pattern matching queries", "drawing the shape you want and finding all matches", "cs2023 DM-Modeling 8 link traversal"],
+      ["Pattern matching queries", "drawing the shape you want and finding all matches", "dscbook 10 match clause"],
       ["SPARQL", "a query language for triples", "dscbook 8 Querying RDF: SPARQL"],
       ["Knowledge graphs", "facts about the world stored as a graph", "dscbook 8 Knowledge Representation"],
       ["Ontologies", "shared definitions of kinds of things and their relations", "data101 12.3 Ontologies"],
@@ -290,9 +290,9 @@ export default {
       ["JSON Schema", "rules for the fields and types of a JSON record", "cs2023 DM-Modeling 4 JSON Schema"],
       ["Required and extra properties", "which fields must be there, and whether others are allowed", "jsonschema Required Properties"],
       ["Unnesting", "turning a list inside a record into rows", "data101 6.2 Unwind"],
-      ["Path queries over documents", "naming a field by its place in the nested record", "cs2023 DM-Querying 7 XPATH"],
+      ["Path queries over documents", "naming a field by its place in the nested record", "dscbook 8 path expressions"],
       ["Converting to tables", "splitting nested records into linked tables, and back", "cs186n 17 Converting Between JSON and Relational"],
-      ["Optional and missing fields", "a missing field and an empty one mean different things", "dscbook 8 Sparse column representation"],
+      ["Optional and missing fields", "a missing field and a null one mean different things", "jsonschema Required Properties"],
     ],
     goals: [
       "write a schema that accepts good records and rejects three kinds of bad ones",
@@ -308,8 +308,8 @@ export default {
       ["Field numbers", "each field is known by a number, not by its name", "protobuf Assigning Field Numbers"],
       ["Writer and reader schemas", "how old data is matched to the new definition", "avro Schema Resolution"],
       ["Default values", "what a reader uses when a field is missing", "protobuf Default Field Values"],
-      ["Unknown fields", "new fields that old programs keep or skip", "protobuf Unknown Fields"],
-      ["Backward and forward compatibility", "new code reads old data, and old code reads new data", "protobuf Backwards Compatibility"],
+      ["Unknown fields", "fields that old code does not know, but keeps when it passes a record on", "protobuf Unknown Fields"],
+      ["Backward and forward compatibility", "new code reads old data, and old code reads new data", "protobuf Updating A Message Type"],
       ["Reserved fields", "not using a deleted number or name again", "protobuf Reserved Field Numbers"],
       ["Schema conversion", "changing types and names when moving between systems", "awsde 2.4.3 Perform schema conversion"],
     ],
@@ -340,11 +340,11 @@ export default {
     ],
   },
   vectorsearch: {
-    what: "Exact matching misses synonyms and spelling. Scores let a system return the closest items first.",
+    what: "Exact matching misses synonyms and spelling mistakes. Scores let a system return the closest items first.",
     learn: [
       ["Inverted index", "for each word, the list of documents that contain it", "cs2023 DM-Unstructured 2 Inverted index"],
       ["TF-IDF", "a word counts more if it is common here and rare elsewhere", "dscbook 8 Ranking using TF-IDF"],
-      ["Precision and recall of search", "how many results are right, and how many right ones were found", "dscbook 8 Retrieval Effectiveness"],
+      ["Precision and recall of search", "the share of results that are right, and the share of right ones that were found", "dscbook 8 Retrieval Effectiveness"],
       ["Shingles", "short overlapping pieces of text used to compare documents", "mmds 3 Shingling"],
       ["Minhashing", "short signatures that keep set similarity", "mmds 3 Min-Hashing"],
       ["Locality-sensitive hashing", "similar items fall in the same bucket with high chance", "mmds 3 Locality-Sensitive Hashing"],
@@ -366,14 +366,14 @@ export default {
       ["Block replicas", "several copies of each piece on different machines", "dscbook 21 Hadoop Distributed File System"],
       ["Rack awareness", "placing copies so that one broken rack does not take them all", "yarn Rack Awareness"],
       ["Object storage", "whole objects reached by a key over the web", "cs2023 DM-NoSQL 8 Cloud storage system"],
-      ["Reading in large runs", "built for long reads and appends, not small edits", "cs186n 18 DFS and High-Level Introduction"],
+      ["Reading in large runs", "built for long reads and appends, not small edits", "mmds 2 Reads and appends are common"],
       ["Limits of one name server", "too many small files fill its memory", "dscbook 21 Limitations of GFS/HDFS"],
-      ["Erasure coding", "extra coded pieces that need less space than full copies", "yarn Erasure Coding"],
+      ["Erasure coding", "extra coded pieces, such as three for each six, that need less space than full copies", "hdfsec 6 data, 3 parity"],
       ["Moving work to the data", "running a task on the machine that holds the piece", "mmds 2 Copying data over a network"],
     ],
     goals: [
       "draw how a file is split, copied and read",
-      "compute the storage needed with three copies and with an erasure code",
+      "compute the storage needed with three copies and with three coded pieces for each six",
       "choose between a file system and object storage for a given use",
     ],
   },
@@ -421,7 +421,7 @@ export default {
     learn: [
       ["Resource manager", "a central service that shares the machines among jobs", "yarn ResourceManager"],
       ["Node managers and containers", "each machine runs tasks inside limits of memory and processor time", "yarn NodeManager"],
-      ["Application master", "one helper per job that asks for resources", "yarn ApplicationMaster"],
+      ["Application master", "one helper per application that asks for resources", "yarn ApplicationMaster"],
       ["Capacity and fair scheduling", "a set share for each team, or an even split", "yarn CapacityScheduler"],
       ["Persistent and job clusters", "machines kept running, or started for one job", "gpde 5.1 persistent or job-based data clusters"],
       ["Provisioned and serverless", "renting machines, or paying for each use", "awsde 3.2.5 provisioned services and serverless services"],
@@ -431,7 +431,7 @@ export default {
       ["Cost of a result", "what one report or table costs to produce", "gpde 5.1 Minimizing costs per required business need"],
     ],
     goals: [
-      "choose a cluster size for a job from its data volume and deadline",
+      "match the memory, processors and disks of a cluster to a job",
       "compare the monthly cost of fixed machines and pay-per-use",
       "write a sharing plan for two teams with different needs",
     ],
@@ -464,6 +464,7 @@ export default {
       ["Exchange operator", "the step that moves rows between machines", "dscbook 22 Exchange Operator"],
       ["Partitioned join", "both tables are split by the join key first", "dscbook 22 Partitioned Parallel Join"],
       ["Broadcast join", "a small table is copied to all machines", "cs186n 15 Broadcast Join"],
+      ["Network cost", "how much data an operation sends between machines", "cs186n 15 Network Cost"],
       ["Parallel sorting", "split by ranges, then sort each range", "cs186n 15 Parallel Sorting"],
       ["Partial aggregation", "adding up on each machine before combining", "cs186n 15 Hierarchical Aggregation"],
       ["Semijoin", "sending only the keys, to avoid moving useless rows", "dscbook 22 Semijoin Strategy"],
@@ -522,8 +523,8 @@ export default {
       ["Cross-tabulation", "a table of totals by two attributes", "dscbook 11 Cross Tabulation of sales by item_name and color"],
       ["Data cube", "totals for all combinations of the dimensions", "dscbook 11 Data Cube"],
       ["Dimension hierarchies", "day inside month inside year", "dscbook 11 Hierarchies on Dimensions"],
-      ["Roll-up and drill-down", "moving to coarser or finer totals", "data101 11.1 roll-up and drill-down"],
-      ["Slice and dice", "fixing some values to look at part of the cube", "data101 11.1 slice and dice"],
+      ["Roll-up and drill-down", "moving to coarser or finer totals", "dscbook 11 Rollup"],
+      ["Slice and dice", "fixing some values to look at part of the cube", "dscbook 11 Slicing"],
       ["Pivot", "turning values of a row attribute into columns", "dscbook 11 Pivot Operation"],
       ["CUBE and ROLLUP in SQL", "one query that returns many levels of totals", "dscbook 11 Cube Operation"],
       ["Precomputed totals", "storing summaries, and choosing which ones to keep", "kimball Aggregate Fact Tables or Cubes"],
@@ -551,7 +552,7 @@ export default {
     ],
     goals: [
       "explain which part of the system to enlarge when queries wait in line",
-      "estimate the cost of a query from the data it scans or the time it runs",
+      "explain why skipping micro-partitions makes a query faster and cheaper",
       "lay out a large table so that common queries skip parts of it",
     ],
   },
@@ -562,6 +563,7 @@ export default {
       ["Data swamp", "a lake with no order, owners or descriptions", "azurearch Data lakes: Challenges of data lakes"],
       ["Open table formats", "a layer of metadata that turns files into tables", "awsde 2.1.7 open table formats"],
       ["Snapshots", "each change creates a new list of files", "iceberg Snapshots"],
+      ["Atomic commits", "a writer swaps the list of files in one step, or tries again", "iceberg Optimistic Concurrency"],
       ["Manifest files", "lists of data files with their ranges of values", "iceberg Manifests"],
       ["Time travel", "reading an older version of a table", "iceberg time travel"],
       ["Hidden partitioning", "the table, not the user, turns values into partitions", "iceberg partition transform"],
@@ -572,7 +574,7 @@ export default {
     goals: [
       "explain how two writers can change one table without damaging it",
       "sort a set of tables into raw, cleaned and ready layers",
-      "read an older version of a table and restore it",
+      "read an older version of a table and explain how it differs from the current one",
     ],
   },
   dataarch: {
@@ -581,7 +583,7 @@ export default {
       ["Stages of the data life cycle", "create, process, report, keep and destroy", "cs2023 DM-Data 1 Creation-Processing-Review/Reporting-Retention/Retrieval-Destruction"],
       ["Sources and sinks", "where data starts and where it must arrive", "gpde 2.1 Defining data sources and sinks"],
       ["Mapping needs to a design", "linking each choice to a business requirement", "gpde 1.3 business requirements to the architecture"],
-      ["Volume, velocity and variety", "how much, how fast and how mixed the data is", "awsde 1.2.9 volume, velocity, and variety"],
+      ["Volume, velocity and variety", "how much data, how fast it arrives, and how many kinds", "awsde 1.2.9 volume, velocity, and variety"],
       ["Choosing a data store", "matching storage to the way data is read and written", "dp700 Choose an appropriate data store"],
       ["Batch and streaming paths", "working in large groups, or as data arrives", "azurearch ETL: Streaming data and hot path architectures"],
       ["Portability", "being able to move to another provider", "gpde 1.3 data and application portability"],
@@ -605,7 +607,7 @@ export default {
       ["Rate limits", "slowing down so the source does not refuse", "awsde 1.1.9 rate limits"],
       ["Batch and streaming sources", "files at set times, or events all day", "awsde 1.1.1 streaming sources"],
       ["Schedules and event triggers", "starting by the clock, or when a file arrives", "awsde 1.1.6 event triggers"],
-      ["Staging area", "a landing place where data is checked before use", "zoomcamp 4 Staging"],
+      ["Staging area", "a temporary place where data waits while it is processed", "azurearch ETL: staging tables"],
       ["Replayable loads", "loading the same day again without double rows", "awsde 1.1.11 replayability"],
     ],
     goals: [
@@ -698,7 +700,6 @@ export default {
       ["Directed acyclic graph of tasks", "tasks with arrows and no loops", "gpde 5.2 directed acyclic graphs"],
       ["Task dependencies", "which task must finish first", "airflow Task Dependencies"],
       ["Schedules and data intervals", "each run covers a set piece of time", "airflow data interval"],
-      ["Event-based starts", "running when a file or message arrives", "dp700 event-based triggers"],
       ["Sensors", "tasks that wait for something outside", "airflow Tasks: Sensors"],
       ["Retries and timeouts", "trying again, and giving up after a limit", "airflow Tasks: Retry Policies"],
       ["Backfill", "running past days again or for the first time", "zoomcamp 2 Backfilling a Missing Month"],
@@ -709,7 +710,7 @@ export default {
     goals: [
       "draw the task graph of a pipeline and give each task its limits",
       "run a missing month again without touching the other months",
-      "choose between a clock and an event as the start of a job",
+      "put a set of steps in order and set how often a failed step is tried again",
     ],
   },
   pipetest: {
@@ -717,7 +718,7 @@ export default {
     learn: [
       ["Unit tests for transformations", "small input, known output", "airflow Best Practices: Unit tests"],
       ["Data tests", "queries that return the rows that break a rule", "dbt Singular data tests"],
-      ["Load tests for the graph", "checking that the pipeline file itself opens without errors", "airflow Best Practices: Dag Loader Test"],
+      ["Pipeline loading test", "checking that the pipeline file itself opens without errors", "airflow Best Practices: Dag Loader Test"],
       ["Staging environment for data", "a separate place with safe sample data", "airflow Best Practices: Staging environment"],
       ["Version control for pipelines", "code, queries and settings kept with their history", "dp700 Configure version control"],
       ["Checks on each change", "tests that run when a change is proposed", "zoomcamp 6 Testing a Pull Request in CI"],
@@ -745,7 +746,7 @@ export default {
       ["Performance troubleshooting", "finding which step became slow, and why", "awsde 3.3.4 Troubleshoot performance issues"],
     ],
     goals: [
-      "set targets for how fresh and how complete a table must be",
+      "set targets for how fresh and how correct a table must be",
       "find the cause of a failed run from its logs",
       "write the steps to repair three days of wrong data",
     ],
@@ -761,13 +762,13 @@ export default {
       ["Statistical checks", "watching counts and averages for sudden changes", "data101 10.1 distributional drift"],
       ["Setting bad rows aside", "keeping them apart for review instead of losing them", "medallion quarantining invalid records"],
       ["Source freshness", "checking when each source last changed", "zoomcamp 4 Source Freshness"],
-      ["Data contracts", "a promise from the producer about fields and quality", "zoomcamp 4 Model Contracts"],
+      ["Data contracts", "an agreement on column names and types that is checked on each run", "zoomcamp 4 Model Contracts"],
       ["Finding the cause at the source", "fixing where the error starts, not where it shows", "dmbok Data Quality Management"],
     ],
     goals: [
       "write rules for a table that cover keys, gaps, ranges and freshness",
       "decide which failed checks should stop the pipeline",
-      "report the quality of a table with three numbers",
+      "report how complete and how fresh a table is, and how many checks failed",
     ],
   },
   eventlog: {
@@ -775,6 +776,7 @@ export default {
     learn: [
       ["Publish and subscribe", "senders write to a topic, readers choose topics", "dscbook 10 Publish Subscribe Systems"],
       ["Topics and partitions", "a named log split into ordered parts", "kafka partitions"],
+      ["Partition keys", "events with the same key go to the same partition, so they stay in order", "kafka partition function"],
       ["Offsets", "a number that marks how far a reader has read", "kafka offset"],
       ["Consumer groups", "readers that share the parts of a topic", "kafka consumer group"],
       ["Fan-out", "one event delivered to many different readers", "awsde 1.1.10 fan-out"],
@@ -785,7 +787,7 @@ export default {
       ["Batching messages", "sending many together to save trips", "kafka End-to-end Batch Compression"],
     ],
     goals: [
-      "choose the number of partitions and the key for a stream of events",
+      "choose a key so that related events reach the same partition",
       "explain what each delivery promise means for a payment event",
       "replay a day of events after fixing an error in a reader",
     ],
@@ -861,7 +863,7 @@ export default {
       ["Pseudonymization", "replacing names with codes that a separate key can undo", "gdpr Article 4 pseudonymisation"],
       ["Quasi-identifiers", "birth date, sex and area that together can reveal a person", "nist188 Quasi-Identifiers"],
       ["K-anonymity", "each record looks like at least k minus one others", "nist188 k-anonymity"],
-      ["Differential privacy", "adding noise so one person's data changes little", "cs245 differential privacy"],
+      ["Differential privacy", "adding noise so an answer changes little when one person is added or removed", "nist188 differential privacy"],
       ["Encryption at rest and in transit", "protecting stored data and moving data", "cs2023 DM-Security 5 securing data at rest, in transit"],
       ["Inference attacks", "learning hidden facts from allowed answers", "cs2023 DM-Security 7 Data inferencing"],
     ],

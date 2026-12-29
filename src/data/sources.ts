@@ -495,6 +495,7 @@ const BOOKS: Record<string, { name: string; url: string }> = {
   jsonschema: { name: "Understanding JSON Schema", url: "https://json-schema.org/understanding-json-schema/reference/object" },
   kafka: { name: "Apache Kafka design documentation", url: "https://kafka.apache.org/39/design/design/" },
   spark: { name: "Apache Spark RDD programming guide", url: "https://spark.apache.org/docs/latest/rdd-programming-guide.html" },
+  hdfsec: { name: "Apache Hadoop HDFS erasure coding documentation", url: "https://hadoop.apache.org/docs/stable/hadoop-project-dist/hadoop-hdfs/HDFSErasureCoding.html" },
   yarn: { name: "Apache Hadoop YARN documentation", url: "https://hadoop.apache.org/docs/stable/hadoop-yarn/hadoop-yarn-site/YARN.html" },
   flink: { name: "Apache Flink documentation", url: "https://nightlies.apache.org/flink/flink-docs-stable/docs/concepts/time/" },
   iceberg: { name: "Apache Iceberg table specification", url: "https://iceberg.apache.org/spec/" },
