@@ -96,9 +96,8 @@ export function createCamera(svg: SVGSVGElement, world: SVGGElement, onChange: (
       y = top + start((wy - radius) * scale + y - top, svg.clientHeight - top) - (wy - radius) * scale;
       apply();
     },
-    /** Centers a point, at the given fraction of the way down the view. */
+    /** Centers a point without zooming, at the given fraction of the way down the view. */
     focus(wx: number, wy: number, down: number) {
-      scale = Math.max(scale, 0.8);
       x = svg.clientWidth / 2 - wx * scale;
       y = svg.clientHeight * down - wy * scale;
       apply();

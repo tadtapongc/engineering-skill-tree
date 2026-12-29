@@ -18,6 +18,8 @@ const search = byId<HTMLInputElement>("search");
 const results = byId<HTMLUListElement>("results");
 const bar = byId<HTMLElement>("specializations");
 const panel = byId<HTMLElement>("panel");
+const go = byId<HTMLButtonElement>("go");
+const phone = window.matchMedia("(max-width: 700px)");
 
 function el<K extends keyof HTMLElementTagNameMap>(tag: K, props: Partial<HTMLElementTagNameMap[K]> = {}, ...children: (Element | string)[]) {
   const element = Object.assign(document.createElement(tag), props);
@@ -44,6 +46,7 @@ let labelScale = 0;
 const world = draw("g", {}, svg);
 const camera = createCamera(svg, world, () => {
   placePopup();
+  placeGo();
   if (camera.toScreen(0, 0).scale !== labelScale) placeLabels();
 });
 
@@ -447,6 +450,7 @@ function drawBar(lit: Set<string> | null) {
   bar.hidden = bar.childElementCount === 0;
   panel.hidden = openPanel === null || selected !== null;
   placePanel();
+  placeGo();
   if (focused) bar.querySelector<HTMLElement>(`[data-key="${focused}"]`)?.focus({ preventScroll: true });
   // On phones the bar scrolls sideways, so bring the open specialization into view.
   const pressed = bar.querySelector<HTMLElement>('[aria-pressed="true"]');
@@ -473,10 +477,29 @@ function toggleSpecialization(specialization: Specialization) {
   setSpecialization(specialization === activeSpecialization ? null : specialization);
   close();
   if (hidesFocus) badge.focus({ preventScroll: true });
-  if (!activeSpecialization) return camera.reveal(0, 0, worldRadius);
-  const { x, y, radius } = places.get(specialization)!;
-  camera.reveal(x, y, radius + 100, bar.offsetTop + bar.offsetHeight); // Leaves room for names, which look bigger when zoomed out.
 }
+
+/** Offers to go to the open specialization when it is not fully in view, because opening it never moves the view. */
+function placeGo() {
+  go.hidden = true;
+  if (!activeSpecialization || selected || openPanel) return;
+  const { x, y, radius } = places.get(activeSpecialization)!;
+  const at = camera.toScreen(x, y);
+  const top = bar.offsetTop + bar.offsetHeight;
+  // When it is larger than the view, seeing its middle is enough.
+  const inside = (middle: number, from: number, to: number) => {
+    const reach = radius * at.scale;
+    return 2 * reach > to - from ? middle > from && middle < to : middle - reach > from - 1 && middle + reach < to + 1;
+  };
+  go.hidden = inside(at.x, 0, svg.clientWidth) && inside(at.y, top, svg.clientHeight);
+  go.textContent = `Go to ${activeSpecialization.name}`;
+  go.dataset.region = activeSpecialization.major;
+  go.style.top = `${top + 6}px`;
+}
+go.addEventListener("click", () => {
+  const { x, y, radius } = places.get(activeSpecialization!)!;
+  camera.reveal(x, y, radius + 100, bar.offsetTop + bar.offsetHeight); // Leaves room for names, which look bigger when zoomed out.
+});
 
 /** Shows everything: the main tree and, if one is open, the specialization beside it. */
 function fit() {
@@ -491,11 +514,9 @@ for (const major of MAJORS) {
   const button = el("button", { type: "button", textContent: major.name });
   button.dataset.region = major.id;
   button.addEventListener("click", () => {
-    const wasOpen = activeSpecialization !== null;
     setSpecialization(null);
     activeMajor = activeMajor === major.id ? null : major.id;
     close();
-    if (wasOpen) camera.reveal(0, 0, worldRadius); // The view was outside the main tree.
   });
   byId<HTMLElement>("majors").append(button);
 }
@@ -509,7 +530,7 @@ function topicButton(node: Node) {
     button.classList.add("learned");
     button.setAttribute("aria-label", `${node.name}, learned`);
   }
-  button.addEventListener("click", () => open(node, true));
+  button.addEventListener("click", () => open(node));
   return button;
 }
 
@@ -545,7 +566,7 @@ function sourceLine(id: string) {
     ...sources.flatMap(({ text, url }, i) => [i ? "; " : "", el("a", { href: url, target: "_blank", rel: "noreferrer", textContent: text })]));
 }
 
-function open(node: Node, moveCamera = false) {
+function open(node: Node) {
   openPanel = null;
   toggleProgress(false);
   if (node.specialization && node.specialization !== activeSpecialization) setSpecialization(node.specialization);
@@ -567,6 +588,7 @@ function open(node: Node, moveCamera = false) {
     title,
     el("p", { textContent: study?.what ?? node.description }),
     el("p", { className: "use" }, el("strong", { textContent: "In practice: " }), node.use),
+    findButton(node),
     markButton(node),
     ...(study ? [
       el("h3", { textContent: "What to learn" }),
@@ -588,13 +610,18 @@ function open(node: Node, moveCamera = false) {
   popup.hidden = false;
   popup.scrollTop = 0;
   refresh();
-  if (moveCamera) {
-    // On phones the popup covers the lower half, so keep the topic above it.
-    const phone = window.matchMedia("(max-width: 700px)").matches;
-    camera.focus(...positions[node.id], phone ? 0.2 : 0.5);
-  }
   placePopup();
   title.focus({ preventScroll: true });
+}
+
+/** Moves the view to the popup's topic. It shows only while the topic is out of sight, because opening a topic never moves the view. */
+function findButton(node: Node) {
+  const button = el("button", { type: "button", className: "find", textContent: "Show on the tree", hidden: true });
+  button.addEventListener("click", () => {
+    camera.focus(...positions[node.id], phone.matches ? 0.2 : 0.5);
+    byId<HTMLElement>("popup-title").focus({ preventScroll: true }); // This button is now hidden.
+  });
+  return button;
 }
 
 function close(returnFocus = false) {
@@ -622,6 +649,9 @@ function placePopup() {
   const x = fits(preferred) || !fits(fallback) ? preferred : fallback;
   popup.style.left = `${Math.max(8, Math.min(W - w - 8, x))}px`;
   popup.style.top = `${Math.max(8, Math.min(H - h - 8, at.y - h / 3))}px`;
+  // On phones the popup covers the lower half.
+  const bottom = phone.matches ? popup.offsetTop : H;
+  popup.querySelector<HTMLElement>(".find")!.hidden = at.x > 0 && at.x < W && at.y > 0 && at.y < bottom;
 }
 
 /** The topic whose dot or name is under the pointer, or else the closest one, so dots stay easy to hit when zoomed out. */
@@ -677,7 +707,7 @@ svg.addEventListener("keydown", (event) => {
   const specialization = badgeAt(event.target);
   if (!node && !specialization) return;
   event.preventDefault();
-  if (node) open(node, true);
+  if (node) open(node);
   else toggleSpecialization(specialization!);
 });
 
@@ -739,7 +769,7 @@ function hideResults() {
 function choose(node: Node) {
   search.value = "";
   hideResults();
-  open(node, true);
+  open(node);
 }
 
 search.addEventListener("input", () => {
@@ -769,9 +799,10 @@ byId<HTMLButtonElement>("zoom-fit").addEventListener("click", fit);
 window.addEventListener("resize", () => {
   placePopup();
   placePanel();
+  placeGo();
 });
 
 fit();
 refresh();
 // The whole tree is too small to read on a phone, so start closer in.
-if (window.matchMedia("(max-width: 700px)").matches) camera.zoomBy(0.42 / labelScale);
+if (phone.matches) camera.zoomBy(0.42 / labelScale);

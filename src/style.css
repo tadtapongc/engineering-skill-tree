@@ -117,6 +117,19 @@ h1 { margin: 0; font-size: 17px; font-weight: 650; }
 #specializations button { padding: 3px 10px; border: 1px solid var(--line); border-radius: 8px; background: var(--panel); white-space: nowrap; }
 #specializations button:hover { border-color: var(--region); }
 #specializations button[aria-pressed="true"] { background: var(--region); border-color: var(--region); color: #fff; }
+#go {
+  position: absolute;
+  z-index: 1;
+  left: 14px;
+  padding: 6px 14px;
+  background: var(--panel);
+  border: 1px solid var(--region);
+  border-radius: 10px;
+  color: var(--region);
+  font-weight: 600;
+}
+.find { margin: 4px 0 0; padding: 4px 12px; border: 1px solid var(--line); border-radius: 8px; background: none; font-size: 14px; }
+.find:hover { border-color: var(--region); }
 #panel {
   max-height: var(--room);
   position: absolute;
@@ -360,6 +373,7 @@ footer a { color: inherit; }
   .search { flex: 1; min-width: 150px; }
   #majors { width: 100%; flex-wrap: nowrap; overflow-x: auto; padding-bottom: 2px; }
   #specializations { left: 8px; max-width: calc(100% - 16px); flex-wrap: nowrap; overflow-x: auto; }
+  #go { left: 8px; }
   #panel { left: 8px; max-width: calc(100% - 16px); max-height: min(60%, var(--room)); }
   #popup { left: 8px !important; right: 8px; top: auto !important; bottom: 8px; width: auto; max-height: 55%; }
 }

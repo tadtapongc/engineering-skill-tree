@@ -130,6 +130,7 @@ try {
   const behindBar = await tab.run(`[...document.querySelectorAll(".badge")].filter((badge) => {
     document.querySelector("#zoom-fit").click();
     badge.dispatchEvent(new KeyboardEvent("keydown", { key: "Enter", bubbles: true }));
+    document.querySelector("#go").click();
     const b = document.querySelector("#specializations").getBoundingClientRect();
     const covered = [...document.querySelectorAll(".specialization.open .node .dot")].map((dot) => dot.getBoundingClientRect())
       .some((d) => d.left < b.right && d.right > b.left && d.top < b.bottom && d.bottom > b.top);
@@ -150,10 +151,63 @@ try {
   await tab.run(press("#zoom-fit"));
   await sleep(100);
 
-  const before = await tab.run(zoom);
+  const views = await tab.run(`(() => {
+    const view = () => document.querySelector("#tree > g").getAttribute("transform");
+    const start = view();
+    const moved = [];
+    const step = (name, act, done) => {
+      act();
+      if (view() !== start || !done()) moved.push(name);
+    };
+    const click = (selector) => document.querySelector(selector).click();
+    const enter = (selector) => document.querySelector(selector).dispatchEvent(new KeyboardEvent("keydown", { key: "Enter", bubbles: true }));
+    const title = () => document.querySelector("#popup").hidden ? null : document.querySelector("#popup-title").textContent;
+    const open = () => document.querySelector(".specialization.open") !== null;
+    const search = document.querySelector("#search");
+    step("search", () => {
+      search.value = "Fluid Mechanics";
+      search.dispatchEvent(new Event("input", { bubbles: true }));
+      search.dispatchEvent(new KeyboardEvent("keydown", { key: "Enter", bubbles: true }));
+    }, () => title() === "Fluid Mechanics");
+    step("link in a popup", () => click("#popup .topics button"), () => title() && title() !== "Fluid Mechanics");
+    step("close", () => click(".close"), () => !title());
+    step("topic with the keyboard", () => enter("[data-id=calculus]"), () => title());
+    step("close again", () => click(".close"), () => !title());
+    step("major", () => click("#majors [data-region=civil]"), () => !open());
+    step("open a specialization", () => enter("[data-specialization=geotechnical]"), open);
+    step("close it", () => enter("[data-specialization=geotechnical]"), () => !open());
+    step("open it in the bar", () => click('#specializations [data-key="geotechnical"]'), open);
+    step("another major", () => click("#majors [data-region=ece]"), () => !open());
+    return moved;
+  })()`);
+  check("clicking and opening never move or zoom the view", views.length === 0, views);
+
   await tab.run(enter("[data-specialization=geotechnical]"));
+  const before = await tab.run(zoom);
+  const offered = await tab.run(`!document.querySelector("#go").hidden`);
+  await tab.run(press("#go"));
+  const went = await tab.run(`(() => {
+    const area = document.querySelector("main").getBoundingClientRect();
+    return document.querySelector("#go").hidden && [...document.querySelectorAll(".specialization.open .dot")].every((dot) => {
+      const box = dot.getBoundingClientRect();
+      return box.top > area.top && box.bottom < area.bottom && box.left > area.left && box.right < area.right;
+    });
+  })()`);
   const after = await tab.run(zoom);
-  check("opening a specialization keeps the zoom", Math.abs(before - after) < 1e-6, [before, after]);
+  check("the Go to button shows the specialization without zooming", offered && went && Math.abs(before - after) < 1e-6, [offered, went, before, after]);
+
+  const find = await tab.run(`(() => {
+    const hidden = () => document.querySelector("#popup .find").hidden;
+    const open = (id) => document.querySelector("[data-id=" + id + "]").dispatchEvent(new KeyboardEvent("keydown", { key: "Enter", bubbles: true }));
+    for (let i = 0; i < 6; i++) document.querySelector("#zoom-in").click();
+    open("calculus");
+    const away = hidden();
+    document.querySelector("#popup .find").click();
+    const there = hidden();
+    document.querySelector(".close").click();
+    return [away, there];
+  })()`);
+  check("a topic out of sight can be shown on the tree", !find[0] && find[1], find);
 
   await tab.run(press("#zoom-fit"));
   await sleep(100);
