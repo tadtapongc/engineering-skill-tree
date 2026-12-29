@@ -1,16 +1,16 @@
 airmet: the main topic introduces wind, stability and plumes, and this one goes deeper
 atmchem: you must know the first pollutants | reaction rates tell how fast they change
-deposit: reactions in the air make the acids | wind, clouds and rain bring them down
-aerosol: you must know what particulate matter is | drag from the air controls the movement
+deposit: reactions in the air make the acids | wind and stability carry pollution to the surfaces where it deposits
+aerosol: you must know what particulate matter is | drag from the air controls the movement | a log-normal size plot and its spread need statistics
 airmonitor: you must know what to measure | every reading has an error
 stacktest: it uses the same kinds of measurement in hot, moving gas | a Pitot tube gives the gas speed
 emisinv: it extends mass balances and emission factors to a whole area
-apportion: it starts from monitoring data | it is compared with the list of sources
-airmodel: the model needs weather data | it also needs the emission of each source
+apportion: it starts from monitoring data
+airmodel: the model needs weather data | it also needs the emission of each source | grid models with chemistry and city ozone build on atmospheric reactions
 airhealth: you must know the pollutants | the size of the harm is judged as a risk
-airlaw: the rules use the ideas of outdoor air quality and emission control
+airlaw: the rules use the ideas of outdoor air quality and emission control | comparing measurements with a standard uses monitoring averages
 indoorair: it extends the indoor box model
-captsys: the system feeds a control device | pressure is lost in ducts as in pipes
+captsys: the system feeds a control device | choosing an exhaust fan uses fan and system curves
 cyclone: particle size decides what is caught | the main topic explains the idea of the device
 precip: particle size changes how fast they move | the main topic explains the idea of the device | an electric field moves the particles
 baghouse: particles are caught in several ways that depend on size | the main topic explains the idea of the device
@@ -22,9 +22,9 @@ biofilt: it is one of the ways to control gases | living microbes do the work
 sox: most plants wash the gas with a lime or limestone mixture | the sulfur comes from the fuel
 nox: it is an emission control | much of it forms in hot flames | a catalyst speeds the cleanup
 vehicle: it is an emission control | the pollutants form while fuel burns | the exhaust passes over a catalyst
-cleaner: prevention is compared with adding a control device
-carbon: you must know where the gases come from | capture often uses a liquid that absorbs the gas
-airdesign: the system needs hoods and a fan | cheap, but only for coarse dust | suits very large gas flows | catches fine dust, but not wet gas | handles wet or sticky dust | for gases that dissolve | for small amounts of vapor | for vapors that burn | cost decides between devices that all work
+cleaner: prevention is compared with adding a control device | comparing options by life-cycle cost and benefit uses engineering economics
+carbon: you must know where the gases come from | capture often uses a liquid that absorbs the gas | carbon dioxide from burning fuels needs combustion stoichiometry and heating values
+airdesign: the system needs hoods and a fan | cheap, but only for coarse dust | suits very large gas flows | catches fine dust, but not wet gas | handles wet or sticky dust | for gases that dissolve | for small amounts of vapor | for vapors that burn | cost decides between devices that all work | cement plant control systems also need nitrogen oxide control
 cleanlaw: the main topic introduces cleanup levels and laws
 esa: it is the first step of the process in the main topic
 contam: partitioning tells where each chemical goes | toxicology tells why it matters | the total mass depends on the grains, water and air in the soil
@@ -51,4 +51,4 @@ excav: it is the simplest way to remove a source | the soil often goes to a land
 sediment: a clean cap can cover the mud | dredging is digging under water
 remselect: a method must reach the goal | pumping and treating holds a plume but is slow | a reactive wall works without power | vapor extraction suits chemicals that evaporate | injected chemicals work fast but cost more | cement holds metals but does not remove them | letting nature work is cheap but slow | plants suit shallow, light pollution | heat reaches trapped solvents but uses much energy | washing suits sandy soil | digging is quick for small, shallow sources | methods run for years, so cost over time matters
 longterm: you must know the chosen method and its goal | monitoring wells give the proof
-greenrem: it adds one more way to compare methods
+greenrem: it adds one more way to compare methods | comparing cleanup carbon footprints uses greenhouse gas accounting

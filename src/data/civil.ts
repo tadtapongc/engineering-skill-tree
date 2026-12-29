@@ -7,7 +7,7 @@ export default [
   t("buckling", "Column Buckling", ["mom"], "Why slender columns suddenly bow sideways under compression.", "Sizing scaffold poles.", ["mechanical"]),
   c("structural", "Structural Analysis", ["trusses", "loads", "deflection"], "Finding forces and movement throughout a whole structure.", "Modeling a pedestrian bridge."),
   t("indeterminate", "Indeterminate Structures", ["structural", "linalg"], "Analyzing structures with more supports than balance equations alone can solve.", "Designing a continuous bridge with many piers."),
-  t("steel", "Steel Design", ["structural", "buckling"], "Choosing steel members and connections that meet design codes.", "Designing a warehouse frame."),
+  t("steel", "Steel Design", ["structural", "buckling", "joining"], "Choosing steel members and connections that meet design codes.", "Designing a warehouse frame."),
   t("concretemix", "Concrete Materials", ["matprops"], "How cement, water and aggregate proportions affect concrete's strength.", "Choosing a mix that sets in cold weather."),
   t("concrete", "Reinforced Concrete Design", ["structural", "concretemix"], "Combining concrete with steel bars so it can resist tension.", "Designing a parking garage floor."),
   t("soils", "Soil Classification", ["matprops", "geology"], "Sorting soils by grain size, water content and behavior.", "Deciding whether a site suits a road.", ["environmental"]),

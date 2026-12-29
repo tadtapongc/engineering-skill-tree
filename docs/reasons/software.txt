@@ -22,7 +22,7 @@ vision3d: networks for video and 3D shapes extend convolution
 genmodels: common image generators use convolution layers | they learn the probability of the data, as generative classifiers do | their training compares two probability distributions
 llmpretrain: modern language models are transformers
 vislang: image and text pairs are matched by contrastive learning | a transformer reads the words
-seqlabel: taggers classify each word from its vector | parsers use context-free grammars
+seqlabel: parsers use context-free grammars | parsing uses dynamic programming and graph algorithms such as CYK
 translation: an encoder reads the source text and a decoder writes the new one
 speech: sound arrives as a long sequence of short frames | current systems use attention between sound and text
 retrieval: the model writes the final answer from the documents found
@@ -44,7 +44,7 @@ imitate: a learned reward is then used to train a policy
 llmtune: it starts from the pretrained model | human preferences become the reward
 pomdp: the belief is updated by filtering | the best policy is found over beliefs
 robmap: the position is hidden and tracked with Kalman or particle filters
-robmotion: the main topic introduces search with heuristics, here used on robot positions
+robmotion: the main topic introduces search with heuristics, here used on robot positions | tracking and optimal control rely on feedback, stability and state-space models
 interpret: tree ensembles are too complex to read directly | saliency maps use the gradients of a network
 advrobust: the attack follows the gradient used in training
 fairness: the fairness measures compare error rates between groups
@@ -68,7 +68,7 @@ identity: a trusted service checks the person once | roles decide what each acco
 memattack: the main topic introduces common software weaknesses | you need to know how a process gets and uses memory
 memdefense: each defense blocks one step of an attack
 isolation: each part gets only the rights it needs | processes and virtual memory make the walls
-vulnfind: many of the bugs found are memory errors | it extends ordinary software tests
+vulnfind: it extends ordinary software tests
 formalsec: symbolic execution already treats program paths as formulas | what a checker can decide has limits
 reveng: you must already read assembly code and the stack
 malware: hostile programs come without source code and hide what they do
@@ -80,7 +80,7 @@ ddos: many floods use faked addresses
 wifisec: nearby attackers can fake packets and access points | the joining handshake proves the key with message tags
 netdefense: each layer is placed to stop a known attack
 attackers: threat modeling in the main topic asks who might attack
-secmonitor: traffic alarms look for known network attacks | alerts are matched to known tactics
+secmonitor: traffic alarms look for known network attacks | alerts are matched to known tactics | false-alarm counts when attacks are rare follow conditional probability
 pentest: websites are a common way in | programs with memory bugs can be taken over | the network must be mapped and entered
 forensics: files and memory are read as the system stored them | evidence must follow legal rules
 incident: it starts when monitoring raises an alarm | the cause is found from the evidence
@@ -105,7 +105,7 @@ pagestore: it shows what lies under a table | it uses files, memory and caching
 dbindex: index entries are stored in pages and point to rows in pages
 colstore: it is a different way to lay out the same pages
 queryexec: many steps read through an index | a query is run as a tree of relational operations
-queryopt: the optimizer chooses among these algorithms
+queryopt: the optimizer chooses among these algorithms | join ordering uses dynamic programming over join trees
 txncontrol: the main topic introduces transactions | locks and deadlock work as they do between threads
 dbrecover: a crash loses changed pages that were only in memory
 replica: the main topic introduces systems spread over many machines
@@ -152,7 +152,7 @@ scenegraph: each part's position is a chain of matrices | the scene is stored as
 rasterize: triangles must first be projected onto the screen
 antialias: one sample per pixel is what makes jagged edges
 gpupipe: shaders run inside the steps that draw triangles | a GPU is a parallel processor with its own memory
-texturing: distant textures shimmer unless they are filtered
+texturing: distant textures shimmer unless they are filtered | normal maps change the surface normals that lighting uses
 lightshade: a color is computed for each visible point
 colortone: changing between linear color spaces is a matrix multiplication
 imageproc: compression keeps brightness more carefully than color
@@ -163,13 +163,13 @@ pathtrace: each path is a chain of traced rays | each bounce uses the material's
 volrender: light paths now also bounce inside a volume
 neuralrender: the scene is drawn as a volume | the scene's values are learned with gradient descent
 shadowmap: the scene is drawn once from the light on the GPU | the distances are stored in a texture
-rtglobal: blocked surrounding light is a wide, soft shadow | stored light is matched to the material | games trace a few rays with the same method
+rtglobal: stored light is matched to the material | games trace a few rays with the same method
 postfx: each effect is a shader over the screen | the picture is read as a texture | glow comes from very bright values
-defershade: it splits drawing into two shader passes | surface data is saved in textures | lighting is computed in the second pass
+defershade: it splits drawing into two shader passes | surface data is saved in textures
 renderopt: the aim is to send less work to the GPU | hidden groups are skipped with a tree | simpler models come from reducing meshes
 stylized: shaders draw the outlines and flat color bands | flat tones replace the smooth shading taught there
 curvesurf: pieces join smoothly when their slopes match
-meshproc: corners, edges and faces are linked records | corners are points in 3D
+meshproc: corners, edges and faces are linked records | mesh corners are points and vectors in 3D space
 subdiv: the limit is often a smooth spline surface | each step splits the faces of a mesh
 implicit: these shapes are often turned into a mesh to draw them
 procgen: the rules produce meshes | random values give variety with chosen odds
@@ -178,15 +178,15 @@ skelanim: each joint is animated with keys | the joints form a tree
 invkin: it works backward from the position of the last joint
 mocap: recorded points are fitted to a skeleton | each camera view must be turned back into positions in space
 partsim: small time steps solve the equations of motion | force and mass give each acceleration
-collide: the shapes tested are meshes or simple shapes around them
-rigidsim: contact points tell where to push bodies apart | motion is updated in the same small steps | spin depends on mass moment of inertia
-clothfluid: cloth must not pass through the body | cloth is a net of masses and springs
+collide: boxes, separating axes and closest points are vector geometry
+rigidsim: contact points tell where to push bodies apart | motion is updated in the same small steps | spin depends on mass moment of inertia | bouncy contacts use impulse and restitution to find speeds after a hit
+clothfluid: cloth must not pass through the body | cloth is a net of masses and springs | pressure projection uses partial derivatives and divergence of a flow field
 gameloop: it is the design choice that the rest of a game is built around
 enginearch: the engine runs its parts from the loop
-gamemem: the engine gives memory to all other parts | speed depends on the cache
+gamemem: the engine gives memory to all other parts | speed depends on the cache | pools and free lists are built from pointers, arrays and linked lists
 gameassets: the engine's resource manager loads and frees them
 gameobj: the engine creates and updates these objects
-gamescript: scripts and editors control the objects in the game world
+gamescript: scripts and editors control the objects in the game world | scripts run as bytecode on a small interpreter
 gameinput: input is read once in each pass of the loop
 gameaudio: sounds are started and moved as the world updates
 gameai: each character is a game object that is updated over time | the main topic introduces search and decisions
@@ -224,17 +224,17 @@ geotxn: a group that agrees can replace a coordinator that may crash | readers n
 coordsvc: it keeps its own data on several nodes by consensus | its locks solve the same problem in practice
 rollback: a safe restart point is a consistent state of all nodes | the method depends on which failures are expected
 dht: nodes join and leave, so neighbors must be checked | it spreads a hash table over many nodes
-sharedmem: the rules for what a read returns are consistency guarantees | it extends caches and coherence to a network
+sharedmem: the rules for what a read returns are consistency guarantees | distributed shared memory extends virtual memory and paging across machines
 selfstab: the algorithms are judged by rounds, messages and faults | the main topic introduces graph algorithms
-verifydist: agreement protocols are the usual examples, and their rules can be stated precisely
+verifydist: invariants and temporal logic build on predicate logic, sets and proofs
 svcnaming: a caller must know where to send each call
 taillatency: one user request may wait for many remote calls | delays are described by distributions and percentiles
 distcache: a cache saves slower remote calls | it holds copies of rows that may change
 cloudmodel: rented computers are reached over a network
-datacenter: it shows the physical machines behind cloud services | servers are built from processors, memory and storage
+datacenter: servers are built from processors, memory and storage
 virtmach: a hypervisor shares hardware among whole operating systems, much as a system shares it among programs
 containerimg: containers are compared with virtual machines | the main topic introduces containers as a way to release software
-sdn: it began to matter in networks with many servers and customers | virtual machines need virtual switches
+sdn: virtual machines need virtual switches
 cloudnet: the network is one of the rented resources | subnets are protected by firewall rules
 loadbalance: the balancer joins public addresses to servers in private subnets
 autoscale: new servers get work through the balancer | it uses monitoring and capacity planning
@@ -258,9 +258,9 @@ eventsource: the stored changes are the kind of events that services share
 apigateway: it handles calls between services and from outside | it extends a balancer with routing rules
 resilience: it protects the calls between services | each method answers a certain kind of failure
 overload: careless retries add load | traffic from a failed server moves to the others | waiting grows quickly near full use
-multiregion: traffic must move to a healthy place | data needs copies in each place
-cloudbackup: copies in several places do not protect against deleted or damaged data
-deploystrat: traffic is shared between the old and new versions | it uses releases, monitoring and rollback
+multiregion: traffic must move to a healthy place | data needs copies in each place | availability targets and redundancy from failure models are combined across regions
+cloudbackup: pilot light and warm standby build on failover and spare capacity in another region
+deploystrat: traffic is shared between the old and new versions | it uses releases, monitoring and rollback | multi-step schema changes assume tables and migrations
 observability: a trace follows one request through service calls | the main topic introduces monitoring
 sloalert: targets are checked with collected measurements | they are stated as percentages and percentiles
 oncall: alerts decide when a person is called
@@ -275,7 +275,7 @@ csslayout: a layout arranges the boxes that style rules create
 responsive: the layout changes with the space available
 uivisual: good looks must also support easy use
 uxresearch: the main topic introduces user-centered design and usability tests
-uxexperiment: an experiment needs a question about real users | results differ between people, so they are described with samples and confidence intervals
+uxexperiment: an experiment needs a question about real users | the paired t test and its null hypothesis come from hypothesis testing
 persuasive: the effect on real users must be studied | judging it needs ethical principles
 jslang: it adds its own rules to the usual conditions and loops
 domevents: the browser turns the page into a tree of objects | the code that changes it is JavaScript
@@ -297,7 +297,7 @@ webserver: it is the other side of a web request | a handler is ordinary code wi
 webtemplates: a request handler chooses the page | a template is HTML with gaps for data
 webdata: request handlers read and save the data | the main topic introduces tables, queries and other databases
 webapi: resources often come from stored records | the main topic introduces API design
-graphqlapi: it is another way to offer an API | the browser sends its queries as web requests
+graphqlapi: it is another way to offer an API
 websession: sessions and accounts are saved as records | the main topic introduces authentication
 websignin: both methods end in a normal session | the browser exchanges messages with the server
 realtime: it starts from normal requests and their delays | the server keeps connections open
@@ -318,10 +318,10 @@ mobileplatform: a phone system controls app processes, memory and files
 mobileui: the screen is written in Swift or Kotlin | it is built and previewed with the platform's tools
 mobilenav: each destination is a screen made of views
 applifecycle: the system creates and removes the screens
-mobilearch: state must survive when a screen is recreated | screens share and pass data | the main topic introduces design principles
+mobilearch: state must survive when a screen is recreated | screens share and pass data | the main topic introduces layered design and data persistence
 mobilemotion: a new control joins the same tree of views
 platformdesign: each system has its own way of moving between screens | it sets rules for type, color and spacing
-adaptiveui: a large window can show a list and its details together
+adaptiveui: a large window can show a list and its details together | resizing or turning the device recreates the screen and needs saved state
 appsurfaces: the system decides when it is updated
 mobileaccess: the platform's standard controls already include much of this support
 mobileasync: the owner of the data starts and cancels the work | the main topic introduces threads and race conditions

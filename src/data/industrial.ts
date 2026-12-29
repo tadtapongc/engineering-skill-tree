@@ -29,6 +29,6 @@ export default [
   t("reliability", "Reliability", ["statistics"], "Predicting how long things work before they fail.", "Setting a warranty period.", ["mechanical", "ece"]),
   t("fmea", "Failure Analysis", ["reliability", "safety"], "Listing how a system can fail, and which failures matter most.", "Finding weak points in a braking system.", ["mechanical"]),
   c("systems", "Systems Engineering", ["requirements"], "Making all the parts of a complex system work together over its whole life.", "Coordinating the design of a satellite."),
-  t("orgbehavior", "Organizational Behavior", ["communication"], "How people and groups act at work, and how a company is organized.", "Finding out why a new work method fails although it saves time."),
+  t("orgbehavior", "Organizational Behavior", [], "How people and groups act at work, and how a company is organized.", "Finding out why a new work method fails although it saves time."),
   t("accounting", "Accounting", ["costs"], "Recording a company's money and reading the reports that show how it is doing.", "Checking whether a supplier is healthy enough for a long contract."),
 ];

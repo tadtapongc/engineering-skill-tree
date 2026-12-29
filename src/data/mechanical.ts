@@ -17,7 +17,7 @@ export default [
   t("vessels", "Pressure Vessels", ["fluidstatics", "stress"], "Stress in tanks and pipes that hold fluid under pressure.", "Choosing the wall thickness of a scuba tank."),
   t("mohr", "Combined Stress", ["bending", "torsion"], "Finding the worst stress when several loads act at once, often with Mohr's circle.", "Checking a shaft that bends and twists together.", ["civil"]),
   t("fatigue", "Failure and Fatigue", ["mohr", "materials"], "How parts crack, yield or wear out, even under loads that seem safe.", "Setting inspection intervals for aircraft wings."),
-  c("machine", "Machine Design", ["fatigue", "gdt", "mom", "dynamics"], "Designing reliable machine parts by combining motion, strength and materials.", "Designing a gearbox."),
+  c("machine", "Machine Design", ["fatigue", "gdt", "mom", "vibrations"], "Designing reliable machine parts by combining motion, strength and materials.", "Designing a gearbox."),
   t("gears", "Bearings and Gears", ["mechanisms", "fatigue"], "Selecting parts that carry load and transfer power while moving.", "Choosing wheel bearings for a truck."),
   t("joining", "Joining Methods", ["stress"], "Designing bolted, welded and glued joints.", "Deciding how to attach an engine mount."),
   t("gdt", "Tolerances and Fits", ["drawing"], "Stating how much a part's size and shape may vary and still work.", "Making sure a bearing fits every housing.", ["industrial"]),

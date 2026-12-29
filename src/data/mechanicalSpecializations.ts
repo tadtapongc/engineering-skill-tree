@@ -31,14 +31,14 @@ const specializations: SpecializationData[] = [
     id: "machine-pe", name: "Machine Design and Materials", major: "mechanical", url: `${PE}/MDM_Oct-2025_CBT32.pdf`,
     alsoOnExam: ["drawing", "gdt", "joining", "projmgmt", "schedulingcpm", "econ", "engdesign", "fmea", "systems", "matprops", "stress", "bending", "buckling", "torsion", "mohr", "fatigue", "vessels", "mfg", "gears", "mechanisms", "motors", "engines", "powercycles", "pipeflow", "trusses", "deflection", "vibrations", "sensors", "dc", "feedback", "embedded", "materials", "safety", "numerical", "quality", "corrosion"],
     topics: [
-      t("pins", "Non-Threaded Fasteners", "3B", ["joining"], "Joining parts without screw threads.", "Holding a wheel on an axle with a small ring."),
-      t("belts", "Belts and Chains", "4C", ["mechanisms", "torsion"], "Passing power between shafts that are some distance apart.", "Driving a car's alternator from its engine."),
+      t("pins", "Non-Threaded Fasteners", "3B", ["joining", "bending"], "Joining parts without screw threads.", "Holding a wheel on an axle with a small ring."),
+      t("belts", "Belts and Chains", "4C", ["torsion"], "Passing power between shafts that are some distance apart.", "Driving a car's alternator from its engine."),
       t("brakes", "Clutches and Brakes", "4C", ["dynamics", "stress", "gases"], "Using friction to connect, slow down or stop moving parts.", "Stopping an elevator safely in a power cut."),
       t("shafts", "Shafts and Keys", "4D", ["gears", "gdt", "deflection", "vibrations"], "Sizing a turning shaft, and fixing parts to it.", "Designing the shaft of an industrial mixer."),
       t("springs", "Springs", "5D", ["fatigue"], "Choosing springs that give the right force and do not break.", "Designing the valve springs of an engine."),
       t("fluidpower", "Hydraulic and Pneumatic Systems", "5B", ["pumps", "gases"], "Using liquid or compressed air to push, lift and turn things.", "Lifting the arm of an excavator."),
       t("fea", "Finite Element Analysis", "6D", ["numerical", "mohr", "mom"], "Splitting a part into small pieces so a computer can find its stress.", "Checking a bracket before the first one is made."),
-      t("ndt", "Material Testing and Inspection", "6E", ["mfg", "fatigue"], "Testing materials, and finding cracks without cutting the part.", "Checking an aircraft wing for hidden cracks."),
+      t("ndt", "Material Testing and Inspection", "6E", ["mfg", "fatigue", "em"], "Testing materials, and finding cracks without cutting the part.", "Checking an aircraft wing for hidden cracks."),
     ],
   },
   {
@@ -53,7 +53,7 @@ const specializations: SpecializationData[] = [
       t("condensers", "Steam Condensers", "3C", ["powercycles", "heatex"], "Turning a turbine's exhaust steam back into water.", "Using river water to cool a power plant."),
       t("engines", "Internal Combustion Engines", "3D", ["powercycles", "combustion"], "How real gasoline and diesel engines breathe, burn and perform.", "Tuning an engine for less fuel and less pollution."),
       t("steamplant", "Steam Power Plants", "3D 4A", ["turbines", "boilers", "condensers"], "How boiler, turbine and condenser work together as one plant.", "Finding why a power plant burns more coal than expected."),
-      t("combined", "Combined Cycles and Cogeneration", "3D", ["steamplant", "compressors"], "Using heat that would be wasted for more power or for heating.", "Heating a university with its own power plant."),
+      t("combined", "Combined Cycles and Cogeneration", "3D", ["steamplant"], "Using heat that would be wasted for more power or for heating.", "Heating a university with its own power plant."),
     ],
   },
 ];

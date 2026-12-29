@@ -22,7 +22,7 @@ export default [
   t("threephase", "Three-Phase Power", ["circuits"], "Three offset AC supplies that deliver large amounts of power smoothly.", "Supplying a factory."),
   t("transformers", "Transformers", ["threephase"], "Using magnetic coupling to raise or lower AC voltage.", "Stepping down grid voltage for homes."),
   t("motors", "Motors and Generators", ["threephase"], "Machines that convert between electrical and mechanical power.", "Choosing a motor for a conveyor.", ["mechanical"]),
-  c("power", "Power Systems", ["transformers", "motors"], "Generating and delivering electricity reliably across a grid.", "Planning how a wind farm connects to the grid."),
+  c("power", "Power Systems", ["transformers", "linalg"], "Generating and delivering electricity reliably across a grid.", "Planning how a wind farm connects to the grid."),
   t("maxwell", "Electromagnetic Waves", ["em", "multivar"], "How changing electric and magnetic fields travel through space.", "Designing a phone antenna."),
   t("txlines", "Transmission Lines", ["maxwell", "circuits"], "How fast signals travel and reflect along cables and circuit traces.", "Routing high-speed traces on a circuit board."),
   c("comms", "Communications", ["signals", "statistics"], "Sending information through noisy channels using modulation and coding.", "Streaming video over a mobile network."),

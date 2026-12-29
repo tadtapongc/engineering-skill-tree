@@ -5,7 +5,7 @@ tempmeas: you choose between sensors by range, speed and accuracy | swirls behin
 analyzers: analyzers also drift and need calibration | most use laboratory methods, made automatic
 firegas: detectors are chosen by speed, reliability and surroundings | flammability limits and gas clouds decide what to detect, and where
 machmon: each sensor suits a certain range and speed | the readings are vibrations of a turning machine
-instinstall: flow meters need straight pipe and careful tubing | a thermowell needs the right place and depth | the details are given on drawings
+instinstall: flow meters need straight pipe and careful tubing | a thermowell needs the right place and depth
 instdiag: the drawings show control loops | they add detail to the piping and instrumentation diagram | logic diagrams use logic gates
 unitcontrol: each strategy combines basic control loops | a reactor can run away if heat is not removed | you must know what makes a column separate | evaporators and dryers have their own balances | an exchanger is controlled with its flows or a bypass | a pump must be protected from low flow
 sequence: sequences work together with the control loops | a sequence is a set of states with conditions between them
@@ -40,7 +40,7 @@ hostsys: the new genes must work in the chosen cell | cells that lose the genes 
 proteng: a protein is changed through its gene | you compare its speed before and after
 metaeng: the paths are changed through genes | balances show where the carbon goes
 animalcell: the cells need gentle reactors | they also need complex media
-plantcell: the slow, fragile cells need a suitable reactor | they also need their own medium
+plantcell: the slow, fragile cells need a suitable reactor | they also need their own medium | genetic change of plant cells uses gene transfer and selection
 mixedcult: each species has its own growth model
 therapy: both grow animal cells | gene therapy delivers a changed gene
 downstream: you must know what the broth contains | you choose between separation methods

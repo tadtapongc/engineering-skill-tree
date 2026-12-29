@@ -24,7 +24,7 @@ export default [
   t("cicd", "Continuous Integration", ["versioncontrol", "unittest"], "Building and testing every change automatically.", "Releasing small updates every day with confidence."),
   t("operations", "Deployment and Operations", ["cicd"], "Releasing software, watching it run and recovering from failures.", "Rolling back a bad update in minutes."),
   t("maintenance", "Software Maintenance", ["softdesign", "testing", "versioncontrol"], "Fixing, updating and improving software after release.", "Modernizing an old banking system."),
-  t("lifecycle", "Development Processes", ["requirements"], "Organizing work with approaches such as agile or plan-driven development.", "Planning a two-week team sprint."),
+  t("lifecycle", "Development Processes", [], "Organizing work with approaches such as agile or plan-driven development.", "Planning a two-week team sprint."),
   c("softsecurity", "Software Security", ["softdesign", "netsec", "databases"], "Designing and building software that resists misuse and attack.", "Protecting user passwords."),
   t("ml", "Machine Learning", ["regression", "linalg", "multivar", "controlflow"], "Programs that learn patterns from data instead of following fixed rules.", "Spotting defects in product photos."),
   t("ai", "Artificial Intelligence", ["algorithms", "ml"], "Programs that search, reason, plan, and work with language and images.", "Planning delivery routes that adapt to traffic."),

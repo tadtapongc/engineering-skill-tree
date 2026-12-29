@@ -5,7 +5,6 @@ multivar: it repeats derivatives and integrals for several variables | positions
 ode: the equations are built from derivatives and solved by integrating
 complex: they come from solving equations and are drawn with angles
 numerical: many methods step through a differential equation | large problems become systems of matrix equations | the methods are loops run on a computer
-discrete: it uses the same symbolic reasoning, though little actual trigonometry ~
 probability: chances are combined with fractions and formulas
 statistics: distributions describe how likely results are | areas under a distribution curve are integrals
 regression: judging a fit relies on averages, spread and error
@@ -42,7 +41,7 @@ concurrency: threads and processes are provided by the operating system
 netsec: you must know how traffic flows before protecting it
 unittest: a unit test checks one function
 testing: larger tests build on small automatic checks
-modeling: the model describes the system the requirements ask for | patterns are drawn and discussed as models
+modeling: the model describes the system the requirements ask for | class diagrams use the object, class and inheritance concepts taught there
 patterns: patterns organize functions and decisions
 softdesign: a design is worked out as a model
 architecture: it is design at the scale of whole systems | storing data is a major choice | parts communicate over networks
@@ -50,7 +49,6 @@ codequality: reviews judge code against design principles | automatic tests are 
 cicd: each saved change starts the process | the process runs the tests
 operations: releases come out of the automated build
 maintenance: safe changes require understanding the design | tests show whether a change broke something | history shows what changed and why
-lifecycle: every process is organized around delivering requirements
 softsecurity: security has to be designed in | many attacks arrive over the network | injection attacks go through database queries
 ml: fitting a line is the simplest learning model | data and models are stored as matrices | training follows slopes in many variables | training repeats the same steps in a loop
 dc: voltage and current are defined there
@@ -74,14 +72,14 @@ sensors: most sensors output a small electrical signal | every reading has a mar
 uncertainty: random error is described with averages and spread | precision depends on units and significant figures
 impulse: it is Newton's second law applied over a period of time
 vessels: the load is the pressure of the fluid inside | the wall is checked by its stress
-combustion: the heat released is tracked with energy and enthalpy | burning is a chemical reaction that must be balanced
+combustion: the heat released is tracked with energy and enthalpy | fuel-cell chemistry and burning draw on oxidation-reduction and chemical reactions
 waterdist: pumps supply the pressure in the network | demand decides the size of pipes and tanks
 stormwater: the design starts from how much rain runs off | the water is carried in channels and drains
 depreciation: it adjusts the cash flows used to compare options
 threephase: it is three AC circuits analyzed together
 transformers: power transformers are connected in three-phase groups
 motors: most large motors run on three-phase supply
-power: grids change voltage for transmission | generators supply the grid and motors load it
+power: grids change voltage for transmission | load flow and symmetrical components use matrix methods
 maxwell: waves come from linked electric and magnetic fields | the field equations use derivatives in space
 txlines: signals on a line behave as waves | the line is modeled as many small circuits
 comms: modulation shifts a signal's frequency | noise is described with the normal distribution
@@ -105,7 +103,7 @@ torsion: twisting creates shear stress | twisting stress needs the polar moment 
 mom: beams are half of the subject
 mohr: bending gives one of the stresses to combine | twisting gives the shear stress to combine
 fatigue: failure is judged from the combined stress | cracks depend on the material's structure
-machine: a part must survive its loads | parts must fit together | shafts and springs are sized from bending and twisting | flywheels and moving parts carry loads caused by motion
+machine: a part must survive its loads | parts must fit together | shafts and springs are sized from bending and twisting | shaft critical speeds follow from natural frequency and resonance
 gears: gear ratios are about how motion is passed on | gear teeth and bearings fail after many load cycles
 joining: bolts and welds are sized by the stress in them
 gdt: tolerances are written on drawings
@@ -123,7 +121,7 @@ deflection: bending stress and stiffness set the curve
 buckling: it depends on stiffness and cross-section shape
 structural: trusses are a basic structure type | you must know the loads first | movement is checked as well as force
 indeterminate: it extends ordinary analysis | the extra unknowns form a matrix
-steel: member forces come from the analysis | thin steel members often fail by buckling
+steel: member forces come from the analysis | thin steel members often fail by buckling | bolted and welded connections are sized with bolt and weld strength
 concretemix: a mix is chosen to reach a target strength
 concrete: member forces come from the analysis | concrete strength comes from the mix
 soils: soils are sorted by measured properties | soil is broken-down rock
@@ -139,7 +137,7 @@ earthwork: volumes come from surveyed ground levels
 roads: a road is fitted to surveyed land | a car stays on a curve because of friction and banking
 traffic: vehicle arrivals are random
 transport: safe geometry is one half | capacity is the other half
-pavement: the soil below carries the load | the surface is concrete or asphalt
+pavement: the soil below carries the load | rigid pavement and aggregate mixes draw on concrete materials and aggregate proportioning
 openchannel: it is fluid flow with a free surface
 waterres: supplying water is one half | managing excess water is the other half | wells are one of the main water supplies
 estimating: quantities are measured from drawings | quantities are multiplied by the right costs
@@ -151,11 +149,11 @@ groundwater: hydraulic head is the same energy idea, height plus pressure | flow
 partitioning: it depends on solubility and equilibrium
 transportcontam: pollution moves with the groundwater | it also sticks to soil or evaporates | pollution also breaks down at a certain rate
 remediation: a cleanup depends on where the pollution went | cleanup levels are set from the risk to people
-waterquality: most measurements are chemical
+waterquality: BOD decay and the oxygen sag follow first-order reaction rates
 microbiology: microbes live on chemical reactions | you need to know how cells work
 phystreat: you must know which particles to remove | settling depends on fluid drag
-chemtreat: the dose depends on what is in the water | disinfection takes time
-biotreat: microbes do the cleaning | the waste is their food | growth and removal have rates | tank size comes from a balance on waste and microbes
+chemtreat: the dose depends on what is in the water
+biotreat: microbes do the cleaning | the waste is their food | tank size comes from a balance on waste and microbes
 watertreat: solids are removed first | dissolved substances and germs need chemicals | organic waste needs microbes
 sludge: sludge is left over from treatment
 reuse: water must be treated before reuse
@@ -180,7 +178,7 @@ chemthermo: it extends energy and entropy to mixtures
 organic: it applies bonding and reactions to carbon compounds
 biochem: proteins and sugars are organic molecules | these reactions happen inside cells
 kinetics: rates depend on concentration | a rate is a derivative
-catalysis: a catalyst changes the reaction rate
+catalysis: a catalyst changes the reaction rate | pore diffusion and catalyst effectiveness follow Fick's law
 reactors: size depends on reaction speed | the design equation is a mass balance
 rxneng: you choose and size a reactor type | an energy balance shows how hot the reactor gets | equilibrium limits the possible yield
 bioprocess: cells and enzymes do the work | they grow inside a reactor | you need to know how microbes grow and what they need | cells need oxygen to pass from bubbles into the liquid
@@ -191,13 +189,12 @@ absorption: the substance must cross between fluids | equilibrium limits how muc
 separations: it is the most common method | it covers cases where boiling does not work well
 drying: heat is needed to evaporate liquid | vapor must be carried away | the water removed is found with a balance
 solids: powders are often moved by air or liquid | behavior depends on size and hardness
-pfd: the diagram shows the balanced flows
 processdesign: the diagram is the plan | the reactor makes the product | the product must be purified | heat must be added and recovered | fluids must be moved | the plant must be worth building
 processcontrol: PID is the usual controller in plants | balances predict how the process responds
 hazop: the review goes through the diagram line by line | the goal is preventing harm
 processsafety: protection is designed for the hazards found | runaway reactions are a rate problem | the flow from a leak is found with an energy balance
 doe: results are judged with hypothesis tests
-lp: the limits form a system of linear equations
+lp: the simplex method solves systems of linear equations with matrices
 queues: arrivals and service times are random
 opsresearch: it finds the best plan under fixed limits | it handles randomness and waiting
 simulation: most models are networks of queues | the model is a program
@@ -228,6 +225,5 @@ mixing: stirring power and flow patterns depend on the Reynolds number
 plantops: you must know why the plant was built this way | operators work through the control system | procedures and repairs must keep the protections working
 construct: a failing test shows where to start debugging
 popdemand: growth is calculated with formulas and powers
-orgbehavior: it explains why teams behave as they do
 accounting: accounting sorts and records these costs
 theory: it uses running time to group problems

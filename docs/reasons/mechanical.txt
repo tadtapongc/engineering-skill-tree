@@ -11,14 +11,14 @@ fans: the ducts set the pressure the fan must supply | fan curves work like pump
 coils: a coil moves air along a heating or cooling path | a coil is a heat exchanger with fins
 recovery: both air streams change temperature and moisture | the fresh air rate sets how much heat can be saved | effectiveness tells how much heat is passed on
 acoustics: the fan is often the main source of noise | springs under machines work by keeping resonance away
-pins: they fail by the same shear and bearing as bolts
-belts: pulley sizes set the speed ratio, like gears ~ | the belt must carry the shaft's torque
+pins: they fail by the same shear and bearing as bolts | pins and lugs in bending need bending stress and section modulus
+belts: the belt must carry the shaft's torque
 brakes: the brake must absorb the energy of motion | contact pressure limits the size of the pads | heat capacity turns the absorbed energy into a rise in temperature
 shafts: gear and bearing forces are the loads on the shaft | hubs and bearings need the right fit | too much bending ruins gears and bearings | a shaft must not run at its natural frequency
 springs: a spring is loaded millions of times
 fluidpower: a pump supplies the flow and pressure | compressed air shrinks and heats up as a gas
 fea: the computer solves a large set of equations | the results are stresses in several directions at once | beam elements use deflection and strain energy ~
-ndt: each process leaves its own kind of defect | small cracks grow under repeated load
+ndt: each process leaves its own kind of defect | small cracks grow under repeated load | magnetic particle and eddy current testing use magnetic fields and induction
 valves: each valve and fitting adds a pressure loss | the parts must hold the pressure inside
 compressors: gas density changes, and the flow can choke
 turbines: the turbine is the work step of the cycle | steam and gas speed up through nozzles
@@ -27,4 +27,4 @@ boilers: the burning fuel supplies the heat | hot gas passes its heat to water t
 condensers: the condenser sets the lowest pressure in the cycle | steam and cooling water exchange heat through tubes
 engines: real engines are compared with the ideal cycles | burning speed and air-fuel ratio decide the result
 steamplant: the turbine's losses lower the plant's output | the boiler's losses raise the fuel used | the condenser's vacuum changes the output
-combined: exhaust heat makes steam for a second cycle | the gas turbine's compressor takes much of its power ~
+combined: exhaust heat makes steam for a second cycle

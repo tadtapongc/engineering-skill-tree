@@ -9,7 +9,7 @@ export default [
   c("ode", "Differential Equations", ["calculus"], "Equations that link a quantity to its own rate of change, used to predict behavior over time.", "Predicting how quickly a hot part cools."),
   t("complex", "Complex Numbers", ["algebra"], "Numbers with real and imaginary parts, handy for describing waves and rotation.", "Representing the size and timing of an AC voltage in one number."),
   t("numerical", "Numerical Methods", ["ode", "linalg", "controlflow"], "Step-by-step approximations for problems with no neat formula, including how to judge the error.", "Running a crash simulation on a computer.", ["mechanical", "environmental", "chemical", "civil"]),
-  t("discrete", "Discrete Mathematics", ["algebra"], "Logic, sets, counting and graphs: the mathematics of separate items rather than smooth change.", "Modeling roads or web pages as a network."),
+  t("discrete", "Discrete Mathematics", [], "Logic, sets, counting and graphs: the mathematics of separate items rather than smooth change.", "Modeling roads or web pages as a network."),
   t("probability", "Probability", ["algebra"], "Measuring how likely events are, including combined and conditional events.", "Estimating the chance that two backup pumps both fail."),
   c("statistics", "Statistics", ["probability", "calculus"], "Summarizing data and drawing careful conclusions from samples using distributions.", "Judging a batch of bolts by testing only a few."),
   t("regression", "Regression", ["statistics"], "Fitting a line or curve to data and checking how well it matches.", "Calibrating a sensor against known values.", ["mechanical", "civil", "environmental"]),

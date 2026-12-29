@@ -6,7 +6,7 @@ ipmodel: you must first be able to build a model with ordinary variables
 ipsolve: these methods solve the models built there
 routing: exact tours are found by branch and bound | places and roads form a network
 decomp: column generation extends the revised simplex method | Lagrangian relaxation gives bounds for integer programs
-metaheur: they are used when an integer model is too hard to solve exactly
+metaheur: the main topic introduces metaheuristics as optimization search methods
 dynprog: the main topic introduces the idea of stages
 uncopt: the main topic introduces nonlinear models | the slopes are partial derivatives
 conopt: the conditions extend the zero-slope rule to problems with limits
@@ -14,12 +14,12 @@ markovch: the main topic introduces states and chance jumps
 queuemod: a queue is a Markov chain that counts customers
 stochopt: the uncertain values are the numbers of an ordinary model
 mdp: each action gives its own Markov chain | the best policy is found with Bellman's equation
-adp: it approximates the exact methods
+adp: it approximates the exact methods | training a learning agent requires writing code with loops, functions and lists
 gamemod: the main topic introduces games, and linear programming solves them
 mcda: it extends factor rating from the main tree | goal programming is a linear program with targets
 simbuild: you need the parts of a simulation before a full study | tests show whether an input pattern fits the data
 simout: only a checked model is worth analyzing
-sysdyn: you must first know what a simulation model is and when to use one ~
+sysdyn: stocks, flows and delays behave like systems of differential equations
 qtools: they add planning tools to the basic charts in the main topic
 rootcause: it goes deeper than the fishbone diagram in the main topic
 qms: the main topic introduces quality standards
@@ -43,10 +43,10 @@ degrad: it predicts life with the same acceleration models, but from slow change
 relgrow: it uses the models of repeated failures, now with a rate that falls because faults are fixed for good
 reldesign: targets are divided with a system model | parts are chosen with enough margin | the worst failure modes are designed out
 riskpra: the calculation combines the chances of the parts | the main topic introduces fault trees
-maintopt: the best time depends on how the failure rate grows | it balances planned cost against failure cost
+maintopt: the best time depends on how the failure rate grows | spare parts planning uses holding costs, reorder levels and safety stock
 warranty: return data contains many items that have not failed | repaired items can fail again
 scstrategy: the main topic introduces strategy | removing waste is one of the choices
-scmetrics: the main topic introduces performance measures
+scmetrics: the main topic introduces performance measures | financial supply chain measures come from balance sheets and income statements
 custserv: the chain in the main topic is what keeps the service promise
 demandplan: it adds decisions across companies to the forecasting methods you already know
 invstoch: it calculates the reorder point and safety stock that the main topic introduces
@@ -60,7 +60,7 @@ sourcing: it goes deeper into make or buy
 revmgmt: saving a seat for a later buyer uses the single-period model
 scnetwork: the main topic introduces the question, and this topic solves it with models
 distchan: it compares ways to pass through the distribution levels
-globalsc: it adds countries to the network decision
+globalsc: it adds countries to the network decision | evaluating location choices under currency risk uses decision trees
 scrisk: it goes deeper into supply chain risk
 freight: it goes deeper into the transportation modes
 logprov: you must know what freight services exist | hiring a provider is a buying decision
@@ -70,10 +70,10 @@ crossdock: a cross-dock is a warehouse with almost no storage, so it builds on w
 whsystems: the system gives orders to the picking process
 whperf: picking uses the most labor, so its data show where to improve | comparing sites with several inputs and outputs is solved as a linear program
 scinfo: the data follow goods between companies | the systems connect with enterprise resource planning
-revlogist: it runs the chain in the other direction
+revlogist: return drop-off locations and center sizing are network design under uncertain volumes
 greensc: it goes deeper into the sustainable supply chain
 dfsc: modular parts make postponement possible | product size and weight change the transport and storage in the main topic
-scfinance: the cash conversion cycle is one of the metrics
+scfinance: the cash conversion cycle is one of the metrics | comparing an early-payment discount with a loan uses interest and present value
 hfmethods: the main topic gives the questions to study | tests show whether a difference is real
 taskanalysis: you look for what the person must notice, decide and do
 hcdesign: requirements come from the tasks people must do
@@ -84,7 +84,7 @@ sigdetect: it describes one decision step | signal and noise are two normal curv
 attention: it goes deeper into one limit of information processing
 memskill: it goes deeper into remembering
 hdecision: people often decide by comparing with remembered cases
-movecontrol: it goes deeper into the action step
+movecontrol: it goes deeper into the action step | Fitts's and Hick-Hyman laws are calculated with logarithms
 displaydes: the size and color must be easy to see | the layout must guide attention
 audiodisp: signals must be easy to hear or feel | they work because attention can move to another sense
 warnings: a warning must first be noticed | it must match what people already know
@@ -113,4 +113,4 @@ lightvis: the need for light depends on how the eye works | it goes deeper into 
 noisexp: damage depends on how the ear works | it goes deeper into workplace noise
 vibexp: it goes deeper into workplace vibration
 sociotech: it goes deeper into macroergonomics | change depends on groups and culture
-ergoprog: risky lifting jobs are found this way | so are risky repeated tasks | a program needs managers and workers | the main topic explains how to compare costs
+ergoprog: risky lifting jobs are found this way | so are risky repeated tasks | a program needs managers and workers | ROI and the cost-benefit case use payback and benefit-cost analysis
