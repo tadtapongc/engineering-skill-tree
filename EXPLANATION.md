@@ -1,6 +1,6 @@
 # Why each topic is where it is
 
-This covers all 656 topics and all 1108 links: 252 topics and 400 links in the main tree, and 404 topics and 708 links in the specializations.
+This covers all 757 topics and all 1247 links: 252 topics and 400 links in the main tree, and 505 topics and 847 links in the specializations.
 
 ## How to read a position
 
@@ -960,6 +960,360 @@ Check these first. They are the ones easiest to argue against:
 **Production Systems** (core), ring 11. Must be outside Production Planning (ring 10).
 - After **Production Planning**: it decides what flows through the system.
 - After **Facility Layout**: it decides how the work flows.
+
+
+## Software specializations
+
+Each one is a small tree outside the Software area. Its topics come from the sources named in each popup. Row 1 is nearest to the main tree. *Italic* marks a topic in the main tree.
+
+A topic with no link inside its small tree can be on any row, so its row has no meaning.
+
+
+### AI and Machine Learning
+
+**Regularized Linear Models**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: Probabilistic Machine Learning: An Introduction (Murphy), chapters 10 to 11; Artificial Intelligence: A Modern Approach (Russell and Norvig), section 19.6; Stanford CS229 Machine Learning, lectures 2 to 3; An Introduction to Statistical Learning (James, Witten, Hastie and Tibshirani), chapters 4, 6; Dive into Deep Learning, chapters 2 to 3; Introduction to Machine Learning (IIT Madras), weeks 2 to 3; Machine Learning course (EPFL); Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), AI-ML items 10, 18 to 19.
+- After ***Machine Learning***: the main topic introduces regression, classification and gradient descent.
+
+**Dimensionality Reduction**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: Probabilistic Machine Learning: An Introduction (Murphy), chapter 20; Stanford CS229 Machine Learning, lectures 14 to 15; An Introduction to Statistical Learning (James, Witten, Hastie and Tibshirani), chapter 12; Deep Learning (IIT Madras), weeks 5 to 6; Machine Learning course (EPFL); Deep Learning (Goodfellow, Bengio and Courville), chapter 14; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), AI-ML item 22.
+- After ***Machine Learning***: it is unsupervised learning, which the main topic introduces.
+
+**Local and Monte Carlo Tree Search**, row 1. It needs only the main tree. Source: Artificial Intelligence: A Modern Approach (Russell and Norvig), chapter 4, sections 3.5, 5.4; Reinforcement Learning: An Introduction, 2nd edition (Sutton and Barto), section 8.11; Stanford CS234 Reinforcement Learning, lecture 13; Artificial Intelligence (IIT Kharagpur); Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), AI-Search items 11, 17.
+- After ***Artificial Intelligence***: the main topic introduces search, heuristics and game trees.
+
+**Planning Languages and Algorithms**, row 1. It needs only the main tree. Source: Artificial Intelligence: A Modern Approach (Russell and Norvig), chapter 11; Artificial Intelligence (IIT Kharagpur); Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), AI-Planning items 2 to 7, 10.
+- After ***Artificial Intelligence***: the main topic introduces logic, search and heuristics, which planners combine.
+
+**Bayesian Networks**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: Artificial Intelligence: A Modern Approach (Russell and Norvig), chapter 13; Berkeley CS 188 Introduction to Artificial Intelligence, lectures 13 to 16; Probabilistic Machine Learning: An Introduction (Murphy), section 3.6; Deep Learning (Goodfellow, Bengio and Courville), chapter 16; Introduction to Machine Learning (IIT Madras), weeks 8 to 9; Artificial Intelligence (IIT Kharagpur); Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), AI-Probability item 2.
+- After ***Artificial Intelligence***: the main topic introduces probabilistic reasoning.
+
+**Training Data and Feature Engineering**, row 2. It needs only the main tree, but must come before the topics that build on it. Source: Stanford CS329S Machine Learning Systems Design, lecture on training data, lecture on feature engineering; Full Stack Deep Learning course, 2022, lecture 4; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), AI-ML items 5, 20; Artificial Intelligence: A Modern Approach (Russell and Norvig), section 19.9.
+- After ***Machine Learning***: the main topic introduces preparing data and splitting it.
+
+**Model Selection and Tuning**, row 2. Must be outside Regularized Linear Models (row 1). Source: Artificial Intelligence: A Modern Approach (Russell and Norvig), section 19.4; Stanford CS229 Machine Learning, lecture 8; An Introduction to Statistical Learning (James, Witten, Hastie and Tibshirani), chapters 5 to 6; Introduction to Machine Learning (IIT Madras), week 7; Machine Learning course (EPFL); Deep Learning (Goodfellow, Bengio and Courville), chapters 5, 11; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), AI-ML items 13, 20.
+- After **Regularized Linear Models**: penalty strength is the first setting to tune.
+
+**Support Vector Machines and Kernels**, row 2. Must be outside Regularized Linear Models (row 1). Source: Probabilistic Machine Learning: An Introduction (Murphy), chapter 17; Artificial Intelligence: A Modern Approach (Russell and Norvig), section 19.7; Stanford CS229 Machine Learning, lectures 6 to 7; An Introduction to Statistical Learning (James, Witten, Hastie and Tibshirani), chapter 9; Introduction to Machine Learning (IIT Madras), week 4; Machine Learning course (EPFL); Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), AI-ML item 18.
+- After **Regularized Linear Models**: it starts from a linear boundary.
+
+**Recommender Systems**, row 2. Must be outside Dimensionality Reduction (row 1). Source: Probabilistic Machine Learning: An Introduction (Murphy), chapter 22; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), AI-ML item 32.
+- After **Dimensionality Reduction**: the classic method factors the ratings table into a few hidden features.
+
+**Multilayer Networks and Backpropagation**, row 2. Must be outside Regularized Linear Models (row 1). Source: Probabilistic Machine Learning: An Introduction (Murphy), chapter 13; Deep Learning (Goodfellow, Bengio and Courville), chapter 6; Dive into Deep Learning, chapter 4; Stanford CS229 Machine Learning, lecture 10; Stanford CS231n Deep Learning for Computer Vision, lecture 4; Deep Learning (IIT Madras), weeks 2 to 3; Introduction to Machine Learning (IIT Madras), week 5; Artificial Intelligence: A Modern Approach (Russell and Norvig), sections 21.1 to 21.2; Machine Learning course (EPFL).
+- After **Regularized Linear Models**: each unit is a linear model followed by a bend.
+
+**Constraint and Satisfiability Solving**, row 2. It needs only the main tree. Source: Artificial Intelligence: A Modern Approach (Russell and Norvig), sections 6.2 to 6.5, 7.6; Berkeley CS 188 Introduction to Artificial Intelligence, lecture 5; Artificial Intelligence (IIT Kharagpur); Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), AI-Search item 9.
+- After ***Artificial Intelligence***: the main topic introduces constraint problems and logic.
+
+**Automated Logical Inference**, row 2. It needs only the main tree, but must come before the topics that build on it. Source: Artificial Intelligence: A Modern Approach (Russell and Norvig), chapters 8 to 9; Artificial Intelligence (IIT Kharagpur); Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), AI-LRR items 2, 9.
+- After ***Artificial Intelligence***: the main topic introduces logical reasoning.
+
+**Causal Models**, row 2. Must be outside Bayesian Networks (row 1). Source: Artificial Intelligence: A Modern Approach (Russell and Norvig), section 13.5; Fairness and Machine Learning (Barocas, Hardt and Narayanan), chapter 5.
+- After **Bayesian Networks**: the arrows of the network now mean cause and effect.
+
+**Utility and Decision Networks**, row 2. Must be outside Bayesian Networks (row 1). Source: Artificial Intelligence: A Modern Approach (Russell and Norvig), chapter 16; Berkeley CS 188 Introduction to Artificial Intelligence, lectures 7, 17; Probabilistic Machine Learning: An Introduction (Murphy), chapter 5; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), AI-Probability item 3.
+- After **Bayesian Networks**: a decision network adds choices and utilities to a Bayesian network.
+
+**Tree Ensembles and Boosting**, row 3. Must be outside Model Selection and Tuning (row 2). Source: Probabilistic Machine Learning: An Introduction (Murphy), chapter 18; Artificial Intelligence: A Modern Approach (Russell and Norvig), section 19.8; Stanford CS229 Machine Learning, lecture 9; An Introduction to Statistical Learning (James, Witten, Hastie and Tibshirani), chapter 8; Introduction to Machine Learning (IIT Madras), weeks 7 to 8; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), AI-ML item 28.
+- After **Model Selection and Tuning**: bagging lowers variance and boosting lowers bias.
+
+**Training Deep Networks**, row 3. Must be outside Multilayer Networks and Backpropagation (row 2). Source: Deep Learning (Goodfellow, Bengio and Courville), chapters 7 to 8; Dive into Deep Learning, chapter 9, sections 4.4 to 4.6; Stanford CS231n Deep Learning for Computer Vision, lectures 3, 6; Stanford CS229 Machine Learning, lecture 11; Deep Learning (IIT Madras), weeks 4, 7 to 8; Artificial Intelligence: A Modern Approach (Russell and Norvig), sections 21.4 to 21.5; Probabilistic Machine Learning: An Introduction (Murphy), sections 13.4 to 13.5.
+- After **Multilayer Networks and Backpropagation**: every optimizer uses these gradients.
+- After **Model Selection and Tuning**: dropout and early stopping fight overfitting, judged on validation data.
+
+**Text Classification and Word Embeddings**, row 3. Must be outside Regularized Linear Models (row 1). Source: Speech and Language Processing, 3rd edition draft (Jurafsky and Martin), chapters 2, 4 to 5; Probabilistic Machine Learning: An Introduction (Murphy), section 20.5; Dive into Deep Learning, chapter 18; Artificial Intelligence: A Modern Approach (Russell and Norvig), sections 24.1, 23.1; Natural Language Processing (IIT Kharagpur), weeks 7, 11; Deep Learning (IIT Madras), week 9; Machine Learning course (EPFL); Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), AI-NLP item 11.
+- After **Regularized Linear Models**: logistic regression both classifies text and trains word vectors.
+
+**Ontologies and Nonmonotonic Reasoning**, row 3. Must be outside Automated Logical Inference (row 2). Source: Artificial Intelligence: A Modern Approach (Russell and Norvig), chapter 10; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), AI-LRR items 3 to 5, 11.
+- After **Automated Logical Inference**: categories and exceptions are written as logic.
+
+**Hidden Markov Models and Filtering**, row 3. Must be outside Bayesian Networks (row 1). Source: Artificial Intelligence: A Modern Approach (Russell and Norvig), chapter 14; Berkeley CS 188 Introduction to Artificial Intelligence, lectures 18 to 19; Speech and Language Processing, 3rd edition draft (Jurafsky and Martin), appendix A; Introduction to Machine Learning (IIT Madras), week 9; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), AI-Probability item 2.
+- After **Bayesian Networks**: the model is a Bayesian network repeated for each time step.
+
+**Multi-Agent Systems**, row 3. Must be outside Utility and Decision Networks (row 2). Source: Artificial Intelligence: A Modern Approach (Russell and Norvig), chapter 18; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), AI-Agents item 7, AI-Planning item 8.
+- After **Utility and Decision Networks**: each agent tries to raise its own expected utility.
+
+**Bandits and Exploration**, row 3. It needs only the main tree, but must come before the topics that build on it. Source: Reinforcement Learning: An Introduction, 2nd edition (Sutton and Barto), chapter 2; Artificial Intelligence: A Modern Approach (Russell and Norvig), section 17.3; Reinforcement Learning (IIT Madras), weeks 2 to 3; Dive into Deep Learning, section 14.4; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), AI-Agents item 3.
+- After ***Artificial Intelligence***: the main topic introduces learning from rewards.
+
+**Deploying Machine Learning Models**, row 3. Must be outside Model Selection and Tuning (row 2). Source: Stanford CS329S Machine Learning Systems Design, lecture on model deployment; Machine Learning in Production course (Carnegie Mellon University); Full Stack Deep Learning course, 2022, lecture 5; Artificial Intelligence: A Modern Approach (Russell and Norvig), section 19.9.
+- After **Model Selection and Tuning**: the model must be chosen and tested first.
+- After **Training Data and Feature Engineering**: the live system must prepare inputs the same way.
+- After ***Deployment and Operations***: the main topic teaches releases and servers.
+
+**Learning Theory**, row 4. Must be outside Model Selection and Tuning (row 2). Source: Artificial Intelligence: A Modern Approach (Russell and Norvig), section 19.5; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), AI-ML item 29; Introduction to Machine Learning (IIT Madras), week 12.
+- After **Model Selection and Tuning**: it proves limits for the gap between training and test error.
+
+**Large-Scale Model Training**, row 4. Must be outside Training Deep Networks (row 3). Source: Stanford CS231n Deep Learning for Computer Vision, lecture 11; Dive into Deep Learning, chapter 13, section 5.7.
+- After **Training Deep Networks**: it speeds up the same training loop.
+- After ***Concurrency***: processors must share work and wait for each other.
+
+**Sequence Labeling and Parsing**, row 4. Must be outside Text Classification and Word Embeddings (row 3). Source: Speech and Language Processing, 3rd edition draft (Jurafsky and Martin), chapters 18 to 21; Natural Language Processing (IIT Kharagpur), weeks 3 to 6, 10; Artificial Intelligence: A Modern Approach (Russell and Norvig), sections 23.2 to 23.4; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), AI-NLP items 1 to 2, 7, 9.
+- After **Text Classification and Word Embeddings**: taggers classify each word from its vector.
+- After ***Theory of Computation***: parsers use context-free grammars.
+
+**Markov Decision Processes and Q-Learning**, row 4. Must be outside Bandits and Exploration (row 3). Source: Reinforcement Learning: An Introduction, 2nd edition (Sutton and Barto), chapters 3 to 6; Artificial Intelligence: A Modern Approach (Russell and Norvig), sections 17.1 to 17.2, 22.2 to 22.3; Berkeley CS 188 Introduction to Artificial Intelligence, lectures 8 to 11; Stanford CS234 Reinforcement Learning, lectures 2 to 4; Stanford CS229 Machine Learning, lectures 16 to 18; Dive into Deep Learning, sections 14.1 to 14.3; Reinforcement Learning (IIT Madras), weeks 4 to 6; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), AI-ML item 30.
+- After **Bandits and Exploration**: a bandit is the case with only one situation.
+
+**Robot Localization and Mapping**, row 4. Must be outside Hidden Markov Models and Filtering (row 3). Source: Artificial Intelligence: A Modern Approach (Russell and Norvig), section 26.4; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), AI-Robotics items 5 to 6.
+- After **Hidden Markov Models and Filtering**: the position is hidden and tracked with Kalman or particle filters.
+
+**Interpretable Machine Learning**, row 4. Must be outside Tree Ensembles and Boosting (row 3). Source: Interpretable Machine Learning, 3rd edition (Molnar), chapters 6 to 31; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), AI-ML item 31; Probabilistic Machine Learning: An Introduction (Murphy), section 18.6; Stanford CS231n Deep Learning for Computer Vision, lecture 9; Artificial Intelligence: A Modern Approach (Russell and Norvig), section 19.9; Full Stack Deep Learning course, 2021, lecture 10.
+- After **Tree Ensembles and Boosting**: tree ensembles are too complex to read directly.
+- After **Multilayer Networks and Backpropagation**: saliency maps use the gradients of a network.
+
+**Adversarial Examples and Robustness**, row 4. Must be outside Training Deep Networks (row 3). Source: Interpretable Machine Learning, 3rd edition (Molnar), chapter 30; Stanford CS231n Deep Learning for Computer Vision, lecture 9; Deep Learning (IIT Madras), week 10; Machine Learning course (EPFL); AI Risk Management Framework (NIST), trustworthy characteristics.
+- After **Training Deep Networks**: the attack follows the gradient used in training.
+
+**Fairness in Automated Decisions**, row 4. Must be outside Model Selection and Tuning (row 2). Source: Fairness and Machine Learning (Barocas, Hardt and Narayanan), chapters 2 to 4, 6 to 7; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), AI-ML item 16; Artificial Intelligence: A Modern Approach (Russell and Norvig), section 27.3; AI Risk Management Framework (NIST), trustworthy characteristics; Machine Learning in Production course (Carnegie Mellon University).
+- After **Model Selection and Tuning**: the fairness measures compare error rates between groups.
+
+**Model Monitoring and Continual Learning**, row 4. Must be outside Deploying Machine Learning Models (row 3). Source: Stanford CS329S Machine Learning Systems Design, lecture on data distribution shifts, lecture on continual learning; Full Stack Deep Learning course, 2022, lecture 6; Dive into Deep Learning, section 3.6; Artificial Intelligence: A Modern Approach (Russell and Norvig), section 19.9; Machine Learning in Production course (Carnegie Mellon University).
+- After **Deploying Machine Learning Models**: it watches a model that is already in use.
+
+**Recurrent Networks and Sequence Models**, row 5. Must be outside Training Deep Networks (row 3). Source: Deep Learning (Goodfellow, Bengio and Courville), chapter 10; Dive into Deep Learning, chapters 8, 12; Probabilistic Machine Learning: An Introduction (Murphy), section 15.2; Stanford CS231n Deep Learning for Computer Vision, lecture 7; Speech and Language Processing, 3rd edition draft (Jurafsky and Martin), chapter 14; Deep Learning (IIT Madras), week 11; Artificial Intelligence: A Modern Approach (Russell and Norvig), sections 21.6, 24.2; MIT 6.S191 Introduction to Deep Learning, lecture 2; Full Stack Deep Learning course, 2021, lecture 3.
+- After **Training Deep Networks**: the repeated steps make gradients vanish or explode, so training methods matter.
+
+**Attention and Transformers**, row 5. Must be outside Training Deep Networks (row 3). Source: Probabilistic Machine Learning: An Introduction (Murphy), sections 15.4 to 15.5; Dive into Deep Learning, chapters 10 to 11; Stanford CS231n Deep Learning for Computer Vision, lecture 8; Speech and Language Processing, 3rd edition draft (Jurafsky and Martin), chapter 7; Deep Learning (IIT Madras), week 12; Deep Learning for Computer Vision (IIT Hyderabad), week 9; Artificial Intelligence: A Modern Approach (Russell and Norvig), section 24.4; Full Stack Deep Learning course, 2021, lecture 4; Machine Learning course (EPFL); Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), AI-NLP item 12.
+- After **Training Deep Networks**: they are very deep networks.
+- After **Text Classification and Word Embeddings**: their input is a list of token vectors.
+
+**Policy Gradients and Deep Reinforcement Learning**, row 5. Must be outside Markov Decision Processes and Q-Learning (row 4). Source: Reinforcement Learning: An Introduction, 2nd edition (Sutton and Barto), chapters 9, 13; Dive into Deep Learning, chapter 15, sections 14.7 to 14.9; Stanford CS234 Reinforcement Learning, lectures 5 to 7; Stanford CS229 Machine Learning, lecture 19; Reinforcement Learning (IIT Madras), weeks 8, 10; MIT 6.S191 Introduction to Deep Learning, lecture 5; Artificial Intelligence: A Modern Approach (Russell and Norvig), sections 22.4 to 22.5; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), AI-ML item 30.
+- After **Markov Decision Processes and Q-Learning**: the networks estimate the same values.
+- After **Training Deep Networks**: the training is less stable than ordinary deep learning.
+
+**Planning with Partial Information**, row 5. Must be outside Markov Decision Processes and Q-Learning (row 4). Source: Artificial Intelligence: A Modern Approach (Russell and Norvig), sections 17.4 to 17.5; Stanford CS229 Machine Learning, lecture 19; Reinforcement Learning (IIT Madras), week 12.
+- After **Hidden Markov Models and Filtering**: the belief is updated by filtering.
+- After **Markov Decision Processes and Q-Learning**: the best policy is found over beliefs.
+
+**Robot Motion Planning and Control**, row 5. It needs only the main tree. Source: Artificial Intelligence: A Modern Approach (Russell and Norvig), sections 26.5 to 26.6, 26.8; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), AI-Robotics items 4, 8 to 9; Dive into Deep Learning, section 14.6.
+- After ***Artificial Intelligence***: the main topic introduces search with heuristics, here used on robot positions.
+
+**AI Risk Management**, row 5. Must be outside Fairness in Automated Decisions (row 4). Source: AI Risk Management Framework (NIST), core functions; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), AI-SEP item 6; Artificial Intelligence: A Modern Approach (Russell and Norvig), section 27.3; Full Stack Deep Learning course, 2022, lecture 9; Machine Learning in Production course (Carnegie Mellon University).
+- After **Fairness in Automated Decisions**: unfair results are a main harm to measure.
+- After **Interpretable Machine Learning**: people must be able to question a decision.
+
+**Information Theory for Machine Learning**, row 6. It needs only the main tree, but must come before the topics that build on it. Source: Probabilistic Machine Learning: An Introduction (Murphy), chapter 6; Dive into Deep Learning, chapter 25; Deep Learning (Goodfellow, Bengio and Courville), chapter 3.
+- After ***Probability***: every measure is an average over chances.
+
+**Generative Classifiers and Parameter Estimation**, row 6. It needs only the main tree, but must come before the topics that build on it. Source: Probabilistic Machine Learning: An Introduction (Murphy), chapters 4, 9; Stanford CS229 Machine Learning, lecture 5; Artificial Intelligence: A Modern Approach (Russell and Norvig), sections 20.2, 12.6; Berkeley CS 188 Introduction to Artificial Intelligence, lecture 20; Introduction to Machine Learning (IIT Madras), weeks 3, 5, 8; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), AI-ML items 17, 21.
+- After ***Machine Learning***: it is a second way to do the classification taught there.
+
+**Convolutional Neural Networks**, row 6. Must be outside Training Deep Networks (row 3). Source: Deep Learning (Goodfellow, Bengio and Courville), chapter 9; Dive into Deep Learning, chapters 6 to 7; Probabilistic Machine Learning: An Introduction (Murphy), chapter 14; Stanford CS231n Deep Learning for Computer Vision, lectures 5 to 6; Deep Learning (IIT Madras), week 10; Artificial Intelligence: A Modern Approach (Russell and Norvig), section 21.3; MIT 6.S191 Introduction to Deep Learning, lecture 3; Full Stack Deep Learning course, 2021, lecture 2A; Machine Learning course (EPFL); Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), AI-ML item 22.
+- After **Training Deep Networks**: they are deep networks trained with the same methods.
+
+**Pretraining Large Language Models**, row 6. Must be outside Attention and Transformers (row 5). Source: Speech and Language Processing, 3rd edition draft (Jurafsky and Martin), chapters 7, 9; Dive into Deep Learning, sections 11.2, 11.6, 18.8; Probabilistic Machine Learning: An Introduction (Murphy), section 15.7; Artificial Intelligence: A Modern Approach (Russell and Norvig), section 24.5; Full Stack Deep Learning course, 2022, lecture 7; Machine Learning course (EPFL); Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), AI-SEP item 5, AI-NLP item 12.
+- After **Attention and Transformers**: modern language models are transformers.
+
+**Machine Translation**, row 6. Must be outside Attention and Transformers (row 5). Source: Speech and Language Processing, 3rd edition draft (Jurafsky and Martin), chapter 13; Dive into Deep Learning, section 12.2; Artificial Intelligence: A Modern Approach (Russell and Norvig), section 24.3; Deep Learning (IIT Madras), week 12; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), AI-NLP item 10.
+- After **Attention and Transformers**: an encoder reads the source text and a decoder writes the new one.
+
+**Speech Recognition**, row 6. Must be outside Recurrent Networks and Sequence Models (row 5). Source: Speech and Language Processing, 3rd edition draft (Jurafsky and Martin), chapters 15 to 16; Deep Learning (Goodfellow, Bengio and Courville), chapter 12; Artificial Intelligence: A Modern Approach (Russell and Norvig), section 23.6; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), AI-Vision item 2.
+- After **Recurrent Networks and Sequence Models**: sound arrives as a long sequence of short frames.
+- After **Attention and Transformers**: current systems use attention between sound and text.
+
+**Learning from Demonstrations and Feedback**, row 6. Must be outside Policy Gradients and Deep Reinforcement Learning (row 5). Source: Stanford CS234 Reinforcement Learning, lectures 7 to 8; Dive into Deep Learning, sections 14.5, 15.8; Artificial Intelligence: A Modern Approach (Russell and Norvig), section 22.6; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), AI-ML item 30.
+- After **Policy Gradients and Deep Reinforcement Learning**: a learned reward is then used to train a policy.
+
+**Mixture Models and Expectation Maximization**, row 7. Must be outside Generative Classifiers and Parameter Estimation (row 6). Source: Probabilistic Machine Learning: An Introduction (Murphy), chapter 21; Stanford CS229 Machine Learning, lecture 13; Artificial Intelligence: A Modern Approach (Russell and Norvig), section 20.3; Introduction to Machine Learning (IIT Madras), weeks 10 to 11; Machine Learning course (EPFL); Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), AI-ML item 24.
+- After **Generative Classifiers and Parameter Estimation**: each group is a probability model fitted by maximum likelihood.
+
+**Transfer and Self-Supervised Learning**, row 7. Must be outside Convolutional Neural Networks (row 6). Source: Probabilistic Machine Learning: An Introduction (Murphy), chapter 19; Stanford CS231n Deep Learning for Computer Vision, lectures 6, 12; Dive into Deep Learning, section 20.2; Deep Learning (Goodfellow, Bengio and Courville), chapter 15; Artificial Intelligence: A Modern Approach (Russell and Norvig), section 21.7; Deep Learning for Computer Vision (IIT Hyderabad), week 12; Machine Learning course (EPFL); Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), AI-ML items 22, 26.
+- After **Convolutional Neural Networks**: a network trained on many images is the standard starting point.
+
+**Object Detection and Segmentation**, row 7. Must be outside Convolutional Neural Networks (row 6). Source: Stanford CS231n Deep Learning for Computer Vision, lecture 9; Dive into Deep Learning, sections 20.3 to 20.11; Probabilistic Machine Learning: An Introduction (Murphy), section 14.5; Artificial Intelligence: A Modern Approach (Russell and Norvig), section 25.5; Deep Learning for Computer Vision (IIT Hyderabad), week 9; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), AI-Vision item 1.
+- After **Convolutional Neural Networks**: detectors are built on convolution layers.
+
+**3D Vision and Video**, row 7. Must be outside Convolutional Neural Networks (row 6). Source: Stanford CS231n Deep Learning for Computer Vision, lectures 10, 15; Artificial Intelligence: A Modern Approach (Russell and Norvig), sections 25.2, 25.3.3, 25.6; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), AI-Vision item 1.
+- After **Convolutional Neural Networks**: networks for video and 3D shapes extend convolution.
+
+**Deep Generative Models**, row 7. Must be outside Convolutional Neural Networks (row 6). Source: Deep Learning (Goodfellow, Bengio and Courville), chapter 20; Dive into Deep Learning, chapters 16 to 17; Stanford CS231n Deep Learning for Computer Vision, lectures 13 to 14; MIT 6.S191 Introduction to Deep Learning, lecture 4; Deep Learning for Computer Vision (IIT Hyderabad), weeks 10 to 11; Machine Learning course (EPFL); Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), AI-ML item 22, AI-SEP item 5.
+- After **Convolutional Neural Networks**: common image generators use convolution layers.
+- After **Generative Classifiers and Parameter Estimation**: they learn the probability of the data, as generative classifiers do.
+- After **Information Theory for Machine Learning**: their training compares two probability distributions.
+
+**Information Retrieval and Augmented Generation**, row 7. Must be outside Pretraining Large Language Models (row 6). Source: Speech and Language Processing, 3rd edition draft (Jurafsky and Martin), chapter 11; Artificial Intelligence: A Modern Approach (Russell and Norvig), section 23.6; LLM Bootcamp (Full Stack Deep Learning), talk on augmented language models; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), AI-NLP item 8.
+- After **Pretraining Large Language Models**: the model writes the final answer from the documents found.
+
+**Prompting, Tool Use and Language Agents**, row 7. Must be outside Pretraining Large Language Models (row 6). Source: Machine Learning in Production course (Carnegie Mellon University); LLM Bootcamp (Full Stack Deep Learning), talk on prompt engineering, talk on agents.
+- After **Pretraining Large Language Models**: instructions and tool calls steer a model that already predicts text.
+
+**Fine-Tuning and Aligning Language Models**, row 7. Must be outside Pretraining Large Language Models (row 6). Source: Speech and Language Processing, 3rd edition draft (Jurafsky and Martin), chapter 8; Dive into Deep Learning, sections 19.6, 15.8; MIT 6.S191 Introduction to Deep Learning, lab 3; Machine Learning in Production course (Carnegie Mellon University).
+- After **Pretraining Large Language Models**: it starts from the pretrained model.
+- After **Learning from Demonstrations and Feedback**: human preferences become the reward.
+
+**Vision-Language Models**, row 8. Must be outside Transfer and Self-Supervised Learning (row 7). Source: Stanford CS231n Deep Learning for Computer Vision, lecture 16; Deep Learning for Computer Vision (IIT Hyderabad), week 12; Artificial Intelligence: A Modern Approach (Russell and Norvig), section 25.7; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), AI-NLP item 12.
+- After **Transfer and Self-Supervised Learning**: image and text pairs are matched by contrastive learning.
+- After **Attention and Transformers**: a transformer reads the words.
+
+
+### Cybersecurity
+
+**Access Control Models and Security Principles**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SEC-Foundations items 5, 8; Cybersecurity Curricula 2017 (ACM and others), section 4.1; CISSP exam outline (ISC2), items 3.1 to 3.2, 5.4; Cyber Security Body of Knowledge (CyBOK), Authentication, Authorisation & Accountability; Security Engineering, 3rd edition (Anderson), chapters 6, 9; Computer Security and the Internet, 2nd edition (van Oorschot), chapters 1, 5; Berkeley CS 161 Computer Security textbook, chapter 1; Computer Security: Principles and Practice, 5th edition (Stallings and Brown), chapter 4; Secure Systems Engineering (IIT Madras), week 4.
+- After ***Software Security***: the main topic introduces access control.
+
+**Number Theory for Cryptography**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SEC-Crypto items 2, 8; Cryptography course (University of Cambridge); Cryptography and Network Security, 8th edition (Stallings), chapters 2, 5; Cryptography and Network Security (IIT Kharagpur), weeks 3 to 4.
+- After ***Discrete Mathematics***: it continues the study of integers, sets and proofs.
+
+**Block and Stream Ciphers**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SEC-Crypto item 9; Cyber Security Body of Knowledge (CyBOK), Cryptography; Berkeley CS 161 Computer Security textbook, chapters 6, 9; A Graduate Course in Applied Cryptography (Boneh and Shoup), chapters 2 to 5; Cryptography course (University of Cambridge); Computer Security and the Internet, 2nd edition (van Oorschot), chapter 2; Cryptography and Network Security, 8th edition (Stallings), chapters 3 to 4, 6 to 8; Cryptography and Network Security (IIT Kharagpur), weeks 1 to 3, 5.
+- After ***Network Security***: the main topic introduces encryption.
+- After ***Probability***: a cipher is secure when guessing gives almost no advantage.
+
+**Memory Corruption Attacks**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SEC-Coding item 6; Berkeley CS 161 Computer Security textbook, chapters 2 to 3; Computer Security and the Internet, 2nd edition (van Oorschot), chapter 6; Stanford CS155 Computer and Network Security, lecture 2; Computer Security: Principles and Practice, 5th edition (Stallings and Brown), chapter 10; Secure Systems Engineering (IIT Madras), weeks 1, 3; Cyber Security Body of Knowledge (CyBOK), Software Security.
+- After ***Software Security***: the main topic introduces common software weaknesses.
+- After ***Operating Systems***: you need to know how a process uses its stack and heap.
+
+**Cybersecurity Risk Management**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: CISSP exam outline (ISC2), item 1.9; Cybersecurity Framework 2.0 (NIST), categories GV.RM, ID.RA; Cyber Security Body of Knowledge (CyBOK), Risk Management & Governance; Cybersecurity Curricula 2017 (ACM and others), section 4.7; Computer Security: Principles and Practice, 5th edition (Stallings and Brown), chapter 14; CS 6035 Introduction to Information Security (Georgia Tech); Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SEC-Governance item 5.
+- After ***Software Security***: threats and weaknesses from the main topic are what you rate.
+
+**Social Engineering and Usable Security**, row 1. It needs only the main tree. Source: Cybersecurity Curricula 2017 (ACM and others), section 4.6; Security Engineering, 3rd edition (Anderson), chapter 3; Cyber Security Body of Knowledge (CyBOK), Human Factors; CISSP exam outline (ISC2), item 1.12; CS 6262 Network Security (Georgia Tech); Ethical Hacking (IIT Kharagpur), week 9; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SEC-Foundations item 13.
+- After ***Software Security***: a tricked person hands over the logins and access that the main topic protects.
+- After ***Usability***: security screens need the same tests as other screens.
+
+**Security of AI Systems**, row 1. It needs only the main tree. Source: Stanford CS155 Computer and Network Security, lecture 18; CS 6262 Network Security (Georgia Tech); Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SEC-Foundations items 14 to 15, SEC-SEP item 7; CCSP exam outline (ISC2), item 2.9.
+- After ***Software Security***: it applies threat modeling to a new kind of software.
+- After ***Machine Learning***: attacks target the data, the training and the model.
+
+**Hash Functions and Message Authentication**, row 2. Must be outside Block and Stream Ciphers (row 1). Source: Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SEC-Crypto item 11; Berkeley CS 161 Computer Security textbook, chapters 7 to 8; A Graduate Course in Applied Cryptography (Boneh and Shoup), chapters 6 to 9; Cryptography course (University of Cambridge); Computer Security and the Internet, 2nd edition (van Oorschot), chapter 2; Cryptography and Network Security, 8th edition (Stallings), chapters 11 to 12; Cryptography and Network Security (IIT Kharagpur), weeks 8 to 9; Ethical Hacking (IIT Kharagpur), week 7; Cyber Security Body of Knowledge (CyBOK), Cryptography.
+- After **Block and Stream Ciphers**: several tags are built from block ciphers, and encryption needs a tag to be safe.
+
+**Public-Key Encryption and Key Exchange**, row 2. Must be outside Number Theory for Cryptography (row 1). Source: Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SEC-Crypto item 10; Berkeley CS 161 Computer Security textbook, chapters 10 to 11; A Graduate Course in Applied Cryptography (Boneh and Shoup), chapters 10 to 12, 15; Cryptography course (University of Cambridge); Computer Security and the Internet, 2nd edition (van Oorschot), chapter 2; Cryptography and Network Security, 8th edition (Stallings), chapters 9 to 10; Cryptography and Network Security (IIT Kharagpur), weeks 5 to 7; Cyber Security Body of Knowledge (CyBOK), Cryptography.
+- After **Number Theory for Cryptography**: security rests on factoring and discrete logarithms.
+- After **Block and Stream Ciphers**: the agreed key is then used in a fast cipher.
+
+**Memory Safety Defenses**, row 2. Must be outside Memory Corruption Attacks (row 1). Source: Berkeley CS 161 Computer Security textbook, chapter 4; Stanford CS155 Computer and Network Security, lecture 3; MIT 6.566 Computer Systems Security, lecture 10; Secure Systems Engineering (IIT Madras), week 2; CSSLP exam outline (ISC2), item 7.11; Cyber Security Body of Knowledge (CyBOK), Software Security; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SEC-Coding item 5.
+- After **Memory Corruption Attacks**: each defense blocks one step of an attack.
+
+**Isolation and Sandboxing**, row 2. Must be outside Access Control Models and Security Principles (row 1). Source: Stanford CS155 Computer and Network Security, lectures 5 to 6; MIT 6.566 Computer Systems Security, lectures 2 to 3, 6; Computer Security and the Internet, 2nd edition (van Oorschot), chapter 5; Computer Security: Principles and Practice, 5th edition (Stallings and Brown), chapter 12; Secure Systems Engineering (IIT Madras), week 5; Cyber Security Body of Knowledge (CyBOK), Operating Systems & Virtualisation Security.
+- After **Access Control Models and Security Principles**: each part gets only the rights it needs.
+- After ***Operating Systems***: processes and virtual memory make the walls.
+
+**Reverse Engineering**, row 2. Must be outside Memory Corruption Attacks (row 1). Source: Practical Malware Analysis (Sikorski and Honig), chapters 4 to 9; Cybersecurity Curricula 2017 (ACM and others), section 4.3; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SEC-Coding item 14; CS 6747 Advanced Malware Analysis (Georgia Tech).
+- After **Memory Corruption Attacks**: you must already read assembly code and the stack.
+
+**Web Attacks and Browser Security**, row 2. It needs only the main tree, but must come before the topics that build on it. Source: Computer Security and the Internet, 2nd edition (van Oorschot), chapter 9; Berkeley CS 161 Computer Security textbook, chapters 17 to 23; Stanford CS155 Computer and Network Security, lectures 8 to 10; MIT 6.566 Computer Systems Security, lecture 9; CS 6262 Network Security (Georgia Tech); Cyber Security Body of Knowledge (CyBOK), Web & Mobile Security; Ethical Hacking (IIT Kharagpur), week 11; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SEC-Coding item 3.
+- After ***Software Security***: the main topic introduces injection and login weaknesses.
+
+**Security Governance and Audits**, row 2. Must be outside Cybersecurity Risk Management (row 1). Source: CISSP exam outline (ISC2), items 1.3, 1.6, 6.5; Cybersecurity Framework 2.0 (NIST), categories GV.PO, GV.OV; Cyber Security Body of Knowledge (CyBOK), Risk Management & Governance; Cybersecurity Curricula 2017 (ACM and others), section 4.7; Computer Security: Principles and Practice, 5th edition (Stallings and Brown), chapters 15, 18; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SEC-Governance items 2 to 4.
+- After **Cybersecurity Risk Management**: policies and controls are chosen from the risk decisions.
+
+**Business Continuity and Disaster Recovery**, row 2. Must be outside Cybersecurity Risk Management (row 1). Source: CISSP exam outline (ISC2), items 1.7, 7.10 to 7.13; Cybersecurity Curricula 2017 (ACM and others), section 4.7; CCSP exam outline (ISC2), item 3.5; Cybersecurity Framework 2.0 (NIST), category RC.RP.
+- After **Cybersecurity Risk Management**: the impact on the business sets what to restore first.
+
+**Physical Security**, row 2. Must be outside Access Control Models and Security Principles (row 1). Source: CISSP exam outline (ISC2), items 3.8 to 3.9, 7.14; Security Engineering, 3rd edition (Anderson), chapter 13; Computer Security: Principles and Practice, 5th edition (Stallings and Brown), chapter 16; CCSP exam outline (ISC2), item 3.4.
+- After **Access Control Models and Security Principles**: doors and zones need the same rules about who may enter.
+
+**Database Security**, row 2. Must be outside Access Control Models and Security Principles (row 1). Source: Computer Security: Principles and Practice, 5th edition (Stallings and Brown), chapter 5; CS 6035 Introduction to Information Security (Georgia Tech); Cybersecurity Curricula 2017 (ACM and others), section 4.1; Security Engineering, 3rd edition (Anderson), chapter 11; CCSP exam outline (ISC2), item 2.3.
+- After **Access Control Models and Security Principles**: views and roles apply access rules inside a database.
+
+**Cryptanalysis**, row 3. Must be outside Public-Key Encryption and Key Exchange (row 2). Source: Cybersecurity Curricula 2017 (ACM and others), section 4.1; CISSP exam outline (ISC2), item 3.7; A Graduate Course in Applied Cryptography (Boneh and Shoup), chapter 16; Cryptography and Network Security (IIT Kharagpur), weeks 10 to 11; Cryptography course (University of Cambridge); Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SEC-Crypto items 9, 13.
+- After **Public-Key Encryption and Key Exchange**: attacks on factoring set safe key sizes.
+- After **Hash Functions and Message Authentication**: birthday attacks set safe hash lengths.
+
+**User Authentication**, row 3. Must be outside Hash Functions and Message Authentication (row 2). Source: Computer Security and the Internet, 2nd edition (van Oorschot), chapter 3; Berkeley CS 161 Computer Security textbook, chapter 14; MIT 6.566 Computer Systems Security, lecture 17; Computer Security: Principles and Practice, 5th edition (Stallings and Brown), chapter 3; Cryptography and Network Security, 8th edition (Stallings), chapter 16; Security Engineering, 3rd edition (Anderson), chapter 17; A Graduate Course in Applied Cryptography (Boneh and Shoup), chapter 18; CISSP exam outline (ISC2), items 5.2, 5.6; Cyber Security Body of Knowledge (CyBOK), Authentication, Authorisation & Accountability; Ethical Hacking (IIT Kharagpur), week 8.
+- After **Hash Functions and Message Authentication**: passwords are stored as salted hashes, and login codes use message tags.
+
+**Fuzzing and Program Analysis**, row 3. Must be outside Memory Corruption Attacks (row 1). Source: Stanford CS155 Computer and Network Security, lecture 4; MIT 6.566 Computer Systems Security, lecture 11; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SEC-Coding items 15 to 16; CSSLP exam outline (ISC2), item 5.2; Cyber Security Body of Knowledge (CyBOK), Software Security; CS 6747 Advanced Malware Analysis (Georgia Tech).
+- After **Memory Corruption Attacks**: many of the bugs found are memory errors.
+- After ***Software Testing***: it extends ordinary software tests.
+
+**Malware Analysis**, row 3. Must be outside Reverse Engineering (row 2). Source: Practical Malware Analysis (Sikorski and Honig), chapters 1 to 3, 11 to 18; Computer Security and the Internet, 2nd edition (van Oorschot), chapter 7; Berkeley CS 161 Computer Security textbook, chapter 38; Computer Security: Principles and Practice, 5th edition (Stallings and Brown), chapter 6; Cyber Security Body of Knowledge (CyBOK), Malware & Attack Technologies; CS 6262 Network Security (Georgia Tech); Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SEC-Coding items 12, 14; Ethical Hacking (IIT Kharagpur), week 5.
+- After **Reverse Engineering**: hostile programs come without source code and hide what they do.
+
+**Mobile Device Security**, row 3. Must be outside Isolation and Sandboxing (row 2). Source: MIT 6.566 Computer Systems Security, lecture 8; Security Engineering, 3rd edition (Anderson), chapter 22; CS 6035 Introduction to Information Security (Georgia Tech); Cyber Security Body of Knowledge (CyBOK), Web & Mobile Security; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SEC-Foundations item 11.
+- After **Isolation and Sandboxing**: each app runs in its own sandbox.
+
+**Network Protocol Attacks**, row 3. It needs only the main tree, but must come before the topics that build on it. Source: Berkeley CS 161 Computer Security textbook, chapters 26 to 27, 29 to 30, 32 to 33; Stanford CS155 Computer and Network Security, lectures 14 to 15; Computer Security and the Internet, 2nd edition (van Oorschot), chapter 11; MIT 6.566 Computer Systems Security, lecture 14; Security Engineering, 3rd edition (Anderson), chapter 21; CS 6262 Network Security (Georgia Tech); Ethical Hacking (IIT Kharagpur), weeks 5, 8.
+- After ***Network Security***: the main topic introduces secure connections and port scanning.
+
+**Security Economics**, row 3. Must be outside Cybersecurity Risk Management (row 1). Source: Security Engineering, 3rd edition (Anderson), chapter 8; MIT 6.566 Computer Systems Security, lecture 22; Cybersecurity Curricula 2017 (ACM and others), section 4.8.
+- After **Cybersecurity Risk Management**: it asks who pays for the risks you have listed.
+
+**Digital Signatures**, row 4. Must be outside Public-Key Encryption and Key Exchange (row 2). Source: Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SEC-Crypto item 11; Berkeley CS 161 Computer Security textbook, chapter 12; A Graduate Course in Applied Cryptography (Boneh and Shoup), chapters 13 to 14; Cryptography course (University of Cambridge); Cryptography and Network Security, 8th edition (Stallings), chapter 13; Cryptography and Network Security (IIT Kharagpur), weeks 8 to 9; Ethical Hacking (IIT Kharagpur), week 7.
+- After **Public-Key Encryption and Key Exchange**: the maker uses a private key and others check with the public key.
+- After **Hash Functions and Message Authentication**: the hash of the message is what gets signed.
+
+**Identity Federation and Access Management**, row 4. Must be outside User Authentication (row 3). Source: CISSP exam outline (ISC2), items 5.3, 5.5; Cyber Security Body of Knowledge (CyBOK), Authentication, Authorisation & Accountability; Cybersecurity Curricula 2017 (ACM and others), section 4.6; Computer Security: Principles and Practice, 5th edition (Stallings and Brown), chapter 23; CCSP exam outline (ISC2), item 4.7; Cybersecurity Framework 2.0 (NIST), category PR.AA.
+- After **User Authentication**: a trusted service checks the person once.
+- After **Access Control Models and Security Principles**: roles decide what each account may do.
+
+**Formal Verification for Security**, row 4. Must be outside Fuzzing and Program Analysis (row 3). Source: MIT 6.566 Computer Systems Security, lecture 12; Cyber Security Body of Knowledge (CyBOK), Formal Methods for Security; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SEC-Coding item 15.
+- After **Fuzzing and Program Analysis**: symbolic execution already treats program paths as formulas.
+- After ***Theory of Computation***: what a checker can decide has limits.
+
+**Hardware Security and Side Channels**, row 4. Must be outside Cryptanalysis (row 3). Source: Security Engineering, 3rd edition (Anderson), chapters 18 to 19; MIT 6.566 Computer Systems Security, lectures 4 to 5; Stanford CS155 Computer and Network Security, lecture 7; Secure Systems Engineering (IIT Madras), weeks 6 to 8; Ethical Hacking (IIT Kharagpur), week 10; Cyber Security Body of Knowledge (CyBOK), Hardware Security; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SEC-Engineering item 11.
+- After **Cryptanalysis**: a side channel is another way to find a key.
+- After ***Computer Architecture***: Spectre and similar attacks use caches and guessed instructions.
+
+**Denial-of-Service Attacks**, row 4. Must be outside Network Protocol Attacks (row 3). Source: Berkeley CS 161 Computer Security textbook, chapter 34; Stanford CS155 Computer and Network Security, lecture 16; Computer Security: Principles and Practice, 5th edition (Stallings and Brown), chapter 7; Computer Security and the Internet, 2nd edition (van Oorschot), chapter 11; CS 6262 Network Security (Georgia Tech); Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SEC-Foundations item 4; Ethical Hacking (IIT Kharagpur), week 9.
+- After **Network Protocol Attacks**: many floods use faked addresses.
+
+**Wireless Network Security**, row 4. Must be outside Network Protocol Attacks (row 3). Source: Computer Security and the Internet, 2nd edition (van Oorschot), chapter 12; Berkeley CS 161 Computer Security textbook, chapter 28; Computer Security: Principles and Practice, 5th edition (Stallings and Brown), chapter 24; Cryptography and Network Security, 8th edition (Stallings), chapter 18; Cyber Security Body of Knowledge (CyBOK), Network Security.
+- After **Network Protocol Attacks**: nearby attackers can fake packets and access points.
+- After **Hash Functions and Message Authentication**: the joining handshake proves the key with message tags.
+
+**Ethical Hacking Methods**, row 4. Must be outside Network Protocol Attacks (row 3). Source: Ethical Hacking (IIT Kharagpur), weeks 4 to 5, 11 to 12; Information Security IV (IIT Madras), weeks 3 to 5; CS 6262 Network Security (Georgia Tech); CISSP exam outline (ISC2), item 6.2; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SEC-Coding items 10, 15; ATT&CK enterprise tactics (MITRE).
+- After **Web Attacks and Browser Security**: websites are a common way in.
+- After **Memory Corruption Attacks**: programs with memory bugs can be taken over.
+- After **Network Protocol Attacks**: the network must be mapped and entered.
+
+**Certificates and Key Management**, row 5. Must be outside Digital Signatures (row 4). Source: Berkeley CS 161 Computer Security textbook, chapter 13; Computer Security and the Internet, 2nd edition (van Oorschot), chapter 8; MIT 6.566 Computer Systems Security, lecture 16; CISSP exam outline (ISC2), item 3.6; Cryptography and Network Security, 8th edition (Stallings), chapter 15; Cryptography course (University of Cambridge); Cryptography and Network Security (IIT Kharagpur), week 8; Cybersecurity Curricula 2017 (ACM and others), section 4.1.
+- After **Digital Signatures**: a certificate is a signed statement about a key.
+
+**Post-Quantum Cryptography**, row 5. Must be outside Digital Signatures (row 4). Source: A Graduate Course in Applied Cryptography (Boneh and Shoup), chapter 17; Cryptography and Network Security, 8th edition (Stallings), chapter 14; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SEC-Crypto item 14.
+- After **Digital Signatures**: it replaces today's key exchange and signatures.
+- After ***Linear Algebra***: many new schemes use grids of points called lattices.
+
+**Blockchains and Cryptocurrencies**, row 5. Must be outside Digital Signatures (row 4). Source: Computer Security and the Internet, 2nd edition (van Oorschot), chapter 13; Berkeley CS 161 Computer Security textbook, chapter 16; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SEC-Crypto item 15; Cryptography and Network Security (IIT Kharagpur), week 12; CS 6262 Network Security (Georgia Tech); Cryptography course (University of Cambridge).
+- After **Digital Signatures**: each payment is signed and each block holds the hash of the one before.
+
+**Secure Network Design**, row 5. Must be outside Network Protocol Attacks (row 3). Source: CISSP exam outline (ISC2), items 4.1 to 4.2, 7.7; Computer Security and the Internet, 2nd edition (van Oorschot), chapter 10; Berkeley CS 161 Computer Security textbook, chapter 35; Computer Security: Principles and Practice, 5th edition (Stallings and Brown), chapter 9; Cryptography and Network Security, 8th edition (Stallings), chapter 21; Cybersecurity Curricula 2017 (ACM and others), section 4.4; Cyber Security Body of Knowledge (CyBOK), Network Security; Security Engineering, 3rd edition (Anderson), chapter 21.
+- After **Network Protocol Attacks**: each layer is placed to stop a known attack.
+
+**Attacker Behavior and Tactics**, row 5. It needs only the main tree, but must come before the topics that build on it. Source: ATT&CK enterprise tactics (MITRE); Cyber Security Body of Knowledge (CyBOK), Adversarial Behaviours; Security Engineering, 3rd edition (Anderson), chapter 2; MIT 6.566 Computer Systems Security, lecture 22; CS 6262 Network Security (Georgia Tech).
+- After ***Software Security***: threat modeling in the main topic asks who might attack.
+
+**Cyber Law and Computer Crime**, row 5. It needs only the main tree, but must come before the topics that build on it. Source: Cyber Security Body of Knowledge (CyBOK), Law & Regulation; Cybersecurity Curricula 2017 (ACM and others), section 4.8; CISSP exam outline (ISC2), item 1.4; Computer Security: Principles and Practice, 5th edition (Stallings and Brown), chapter 19; MIT 6.566 Computer Systems Security, lecture 21; CS 6035 Introduction to Information Security (Georgia Tech); Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SEC-SEP item 3.
+- After ***Contracts and Intellectual Property***: the main topic introduces contracts, liability and legal duties.
+
+**Software Supply Chain Security**, row 5. Must be outside Digital Signatures (row 4). Source: Stanford CS155 Computer and Network Security, lecture 13; MIT 6.566 Computer Systems Security, lecture 13; CSSLP exam outline (ISC2), items 8.1 to 8.4; CISSP exam outline (ISC2), item 1.11; Cybersecurity Framework 2.0 (NIST), category GV.SC; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SEC-Coding item 13.
+- After **Digital Signatures**: packages and builds are signed.
+- After ***Continuous Integration***: the automatic build is a main target.
+
+**Cloud Security**, row 5. Must be outside Identity Federation and Access Management (row 4). Source: CCSP exam outline (ISC2), items 1.3 to 1.4, 3.3; Computer Security: Principles and Practice, 5th edition (Stallings and Brown), chapter 13; Cryptography and Network Security, 8th edition (Stallings), chapter 22; MIT 6.566 Computer Systems Security, lecture 7; CS 6262 Network Security (Georgia Tech); Cybersecurity Curricula 2017 (ACM and others), section 4.7.
+- After **Identity Federation and Access Management**: most cloud access is decided by accounts and roles.
+- After **Isolation and Sandboxing**: customers share machines that must stay separate.
+
+**Secure Communication Protocols**, row 6. Must be outside Certificates and Key Management (row 5). Source: Cybersecurity Curricula 2017 (ACM and others), section 4.1; Berkeley CS 161 Computer Security textbook, chapter 31; Stanford CS155 Computer and Network Security, lecture 12; A Graduate Course in Applied Cryptography (Boneh and Shoup), chapter 21; MIT 6.566 Computer Systems Security, lectures 15, 18; Computer Security and the Internet, 2nd edition (van Oorschot), chapters 4, 10; Cryptography and Network Security, 8th edition (Stallings), chapters 17, 19 to 20; Cryptography and Network Security (IIT Kharagpur), week 12; CISSP exam outline (ISC2), item 4.3.
+- After **Certificates and Key Management**: the two sides check certificates before they trust the keys.
+
+**Zero-Knowledge and Multiparty Protocols**, row 6. Must be outside Digital Signatures (row 4). Source: A Graduate Course in Applied Cryptography (Boneh and Shoup), chapters 19 to 20, 22 to 23; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SEC-Crypto item 12; Cryptography and Network Security (IIT Kharagpur), week 11; CS 6262 Network Security (Georgia Tech); Cyber Security Body of Knowledge (CyBOK), Cryptography.
+- After **Digital Signatures**: proofs of knowledge are closely related to signature schemes.
+
+**Security Monitoring and Threat Intelligence**, row 6. Must be outside Attacker Behavior and Tactics (row 5). Source: CISSP exam outline (ISC2), item 7.2; CCSP exam outline (ISC2), item 5.6; Cyber Security Body of Knowledge (CyBOK), Security Operations & Incident Management; Computer Security and the Internet, 2nd edition (van Oorschot), chapter 11; Berkeley CS 161 Computer Security textbook, chapters 36 to 37; Cybersecurity Framework 2.0 (NIST), categories DE.CM, DE.AE; Information Security IV (IIT Madras), week 7.
+- After **Network Protocol Attacks**: traffic alarms look for known network attacks.
+- After **Attacker Behavior and Tactics**: alerts are matched to known tactics.
+
+**Digital Forensics**, row 6. Must be outside Cyber Law and Computer Crime (row 5). Source: Forensics guide, SP 800-86 (NIST); Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SEC-Forensics items 1 to 7; Cyber Security Body of Knowledge (CyBOK), Forensics; Cybersecurity Curricula 2017 (ACM and others), section 4.1; CISSP exam outline (ISC2), item 7.1; CCSP exam outline (ISC2), item 5.4; Information Security IV (IIT Madras), weeks 6 to 8.
+- After ***Operating Systems***: files and memory are read as the system stored them.
+- After **Cyber Law and Computer Crime**: evidence must follow legal rules.
+
+**Privacy Engineering**, row 6. Must be outside Cyber Law and Computer Crime (row 5). Source: Cyber Security Body of Knowledge (CyBOK), Privacy & Online Rights; MIT 6.566 Computer Systems Security, lecture 23; Cybersecurity Curricula 2017 (ACM and others), section 4.1; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SEC-SEP item 6; Security Engineering, 3rd edition (Anderson), chapter 11; CSSLP exam outline (ISC2), item 3.4; CCSP exam outline (ISC2), item 2.3; CS 6035 Introduction to Information Security (Georgia Tech).
+- After **Cyber Law and Computer Crime**: privacy laws set the requirements.
+- After ***Statistics***: differential privacy adds measured random noise to results.
+
+**Secure Development Lifecycle and Assurance**, row 6. It needs only the main tree. Source: Cyber Security Body of Knowledge (CyBOK), Secure Software Lifecycle; CSSLP exam outline (ISC2), items 2.1 to 2.7; CISSP exam outline (ISC2), items 8.1 to 8.3; Security Engineering, 3rd edition (Anderson), chapters 27 to 28; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SEC-Engineering item 5.
+- After ***Software Security***: the main topic introduces the single practices.
+- After ***Development Processes***: they are placed in the stages of a development process.
+
+**Cyber-Physical and IoT Security**, row 6. Must be outside Secure Network Design (row 5). Source: Cyber Security Body of Knowledge (CyBOK), Cyber Physical Systems; Computer Security: Principles and Practice, 5th edition (Stallings and Brown), chapter 13; Cryptography and Network Security, 8th edition (Stallings), chapter 23; CISSP exam outline (ISC2), item 3.5; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SEC-Foundations item 12; Cybersecurity Curricula 2017 (ACM and others), section 4.7.
+- After **Secure Network Design**: many devices cannot be updated, so the network around them must protect them.
+
+**Incident Management**, row 7. Must be outside Security Monitoring and Threat Intelligence (row 6). Source: Incident response guide, SP 800-61 (NIST); CISSP exam outline (ISC2), item 7.6; Cyber Security Body of Knowledge (CyBOK), Security Operations & Incident Management; Cybersecurity Curricula 2017 (ACM and others), section 4.7; Cybersecurity Framework 2.0 (NIST), categories RS.MA, RS.AN; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SEC-Forensics item 5.
+- After **Security Monitoring and Threat Intelligence**: it starts when monitoring raises an alarm.
+- After **Digital Forensics**: the cause is found from the evidence.
+
+**Anonymous Communication**, row 7. Must be outside Secure Communication Protocols (row 6). Source: Berkeley CS 161 Computer Security textbook, chapter 39; Stanford CS155 Computer and Network Security, lecture 17; MIT 6.566 Computer Systems Security, lecture 20; Cyber Security Body of Knowledge (CyBOK), Privacy & Online Rights.
+- After **Secure Communication Protocols**: messages pass through several relays, each with its own encrypted channel.
 
 
 ## Electrical and Computer specializations

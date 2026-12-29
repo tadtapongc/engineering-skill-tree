@@ -24,8 +24,9 @@ for (const { name, topics } of specializations) {
   // A big specialization gets spare places and a longer search, or its links tangle.
   const big = count > 30;
   const steps = big ? 240_000 : 60_000;
-  const columns = Math.ceil(Math.sqrt(count * 1.4)) + (big ? 1 : 0);
-  const rows = Math.max(Math.max(...depth) + 1, Math.ceil(count / columns)) + (big ? 1 : 0);
+  const spare = count > 50 ? 2 : big ? 1 : 0;
+  const columns = Math.ceil(Math.sqrt(count * 1.4)) + spare;
+  const rows = Math.max(Math.max(...depth) + 1, Math.ceil(count / columns)) + spare;
   // Odd rows shift by half a column so links do not run straight through the row between.
   const slots = Array.from({ length: columns * rows }, (_, slot) => {
     const row = Math.floor(slot / columns);

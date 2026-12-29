@@ -70,6 +70,13 @@ Industrial and Systems is the sixth major. NCEES has one Industrial and Systems 
 | Supply Chain | No exam. Sources for each topic are in [supply-chain.txt](industrial/supply-chain.txt) |
 | Human Factors and Ergonomics | No exam. Sources for each topic are in [human-factors.txt](industrial/human-factors.txt) |
 
+Software is the seventh major. NCEES has no software exam. The specializations follow areas of the [Computer Science Curricula 2023](https://csed.acm.org/wp-content/uploads/2025/11/CS2023-Report.htm), checked against textbooks, courses and professional lists.
+
+| Software specialization | Source |
+|---|---|
+| AI and Machine Learning | No exam. Sources for each topic are in [ai-ml.txt](software/ai-ml.txt) |
+| Cybersecurity | No exam. Sources for each topic are in [cybersecurity.txt](software/cybersecurity.txt) |
+
 Without an exam, the coverage script cannot be used. Instead, leave out `url` and `alsoOnExam`'s topics in the data, and give each topic its sources. The app then shows "About the sources" in place of "Also on this exam", and a test checks that two publishers name each topic.
 
 ## 2. Sort every item

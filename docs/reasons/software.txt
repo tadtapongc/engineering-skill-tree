@@ -1,0 +1,101 @@
+linmodels: the main topic introduces regression, classification and gradient descent
+traindata: the main topic introduces preparing data and splitting it
+infotheory: every measure is an average over chances
+modelsel: penalty strength is the first setting to tune
+genclass: it is a second way to do the classification taught there
+svm: it starts from a linear boundary
+ensembles: bagging lowers variance and boosting lowers bias
+learntheory: it proves limits for the gap between training and test error
+dimred: it is unsupervised learning, which the main topic introduces
+mixem: each group is a probability model fitted by maximum likelihood
+recsys: the classic method factors the ratings table into a few hidden features
+backprop: each unit is a linear model followed by a bend
+dltrain: every optimizer uses these gradients | dropout and early stopping fight overfitting, judged on validation data
+scaletrain: it speeds up the same training loop | processors must share work and wait for each other
+cnn: they are deep networks trained with the same methods
+seqmodels: the repeated steps make gradients vanish or explode, so training methods matter
+wordembed: logistic regression both classifies text and trains word vectors
+attnnet: they are very deep networks | their input is a list of token vectors
+selfsup: a network trained on many images is the standard starting point
+detseg: detectors are built on convolution layers
+vision3d: networks for video and 3D shapes extend convolution
+genmodels: common image generators use convolution layers | they learn the probability of the data, as generative classifiers do | their training compares two probability distributions
+llmpretrain: modern language models are transformers
+vislang: image and text pairs are matched by contrastive learning | a transformer reads the words
+seqlabel: taggers classify each word from its vector | parsers use context-free grammars
+translation: an encoder reads the source text and a decoder writes the new one
+speech: sound arrives as a long sequence of short frames | current systems use attention between sound and text
+retrieval: the model writes the final answer from the documents found
+llmagents: instructions and tool calls steer a model that already predicts text
+heursearch: the main topic introduces search, heuristics and game trees
+satsolve: the main topic introduces constraint problems and logic
+infer: the main topic introduces logical reasoning
+ontology: categories and exceptions are written as logic
+autoplan: the main topic introduces logic, search and heuristics, which planners combine
+bayesnet: the main topic introduces probabilistic reasoning
+causal: the arrows of the network now mean cause and effect
+hmmfilter: the model is a Bayesian network repeated for each time step
+decnet: a decision network adds choices and utilities to a Bayesian network
+multiagent: each agent tries to raise its own expected utility
+bandits: the main topic introduces learning from rewards
+rlvalue: a bandit is the case with only one situation
+deeprl: the networks estimate the same values | the training is less stable than ordinary deep learning
+imitate: a learned reward is then used to train a policy
+llmtune: it starts from the pretrained model | human preferences become the reward
+pomdp: the belief is updated by filtering | the best policy is found over beliefs
+robmap: the position is hidden and tracked with Kalman or particle filters
+robmotion: the main topic introduces search with heuristics, here used on robot positions
+interpret: tree ensembles are too complex to read directly | saliency maps use the gradients of a network
+advrobust: the attack follows the gradient used in training
+fairness: the fairness measures compare error rates between groups
+aigov: unfair results are a main harm to measure | people must be able to question a decision
+mldeploy: the model must be chosen and tested first | the live system must prepare inputs the same way | the main topic teaches releases and servers
+mlmonitor: it watches a model that is already in use
+accessmodel: the main topic introduces access control
+cryptomath: it continues the study of integers, sets and proofs
+symcipher: the main topic introduces encryption | a cipher is secure when guessing gives almost no advantage
+hashmac: several tags are built from block ciphers, and encryption needs a tag to be safe
+pubkey: security rests on factoring and discrete logarithms | the agreed key is then used in a fast cipher
+signature: the maker uses a private key and others check with the public key | the hash of the message is what gets signed
+pki: a certificate is a signed statement about a key
+secchannel: the two sides check certificates before they trust the keys
+cryptanalysis: attacks on factoring set safe key sizes | birthday attacks set safe hash lengths
+pqcrypto: it replaces today's key exchange and signatures | many new schemes use grids of points called lattices
+cryptoproto: proofs of knowledge are closely related to signature schemes
+blockchain: each payment is signed and each block holds the hash of the one before
+userauth: passwords are stored as salted hashes, and login codes use message tags
+identity: a trusted service checks the person once | roles decide what each account may do
+memattack: the main topic introduces common software weaknesses | you need to know how a process uses its stack and heap
+memdefense: each defense blocks one step of an attack
+isolation: each part gets only the rights it needs | processes and virtual memory make the walls
+vulnfind: many of the bugs found are memory errors | it extends ordinary software tests
+formalsec: symbolic execution already treats program paths as formulas | what a checker can decide has limits
+reveng: you must already read assembly code and the stack
+malware: hostile programs come without source code and hide what they do
+hwsec: a side channel is another way to find a key | Spectre and similar attacks use caches and guessed instructions
+websec: the main topic introduces injection and login weaknesses
+mobilesec: each app runs in its own sandbox
+netattack: the main topic introduces secure connections and port scanning
+ddos: many floods use faked addresses
+wifisec: nearby attackers can fake packets and access points | the joining handshake proves the key with message tags
+netdefense: each layer is placed to stop a known attack
+attackers: threat modeling in the main topic asks who might attack
+secmonitor: traffic alarms look for known network attacks | alerts are matched to known tactics
+pentest: websites are a common way in | programs with memory bugs can be taken over | the network must be mapped and entered
+forensics: files and memory are read as the system stored them | evidence must follow legal rules
+incident: it starts when monitoring raises an alarm | the cause is found from the evidence
+secrisk: threats and weaknesses from the main topic are what you rate
+sececon: it asks who pays for the risks you have listed
+secgov: policies and controls are chosen from the risk decisions
+continuity: the impact on the business sets what to restore first
+cyberlaw: the main topic introduces contracts, liability and legal duties
+privacyeng: privacy laws set the requirements | differential privacy adds measured random noise to results
+anonym: messages pass through several relays, each with its own encrypted channel
+socialeng: a tricked person hands over the logins and access that the main topic protects | security screens need the same tests as other screens
+physsec: doors and zones need the same rules about who may enter
+dbsec: views and roles apply access rules inside a database
+secassure: the main topic introduces the single practices | they are placed in the stages of a development process
+secsupply: packages and builds are signed | the automatic build is a main target
+cloudsec: most cloud access is decided by accounts and roles | customers share machines that must stay separate
+iotsec: many devices cannot be updated, so the network around them must protect them
+aisec: it applies threat modeling to a new kind of software | attacks target the data, the training and the model

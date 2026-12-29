@@ -25,6 +25,8 @@ import operationsResearch from "./study/operations-research.ts";
 import qualityReliability from "./study/quality-reliability.ts";
 import supplyChain from "./study/supply-chain.ts";
 import humanFactorsErgo from "./study/human-factors.ts";
+import aiMl from "./study/ai-ml.ts";
+import cybersecurity from "./study/cybersecurity.ts";
 
 /**
  * What to learn in each topic. A thing is listed only when the exam list, a textbook or a university course names it,
@@ -39,5 +41,5 @@ export interface Study {
 }
 
 export const STUDY: Record<string, Study> = {
-  ...foundation, ...mechanical, ...ece, ...software, ...civil, ...environmental, ...chemical, ...industrial, ...water, ...transportation, ...constructionPe, ...geotechnical, ...structuralPe, ...hvacPe, ...machinePe, ...thermalPe, ...powerPe, ...eccPe, ...computerPe, ...controlPe, ...bioprocessEng, ...airQuality, ...siteRemediation, ...operationsResearch, ...qualityReliability, ...supplyChain, ...humanFactorsErgo,
+  ...foundation, ...mechanical, ...ece, ...software, ...civil, ...environmental, ...chemical, ...industrial, ...water, ...transportation, ...constructionPe, ...geotechnical, ...structuralPe, ...hvacPe, ...machinePe, ...thermalPe, ...powerPe, ...eccPe, ...computerPe, ...controlPe, ...bioprocessEng, ...airQuality, ...siteRemediation, ...operationsResearch, ...qualityReliability, ...supplyChain, ...humanFactorsErgo, ...aiMl, ...cybersecurity,
 };
