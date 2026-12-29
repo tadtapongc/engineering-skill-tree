@@ -14,7 +14,7 @@ export default {
       ["Separation of duties", "two people are needed for a risky action", "cissp 3.1 Segregation of Duties"],
       ["Defense in depth", "several layers, so one failure is not the end", "cs2023 SEC-Foundations 5 defense in depth"],
       ["Fail-safe defaults", "when unsure, say no", "cs2023 SEC-Foundations 5 fail-safe defaults"],
-      ["Trusted computing base", "the small part that everything depends on", "csslp 4.3 Trusted Computing Base"],
+      ["Trusted computing base", "all the parts that must work correctly to keep the system safe", "csslp 4.3 Trusted Computing Base"],
     ],
     goals: [
       "write the roles and rights for a small clinic",
@@ -28,9 +28,9 @@ export default {
       ["Modular arithmetic", "counting that starts again, like a clock", "cs2023 SEC-Crypto 2 modular arithmetic"],
       ["Euclidean algorithm", "a fast way to find a common divisor and an inverse", "cs2023 SEC-Crypto 2 Euclidean algorithm"],
       ["Euler's theorem", "the rule that makes RSA work", "camcrypt Euler's theorem"],
-      ["Chinese remainder theorem", "joining answers from two smaller sums", "camcrypt Chinese remainder theorem"],
+      ["Chinese remainder theorem", "joining the remainders from smaller divisions into one answer", "camcrypt Chinese remainder theorem"],
       ["Primality tests", "checking fast whether a huge number is prime", "csec 4.1 Primality testing"],
-      ["Finite fields", "small number systems in which you can also divide", "stallcns 5 Finite Fields"],
+      ["Finite fields", "number systems with a limited number of members, where you can also divide", "stallcns 5 Finite Fields"],
       ["Cyclic groups", "all members come from repeating one", "camcrypt cyclic groups"],
       ["Factoring problem", "splitting a product of two large primes", "csec 4.1 factoring large integers"],
       ["Discrete logarithm problem", "finding the power that was used", "camcrypt Discrete logarithm problem"],
@@ -65,13 +65,13 @@ export default {
     what: "Hidden data can still be changed on the way. Hashes and tags make every change visible.",
     learn: [
       ["Cryptographic hash function", "a short fingerprint that cannot be turned back", "cs161 7 Cryptographic Hashes"],
-      ["Collision resistance", "nobody can find two inputs with one fingerprint", "camcrypt collision resistance"],
+      ["Collision resistance", "finding two inputs with one fingerprint is practically impossible", "camcrypt collision resistance"],
       ["SHA family", "the standard hash functions in use", "camcrypt SHA standards"],
       ["Birthday paradox", "why matches appear sooner than you expect", "cs2023 SEC-Crypto 13 birthday attacks"],
       ["Message authentication code", "a tag that only holders of the key can make", "cs161 8 Message Authentication Codes (MACs)"],
       ["HMAC", "a tag built from a hash function", "camcrypt HMAC"],
       ["Authenticated encryption", "hiding and protecting in one step, as in GCM", "boneh 9 Authenticated encryption"],
-      ["Padding oracle", "a small error message that gives the text away", "camcrypt padding oracle example"],
+      ["Padding oracle", "small differences in error answers that let an attacker decrypt step by step", "camcrypt padding oracle example"],
       ["Hash trees", "checking one part of a large file", "csec 4.1 Hash trees"],
     ],
     goals: [
@@ -104,11 +104,11 @@ export default {
     learn: [
       ["Signing and checking", "private key to sign, public key to check", "cs161 12 Digital Signatures"],
       ["Nonrepudiation", "the signer cannot say it was somebody else", "cissp 1.2 nonrepudiation"],
-      ["Forgery", "what an attacker must not be able to do", "camcrypt existential unforgeability"],
+      ["Forgery", "making a valid signature without the signer's key", "camcrypt existential unforgeability"],
       ["Sign the hash", "a short fingerprint is signed instead of the message", "csec 4.1 Digital signatures"],
-      ["RSA signatures", "the RSA sum used in the other direction", "camcrypt RSA signatures"],
+      ["RSA signatures", "the private key signs a number, and the public key checks it", "camcrypt RSA signatures"],
       ["DSA and elliptic curve signatures", "signatures based on discrete logarithms", "camcrypt DSA"],
-      ["Reused random number", "one mistake that gives away the private key", "camcrypt PS3 hack"],
+      ["Reused random number", "a mistake in DSA that gives away the private key", "camcrypt PS3 hack"],
       ["Hash-based signatures", "signatures that need only hash functions", "boneh 14 Fast signatures from one-way functions"],
     ],
     goals: [
@@ -124,7 +124,7 @@ export default {
       ["Certificate authority", "the organization that checks and signs", "oorschot 8 Public-Key Certificate Management and Use Cases"],
       ["Chain of trust", "from your site up to a root that the browser knows", "cissp 3.6 Public key infrastructure (PKI)"],
       ["Revocation", "cancelling a certificate before it ends", "ccsp 2.6 issuing and revocation of certificates"],
-      ["Automatic certificates", "short-lived ones that renew themselves", "mitsec LEC 16 Let's Encrypt"],
+      ["Automatic certificates", "software that gets and renews short-lived ones for you", "mitsec LEC 16 Let's Encrypt"],
       ["Certificate transparency", "public lists that expose a false certificate", "csec 4.1 Certificate transparency"],
       ["Key life cycle", "making, storing, replacing and destroying keys", "cissp 3.6 Cryptographic life cycle"],
       ["Hardware security module", "a device that uses keys but never gives them out", "camcrypt hardware-security modules"],
@@ -141,7 +141,7 @@ export default {
     learn: [
       ["Handshake", "agreeing on methods, keys and identity", "cs161 31 TLS"],
       ["Authenticated key exchange", "knowing who is on the other side of the secret", "boneh 21 Authenticated key exchange"],
-      ["Forward secrecy", "old messages stay safe if a key leaks later", "mitsec LEC 15 TLS 1.3"],
+      ["Forward secrecy", "old messages stay safe if the long-term key leaks later", "mitsec LEC 15 TLS 1.3"],
       ["Replay attack", "sending an old valid message again", "oorschot 4 Authentication Protocols and Key Establishment"],
       ["Downgrade attack", "forcing both sides to use an old weak method", "csec 4.1 Downgrade attacks"],
       ["HTTPS mistakes", "mixed pages and ignored warnings", "cs155 Lecture 12 HTTPS: Goals and Pitfalls"],
@@ -180,7 +180,7 @@ export default {
     what: "A large quantum computer would break the public keys used today. Data stolen now could be opened then, so the change starts early.",
     learn: [
       ["Quantum threat", "which methods fall, and which only need longer keys", "cs2023 SEC-Crypto 14 Post Quantum/Quantum resistant cryptography"],
-      ["Store now, decrypt later", "why waiting is a risk", "stallcns 14 Lightweight Cryptography and Post-Quantum Cryptography"],
+      ["Store now, decrypt later", "recording secret data today to open it with a future computer", "stallcns 14 Lightweight Cryptography and Post-Quantum Cryptography"],
       ["Lattice problems", "finding a near point in a grid with many dimensions", "csec 4.1 lattices and hard lattice problems"],
       ["Learning with errors", "equations with small errors that hide the secret", "boneh 17 Post-quantum cryptography from lattices"],
       ["Other families", "schemes from codes and from hashes", "stallcns 14 Lightweight Cryptography and Post-Quantum Cryptography"],
@@ -201,14 +201,14 @@ export default {
       ["Challenge and response", "proving you have a secret by answering a new question", "cs2023 SEC-Crypto 12 challenge-response authentication"],
       ["Zero-knowledge proof", "convincing someone without teaching them anything else", "boneh 20 Proving properties in zero-knowledge"],
       ["Sigma protocols", "simple three-step proofs of knowledge", "boneh 19 Identification and signatures from sigma protocols"],
-      ["Threshold cryptography", "a group must work together to use a key", "boneh 22 Threshold cryptography"],
+      ["Threshold cryptography", "an agreed number of people must work together to use a key", "boneh 22 Threshold cryptography"],
       ["Oblivious transfer", "getting one item while the sender cannot see which", "cs2023 SEC-Crypto 12 oblivious transfer"],
       ["Secure multiparty computation", "a shared result from inputs that stay secret", "boneh 23 Secure multi-party computation"],
       ["Homomorphic encryption", "calculating on data that stays encrypted", "csec 4.1 homomorphic encryption"],
     ],
     goals: [
       "play a zero-knowledge proof with cards",
-      "share a secret so that any two of three people can open it",
+      "explain when a group should share control of a key",
       "choose a method for comparing two salaries in private",
     ],
   },
@@ -216,7 +216,6 @@ export default {
     what: "Strangers can keep one list of payments without a boss. It works, but it is slow and costly, so it does not fit every problem.",
     learn: [
       ["Chain of blocks", "each block holds the hash of the one before", "camcrypt block chains"],
-      ["Merkle tree", "a short proof that a payment is in a block", "camcrypt Merkle tree"],
       ["Transactions and wallets", "signed payments, and the keys that allow them", "cs161 16 Bitcoin"],
       ["Double spending", "using the same coin twice", "oorschot 13 Bitcoin, Blockchains and Ethereum"],
       ["Mining", "spending work to add a block", "oorschot 13 Bitcoin, Blockchains and Ethereum"],
@@ -226,7 +225,7 @@ export default {
     ],
     goals: [
       "link three small blocks by hand",
-      "explain what an attacker with most of the computing power can do",
+      "explain why changing an old block takes huge work",
       "decide whether a normal database would be better",
     ],
   },
@@ -239,7 +238,7 @@ export default {
       ["One-time codes", "a new number for each login", "csec 4.1 One-time passwords"],
       ["Multifactor authentication", "two different kinds of proof together", "cissp 5.2 multi-factor authentication"],
       ["Passkeys", "a key in your device that a false site cannot use", "mitsec LEC 17 passkeys"],
-      ["Biometrics", "fingerprints and faces, which cannot be changed", "anderson 17 Biometrics"],
+      ["Biometrics", "fingerprints and faces, which you cannot replace after a theft", "anderson 17 Biometrics"],
       ["False accepts and false rejects", "two errors that you must balance", "csec 4.6 accuracy/FAR/FRR"],
       ["Session management", "staying logged in without giving the login away", "cissp 5.2 Session management"],
       ["Account recovery", "the way back in, which attackers also try", "oorschot 3 User Authentication"],
@@ -273,6 +272,7 @@ export default {
   memattack: {
     what: "Some languages let a program write outside its own space. An attacker can use that to run their own code.",
     learn: [
+      ["x86 assembly and the call stack", "how machine code keeps local values and return addresses", "cs161 2 x86 Assembly and Call Stack"],
       ["Buffer overflow", "writing past the end of an array", "cs2023 SEC-Coding 6 Buffer overflows"],
       ["Stack smashing", "changing where a function returns to", "cs2023 SEC-Coding 6 stack smashing"],
       ["Shellcode", "small machine code that the attacker brings", "pma 19 Shellcode Analysis"],
@@ -281,7 +281,7 @@ export default {
       ["Use after free", "using memory that was already given back", "cs155 Lecture 2 Use after free"],
       ["Reading too far", "leaking secrets, as in Heartbleed", "iitss Week 3 buffer overread"],
       ["Format string bug", "user text that is used as printing instructions", "cs161 3 Memory Safety Vulnerabilities"],
-      ["Privilege escalation", "going from a normal user to full control", "oorschot 6 Software Security - Exploits and Privilege Escalation"],
+      ["Privilege escalation", "getting more rights than you were given", "oorschot 6 Software Security - Exploits and Privilege Escalation"],
     ],
     goals: [
       "draw the stack before and after an overflow",
@@ -300,7 +300,7 @@ export default {
       ["Bounds checking", "testing every access to an array", "mitsec LEC 10 bounds checking"],
       ["Memory tags", "hardware marks that must match", "cs155 Lecture 3 ARM Memory Tagging Extension"],
       ["Memory-safe languages", "languages, such as Rust or Java, that stop these bugs", "cs2023 SEC-Coding 5 type-safe languages"],
-      ["Compiler warnings and options", "protection you can switch on", "csslp 5.6 Compiler switches"],
+      ["Compiler warnings and options", "warnings about risky code, and settings that add protection", "csslp 5.6 Compiler switches"],
     ],
     goals: [
       "say which attack step each defense blocks",
@@ -330,7 +330,7 @@ export default {
     what: "Reading all code by hand is too slow. Tools can try millions of inputs or follow every path.",
     learn: [
       ["Fuzzing", "random and changed inputs until something breaks", "csslp 6.2 Fuzzing (e.g., generated, mutated)"],
-      ["Coverage-guided fuzzing", "keeping inputs that reach new code", "cissp 6.2 Coverage analysis"],
+      ["Coverage-guided fuzzing", "keeping inputs that reach new code", "cs155 Lecture 4 Real world fuzzing"],
       ["Static analysis", "checking code without running it", "csslp 5.2 Static application security testing (SAST)"],
       ["Dynamic analysis", "watching a running program", "csslp 6.2 dynamic application security testing (DAST)"],
       ["Symbolic execution", "treating inputs as unknowns and solving for each path", "mitsec LEC 11 Symbolic execution"],
@@ -349,7 +349,7 @@ export default {
   formalsec: {
     what: "Tests show that bugs exist, never that none are left. A proof covers every case, but only inside its model.",
     learn: [
-      ["Security property", "a clear sentence about what must never happen", "cybok Formal Methods for Security"],
+      ["Security property", "a precise sentence about what must always or never happen", "cybok Formal Methods for Security"],
       ["Attacker model", "exactly what the attacker can do", "cybok Formal Methods for Security"],
       ["Noninterference", "secret inputs never change public outputs", "cs2023 SEC-Coding 8 Principles of noninterference"],
       ["Information flow", "following where a secret can go", "cs2023 SEC-Coding 9 Preventing information flow attacks"],
@@ -407,7 +407,7 @@ export default {
   hwsec: {
     what: "A perfect cipher can still leak its key through time or power. Hardware can also protect secrets that software cannot.",
     learn: [
-      ["Timing attack", "a key found from how long a sum takes", "csec 4.1 Timing attacks"],
+      ["Timing attack", "a secret found from how long an operation takes", "csec 4.1 Timing attacks"],
       ["Power analysis", "a key found from the power used", "csec 4.1 Power-consumption attacks"],
       ["Cache attack", "learning from what another program leaves in the cache", "iitss Week 7 Micro-architectural Attacks"],
       ["Speculative execution attacks", "work done too early leaves traces, as in Spectre", "cs155 Lecture 7 Spectre Attacks: Exploiting Speculative Execution"],
@@ -420,7 +420,7 @@ export default {
       ["Physically unclonable function", "a fingerprint of the chip itself", "cissp 1.11 physically unclonable function"],
     ],
     goals: [
-      "find a password by measuring the time of a check",
+      "find a test password by timing a check in your own code",
       "rewrite a comparison so that its time is constant",
       "explain why closing Spectre costs speed",
     ],
@@ -431,7 +431,7 @@ export default {
       ["Same-origin policy", "one site cannot read another site's pages", "cs161 19 Same-Origin Policy"],
       ["Cookies", "small notes that keep you logged in", "cs161 20 Cookies and Session Management"],
       ["Cross-site scripting", "an attacker's code runs in a page you trust", "cs161 22 Cross-Site Scripting (XSS)"],
-      ["Cross-site request forgery", "another page sends a request in your name", "cs161 21 Cross-Site Request Forgery (CSRF)"],
+      ["Cross-site request forgery", "another page sends a request in your name, unless a secret token is needed", "cs161 21 Cross-Site Request Forgery (CSRF)"],
       ["Clickjacking", "a hidden button under a harmless one", "cs161 23 UI Attacks"],
       ["Content security policy", "a list of allowed code sources", "cs155 Lecture 8 Content Security Policies"],
       ["Cleaning output", "user text is shown, never run", "csslp 5.1 Output sanitization"],
@@ -474,13 +474,13 @@ export default {
       ["TCP hijacking", "joining or cutting a running connection", "cs161 30 TCP and UDP"],
       ["DNS cache poisoning", "a false address stored for a name", "gtnet DNS cache poisoning"],
       ["DNSSEC", "signed answers for names", "cs161 33 DNSSEC"],
-      ["BGP hijacking", "pulling traffic to the wrong country", "cs161 29 BGP"],
+      ["BGP hijacking", "false route announcements that pull traffic through another network", "cs161 29 BGP"],
       ["Mapping a network", "finding machines and systems before an attack", "iitfor Finger printing"],
     ],
     goals: [
       "see a password in unencrypted test traffic",
       "explain a false DNS answer step by step",
-      "match each attack with a protection",
+      "explain how DNSSEC protects the answer for a name",
     ],
   },
   ddos: {
@@ -490,7 +490,7 @@ export default {
       ["SYN flood", "half-open connections that fill a table", "cs161 34 Denial-of-Service (DoS)"],
       ["Amplification", "small false questions that cause large answers", "cs155 Lecture 16 DDoS amplification"],
       ["Attacks on the application", "few requests that each cost much work", "stallcs Denial-of-Service Attacs"],
-      ["Filtering false senders", "networks that drop impossible addresses", "cs155 Lecture 16 IP Traceback"],
+      ["Filtering false senders", "networks that drop packets with impossible sender addresses", "cs155 Lecture 16 The real cause of large DDoS - IP Spoofing"],
       ["Rate limits", "a limit for each user or address", "cs155 Lecture 16 Network Defenses"],
       ["Spreading the load", "many places that share the traffic", "cissp 4.1 Content distribution networks (CDN)"],
       ["Spare capacity and plans", "room to grow and people to call", "cissp 7.10 System resilience, high availability"],
@@ -586,7 +586,6 @@ export default {
       ["Permission and scope", "what you may touch, in writing", "csec 4.8 Ethical penetration testing versus unethical hacking"],
       ["Known and unknown environment tests", "with or without inside knowledge", "csslp 6.1 known environment testing, unknown environment testing"],
       ["Collecting public facts", "names, addresses and systems found openly", "iiteh Week 4 Information gathering"],
-      ["Scanning for weaknesses", "tools that list likely holes", "iiteh Week 5 Vulnerability scanning"],
       ["Exploiting a hole", "proving that it can be used, for example with Metasploit", "iiteh Week 11 Metasploit framework"],
       ["After the first entry", "more rights and more machines", "iiteh Week 5 privilege escalation"],
       ["Password cracking", "testing how strong the logins are", "iiteh Week 5 password cracking"],
@@ -610,7 +609,7 @@ export default {
       ["System traces", "browser history, logs and the registry", "csec 4.1 Browser history"],
       ["Timeline", "putting events in order", "csec 4.1 Timeline analysis"],
       ["Network evidence", "recorded traffic and device logs", "iitfor Week 6 Network Forensics"],
-      ["Mobile forensics", "phones, which are locked and always change", "cs2023 SEC-Forensics 3 mobile device forensics"],
+      ["Mobile forensics", "phones, which are often locked and whose data changes quickly", "cs2023 SEC-Forensics 3 mobile device forensics"],
       ["Hiding traces", "how people try to defeat an investigation", "cs2023 SEC-Forensics 4 Attacks on forensics"],
       ["Expert report", "clear words for people who are not technical", "cs2023 SEC-Forensics 7 serving as an expert witness"],
     ],
@@ -813,7 +812,7 @@ export default {
     ],
   },
   dbsec: {
-    what: "Most stolen data comes from databases. Even an allowed question can give a secret away.",
+    what: "Databases hold data that thieves want. Even an allowed question can give a secret away.",
     learn: [
       ["Permissions in a database", "who may read or change which table", "csslp 4.3 privilege management"],
       ["Views for security", "showing only some rows and columns", "csslp 4.3 Database security (e.g., encryption, triggers, views"],
@@ -840,7 +839,7 @@ export default {
       ["Tracing security needs", "from each need to its test", "csslp 3.7 Develop security requirement traceability matrix"],
       ["Maturity models", "comparing how well teams work, such as SAMM", "cissp 8.1 Maturity models"],
       ["Security checks in the pipeline", "automatic tests at each change (DevSecOps)", "csslp 7.3 DevSecOps"],
-      ["Assurance evidence", "reasons to believe a claim about safety", "anderson 28 Assurance and Sustainability"],
+      ["Assurance evidence", "reasons to believe that a product is secure", "anderson 28 Assurance and Sustainability"],
       ["Product certification", "outside tests, such as the Common Criteria", "ccsp 1.5 Common Criteria (CC)"],
       ["End of support", "updates for years, then a safe end", "csslp 2.6 End of Life (EOL) policies"],
     ],
@@ -870,7 +869,7 @@ export default {
     ],
   },
   cloudsec: {
-    what: "The provider protects the building and the machines, but your settings are your job. Most cloud leaks are simple mistakes.",
+    what: "The provider protects the building and the machines, but your settings are your job. Many cloud leaks are simple mistakes.",
     learn: [
       ["Shared responsibility", "who protects what in each service type", "cissp 3.1 Shared responsibility"],
       ["Service types", "renting machines, a platform or a finished program", "ccsp 1.4 Software as a Service (SaaS), Infrastructure as a Service (IaaS), Platform as a Service (PaaS)"],
@@ -893,7 +892,7 @@ export default {
     what: "Here an attack can move real things. The devices live for decades and often cannot be repaired from afar.",
     learn: [
       ["Safety before secrecy", "a safe process matters more than hidden data", "cybok Cyber Physical Systems"],
-      ["Industrial control systems", "old protocols with no login", "cissp 3.5 Industrial Control Systems (ICS)"],
+      ["Industrial control systems", "machines run by old protocols that often have no login", "cissp 3.5 Industrial Control Systems (ICS)"],
       ["Attacks on sensors", "false readings lead to wrong actions", "cybok Cyber Physical Systems"],
       ["Weak small devices", "little memory, fixed passwords and no updates", "stallcns 23 Internet of Things (IoT) Security"],
       ["Lightweight cryptography", "ciphers for tiny chips", "stallcns 14 Lightweight Cryptography"],
@@ -909,7 +908,7 @@ export default {
     ],
   },
   aisec: {
-    what: "An AI system treats data almost like instructions. This opens doors that normal software does not have.",
+    what: "A language model can take the text it reads for instructions. Other models can be fooled by changed inputs or bad training data.",
     learn: [
       ["Prompt injection", "hidden orders in a text that the model reads", "cs155 Lecture 18 Prompt Injections"],
       ["Injection through pictures", "orders in an image or a sound", "cs155 Lecture 18 Multi-modal prompt injection"],

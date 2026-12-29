@@ -1,4 +1,4 @@
-linmodels: the main topic introduces regression, classification and gradient descent
+linmodels: the main topic introduces classification and gradient descent
 traindata: the main topic introduces preparing data and splitting it
 infotheory: every measure is an average over chances
 modelsel: penalty strength is the first setting to tune
@@ -65,7 +65,7 @@ cryptoproto: proofs of knowledge are closely related to signature schemes
 blockchain: each payment is signed and each block holds the hash of the one before
 userauth: passwords are stored as salted hashes, and login codes use message tags
 identity: a trusted service checks the person once | roles decide what each account may do
-memattack: the main topic introduces common software weaknesses | you need to know how a process uses its stack and heap
+memattack: the main topic introduces common software weaknesses | you need to know how a process gets and uses memory
 memdefense: each defense blocks one step of an attack
 isolation: each part gets only the rights it needs | processes and virtual memory make the walls
 vulnfind: many of the bugs found are memory errors | it extends ordinary software tests

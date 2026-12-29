@@ -184,7 +184,7 @@ export default {
     ],
     goals: [
       "draw a small network and place its protections",
-      "explain how a private key and a public key work together",
+      "explain what a secure connection hides and what it proves",
       "list the first steps after a system has been attacked",
     ],
   },

@@ -972,7 +972,7 @@ A topic with no link inside its small tree can be on any row, so its row has no 
 ### AI and Machine Learning
 
 **Regularized Linear Models**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: Probabilistic Machine Learning: An Introduction (Murphy), chapters 10 to 11; Artificial Intelligence: A Modern Approach (Russell and Norvig), section 19.6; Stanford CS229 Machine Learning, lectures 2 to 3; An Introduction to Statistical Learning (James, Witten, Hastie and Tibshirani), chapters 4, 6; Dive into Deep Learning, chapters 2 to 3; Introduction to Machine Learning (IIT Madras), weeks 2 to 3; Machine Learning course (EPFL); Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), AI-ML items 10, 18 to 19.
-- After ***Machine Learning***: the main topic introduces regression, classification and gradient descent.
+- After ***Machine Learning***: the main topic introduces classification and gradient descent.
 
 **Dimensionality Reduction**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: Probabilistic Machine Learning: An Introduction (Murphy), chapter 20; Stanford CS229 Machine Learning, lectures 14 to 15; An Introduction to Statistical Learning (James, Witten, Hastie and Tibshirani), chapter 12; Deep Learning (IIT Madras), weeks 5 to 6; Machine Learning course (EPFL); Deep Learning (Goodfellow, Bengio and Courville), chapter 14; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), AI-ML item 22.
 - After ***Machine Learning***: it is unsupervised learning, which the main topic introduces.
@@ -1134,10 +1134,10 @@ A topic with no link inside its small tree can be on any row, so its row has no 
 **Information Retrieval and Augmented Generation**, row 7. Must be outside Pretraining Large Language Models (row 6). Source: Speech and Language Processing, 3rd edition draft (Jurafsky and Martin), chapter 11; Artificial Intelligence: A Modern Approach (Russell and Norvig), section 23.6; LLM Bootcamp (Full Stack Deep Learning), talk on augmented language models; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), AI-NLP item 8.
 - After **Pretraining Large Language Models**: the model writes the final answer from the documents found.
 
-**Prompting, Tool Use and Language Agents**, row 7. Must be outside Pretraining Large Language Models (row 6). Source: Machine Learning in Production course (Carnegie Mellon University); LLM Bootcamp (Full Stack Deep Learning), talk on prompt engineering, talk on agents.
+**Prompting, Tool Use and Language Agents**, row 7. Must be outside Pretraining Large Language Models (row 6). Source: Stanford CS224N Natural Language Processing with Deep Learning, week 5; LLM Bootcamp (Full Stack Deep Learning), talk on prompt engineering, talk on agents; Machine Learning in Production course (Carnegie Mellon University).
 - After **Pretraining Large Language Models**: instructions and tool calls steer a model that already predicts text.
 
-**Fine-Tuning and Aligning Language Models**, row 7. Must be outside Pretraining Large Language Models (row 6). Source: Speech and Language Processing, 3rd edition draft (Jurafsky and Martin), chapter 8; Dive into Deep Learning, sections 19.6, 15.8; MIT 6.S191 Introduction to Deep Learning, lab 3; Machine Learning in Production course (Carnegie Mellon University).
+**Fine-Tuning and Aligning Language Models**, row 7. Must be outside Pretraining Large Language Models (row 6). Source: Speech and Language Processing, 3rd edition draft (Jurafsky and Martin), chapter 8; Dive into Deep Learning, sections 19.6, 15.8; MIT 6.S191 Introduction to Deep Learning, lab 3; Stanford CS224N Natural Language Processing with Deep Learning, weeks 4 to 5.
 - After **Pretraining Large Language Models**: it starts from the pretrained model.
 - After **Learning from Demonstrations and Feedback**: human preferences become the reward.
 
@@ -1160,7 +1160,7 @@ A topic with no link inside its small tree can be on any row, so its row has no 
 
 **Memory Corruption Attacks**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SEC-Coding item 6; Berkeley CS 161 Computer Security textbook, chapters 2 to 3; Computer Security and the Internet, 2nd edition (van Oorschot), chapter 6; Stanford CS155 Computer and Network Security, lecture 2; Computer Security: Principles and Practice, 5th edition (Stallings and Brown), chapter 10; Secure Systems Engineering (IIT Madras), weeks 1, 3; Cyber Security Body of Knowledge (CyBOK), Software Security.
 - After ***Software Security***: the main topic introduces common software weaknesses.
-- After ***Operating Systems***: you need to know how a process uses its stack and heap.
+- After ***Operating Systems***: you need to know how a process gets and uses memory.
 
 **Cybersecurity Risk Management**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: CISSP exam outline (ISC2), item 1.9; Cybersecurity Framework 2.0 (NIST), categories GV.RM, ID.RA; Cyber Security Body of Knowledge (CyBOK), Risk Management & Governance; Cybersecurity Curricula 2017 (ACM and others), section 4.7; Computer Security: Principles and Practice, 5th edition (Stallings and Brown), chapter 14; CS 6035 Introduction to Information Security (Georgia Tech); Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SEC-Governance item 5.
 - After ***Software Security***: threats and weaknesses from the main topic are what you rate.
