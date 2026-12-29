@@ -79,6 +79,7 @@ Software is the seventh major. NCEES has no software exam. The specializations f
 | Data Engineering | No exam. Sources for each topic are in [data-engineering.txt](software/data-engineering.txt) |
 | Games and Computer Graphics | No exam. Sources for each topic are in [games-graphics.txt](software/games-graphics.txt) |
 | Cloud and Distributed Systems | No exam. Sources for each topic are in [cloud-distributed.txt](software/cloud-distributed.txt) |
+| Web and Mobile Development | No exam. Sources for each topic are in [web-mobile.txt](software/web-mobile.txt) |
 
 Without an exam, the coverage script cannot be used. Instead, leave out `url` and `alsoOnExam`'s topics in the data, and give each topic its sources. The app then shows "About the sources" in place of "Also on this exam", and a test checks that two publishers name each topic.
 

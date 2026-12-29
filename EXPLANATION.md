@@ -1,6 +1,6 @@
 # Why each topic is where it is
 
-This covers all 926 topics and all 1513 links: 252 topics and 400 links in the main tree, and 674 topics and 1113 links in the specializations.
+This covers all 998 topics and all 1641 links: 252 topics and 400 links in the main tree, and 746 topics and 1241 links in the specializations.
 
 ## How to read a position
 
@@ -1927,6 +1927,281 @@ A topic with no link inside its small tree can be on any row, so its row has no 
 
 **On-Call Work and Postmortems**, row 9. Must be outside Service Level Objectives and Alerting (row 8). Source: Site Reliability Engineering (Google), chapters 11 to 15; The Site Reliability Workbook (Google), chapters 8 to 10; AWS Well-Architected Framework (Amazon), operations groups 10 to 11; AWS DevOps Engineer Professional exam guide (Amazon), task 5.3.
 - After **Service Level Objectives and Alerting**: alerts decide when a person is called.
+
+
+### Web and Mobile Development
+
+**How the Web Works**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: MDN Curriculum (Mozilla), web standards; MDN Web Docs (Mozilla), web standards; Modern Application Development I (IIT Madras), week 1; Stanford CS142 Web Applications, URLs; High Performance Browser Networking (Grigorik), chapter 9; Harvard CS50 Web Programming, lecture 3; Full Stack Open (University of Helsinki), part 0.
+- After ***Computer Networks***: web pages travel over the internet with an application protocol.
+
+**HTML and Page Structure**, row 2. Must be outside How the Web Works (row 1). Source: IT Specialist HTML and CSS exam objectives (Certiport), objectives 1, 3; web.dev courses and articles (Google), HTML: semantic HTML; MDN Curriculum (Mozilla), semantic HTML; Stanford CS142 Web Applications, HTML; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SPD-Web item 1; Modern Application Development I (IIT Madras), week 2.
+- After **How the Web Works**: a page is the usual answer to a web request.
+
+**The JavaScript Language**, row 2. It needs only the main tree, but must come before the topics that build on it. Source: IT Specialist JavaScript exam objectives (Certiport), objectives 1 to 3; Eloquent JavaScript, 4th edition (Haverbeke), chapters 1 to 6; The Modern JavaScript Tutorial (Kantor), language; web.dev courses and articles (Google), JavaScript; MDN Curriculum (Mozilla), JavaScript fundamentals; Stanford CS142 Web Applications, programming in JavaScript; Modern Application Development II (IIT Madras), week 1.
+- After ***Functions and Control Flow***: it adds its own rules to the usual conditions and loops.
+
+**HTTP Versions, Connections and Browser Caching**, row 2. Must be outside How the Web Works (row 1). Source: High Performance Browser Networking (Grigorik), chapters 2, 4, 9, 11 to 13; web.dev courses and articles (Google), performance: HTML; Web Almanac 2025 (HTTP Archive), chapter 15.
+- After **How the Web Works**: it looks inside the requests and responses of the web.
+
+**Swift and Kotlin**, row 2. It needs only the main tree, but must come before the topics that build on it. Source: Stanford CS193p Developing Apps for iOS, lectures 3, 7, 9; App Development with Swift Certified User exam objectives (Certiport), objective 2; App Development with Swift Associate exam objectives (Certiport), objective 3; Android Basics with Compose (Google), units 1 to 3; iOS Developer certificate (Meta), course 3; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SPD-Mobile item 1.
+- After ***Design Principles and Patterns***: both use classes, interfaces and shared behavior.
+
+**Mobile Platforms and Developer Tools**, row 2. It needs only the main tree, but must come before the topics that build on it. Source: Maryland CMSC 436 Programming Handheld Systems, platform overview; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SPD-Mobile items 1 to 2; SPD-Common item 1; App Development with Swift Certified User exam objectives (Certiport), objective 1; Android Basics with Compose (Google), unit 1.
+- After ***Operating Systems***: a phone system controls app processes, memory and files.
+
+**CSS and the Cascade**, row 3. Must be outside HTML and Page Structure (row 2). Source: IT Specialist HTML and CSS exam objectives (Certiport), objectives 2, 5; web.dev courses and articles (Google), CSS: cascade, box model, text and typography; MDN Curriculum (Mozilla), CSS fundamentals, CSS text styling; Stanford CS142 Web Applications, CSS.
+- After **HTML and Page Structure**: style rules select elements of the page.
+
+**The Document Tree and Browser Events**, row 3. Must be outside HTML and Page Structure (row 2). Source: IT Specialist JavaScript exam objectives (Certiport), objective 4; IT Specialist HTML5 Application Development exam objectives (Certiport), objective 5.3; Eloquent JavaScript, 4th edition (Haverbeke), chapters 14 to 15; The Modern JavaScript Tutorial (Kantor), document; Stanford CS142 Web Applications, DOM, events; Stanford CS193X Web Programming Fundamentals, lectures 8 to 11; Harvard CS50 Web Programming, lecture 5.
+- After **HTML and Page Structure**: the browser turns the page into a tree of objects.
+- After **The JavaScript Language**: the code that changes it is JavaScript.
+
+**Asynchronous JavaScript**, row 3. Must be outside The JavaScript Language (row 2). Source: Eloquent JavaScript, 4th edition (Haverbeke), chapter 11; The Modern JavaScript Tutorial (Kantor), promises; Stanford CS193X Web Programming Fundamentals, lectures 18, 21; MDN Web Docs (Mozilla), asynchronous JavaScript; Modern Application Development II (IIT Madras), week 2; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SPD-Mobile item 8.
+- After **The JavaScript Language**: it builds on functions passed to other functions.
+
+**TypeScript**, row 3. Must be outside The JavaScript Language (row 2). Source: Full Stack Open (University of Helsinki), part 9; React documentation (Meta), using TypeScript.
+- After **The JavaScript Language**: it is JavaScript with type descriptions added.
+
+**Packages, Modules and Build Tools**, row 3. Must be outside The JavaScript Language (row 2). Source: Eloquent JavaScript, 4th edition (Haverbeke), chapter 10; The Modern JavaScript Tutorial (Kantor), modules; Full Stack Open (University of Helsinki), part 7; MDN Web Docs (Mozilla), client-side tools; MDN Curriculum (Mozilla), other tooling; Front-End Developer certificate (Meta), course 2; web.dev courses and articles (Google), testing: static analysis.
+- After **The JavaScript Language**: the tools join, check and shorten JavaScript files.
+
+**Search Engine Optimization**, row 3. Must be outside HTML and Page Structure (row 2). Source: Google Search Central documentation; web.dev courses and articles (Google), HTML: metadata; Web Almanac 2025 (HTTP Archive), chapter 5; Front-End Developer certificate (Meta), course 4; IT Specialist HTML and CSS exam objectives (Certiport), objective 1.1.
+- After **HTML and Page Structure**: search engines read links, headings and page descriptions.
+
+**Declarative Mobile Interfaces**, row 3. Must be outside Swift and Kotlin (row 2). Source: Stanford CS193p Developing Apps for iOS, lectures 1 to 2, 5; App Development with Swift Associate exam objectives (Certiport), objective 4; App Development with Swift Certified User exam objectives (Certiport), objective 3; Android Basics with Compose (Google), units 1 to 3; iOS Developer certificate (Meta), course 5; App development tutorials (Apple), using stacks.
+- After **Swift and Kotlin**: the screen is written in Swift or Kotlin.
+- After **Mobile Platforms and Developer Tools**: it is built and previewed with the platform's tools.
+
+**Page Layout with Flexbox and Grid**, row 4. Must be outside CSS and the Cascade (row 3). Source: IT Specialist HTML5 Application Development exam objectives (Certiport), objective 4; IT Specialist HTML and CSS exam objectives (Certiport), objective 5.1; web.dev courses and articles (Google), CSS: flexbox, grid; MDN Curriculum (Mozilla), CSS layout; Stanford CS193X Web Programming Fundamentals, lectures 4 to 6.
+- After **CSS and the Cascade**: a layout arranges the boxes that style rules create.
+
+**Web Forms and Input Validation**, row 4. Must be outside The Document Tree and Browser Events (row 3). Source: IT Specialist HTML5 Application Development exam objectives (Certiport), objective 3; IT Specialist HTML and CSS exam objectives (Certiport), objective 3.4; IT Specialist JavaScript exam objectives (Certiport), objective 5; web.dev courses and articles (Google), forms; MDN Web Docs (Mozilla), web forms; Eloquent JavaScript, 4th edition (Haverbeke), chapter 18; Stanford CS142 Web Applications, input and validation.
+- After **The Document Tree and Browser Events**: checks run on browser events.
+- After **CSS and the Cascade**: fields need clear styles for focus and errors.
+
+**Web Graphics and Animation**, row 4. Must be outside The Document Tree and Browser Events (row 3). Source: IT Specialist HTML5 Application Development exam objectives (Certiport), objective 2; Eloquent JavaScript, 4th edition (Haverbeke), chapter 17; The Modern JavaScript Tutorial (Kantor), animation; web.dev courses and articles (Google), CSS: animations; MDN Curriculum (Mozilla), transform and animate; Stanford CS193X Web Programming Fundamentals, lecture 12.
+- After **The Document Tree and Browser Events**: code draws and starts movement after events.
+- After **CSS and the Cascade**: transitions change style values over time.
+
+**Component-Based Web Interfaces**, row 4. Must be outside The Document Tree and Browser Events (row 3). Source: Stanford CS142 Web Applications, React; React documentation (Meta), describing the UI; Front-End Developer certificate (Meta), course 5; Full Stack Open (University of Helsinki), part 1; Modern Application Development II (IIT Madras), week 4; Harvard CS50 Web Programming, lecture 6; MDN Curriculum (Mozilla), JavaScript frameworks.
+- After **The Document Tree and Browser Events**: a component replaces hand-written changes to the page tree.
+
+**Lists and Navigation Between Screens**, row 4. Must be outside Declarative Mobile Interfaces (row 3). Source: Stanford CS193p Developing Apps for iOS, lectures 10 to 12; Android Basics with Compose (Google), units 3 to 4; App Development with Swift Certified User exam objectives (Certiport), objectives 3.3, 3.5; App development tutorials (Apple), navigation hierarchy; React Native documentation (Meta), using list views; Harvard CS50 Mobile App Development, navigation; Flutter documentation (Google), navigation.
+- After **Declarative Mobile Interfaces**: each destination is a screen made of views.
+
+**App and Screen Life Cycle**, row 4. Must be outside Declarative Mobile Interfaces (row 3). Source: Maryland CMSC 436 Programming Handheld Systems, application lifecycle; Android Basics with Compose (Google), unit 4; Core app quality guidelines (Google), navigation; App development tutorials (Apple), state and life cycle.
+- After **Declarative Mobile Interfaces**: the system creates and removes the screens.
+
+**Gestures, Animation and Custom Views**, row 4. Must be outside Declarative Mobile Interfaces (row 3). Source: Washington CSE 340 Interaction Programming, event handling, layout, transformations and animation; Stanford CS193p Developing Apps for iOS, lectures 7 to 8, 16; Human Interface Guidelines (Apple), gestures, motion; Flutter documentation (Google), gestures; Maryland CMSC 436 Programming Handheld Systems, graphics and animation.
+- After **Declarative Mobile Interfaces**: a new control joins the same tree of views.
+
+**Calling Web Services from the Browser**, row 5. Must be outside The Document Tree and Browser Events (row 3). Source: The Modern JavaScript Tutorial (Kantor), network requests; High Performance Browser Networking (Grigorik), chapter 15; Stanford CS193X Web Programming Fundamentals, lectures 16 to 18; Full Stack Open (University of Helsinki), parts 2, 3; IT Specialist HTML5 Application Development exam objectives (Certiport), objective 5.2; MDN Web Docs (Mozilla), JavaScript.
+- After **The Document Tree and Browser Events**: the answer is shown by changing the page.
+- After **Asynchronous JavaScript**: it arrives later.
+
+**Storing Data in the Browser**, row 5. Must be outside The Document Tree and Browser Events (row 3). Source: The Modern JavaScript Tutorial (Kantor), storing data; IT Specialist HTML5 Application Development exam objectives (Certiport), objective 5.5; MDN Web Docs (Mozilla), client-side web APIs; Harvard CS50 Web Programming, lecture 5; Full Stack Open (University of Helsinki), part 5; web.dev courses and articles (Google), progressive web apps: offline data.
+- After **The Document Tree and Browser Events**: page code reads and writes the stored values.
+
+**Web Components**, row 5. Must be outside The Document Tree and Browser Events (row 3). Source: The Modern JavaScript Tutorial (Kantor), web components; web.dev courses and articles (Google), HTML: template, slot and shadow; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SPD-Web item 2.
+- After **The Document Tree and Browser Events**: a new element is a class with a page tree inside.
+- After **CSS and the Cascade**: its styles are kept apart from the page.
+
+**Web Server Programming**, row 5. Must be outside How the Web Works (row 1). Source: Stanford CS142 Web Applications, web servers, Express; Stanford CS193X Web Programming Fundamentals, lectures 19 to 20; Full Stack Open (University of Helsinki), part 3; Harvard CS50 Web Programming, lecture 3; Modern Application Development I (IIT Madras), week 7; Eloquent JavaScript, 4th edition (Haverbeke), chapter 20; MDN Web Docs (Mozilla), server-side.
+- After **How the Web Works**: it is the other side of a web request.
+- After ***Functions and Control Flow***: a handler is ordinary code with conditions.
+
+**How Browsers Draw a Page**, row 5. Must be outside The Document Tree and Browser Events (row 3). Source: web.dev courses and articles (Google), performance: critical path; High Performance Browser Networking (Grigorik), chapter 10; MDN Web Docs (Mozilla), web standards; The Modern JavaScript Tutorial (Kantor), resource loading.
+- After **The Document Tree and Browser Events**: scripts and events change the page tree.
+- After **CSS and the Cascade**: styles set the size and place of boxes.
+
+**Mobile App Architecture**, row 5. Must be outside App and Screen Life Cycle (row 4). Source: Stanford CS193p Developing Apps for iOS, lectures 3, 6; Android Basics with Compose (Google), units 4 to 5; Android developer guides (Google), architecture; Flutter documentation (Google), app architecture; App development tutorials (Apple), dissecting architecture; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SPD-Mobile item 4; Washington CSE 340 Interaction Programming, undo.
+- After **App and Screen Life Cycle**: state must survive when a screen is recreated.
+- After **Lists and Navigation Between Screens**: screens share and pass data.
+- After ***Software Design***: the main topic introduces design principles.
+
+**Adaptive Layouts for Phones, Tablets and Foldables**, row 5. Must be outside Lists and Navigation Between Screens (row 4). Source: Android Basics with Compose (Google), unit 4; Stanford CS193p Developing Apps for iOS, lecture 11; Human Interface Guidelines (Apple), layout; Flutter documentation (Google), adaptive and responsive; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SPD-Mobile item 5; Android developer guides (Google), architecture.
+- After **Lists and Navigation Between Screens**: a large window can show a list and its details together.
+
+**Widgets, Watches and Other Surfaces**, row 5. Must be outside App and Screen Life Cycle (row 4). Source: Human Interface Guidelines (Apple), widgets, Always On; Android developer guides (Google), wearables; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SPD-Mobile item 6.
+- After **App and Screen Life Cycle**: the system decides when it is updated.
+
+**Cross-Platform App Development**, row 5. Must be outside Component-Based Web Interfaces (row 4). Source: Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SPD-Mobile item 4; React Native documentation (Meta); iOS Developer certificate (Meta), course 10; Flutter documentation (Google), platform integration; Harvard CS50 Mobile App Development, React Native; Full Stack Open (University of Helsinki), part 10; Washington CSE 340 Interaction Programming, Flutter.
+- After **Component-Based Web Interfaces**: web-style components are one common base.
+- After **Lists and Navigation Between Screens**: the result must still use each system's screens.
+
+**Responsive Web Design**, row 6. Must be outside Page Layout with Flexbox and Grid (row 4). Source: IT Specialist HTML5 Application Development exam objectives (Certiport), objective 4.2; IT Specialist HTML and CSS exam objectives (Certiport), objective 5.4; web.dev courses and articles (Google), responsive design: media queries; MDN Web Docs (Mozilla), CSS layout; Stanford CS142 Web Applications, responsive web design; Front-End Developer certificate (Meta), course 4; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SPD-Mobile item 5.
+- After **Page Layout with Flexbox and Grid**: the layout changes with the space available.
+
+**Web Accessibility Standards**, row 6. Must be outside Web Forms and Input Validation (row 4). Source: Web Content Accessibility Guidelines 2.2 (W3C); ARIA Authoring Practices Guide (W3C); web.dev courses and articles (Google), accessibility; IT Specialist HTML and CSS exam objectives (Certiport), objective 6.2; MDN Curriculum (Mozilla), accessibility; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SPD-Web item 4; HCI-Accessibility item 2; Web Almanac 2025 (HTTP Archive), chapter 6.
+- After **Web Forms and Input Validation**: fields and controls need names, focus and clear errors.
+- After ***Usability***: the main topic introduces accessibility.
+
+**State Management in Web Apps**, row 6. Must be outside Calling Web Services from the Browser (row 5). Source: Full Stack Open (University of Helsinki), part 6; Modern Application Development II (IIT Madras), week 7; Stanford CS142 Web Applications, full stack state management; React documentation (Meta), managing state; Harvard CS50 Mobile App Development, Redux; IT Specialist HTML5 Application Development exam objectives (Certiport), objective 5.5.
+- After **Component-Based Web Interfaces**: several components may need the same data.
+- After **Calling Web Services from the Browser**: part of the data is a copy from the server.
+
+**Server Pages, Templates and Controllers**, row 6. Must be outside Web Server Programming (row 5). Source: Stanford CS193X Web Programming Fundamentals, lecture 25; Harvard CS50 Web Programming, lecture 3; Modern Application Development I (IIT Madras), weeks 3, 5; MDN Web Docs (Mozilla), server-side.
+- After **Web Server Programming**: a request handler chooses the page.
+- After **HTML and Page Structure**: a template is HTML with gaps for data.
+
+**Web Privacy and Consent**, row 6. Must be outside Storing Data in the Browser (row 5). Source: web.dev courses and articles (Google), privacy; Web Almanac 2025 (HTTP Archive), chapters 8, 16, 3; MDN Curriculum (Mozilla), security and privacy; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SPD-Web item 5.
+- After **Storing Data in the Browser**: cookies and stored values can identify a visitor.
+- After **Calling Web Services from the Browser**: embedded scripts send data to other sites.
+- After ***Codes of Ethics***: people have a right to fair treatment.
+
+**Testing Web Applications**, row 6. Must be outside Calling Web Services from the Browser (row 5). Source: Full Stack Open (University of Helsinki), parts 4, 5; web.dev courses and articles (Google), testing; MDN Curriculum (Mozilla), testing; Harvard CS50 Web Programming, lecture 7; Front-End Developer certificate (Meta), course 6; Modern Application Development I (IIT Madras), week 10.
+- After **Component-Based Web Interfaces**: components are tested alone first.
+- After **Calling Web Services from the Browser**: server answers are replaced by fake ones.
+- After **Web Server Programming**: server routes are tested too.
+- After ***Software Testing***: the main topic introduces test levels.
+
+**Concurrency in Mobile Apps**, row 6. Must be outside Mobile App Architecture (row 5). Source: Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SPD-Mobile item 8; Android Basics with Compose (Google), unit 5; Stanford CS193p Developing Apps for iOS, lecture 15; App development tutorials (Apple), structured concurrency; Maryland CMSC 436 Programming Handheld Systems, threading; iOS Developer certificate (Meta), course 7.
+- After **Mobile App Architecture**: the owner of the data starts and cancels the work.
+- After ***Concurrency***: the main topic introduces threads and race conditions.
+
+**Data Storage on the Device**, row 6. Must be outside Mobile App Architecture (row 5). Source: Stanford CS193p Developing Apps for iOS, lectures 13 to 15; Android Basics with Compose (Google), unit 6; Washington CSE 340 Interaction Programming, storage; Maryland CMSC 436 Programming Handheld Systems, persistence; iOS Developer certificate (Meta), course 7; App development tutorials (Apple), persisting data; Flutter documentation (Google), persistence.
+- After **Mobile App Architecture**: the data part of the app hides how records are saved.
+- After ***Databases***: the main topic introduces tables and queries.
+
+**Visual Design for Interfaces**, row 7. It needs only the main tree, but must come before the topics that build on it. Source: MDN Curriculum (Mozilla), design for developers; Washington CSE 340 Interaction Programming, visual perception; MIT 6.1040 Software Design, visual design; Human Interface Guidelines (Apple), typography, color; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), HCI-Design item 7.
+- After ***Usability***: good looks must also support easy use.
+
+**Images, Audio and Video on the Web**, row 7. Must be outside Responsive Web Design (row 6). Source: IT Specialist HTML and CSS exam objectives (Certiport), objective 4; web.dev courses and articles (Google), images; HTML: images, audio and video; responsive design: responsive images; MDN Web Docs (Mozilla), HTML.
+- After **Responsive Web Design**: the best file depends on the screen and the layout.
+
+**Single-Page Applications and Routing**, row 7. Must be outside State Management in Web Apps (row 6). Source: Stanford CS142 Web Applications, single-page applications; Harvard CS50 Web Programming, lecture 6; Full Stack Open (University of Helsinki), part 5; Stanford CS193X Web Programming Fundamentals, lecture 25.
+- After **State Management in Web Apps**: data must survive when the view changes.
+
+**Database Access in Web Applications**, row 7. Must be outside Web Server Programming (row 5). Source: Harvard CS50 Web Programming, lecture 4; Full Stack Open (University of Helsinki), parts 3, 13; Modern Application Development I (IIT Madras), week 4; Stanford CS142 Web Applications, storage tier; Stanford CS193X Web Programming Fundamentals, lectures 23 to 24; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SPD-Web item 10.
+- After **Web Server Programming**: request handlers read and save the data.
+- After ***Databases***: the main topic introduces tables, queries and other databases.
+
+**Real-Time Web Communication**, row 7. Must be outside Calling Web Services from the Browser (row 5). Source: High Performance Browser Networking (Grigorik), chapters 15 to 18; The Modern JavaScript Tutorial (Kantor), network requests; Full Stack Open (University of Helsinki), part 8; Learn GraphQL (GraphQL Foundation), lesson 5; Flutter documentation (Google), networking.
+- After **Calling Web Services from the Browser**: it starts from normal requests and their delays.
+- After **Web Server Programming**: the server keeps connections open.
+
+**Internationalization and Localization**, row 7. Must be outside Responsive Web Design (row 6). Source: Internationalization articles and tips (W3C); web.dev courses and articles (Google), responsive design: internationalization; forms: internationalization; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), HCI-User item 4; Human Interface Guidelines (Apple), right to left.
+- After **Web Forms and Input Validation**: names and dates are often typed into fields.
+- After **Responsive Web Design**: translated text needs flexible layouts.
+
+**Progressive Web Apps**, row 7. Must be outside Responsive Web Design (row 6). Source: web.dev courses and articles (Google), progressive web apps; MDN Web Docs (Mozilla), offline and background, installable; Web Almanac 2025 (HTTP Archive), chapter 11; The Modern JavaScript Tutorial (Kantor), storing data.
+- After **Storing Data in the Browser**: files and data are kept on the device.
+- After **Calling Web Services from the Browser**: a service worker answers page requests.
+- After **Responsive Web Design**: the installed app must fit any screen.
+
+**Connecting Mobile Apps to Services**, row 7. Must be outside Concurrency in Mobile Apps (row 6). Source: Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SPD-Mobile item 3; Android Basics with Compose (Google), unit 5; iOS Developer certificate (Meta), course 7; App development tutorials (Apple), network test client; Maryland CMSC 436 Programming Handheld Systems, network services; Full Stack Open (University of Helsinki), part 10; Flutter documentation (Google), networking.
+- After **Concurrency in Mobile Apps**: requests must not stop the screen.
+- After **How the Web Works**: they use the web's request and response messages.
+
+**Background Work on Phones**, row 7. Must be outside Concurrency in Mobile Apps (row 6). Source: Android Basics with Compose (Google), unit 7; Android developer guides (Google), background work; Apple developer documentation, background tasks; App Review Guidelines (Apple), section 2.5.4; Core app quality guidelines (Google), background services.
+- After **Concurrency in Mobile Apps**: the work may continue after the screen that started it is gone.
+
+**App Permissions and User Privacy**, row 7. Must be outside App and Screen Life Cycle (row 4). Source: Maryland CMSC 436 Programming Handheld Systems, permissions; Android developer guides (Google), permissions; App Review Guidelines (Apple), section 5.1; Human Interface Guidelines (Apple), privacy; Mobile Application Security Verification Standard (OWASP), privacy group; Mobile Top 10 (OWASP), item 6.
+- After **App and Screen Life Cycle**: the answer can change while the app is hidden.
+
+**Testing Mobile Apps**, row 7. Must be outside Concurrency in Mobile Apps (row 6). Source: Android Basics with Compose (Google), units 2, 4; Android developer guides (Google), testing; iOS Developer certificate (Meta), course 6; React Native documentation (Meta), testing; Flutter documentation (Google), testing; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SPD-Mobile items 7 to 8; Full Stack Open (University of Helsinki), part 10.
+- After **Concurrency in Mobile Apps**: tests must wait for work that finishes later.
+- After ***Software Testing***: the main topic introduces test levels.
+
+**Design Systems and Style Libraries**, row 8. Must be outside Visual Design for Interfaces (row 7). Source: web.dev courses and articles (Google), accessibility: patterns; Flutter documentation (Google), design systems; Full Stack Open (University of Helsinki), part 5; IT Specialist HTML and CSS exam objectives (Certiport), objective 5.4; Front-End Developer certificate (Meta), course 4; Human Interface Guidelines (Apple), components; MDN Curriculum (Mozilla), CSS tooling.
+- After **Component-Based Web Interfaces**: the shared parts are components.
+- After **Responsive Web Design**: they must fit different screens.
+- After **Visual Design for Interfaces**: colors and type follow visual rules.
+
+**Web API Design**, row 8. Must be outside Database Access in Web Applications (row 7). Source: Modern Application Development I (IIT Madras), week 6; Modern Application Development II (IIT Madras), weeks 8, 10; Full Stack Open (University of Helsinki), parts 3, 4; Stanford CS193X Web Programming Fundamentals, lecture 17; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SPD-Mobile item 3; SPD-Web item 9.
+- After **Database Access in Web Applications**: resources often come from stored records.
+- After ***Software Design***: the main topic introduces API design.
+
+**Cookies, Sessions and User Accounts**, row 8. Must be outside Database Access in Web Applications (row 7). Source: Stanford CS142 Web Applications, cookies and session; Harvard CS50 Web Programming, lecture 3; Full Stack Open (University of Helsinki), part 4; Modern Application Development II (IIT Madras), week 8; The Modern JavaScript Tutorial (Kantor), storing data; MDN Web Docs (Mozilla), server-side; OWASP Top 10, item 7; Web Almanac 2025 (HTTP Archive), chapter 16.
+- After **Database Access in Web Applications**: sessions and accounts are saved as records.
+- After ***Software Security***: the main topic introduces authentication.
+
+**Web Performance**, row 8. Must be outside Images, Audio and Video on the Web (row 7). Source: web.dev courses and articles (Google), performance; High Performance Browser Networking (Grigorik), chapter 10; MDN Web Docs (Mozilla), web performance; MDN Curriculum (Mozilla), performance; Web Almanac 2025 (HTTP Archive), chapters 7, 14; Modern Application Development II (IIT Madras), week 11.
+- After **How Browsers Draw a Page**: late drawing delays the page.
+- After **Images, Audio and Video on the Web**: images are often the largest files.
+- After **Packages, Modules and Build Tools**: scripts can be split.
+- After **HTTP Versions, Connections and Browser Caching**: caching avoids downloads.
+
+**Server Rendering and Static Sites**, row 8. Must be outside Single-Page Applications and Routing (row 7). Source: Stanford CS193X Web Programming Fundamentals, lecture 25; Full Stack Open (University of Helsinki), part 14; React documentation (Meta), creating a React app.
+- After **Single-Page Applications and Routing**: it runs browser components on the server.
+- After **Server Pages, Templates and Controllers**: it returns to sending complete pages.
+
+**Platform Design Guidelines**, row 8. Must be outside Visual Design for Interfaces (row 7). Source: Human Interface Guidelines (Apple), layout, patterns; Android Basics with Compose (Google), unit 3; Flutter documentation (Google), design and theming; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SPD-Mobile item 5; HCI-Design item 4.
+- After **Lists and Navigation Between Screens**: each system has its own way of moving between screens.
+- After **Visual Design for Interfaces**: it sets rules for type, color and spacing.
+
+**Offline-First Apps and Synchronization**, row 8. Must be outside Connecting Mobile Apps to Services (row 7). Source: Android developer guides (Google), offline-first apps; App development tutorials (Apple), caching network data; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), HCI-Design item 4; Android Basics with Compose (Google), unit 6.
+- After **Data Storage on the Device**: the local database is read first.
+- After **Connecting Mobile Apps to Services**: changes are exchanged when the network returns.
+
+**Mobile Notifications**, row 8. Must be outside Background Work on Phones (row 7). Source: Maryland CMSC 436 Programming Handheld Systems, events and notifications; Human Interface Guidelines (Apple), managing notifications; Apple developer documentation, user notifications; Core app quality guidelines (Google), notifications.
+- After **Background Work on Phones**: a notice often comes while the app is hidden.
+- After **Connecting Mobile Apps to Services**: a server sends push messages through the network.
+
+**Sensors, Location and Maps**, row 8. Must be outside App Permissions and User Privacy (row 7). Source: Washington CSE 340 Interaction Programming, sensing, location; Maryland CMSC 436 Programming Handheld Systems, sensors, location; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SPD-Mobile item 6; Android developer guides (Google), sensors; Human Interface Guidelines (Apple), maps.
+- After **App Permissions and User Privacy**: location and health data need the user's permission.
+
+**Camera, Audio and Video in Apps**, row 8. Must be outside App Permissions and User Privacy (row 7). Source: Android developer guides (Google), camera; Core app quality guidelines (Google), audio, video; Human Interface Guidelines (Apple), playing audio, playing video.
+- After **App Permissions and User Privacy**: the camera and microphone need the user's permission.
+
+**User Research and Wireframes**, row 9. It needs only the main tree, but must come before the topics that build on it. Source: Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), HCI-User item 2; HCI-Design item 1; Front-End Developer certificate (Meta), course 7; Washington CSE 340 Interaction Programming, studying people; MIT 6.1040 Software Design, problem framing.
+- After ***Usability***: the main topic introduces user-centered design and usability tests.
+
+**GraphQL**, row 9. Must be outside Web API Design (row 8). Source: Learn GraphQL (GraphQL Foundation), lessons 1 to 7; Full Stack Open (University of Helsinki), parts 8, 10.
+- After **Web API Design**: it is another way to offer an API.
+- After **Calling Web Services from the Browser**: the browser sends its queries as web requests.
+
+**Passkeys and Sign-In with Other Accounts**, row 9. Must be outside Cookies, Sessions and User Accounts (row 8). Source: Web Authentication, level 3 (W3C); web.dev courses and articles (Google), forms: identity; Human Interface Guidelines (Apple), Sign in with Apple; OWASP Top 10, item 7.
+- After **Cookies, Sessions and User Accounts**: both methods end in a normal session.
+- After **Calling Web Services from the Browser**: the browser exchanges messages with the server.
+
+**Hosting and Deploying Web Applications**, row 9. Must be outside Database Access in Web Applications (row 7). Source: Full Stack Open (University of Helsinki), parts 3, 11 to 12; Modern Application Development I (IIT Madras), week 12; MDN Web Docs (Mozilla), server-side; MIT 6.1040 Software Design, deploy app; Harvard CS50 Web Programming, lecture 7; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SPD-Web item 7.
+- After **Database Access in Web Applications**: the server and database must run somewhere.
+- After ***Deployment and Operations***: the main topic introduces releases and environments.
+
+**Web Application Architecture**, row 9. Must be outside Server Rendering and Static Sites (row 8). Source: Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SPD-Web items 9, 3; Stanford CS142 Web Applications, large scale applications; MIT 6.1040 Software Design, back end design; Modern Application Development I (IIT Madras), week 7; Harvard CS50 Web Programming, lecture 8.
+- After **Server Rendering and Static Sites**: it chooses where pages are built.
+- After **Web API Design**: the parts talk through APIs.
+- After ***Software Architecture***: the main topic introduces architecture styles.
+
+**AI Features in Applications**, row 9. Must be outside Web API Design (row 8). Source: MIT 6.1040 Software Design, AI-powered features, architectures for using LLMs; web.dev courses and articles (Google), AI; Human Interface Guidelines (Apple), generative AI; Web Almanac 2025 (HTTP Archive), chapter 4; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), HCI-Accountability item 2.
+- After **Web API Design**: the server hides the model's key behind its own API.
+- After **Calling Web Services from the Browser**: answers arrive late.
+- After ***Usability***: users need feedback and control.
+
+**Mobile Accessibility**, row 9. Must be outside Platform Design Guidelines (row 8). Source: Washington CSE 340 Interaction Programming, Android accessibility; Android Basics with Compose (Google), unit 3; Core app quality guidelines (Google), accessibility; Human Interface Guidelines (Apple), accessibility; React Native documentation (Meta), accessibility; Flutter documentation (Google), accessibility.
+- After **Platform Design Guidelines**: the platform's standard controls already include much of this support.
+
+**Augmented Reality on Phones**, row 9. Must be outside Sensors, Location and Maps (row 8). Source: Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SPD-Mobile item 6; HCI-Design item 8; Human Interface Guidelines (Apple), augmented reality.
+- After **Sensors, Location and Maps**: motion sensors help track the phone.
+- After **Camera, Audio and Video in Apps**: the camera shows the room.
+- After ***Vectors***: positions and turns are described with vectors.
+
+**Mobile Performance and Battery Use**, row 9. Must be outside Background Work on Phones (row 7). Source: Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SPD-Mobile item 5; Core app quality guidelines (Google), performance; High Performance Browser Networking (Grigorik), chapters 7 to 8; Maryland CMSC 436 Programming Handheld Systems, profiling; React Native documentation (Meta), performance; Apple developer documentation, improving performance; Harvard CS50 Mobile App Development, performance.
+- After **Background Work on Phones**: background jobs use power after the screen closes.
+- After **Connecting Mobile Apps to Services**: radio use is a large cost on phones.
+
+**Secure Mobile App Development**, row 9. Must be outside Connecting Mobile Apps to Services (row 7). Source: Mobile Application Security Verification Standard (OWASP); Mobile Top 10 (OWASP), items 1 to 10; Washington CSE 340 Interaction Programming, secure and private apps; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SPD-Mobile item 2; Core app quality guidelines (Google), privacy and security; React Native documentation (Meta), security.
+- After **Data Storage on the Device**: secrets may be left in local storage.
+- After **Connecting Mobile Apps to Services**: data can be read on the way.
+- After ***Software Security***: the main topic introduces threat modeling and secure design.
+
+**Releasing Apps Through Stores**, row 9. Must be outside Testing Mobile Apps (row 7). Source: App Review Guidelines (Apple), sections 2, 4; Android developer guides (Google), publish; Harvard CS50 Mobile App Development, deploying and testing; Flutter documentation (Google), deployment; Core app quality guidelines (Google), stability.
+- After **Testing Mobile Apps**: a crash can lead to rejection.
+- After **App Permissions and User Privacy**: stores ask which data is collected and why.
+- After ***Continuous Integration***: the main topic introduces automated builds.
+
+**Interaction Speed and User Experiments**, row 10. Must be outside User Research and Wireframes (row 9). Source: Washington CSE 340 Interaction Programming, motor control, evaluating interactions; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), HCI-Evaluation items 3, 5; HCI-User item 3.
+- After **User Research and Wireframes**: an experiment needs a question about real users.
+- After ***Statistics***: results differ between people, so they are described with samples and confidence intervals.
+
+**Persuasive and Manipulative Design**, row 10. Must be outside User Research and Wireframes (row 9). Source: Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), HCI-Accountability item 5; Washington CSE 340 Interaction Programming, behavior and persuasion; MIT 6.1040 Software Design, value-sensitive design.
+- After **User Research and Wireframes**: the effect on real users must be studied.
+- After ***Codes of Ethics***: judging it needs ethical principles.
+
+**Payments and Subscriptions in Apps**, row 10. Must be outside Releasing Apps Through Stores (row 9). Source: App Review Guidelines (Apple), section 3.1; Human Interface Guidelines (Apple), in-app purchase; Android developer guides (Google), Play Billing.
+- After **Releasing Apps Through Stores**: products are set up in the store with the app.
+- After **Connecting Mobile Apps to Services**: the receipt is sent to a server.
 
 
 ## Electrical and Computer specializations

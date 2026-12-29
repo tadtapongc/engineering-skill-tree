@@ -268,3 +268,75 @@ chaostest: it tests whether timeouts, retries and breakers work | the result is 
 cloudcost: unused servers can be removed when demand falls | storage types have different prices
 cloudmigrate: old and new sites must be connected | data needs a suitable new store
 sysscale: the design must survive busy times | it is spread over several places | caches cut the needed database capacity
+webbasics: web pages travel over the internet with an application protocol
+htmlpage: a page is the usual answer to a web request
+cssstyle: style rules select elements of the page
+csslayout: a layout arranges the boxes that style rules create
+responsive: the layout changes with the space available
+uivisual: good looks must also support easy use
+uxresearch: the main topic introduces user-centered design and usability tests
+uxexperiment: an experiment needs a question about real users | results differ between people, so they are described with samples and confidence intervals
+persuasive: the effect on real users must be studied | judging it needs ethical principles
+jslang: it adds its own rules to the usual conditions and loops
+domevents: the browser turns the page into a tree of objects | the code that changes it is JavaScript
+jsasync: it builds on functions passed to other functions
+webfetch: the answer is shown by changing the page | it arrives later
+webforms: checks run on browser events | fields need clear styles for focus and errors
+webaccess: fields and controls need names, focus and clear errors | the main topic introduces accessibility
+webmedia: the best file depends on the screen and the layout
+webgraphics: code draws and starts movement after events | transitions change style values over time
+webstorage: page code reads and writes the stored values
+typescript: it is JavaScript with type descriptions added
+jsbuild: the tools join, check and shorten JavaScript files
+uicomponents: a component replaces hand-written changes to the page tree
+webcomps: a new element is a class with a page tree inside | its styles are kept apart from the page
+designsystem: the shared parts are components | they must fit different screens | colors and type follow visual rules
+clientstate: several components may need the same data | part of the data is a copy from the server
+webspa: data must survive when the view changes
+webserver: it is the other side of a web request | a handler is ordinary code with conditions
+webtemplates: a request handler chooses the page | a template is HTML with gaps for data
+webdata: request handlers read and save the data | the main topic introduces tables, queries and other databases
+webapi: resources often come from stored records | the main topic introduces API design
+graphqlapi: it is another way to offer an API | the browser sends its queries as web requests
+websession: sessions and accounts are saved as records | the main topic introduces authentication
+websignin: both methods end in a normal session | the browser exchanges messages with the server
+realtime: it starts from normal requests and their delays | the server keeps connections open
+httpdelivery: it looks inside the requests and responses of the web
+browserrender: scripts and events change the page tree | styles set the size and place of boxes
+webperf: late drawing delays the page | images are often the largest files | scripts can be split | caching avoids downloads
+webrender: it runs browser components on the server | it returns to sending complete pages
+seo: search engines read links, headings and page descriptions
+webi18n: names and dates are often typed into fields | translated text needs flexible layouts
+offlineweb: files and data are kept on the device | a service worker answers page requests | the installed app must fit any screen
+webprivacy: cookies and stored values can identify a visitor | embedded scripts send data to other sites | people have a right to fair treatment
+webtest: components are tested alone first | server answers are replaced by fake ones | server routes are tested too | the main topic introduces test levels
+webdeploy: the server and database must run somewhere | the main topic introduces releases and environments
+webarch: it chooses where pages are built | the parts talk through APIs | the main topic introduces architecture styles
+aifeatures: the server hides the model's key behind its own API | answers arrive late | users need feedback and control
+mobilelang: both use classes, interfaces and shared behavior
+mobileplatform: a phone system controls app processes, memory and files
+mobileui: the screen is written in Swift or Kotlin | it is built and previewed with the platform's tools
+mobilenav: each destination is a screen made of views
+applifecycle: the system creates and removes the screens
+mobilearch: state must survive when a screen is recreated | screens share and pass data | the main topic introduces design principles
+mobilemotion: a new control joins the same tree of views
+platformdesign: each system has its own way of moving between screens | it sets rules for type, color and spacing
+adaptiveui: a large window can show a list and its details together
+appsurfaces: the system decides when it is updated
+mobileaccess: the platform's standard controls already include much of this support
+mobileasync: the owner of the data starts and cancels the work | the main topic introduces threads and race conditions
+mobilestorage: the data part of the app hides how records are saved | the main topic introduces tables and queries
+mobilenet: requests must not stop the screen | they use the web's request and response messages
+offlinesync: the local database is read first | changes are exchanged when the network returns
+mobilebackground: the work may continue after the screen that started it is gone
+appnotify: a notice often comes while the app is hidden | a server sends push messages through the network
+apppermission: the answer can change while the app is hidden
+mobilesensors: location and health data need the user's permission
+mobilecamera: the camera and microphone need the user's permission
+phonear: motion sensors help track the phone | the camera shows the room | positions and turns are described with vectors
+crossplatform: web-style components are one common base | the result must still use each system's screens
+mobiletest: tests must wait for work that finishes later | the main topic introduces test levels
+mobileperf: background jobs use power after the screen closes | radio use is a large cost on phones
+appsecure: secrets may be left in local storage | data can be read on the way | the main topic introduces threat modeling and secure design
+apprelease: a crash can lead to rejection | stores ask which data is collected and why | the main topic introduces automated builds
+apppayment: products are set up in the store with the app | the receipt is sent to a server
