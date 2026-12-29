@@ -1,6 +1,7 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
 import { MAJORS, nodes, requiredFor, topics } from "../src/data/index.ts";
+import { HELPFUL } from "../src/data/helpful.ts";
 import { SOURCES, sourcesOf } from "../src/data/sources.ts";
 import type { MajorId } from "../src/data/types.ts";
 
@@ -49,5 +50,21 @@ test("a topic is shown for the major whose list it comes from", () => {
   for (const node of nodes.values()) {
     const major = majorOf[SOURCES[node.id].split(" ")[0]];
     if (major) assert.ok(node.majors.has(major), `${node.id} is hidden from ${major}`);
+  }
+});
+
+test("helpful background links point to real, distinct topics not already required", () => {
+  for (const [id, links] of Object.entries(HELPFUL)) {
+    assert.ok(topics.has(id), `unknown topic ${id}`);
+    const seen = new Set<string>();
+    const req = requiredFor(id);
+    for (const [target, reason] of links) {
+      assert.ok(topics.has(target), `${id}: unknown helpful target ${target}`);
+      assert.notEqual(target, id, `${id}: helpful self-link`);
+      assert.ok(!req.has(target), `${id}: helpful target ${target} is already a prerequisite`);
+      assert.ok(!seen.has(target), `${id}: duplicate helpful target ${target}`);
+      seen.add(target);
+      assert.ok(reason && reason.split(/\s+/).length <= 25, `${id} -> ${target}: bad reason`);
+    }
   }
 });

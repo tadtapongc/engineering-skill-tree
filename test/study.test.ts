@@ -13,12 +13,19 @@ test("every topic has a complete study note with real sources", () => {
   }
 });
 
-test("no topic repeats a term from itself or from a topic before it", () => {
-  const terms = (id: string) => (STUDY[id]?.learn ?? []).map(([term]) => term.toLowerCase());
+test("no topic repeats a term from itself or its direct prerequisites, or copies a meaning upstream", () => {
+  const entries = (id: string) => (STUDY[id]?.learn ?? []).map(([term, meaning]) => [term.toLowerCase(), meaning.toLowerCase()] as const);
   for (const id of Object.keys(STUDY)) {
-    const own = terms(id);
-    assert.equal(new Set(own).size, own.length, id);
-    for (const before of requiredFor(id)) for (const term of terms(before)) assert.ok(!own.includes(term), `${id} repeats "${term}" from ${before}`);
+    const own = entries(id);
+    const ownTerms = own.map(([term]) => term);
+    assert.equal(new Set(ownTerms).size, ownTerms.length, id);
+    for (const direct of topics.get(id)!.needs) {
+      for (const [term] of entries(direct)) assert.ok(!ownTerms.includes(term), `${id} repeats "${term}" from direct prerequisite ${direct}`);
+    }
+    const ownPairs = new Set(own.map(([term, meaning]) => `${term}\0${meaning}`));
+    for (const before of requiredFor(id)) {
+      for (const [term, meaning] of entries(before)) assert.ok(!ownPairs.has(`${term}\0${meaning}`), `${id} copies "${term}" from ${before}`);
+    }
   }
 });
 

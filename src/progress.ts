@@ -3,17 +3,17 @@ import { requiredFor, topics } from "./data/index.ts";
 /** Ids of learned topics. It may hold ids that no longer exist, so renaming a topic never deletes saved progress. */
 export type Learned = ReadonlySet<string>;
 
-/** What marking this topic adds: the topic and everything before it that is not learned yet. */
+/** Unlearned topics earlier on this topic's prerequisite path. */
+export function missingBefore(learned: Learned, id: string): string[] {
+  return [...requiredFor(id)].filter((topic) => !learned.has(topic));
+}
+
+/** What marking this topic with its path adds: the topic and everything before it that is not learned yet. */
 export function toMark(learned: Learned, id: string): string[] {
   return [...requiredFor(id), id].filter((topic) => !learned.has(topic));
 }
 
-/** What unmarking this topic removes: the topic and every learned topic that needs it. */
-export function toUnmark(learned: Learned, id: string): string[] {
-  return [...learned].filter((topic) => topic === id || (topics.has(topic) && requiredFor(topic).has(id)));
-}
-
-/** True when the topic itself is the only thing left to learn. */
+/** True when the topic is not learned yet and every direct prerequisite is learned. */
 export function isReady(learned: Learned, id: string): boolean {
   return !learned.has(id) && topics.get(id)!.needs.every((need) => learned.has(need));
 }

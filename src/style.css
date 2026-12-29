@@ -252,13 +252,17 @@ main { position: relative; min-height: 0; overflow: hidden; }
 #popup .mark { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; margin: 14px 0 4px; }
 .mark button { padding: 8px 16px; border-radius: 3px; background: var(--ink); color: #fff; font-weight: 600; }
 .mark button:hover { background: #36414b; }
-.mark.done button { padding: 0; background: none; color: inherit; font-weight: 400; text-decoration: underline; text-underline-offset: 3px; }
+.mark.done button, .mark button.path-mark { padding: 0; background: none; color: inherit; font-weight: 400; text-decoration: underline; text-underline-offset: 3px; }
+.mark button.path-mark:hover { background: none; }
 .mark span { color: var(--muted); font-size: 14px; }
 .mark.done span { color: var(--ink); font-weight: 600; }
 
 .topics button { margin: 0 16px 0 0; padding: 3px 0; font-size: 14px; text-align: left; }
 .topics button.learned::before { content: "✓"; width: auto; height: auto; background: none; color: var(--region); font-weight: 700; }
 .topics button:hover { text-decoration: underline; text-underline-offset: 3px; }
+#popup .helpful li { display: flex; flex-direction: column; gap: 2px; }
+#popup .helpful button { margin: 0; font-weight: 600; }
+#popup .helpful span { color: var(--muted); font-size: 13px; }
 .used { display: flex; flex-wrap: wrap; gap: 2px 14px; margin: 0; padding: 0; list-style: none; font-size: 14px; }
 
 /* ---- Footer ---- */

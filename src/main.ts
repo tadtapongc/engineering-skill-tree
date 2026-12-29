@@ -2,9 +2,10 @@ import "@fontsource-variable/ibm-plex-sans";
 import "./style.css";
 import { createCamera } from "./camera.ts";
 import { learningPath, MAJORS, nodes, requiredFor, specializations, topics, type Node, type Specialization } from "./data/index.ts";
+import { HELPFUL } from "./data/helpful.ts";
 import { sourcesOf, studySource } from "./data/sources.ts";
 import { STUDY, type Study } from "./data/study.ts";
-import { isReady, parse, serialize, toMark, toUnmark } from "./progress.ts";
+import { isReady, missingBefore, parse, serialize, toMark } from "./progress.ts";
 import layout from "./data/layout.json";
 import specializationLayout from "./data/specialization-layout.json";
 import type { MajorId } from "./data/types.ts";
@@ -251,22 +252,30 @@ const plural = (count: number) => `${count} ${count === 1 ? "topic" : "topics"}`
 const topicsOf = (major: MajorId) => [...nodes.values()].filter((node) => node.majors.has(major)).map((node) => node.id);
 const learnedIn = (ids: Iterable<string>) => [...ids].filter((id) => learned.has(id)).length;
 
-/** The popup's button for marking or unmarking its topic, with everything that has to change with it. */
+/** The popup's controls for marking or unmarking this topic, with an optional shortcut to mark its whole path. */
 function markButton(node: Node) {
   const done = learned.has(node.id);
-  const changed = done ? toUnmark(learned, node.id) : toMark(learned, node.id);
-  const others = changed.length - 1;
-  const button = el("button", { type: "button" });
-  if (done) button.textContent = others ? `Unmark with ${others} later ${others === 1 ? "topic" : "topics"}` : "Unmark";
-  else button.textContent = others ? `Mark as learned (${plural(changed.length)})` : "Mark as learned";
+  const missing = missingBefore(learned, node.id);
+  const button = el("button", { type: "button", textContent: done ? "Unmark" : "Mark as learned" });
   button.addEventListener("click", () => {
     const next = new Set(learned);
-    for (const id of changed) done ? next.delete(id) : next.add(id);
-    const what = others ? plural(changed.length) : node.name;
-    setLearned(next, done ? `${what} unmarked.` : `${what} marked as learned.`);
+    done ? next.delete(node.id) : next.add(node.id);
+    setLearned(next, done ? `${node.name} unmarked.` : `${node.name} marked as learned.`);
   });
-  const status = done ? "✓ Learned" : others ? `Not ready yet: ${plural(others)} to learn first` : "Ready to learn";
-  return el("div", { className: done ? "mark done" : "mark" }, el("span", { textContent: status }), button);
+  const status = done
+    ? (missing.length ? `✓ Learned (${plural(missing.length)} below unmarked)` : "✓ Learned")
+    : (missing.length ? `Not ready yet: ${plural(missing.length)} to learn first` : "Ready to learn");
+  const extra = missing.length ? [el("button", {
+    type: "button",
+    className: "path-mark",
+    textContent: done ? `Also mark ${plural(missing.length)} below` : `Mark with its path (${missing.length + 1})`,
+    onclick: () => {
+      const next = new Set(learned);
+      for (const id of [...missing, node.id]) next.add(id);
+      setLearned(next, `${plural(done ? missing.length : missing.length + 1)} marked as learned.`);
+    },
+  })] : [];
+  return el("div", { className: done ? "mark done" : "mark" }, el("span", { textContent: status }), button, ...extra);
 }
 
 function drawProgress() {
@@ -600,6 +609,7 @@ function open(node: Node) {
   const another = node !== selected;
   selected = node;
   const steps = learningPath([...requiredFor(node.id), node.id]);
+  const helpful = HELPFUL[node.id] ?? [];
   const study = STUDY[node.id];
   const closeButton = el("button", { type: "button", className: "close", textContent: "×" });
   closeButton.setAttribute("aria-label", "Close");
@@ -625,6 +635,10 @@ function open(node: Node) {
         el("ul", { className: "learn" }, ...study.goals.map((goal) => el("li", { textContent: goal })))),
     ] : []),
     ...(steps.length > 1 ? [el("details", { ontoggle: placeFind }, el("summary", { textContent: `Learning path: ${steps.flat().length} topics in ${steps.length} steps` }), pathList(steps))] : []),
+    ...(helpful.length ? [el("details", { ontoggle: placeFind }, el("summary", { textContent: `Helpful background: ${plural(helpful.length)}` }),
+      el("p", { className: "note", textContent: "Useful context, not a required step on the learning path." }),
+      el("ul", { className: "learn helpful topics" }, ...helpful.map(([target, reason]) =>
+        el("li", {}, topicButton(topics.get(target)!), el("span", { textContent: reason })))))] : []),
     el("details", { ontoggle: placeFind }, el("summary", { textContent: "Majors and sources" }),
       el("h3", { textContent: majors.length === MAJORS.length ? "Used in all seven majors" : "Used in" }),
       ...(majors.length === MAJORS.length ? [] : [el("ul", { className: "used" }, ...majors)]),
