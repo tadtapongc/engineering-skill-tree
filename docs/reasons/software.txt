@@ -204,3 +204,67 @@ vrtrack: a camera model turns points seen in an image into a position
 vrinteract: delay and mismatched motion in the display can make people sick | tracked hands point and grab | it tests a design with users
 visdesign: charts show distributions and relations | the chart must suit its reader and task
 visinteract: it adds movement and several views to one well-made chart
+remotecall: the call travels as network messages that can be lost or delayed
+faultmodel: a call without an answer shows that a slow computer and a failed one look the same
+physclock: clocks are compared by messages whose travel time is uncertain
+logicalclock: real clocks still differ after synchronization, so they can put events in the wrong order
+globalsnap: a recorded state is meaningful only if it respects cause and effect
+gossip: it is designed to work while nodes crash and messages are lost | its spread is described with probabilities
+faildetect: large groups can spread the list of members by gossip
+election: an election starts when the old leader is suspected to have failed
+distmutex: some algorithms order requests by logical timestamps | the main topic introduces critical sections and locks
+broadcast: causal order uses logical clocks | the guarantees depend on which failures are allowed
+groupcomm: messages are sent to the group by broadcast | failure detectors suggest which members to remove
+replproto: copies that apply the same commands in the same order stay equal
+linearize: each way of updating copies gives readers a different promise
+consensusalg: Raft chooses a leader first | agreement on a log keeps the copies equal
+byzantine: it keeps the goal of agreement and allows worse failures than crashes
+crdt: it accepts temporary differences between copies and guarantees that they meet again
+geotxn: a group that agrees can replace a coordinator that may crash | readers need a clear promise about order | the main topic introduces transactions
+coordsvc: it keeps its own data on several nodes by consensus | its locks solve the same problem in practice
+rollback: a safe restart point is a consistent state of all nodes | the method depends on which failures are expected
+dht: nodes join and leave, so neighbors must be checked | it spreads a hash table over many nodes
+sharedmem: the rules for what a read returns are consistency guarantees | it extends caches and coherence to a network
+selfstab: the algorithms are judged by rounds, messages and faults | the main topic introduces graph algorithms
+verifydist: agreement protocols are the usual examples, and their rules can be stated precisely
+svcnaming: a caller must know where to send each call
+taillatency: one user request may wait for many remote calls | delays are described by distributions and percentiles
+distcache: a cache saves slower remote calls | it holds copies of rows that may change
+cloudmodel: rented computers are reached over a network
+datacenter: it shows the physical machines behind cloud services | servers are built from processors, memory and storage
+virtmach: a hypervisor shares hardware among whole operating systems, much as a system shares it among programs
+containerimg: containers are compared with virtual machines | the main topic introduces containers as a way to release software
+sdn: it began to matter in networks with many servers and customers | virtual machines need virtual switches
+cloudnet: the network is one of the rented resources | subnets are protected by firewall rules
+loadbalance: the balancer joins public addresses to servers in private subnets
+autoscale: new servers get work through the balancer | it uses monitoring and capacity planning
+cloudstore: storage is one of the rented services, with its own limits and prices | the main topic introduces databases and queries
+cloudgovern: the customer must control its own side of the shared duties | it applies least privilege
+configsecret: roles decide who may read a secret | each environment has its own settings
+iacstate: the resources it creates are cloud services | the main topic introduces infrastructure as code
+opsauto: the main topic introduces releases, monitoring and other work that is repeated
+serverless: functions run in containers or small virtual machines | the platform scales them with demand
+edgefog: it extends the idea of serving content from nearby places
+orchestration: it manages many containers built from images | containers move, so they are found by service name
+clustersched: the scheduler is the part that chooses a machine for each group of containers
+containernet: each group of containers gets its own address in the cluster | outside traffic arrives through a balancer
+containervol: the cluster attaches a volume wherever the container runs | volumes use block or file storage
+svcboundary: the main topic introduces styles of architecture, and this is one of them
+svccontract: it connects the services that were split | direct calls are one of the choices
+svctest: a contract test checks the agreed interface | it extends the levels of testing
+eventarch: it develops the choice of messages instead of direct calls
+saga: messages can start each next step, and carry the news when a step fails
+eventsource: the stored changes are the kind of events that services share
+apigateway: it handles calls between services and from outside | it extends a balancer with routing rules
+resilience: it protects the calls between services | each method answers a certain kind of failure
+overload: careless retries add load | traffic from a failed server moves to the others | waiting grows quickly near full use
+multiregion: traffic must move to a healthy place | data needs copies in each place
+cloudbackup: copies in several places do not protect against deleted or damaged data
+deploystrat: traffic is shared between the old and new versions | it uses releases, monitoring and rollback
+observability: a trace follows one request through service calls | the main topic introduces monitoring
+sloalert: targets are checked with collected measurements | they are stated as percentages and percentiles
+oncall: alerts decide when a person is called
+chaostest: it tests whether timeouts, retries and breakers work | the result is read from metrics and traces
+cloudcost: unused servers can be removed when demand falls | storage types have different prices
+cloudmigrate: old and new sites must be connected | data needs a suitable new store
+sysscale: the design must survive busy times | it is spread over several places | caches cut the needed database capacity

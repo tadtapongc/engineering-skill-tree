@@ -95,14 +95,16 @@ for (const [i, major] of MAJORS.entries()) {
     // Four buttons leave no gap wide enough for a long name, so the middle two stand further out, clear of it.
     // Under a short name all four start a little further out, clear of the next major's last button.
     const clearsName = major.name.length > 20 ? (k === 1 || k === 2 ? 130 : 0) : 30;
-    let out = badgeRadius + (own.length === 4 ? clearsName : 0);
+    // Five buttons at the top stand in two rows: the second and fourth go further out.
+    const twoRows = own.length === 5 && Math.abs(Math.cos(i * sector - Math.PI / 2)) < 0.1;
+    let out = badgeRadius + (own.length === 4 ? clearsName : twoRows ? (k % 2 ? 230 : 30) : 0);
     const touches = (other: (typeof badges)[number]) =>
       Math.abs(other.x - out * ux) < (other.width + width) / 2 + 20 && Math.abs(other.y - out * uy) < (other.height + height) / 2 + 20;
     while (out < badgeRadius + badgeRoom && badges.some(touches)) out += 10;
     badges.push({ x: out * ux, y: out * uy, width, height });
     worldAcross = Math.max(worldAcross, Math.abs(out * ux) + width / 2 + 20);
-    // The small tree starts past its badge.
-    const inner = Math.max(badgeRadius + 460, out + (Math.abs(ux) * width + Math.abs(uy) * height) / 2 + 460);
+    // The small tree starts past its badge, and in two rows also past the badge beside it.
+    const inner = Math.max(badgeRadius + 460, out + (Math.abs(ux) * width + Math.abs(uy) * height) / 2 + (twoRows && k % 2 ? 610 : 460));
     let [halfWidth, depth] = [0, 0];
     for (const { id } of specialization.topics) {
       const [across, outward] = (specializationLayout as unknown as Record<string, [number, number]>)[id];

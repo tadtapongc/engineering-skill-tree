@@ -24,6 +24,9 @@ for (const { name, topics } of specializations) {
   // A big specialization gets spare places and a longer search, or its links tangle.
   const big = count > 30;
   const steps = big ? 240_000 : 60_000;
+  // The largest ones also start in learning order and search more freely, or a link can stay stuck pointing back toward the main tree.
+  const huge = count > 60;
+  if (huge) seed = 1;
   const spare = count > 50 ? 2 : big ? 1 : 0;
   const columns = Math.ceil(Math.sqrt(count * 1.4)) + spare;
   const rows = Math.max(Math.max(...depth) + 1, Math.ceil(count / columns)) + spare;
@@ -65,9 +68,18 @@ for (const { name, topics } of specializations) {
   for (let run = 0; run < 4; run++) {
     // Entries past `count` are the empty places.
     const at = slots.map((_, i) => i);
+    if (huge) {
+      const used = Array(rows).fill(0);
+      topics.forEach((_, i) => {
+        let row = depth[i];
+        while (used[row] === columns) row++;
+        const slot = at.indexOf(row * columns + used[row]++);
+        [at[i], at[slot]] = [at[slot], at[i]];
+      });
+    }
     let now = cost(at);
     for (let step = 0; step < steps; step++) {
-      const heat = 20 * (1 - step / steps) ** 3 + 0.01;
+      const heat = (huge ? 120 : 20) * (1 - step / steps) ** 3 + 0.01;
       const i = Math.floor(random() * count);
       const j = Math.floor(random() * at.length);
       [at[i], at[j]] = [at[j], at[i]];

@@ -1,6 +1,6 @@
 # Why each topic is where it is
 
-This covers all 862 topics and all 1407 links: 252 topics and 400 links in the main tree, and 610 topics and 1007 links in the specializations.
+This covers all 926 topics and all 1513 links: 252 topics and 400 links in the main tree, and 674 topics and 1113 links in the specializations.
 
 ## How to read a position
 
@@ -1690,6 +1690,243 @@ A topic with no link inside its small tree can be on any row, so its row has no 
 **Neural Rendering and Radiance Fields**, row 10. Must be outside Volume Rendering and Scattering (row 9). Source: Stanford CS248A Computer Graphics, lectures 15 to 16; Berkeley CS 184 Computer Graphics and Imaging, lecture 19.
 - After **Volume Rendering and Scattering**: the scene is drawn as a volume.
 - After ***Machine Learning***: the scene's values are learned with gradient descent.
+
+
+### Cloud and Distributed Systems
+
+**Remote Procedure Calls**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: Distributed Systems, 3rd edition (van Steen and Tanenbaum), section 4.2; Cambridge Distributed Systems lecture notes (Kleppmann), section 1.3; MIT 6.5840 Distributed Systems, lecture 2; Illinois CS 425 Distributed Systems, lectures 19 to 20; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), PDC-Communication item 2.
+- After ***Computer Networks***: the call travels as network messages that can be lost or delayed.
+
+**Cloud Service and Deployment Models**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: The NIST Definition of Cloud Computing (SP 800-145); Cloud Computing Reference Architecture, SP 500-292 (NIST), sections 2, 3.1; Illinois CS 425 Distributed Systems, lectures 2 to 3; Cloud Computing and Distributed Systems (IIT Patna), week 1; Cloud Computing (IIT Kharagpur), weeks 1 to 3; Carnegie Mellon 15-619 Cloud Computing, service models; National University of Singapore CS5224 Cloud Computing, cloud computing environments; AWS Solutions Architect Associate exam guide (Amazon), task 1.1.
+- After ***Computer Networks***: rented computers are reached over a network.
+
+**Virtual Machines and Hypervisors**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: Cloud Computing and Distributed Systems (IIT Patna), week 1; Distributed Systems, 3rd edition (van Steen and Tanenbaum), sections 3.2, 3.5; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), OS-Virtualization; Carnegie Mellon 15-619 Cloud Computing, virtualization; National University of Singapore CS5224 Cloud Computing, virtualization.
+- After ***Operating Systems***: a hypervisor shares hardware among whole operating systems, much as a system shares it among programs.
+
+**Automating Operations Work**, row 1. It needs only the main tree. Source: Site Reliability Engineering (Google), chapters 5, 7; The Site Reliability Workbook (Google), chapter 6; AWS DevOps Engineer Professional exam guide (Amazon), task 2.3.
+- After ***Deployment and Operations***: the main topic introduces releases, monitoring and other work that is repeated.
+
+**System Models and Failures**, row 2. Must be outside Remote Procedure Calls (row 1). Source: Cambridge Distributed Systems lecture notes (Kleppmann), section 2; Distributed Systems, 3rd edition (van Steen and Tanenbaum), section 8.1; Washington CSE 452 Distributed Systems, introduction and fault model; KTH ID2203 Distributed Systems, Advanced Course, models of distributed systems; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SF-Reliability items 1 to 3.
+- After **Remote Procedure Calls**: a call without an answer shows that a slow computer and a failed one look the same.
+
+**Clock Synchronization**, row 2. It needs only the main tree, but must come before the topics that build on it. Source: Cambridge Distributed Systems lecture notes (Kleppmann), sections 3.1 to 3.2; Distributed Systems, 3rd edition (van Steen and Tanenbaum), section 6.1; Cloud Computing and Distributed Systems (IIT Patna), week 4; Illinois CS 425 Distributed Systems, lecture 12; ETH Zurich Distributed Systems, clock synchronization.
+- After ***Computer Networks***: clocks are compared by messages whose travel time is uncertain.
+
+**Naming and Service Discovery**, row 2. Must be outside Remote Procedure Calls (row 1). Source: Distributed Systems, 3rd edition (van Steen and Tanenbaum), sections 5.1, 5.3; Microservice patterns (Richardson), service registry, server-side discovery; Kubernetes Administrator curriculum, CKA (Cloud Native Computing Foundation), services and networking; Azure Administrator study guide, AZ-104 (Microsoft), networking.
+- After **Remote Procedure Calls**: a caller must know where to send each call.
+
+**Data Center Design**, row 2. Must be outside Cloud Service and Deployment Models (row 1). Source: Carnegie Mellon 15-619 Cloud Computing, data centers; National University of Singapore CS5224 Cloud Computing, data centers; Cloud Computing and Distributed Systems (IIT Patna), week 2; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), NC-Emerging item 2.
+- After **Cloud Service and Deployment Models**: it shows the physical machines behind cloud services.
+- After ***Computer Architecture***: servers are built from processors, memory and storage.
+
+**Container Internals and Images**, row 2. Must be outside Virtual Machines and Hypervisors (row 1). Source: Cloud Computing and Distributed Systems (IIT Patna), week 2; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), OS-Virtualization item 4; Kubernetes Application Developer curriculum, CKAD (Cloud Native Computing Foundation), design and build; Carnegie Mellon 15-619 Cloud Computing, Docker; AWS Solutions Architect Associate exam guide (Amazon), task 2.1.
+- After **Virtual Machines and Hypervisors**: containers are compared with virtual machines.
+- After ***Deployment and Operations***: the main topic introduces containers as a way to release software.
+
+**Cloud Accounts, Access and Governance**, row 2. Must be outside Cloud Service and Deployment Models (row 1). Source: AWS Solutions Architect Associate exam guide (Amazon), task 1.1; AWS DevOps Engineer Professional exam guide (Amazon), task 2.2; Azure Solutions Architect study guide, AZ-305 (Microsoft), identity, governance and monitoring; Azure Administrator study guide, AZ-104 (Microsoft), identities and governance; Professional Cloud Architect exam guide (Google), section 3.1; Professional Cloud DevOps Engineer exam guide (Google), section 1.1; Cloud Computing Reference Architecture, SP 500-292 (NIST), section 3.4.
+- After **Cloud Service and Deployment Models**: the customer must control its own side of the shared duties.
+- After ***Software Security***: it applies least privilege.
+
+**Infrastructure as Code in Practice**, row 2. Must be outside Cloud Service and Deployment Models (row 1). Source: Terraform Associate exam objectives (HashiCorp), objectives 1 to 8; AWS DevOps Engineer Professional exam guide (Amazon), task 2.1; Azure Administrator study guide, AZ-104 (Microsoft), compute; Professional Cloud DevOps Engineer exam guide (Google), section 1.2.
+- After **Cloud Service and Deployment Models**: the resources it creates are cloud services.
+- After ***Deployment and Operations***: the main topic introduces infrastructure as code.
+
+**Microservice Boundaries**, row 2. It needs only the main tree, but must come before the topics that build on it. Source: Building Microservices, 2nd edition (Newman), chapters 2 to 3; Microservice patterns (Richardson), decompose by subdomain, decompose by business capability; Cloud design patterns (Microsoft), strangler fig; AWS Solutions Architect Associate exam guide (Amazon), task 2.1; Washington CSE 452 Distributed Systems, microservices.
+- After ***Software Architecture***: the main topic introduces styles of architecture, and this is one of them.
+
+**Logical Clocks and Causality**, row 3. Must be outside Clock Synchronization (row 2). Source: Cambridge Distributed Systems lecture notes (Kleppmann), sections 3.3, 4.1; Distributed Systems, 3rd edition (van Steen and Tanenbaum), section 6.2; Illinois CS 425 Distributed Systems, lecture 12; Washington CSE 452 Distributed Systems, clocks; Cloud Computing and Distributed Systems (IIT Patna), week 4; Distributed Systems (IIT Patna), week 1; Patterns of Distributed Systems (Joshi), lamport clock.
+- After **Clock Synchronization**: real clocks still differ after synchronization, so they can put events in the wrong order.
+
+**Gossip Protocols**, row 3. Must be outside System Models and Failures (row 2). Source: Illinois CS 425 Distributed Systems, lecture 5; Distributed Systems, 3rd edition (van Steen and Tanenbaum), sections 4.4, 6.7; EPFL CS-451 Distributed algorithms, gossip; Patterns of Distributed Systems (Joshi), gossip.
+- After **System Models and Failures**: it is designed to work while nodes crash and messages are lost.
+- After ***Probability***: its spread is described with probabilities.
+
+**Queueing and Tail Latency**, row 3. Must be outside Remote Procedure Calls (row 1). Source: Washington CSE 452 Distributed Systems, performance, queueing, tail latency in practice; Designing Data-Intensive Applications (Kleppmann), chapter 1; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), PDC-Communication item 5; PDC-Evaluation item 3.
+- After **Remote Procedure Calls**: one user request may wait for many remote calls.
+- After ***Statistics***: delays are described by distributions and percentiles.
+
+**Software-Defined and Virtualized Networks**, row 3. Must be outside Data Center Design (row 2). Source: Cloud Computing and Distributed Systems (IIT Patna), week 2; Georgia Tech CS 6211 System Design for Cloud Computing, software-defined networks, network function virtualization; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), NC-Emerging item 2; Carnegie Mellon 15-619 Cloud Computing, software-defined networks.
+- After **Data Center Design**: it began to matter in networks with many servers and customers.
+- After **Virtual Machines and Hypervisors**: virtual machines need virtual switches.
+
+**Cloud Network Design**, row 3. Must be outside Cloud Service and Deployment Models (row 1). Source: AWS Solutions Architect Associate exam guide (Amazon), tasks 3.4, 1.2; Azure Administrator study guide, AZ-104 (Microsoft), networking; Azure Solutions Architect study guide, AZ-305 (Microsoft), network solutions; Professional Cloud Architect exam guide (Google), sections 1.3, 2.1.
+- After **Cloud Service and Deployment Models**: the network is one of the rented resources.
+- After ***Network Security***: subnets are protected by firewall rules.
+
+**Choosing Cloud Storage**, row 3. Must be outside Cloud Service and Deployment Models (row 1). Source: AWS Solutions Architect Associate exam guide (Amazon), tasks 3.1, 3.3, 4.1; Azure Solutions Architect study guide, AZ-305 (Microsoft), storage; Azure Administrator study guide, AZ-104 (Microsoft), storage; Professional Cloud Architect exam guide (Google), sections 1.3, 2.2; Carnegie Mellon 15-619 Cloud Computing, storage.
+- After **Cloud Service and Deployment Models**: storage is one of the rented services, with its own limits and prices.
+- After ***Databases***: the main topic introduces databases and queries.
+
+**Container Orchestration**, row 3. Must be outside Container Internals and Images (row 2). Source: Kubernetes Administrator curriculum, CKA (Cloud Native Computing Foundation), cluster architecture, workloads and scheduling; Kubernetes Application Developer curriculum, CKAD (Cloud Native Computing Foundation), deployment; AWS Solutions Architect Associate exam guide (Amazon), task 2.1; AWS DevOps Engineer Professional exam guide (Amazon), task 3.2; Professional Cloud Architect exam guide (Google), section 2.3; Carnegie Mellon 15-619 Cloud Computing, Kubernetes.
+- After **Container Internals and Images**: it manages many containers built from images.
+- After **Naming and Service Discovery**: containers move, so they are found by service name.
+
+**Global Snapshots**, row 4. Must be outside Logical Clocks and Causality (row 3). Source: Illinois CS 425 Distributed Systems, lecture 13; Cloud Computing and Distributed Systems (IIT Patna), week 4; Distributed Systems (IIT Patna), weeks 2, 4 to 5; Distributed Systems, 3rd edition (van Steen and Tanenbaum), section 8.6.
+- After **Logical Clocks and Causality**: a recorded state is meaningful only if it respects cause and effect.
+
+**Distributed Graph Algorithms and Self-Stabilization**, row 4. Must be outside System Models and Failures (row 2). Source: Distributed Systems (IIT Patna), weeks 4 to 5; KTH ID2203 Distributed Systems, Advanced Course, stabilization; EPFL CS-451 Distributed algorithms, self stabilization.
+- After **System Models and Failures**: the algorithms are judged by rounds, messages and faults.
+- After ***Algorithms***: the main topic introduces graph algorithms.
+
+**Distributed Caching**, row 4. Must be outside Remote Procedure Calls (row 1). Source: MIT 6.5840 Distributed Systems, lecture 16; Distributed Systems, 3rd edition (van Steen and Tanenbaum), section 7.6; AWS Solutions Architect Associate exam guide (Amazon), tasks 2.1, 3.3; Azure Solutions Architect study guide, AZ-305 (Microsoft), application architecture; Cloud design patterns (Microsoft), cache-aside.
+- After **Remote Procedure Calls**: a cache saves slower remote calls.
+- After ***Databases***: it holds copies of rows that may change.
+
+**Load Balancing and Content Delivery**, row 4. Must be outside Cloud Network Design (row 3). Source: Site Reliability Engineering (Google), chapters 19 to 20; The Site Reliability Workbook (Google), chapter 11; AWS Solutions Architect Associate exam guide (Amazon), tasks 2.1, 4.2; Azure Administrator study guide, AZ-104 (Microsoft), networking; Azure Solutions Architect study guide, AZ-305 (Microsoft), network solutions; Carnegie Mellon 15-619 Cloud Computing, load balancing; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), NC-Emerging item 1.
+- After **Cloud Network Design**: the balancer joins public addresses to servers in private subnets.
+
+**Configuration and Secret Management**, row 4. Must be outside Cloud Accounts, Access and Governance (row 2). Source: Professional Cloud DevOps Engineer exam guide (Google), section 2.3; The Site Reliability Workbook (Google), chapters 14 to 15; Kubernetes Application Developer curriculum, CKAD (Cloud Native Computing Foundation), environment, configuration and security; Azure Solutions Architect study guide, AZ-305 (Microsoft), application architecture; Cloud design patterns (Microsoft), external configuration store; Microservice patterns (Richardson), externalized configuration.
+- After **Cloud Accounts, Access and Governance**: roles decide who may read a secret.
+- After ***Deployment and Operations***: each environment has its own settings.
+
+**Storage for Containers**, row 4. Must be outside Container Orchestration (row 3). Source: Kubernetes Administrator curriculum, CKA (Cloud Native Computing Foundation), storage; Kubernetes Application Developer curriculum, CKAD (Cloud Native Computing Foundation), design and build; AWS DevOps Engineer Professional exam guide (Amazon), task 1.4.
+- After **Container Orchestration**: the cluster attaches a volume wherever the container runs.
+- After **Choosing Cloud Storage**: volumes use block or file storage.
+
+**Service Communication and Contracts**, row 4. Must be outside Microservice Boundaries (row 2). Source: Building Microservices, 2nd edition (Newman), chapters 4 to 5; Azure Solutions Architect study guide, AZ-305 (Microsoft), application architecture; Microservice patterns (Richardson), remote procedure invocation, messaging; AWS Solutions Architect Associate exam guide (Amazon), task 2.1.
+- After **Microservice Boundaries**: it connects the services that were split.
+- After **Remote Procedure Calls**: direct calls are one of the choices.
+
+**Moving Systems to the Cloud**, row 4. Must be outside Cloud Network Design (row 3). Source: Azure Solutions Architect study guide, AZ-305 (Microsoft), migrations; Professional Cloud Architect exam guide (Google), section 1.4; AWS Solutions Architect Associate exam guide (Amazon), tasks 2.1, 4.3.
+- After **Cloud Network Design**: old and new sites must be connected.
+- After **Choosing Cloud Storage**: data needs a suitable new store.
+
+**Failure Detectors and Group Membership**, row 5. Must be outside Gossip Protocols (row 3). Source: Illinois CS 425 Distributed Systems, lecture 6; Distributed Systems, 3rd edition (van Steen and Tanenbaum), section 8.2; KTH ID2203 Distributed Systems, Advanced Course, failure detectors; EPFL CS-451 Distributed algorithms, group membership; Patterns of Distributed Systems (Joshi), HeartBeat.
+- After **Gossip Protocols**: large groups can spread the list of members by gossip.
+
+**Distributed Mutual Exclusion**, row 5. Must be outside Logical Clocks and Causality (row 3). Source: Illinois CS 425 Distributed Systems, lecture 18; Distributed Systems, 3rd edition (van Steen and Tanenbaum), section 6.3; Cloud Computing and Distributed Systems (IIT Patna), week 4; Distributed Systems (IIT Patna), weeks 2 to 3.
+- After **Logical Clocks and Causality**: some algorithms order requests by logical timestamps.
+- After ***Concurrency***: the main topic introduces critical sections and locks.
+
+**Reliable and Ordered Broadcast**, row 5. Must be outside Logical Clocks and Causality (row 3). Source: Cambridge Distributed Systems lecture notes (Kleppmann), sections 4.2 to 4.3; Distributed Systems, 3rd edition (van Steen and Tanenbaum), section 8.4; Illinois CS 425 Distributed Systems, lecture 16; Distributed Systems (IIT Patna), week 5; KTH ID2203 Distributed Systems, Advanced Course, broadcast; EPFL CS-451 Distributed algorithms, broadcast; ETH Zurich Distributed Systems, broadcast.
+- After **Logical Clocks and Causality**: causal order uses logical clocks.
+- After **System Models and Failures**: the guarantees depend on which failures are allowed.
+
+**Checkpointing and Rollback Recovery**, row 5. Must be outside Global Snapshots (row 4). Source: Distributed Systems, 3rd edition (van Steen and Tanenbaum), section 8.6; Distributed Systems (IIT Patna), week 3; Cloud Computing and Distributed Systems (IIT Patna), week 5.
+- After **Global Snapshots**: a safe restart point is a consistent state of all nodes.
+- After **System Models and Failures**: the method depends on which failures are expected.
+
+**Edge and Fog Computing**, row 5. Must be outside Load Balancing and Content Delivery (row 4). Source: Cloud Computing (IIT Kharagpur), weeks 8, 10; AWS Solutions Architect Associate exam guide (Amazon), task 4.2.
+- After **Load Balancing and Content Delivery**: it extends the idea of serving content from nearby places.
+
+**Cluster Scheduling**, row 5. Must be outside Container Orchestration (row 3). Source: Illinois CS 425 Distributed Systems, lecture 23; Kubernetes Administrator curriculum, CKA (Cloud Native Computing Foundation), workloads and scheduling; Cloud Computing (IIT Kharagpur), weeks 5, 9; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SF-Resource.
+- After **Container Orchestration**: the scheduler is the part that chooses a machine for each group of containers.
+
+**Container Networking and Ingress**, row 5. Must be outside Load Balancing and Content Delivery (row 4). Source: Kubernetes Administrator curriculum, CKA (Cloud Native Computing Foundation), services and networking; Kubernetes Application Developer curriculum, CKAD (Cloud Native Computing Foundation), services and networking; Professional Cloud Architect exam guide (Google), section 1.3.
+- After **Container Orchestration**: each group of containers gets its own address in the cluster.
+- After **Load Balancing and Content Delivery**: outside traffic arrives through a balancer.
+
+**Testing Microservices**, row 5. Must be outside Service Communication and Contracts (row 4). Source: Building Microservices, 2nd edition (Newman), chapter 9; Microservice patterns (Richardson), consumer-driven contract test, service component test.
+- After **Service Communication and Contracts**: a contract test checks the agreed interface.
+- After ***Software Testing***: it extends the levels of testing.
+
+**API Gateways and Service Meshes**, row 5. Must be outside Service Communication and Contracts (row 4). Source: Building Microservices, 2nd edition (Newman), chapter 5; Cloud design patterns (Microsoft), gateway routing, gateway offloading, sidecar; Microservice patterns (Richardson), API gateway, service mesh; AWS Solutions Architect Associate exam guide (Amazon), task 2.1; Kubernetes Administrator curriculum, CKA (Cloud Native Computing Foundation), services and networking.
+- After **Service Communication and Contracts**: it handles calls between services and from outside.
+- After **Load Balancing and Content Delivery**: it extends a balancer with routing rules.
+
+**Timeouts, Retries and Circuit Breakers**, row 5. Must be outside Service Communication and Contracts (row 4). Source: Building Microservices, 2nd edition (Newman), chapter 12; Cloud design patterns (Microsoft), retry, circuit breaker, bulkhead; Microservice patterns (Richardson), circuit breaker; Distributed Systems, 3rd edition (van Steen and Tanenbaum), section 8.3; Patterns of Distributed Systems (Joshi), idempotent receiver; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SF-Reliability item 3.
+- After **Service Communication and Contracts**: it protects the calls between services.
+- After **System Models and Failures**: each method answers a certain kind of failure.
+
+**High Availability Across Zones and Regions**, row 5. Must be outside Load Balancing and Content Delivery (row 4). Source: AWS Solutions Architect Associate exam guide (Amazon), task 2.2; AWS DevOps Engineer Professional exam guide (Amazon), task 3.1; Azure Solutions Architect study guide, AZ-305 (Microsoft), business continuity; Professional Cloud Architect exam guide (Google), section 1.2; Cloud Computing and Distributed Systems (IIT Patna), week 2; Cloud design patterns (Microsoft), geode.
+- After **Load Balancing and Content Delivery**: traffic must move to a healthy place.
+- After **Choosing Cloud Storage**: data needs copies in each place.
+
+**Safe Deployment Strategies**, row 5. Must be outside Load Balancing and Content Delivery (row 4). Source: AWS DevOps Engineer Professional exam guide (Amazon), task 1.4; Professional Cloud DevOps Engineer exam guide (Google), section 2.2; The Site Reliability Workbook (Google), chapter 16; Kubernetes Application Developer curriculum, CKAD (Cloud Native Computing Foundation), deployment; Building Microservices, 2nd edition (Newman), chapter 8.
+- After **Load Balancing and Content Delivery**: traffic is shared between the old and new versions.
+- After ***Deployment and Operations***: it uses releases, monitoring and rollback.
+
+**Leader Election**, row 6. Must be outside Failure Detectors and Group Membership (row 5). Source: Illinois CS 425 Distributed Systems, lecture 17; Distributed Systems, 3rd edition (van Steen and Tanenbaum), section 6.4; Cloud Computing and Distributed Systems (IIT Patna), week 3; Distributed Systems (IIT Patna), week 1; KTH ID2203 Distributed Systems, Advanced Course, leader election; Cloud design patterns (Microsoft), leader election.
+- After **Failure Detectors and Group Membership**: an election starts when the old leader is suspected to have failed.
+
+**Group Communication and View Synchrony**, row 6. Must be outside Reliable and Ordered Broadcast (row 5). Source: KTH ID2203 Distributed Systems, Advanced Course, view synchrony; EPFL CS-451 Distributed algorithms, view synchrony; Distributed Systems, 3rd edition (van Steen and Tanenbaum), section 8.4; Distributed Systems (IIT Patna), week 5.
+- After **Reliable and Ordered Broadcast**: messages are sent to the group by broadcast.
+- After **Failure Detectors and Group Membership**: failure detectors suggest which members to remove.
+
+**Replication Protocols**, row 6. Must be outside Reliable and Ordered Broadcast (row 5). Source: Cambridge Distributed Systems lecture notes (Kleppmann), section 5; Distributed Systems, 3rd edition (van Steen and Tanenbaum), section 7.5; MIT 6.5840 Distributed Systems, lecture 13; Washington CSE 452 Distributed Systems, primary-backup; Illinois CS 425 Distributed Systems, lecture 21.
+- After **Reliable and Ordered Broadcast**: copies that apply the same commands in the same order stay equal.
+
+**Peer-to-Peer Systems and Distributed Hash Tables**, row 6. Must be outside Failure Detectors and Group Membership (row 5). Source: Illinois CS 425 Distributed Systems, lectures 7 to 8; Distributed Systems, 3rd edition (van Steen and Tanenbaum), sections 2.3, 5.2; Cloud Computing and Distributed Systems (IIT Patna), week 7; Distributed Systems (IIT Patna), week 6; ETH Zurich Distributed Systems, distributed hash tables.
+- After **Failure Detectors and Group Membership**: nodes join and leave, so neighbors must be checked.
+- After ***Data Structures***: it spreads a hash table over many nodes.
+
+**Elasticity and Auto-Scaling**, row 6. Must be outside Load Balancing and Content Delivery (row 4). Source: AWS DevOps Engineer Professional exam guide (Amazon), task 3.2; AWS Solutions Architect Associate exam guide (Amazon), tasks 3.2, 2.1; Professional Cloud DevOps Engineer exam guide (Google), section 3.2; Kubernetes Administrator curriculum, CKA (Cloud Native Computing Foundation), workloads and scheduling; Carnegie Mellon 15-619 Cloud Computing, auto scaling; Azure Administrator study guide, AZ-104 (Microsoft), compute.
+- After **Load Balancing and Content Delivery**: new servers get work through the balancer.
+- After ***Deployment and Operations***: it uses monitoring and capacity planning.
+
+**Overload and Cascading Failures**, row 6. Must be outside Timeouts, Retries and Circuit Breakers (row 5). Source: Site Reliability Engineering (Google), chapters 21 to 22; The Site Reliability Workbook (Google), chapter 17; Cloud design patterns (Microsoft), throttling, rate limiting, queue-based load leveling; AWS Solutions Architect Associate exam guide (Amazon), task 2.2.
+- After **Timeouts, Retries and Circuit Breakers**: careless retries add load.
+- After **Load Balancing and Content Delivery**: traffic from a failed server moves to the others.
+- After **Queueing and Tail Latency**: waiting grows quickly near full use.
+
+**Linearizability and Weaker Guarantees**, row 7. Must be outside Replication Protocols (row 6). Source: Cambridge Distributed Systems lecture notes (Kleppmann), sections 7.2 to 7.3; Distributed Systems, 3rd edition (van Steen and Tanenbaum), sections 7.2 to 7.3; MIT 6.5840 Distributed Systems, lecture 8; Washington CSE 452 Distributed Systems, linearizability; KTH ID2203 Distributed Systems, Advanced Course, linearizable; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), PDC-Evaluation item 6; Designing Data-Intensive Applications (Kleppmann), chapter 9.
+- After **Replication Protocols**: each way of updating copies gives readers a different promise.
+
+**Consensus Algorithms**, row 7. Must be outside Leader Election (row 6). Source: Cambridge Distributed Systems lecture notes (Kleppmann), section 6; Distributed Systems, 3rd edition (van Steen and Tanenbaum), section 8.2; MIT 6.5840 Distributed Systems, lectures 4, 6 to 7; Illinois CS 425 Distributed Systems, lecture 15; Washington CSE 452 Distributed Systems, Paxos; Cloud Computing and Distributed Systems (IIT Patna), week 5; KTH ID2203 Distributed Systems, Advanced Course, consensus; EPFL CS-451 Distributed algorithms, consensus; ETH Zurich Distributed Systems, Paxos; Stanford CS244b Distributed Systems, Raft; Site Reliability Engineering (Google), chapter 23; Patterns of Distributed Systems (Joshi), Paxos.
+- After **Leader Election**: Raft chooses a leader first.
+- After **Replication Protocols**: agreement on a log keeps the copies equal.
+
+**Serverless Computing**, row 7. Must be outside Elasticity and Auto-Scaling (row 6). Source: MIT 6.5840 Distributed Systems, lecture 17; Cloud Computing (IIT Kharagpur), week 11; AWS Solutions Architect Associate exam guide (Amazon), task 2.1; AWS DevOps Engineer Professional exam guide (Amazon), task 3.2; Azure Solutions Architect study guide, AZ-305 (Microsoft), compute; Professional Cloud Architect exam guide (Google), section 2.3; Microservice patterns (Richardson), serverless.
+- After **Container Internals and Images**: functions run in containers or small virtual machines.
+- After **Elasticity and Auto-Scaling**: the platform scales them with demand.
+
+**Messaging and Event-Driven Services**, row 7. Must be outside Service Communication and Contracts (row 4). Source: Building Microservices, 2nd edition (Newman), chapters 4 to 5; Distributed Systems, 3rd edition (van Steen and Tanenbaum), section 4.3; Designing Data-Intensive Applications (Kleppmann), chapter 11; AWS Solutions Architect Associate exam guide (Amazon), task 2.1; Azure Solutions Architect study guide, AZ-305 (Microsoft), application architecture; Cloud design patterns (Microsoft), competing consumers, publisher subscriber; Microservice patterns (Richardson), messaging.
+- After **Service Communication and Contracts**: it develops the choice of messages instead of direct calls.
+
+**Cloud Backup and Recovery**, row 7. Must be outside High Availability Across Zones and Regions (row 5). Source: AWS Solutions Architect Associate exam guide (Amazon), task 2.2; AWS DevOps Engineer Professional exam guide (Amazon), task 3.3; Azure Solutions Architect study guide, AZ-305 (Microsoft), business continuity; Azure Administrator study guide, AZ-104 (Microsoft), monitoring and maintenance; Site Reliability Engineering (Google), chapter 26; Professional Cloud Architect exam guide (Google), section 1.2.
+- After **High Availability Across Zones and Regions**: copies in several places do not protect against deleted or damaged data.
+
+**Observability and Distributed Tracing**, row 7. Must be outside Service Communication and Contracts (row 4). Source: Building Microservices, 2nd edition (Newman), chapter 10; OpenTelemetry documentation, observability primer; Professional Cloud DevOps Engineer exam guide (Google), section 4; AWS DevOps Engineer Professional exam guide (Amazon), tasks 4.1 to 4.3; AWS Solutions Architect Associate exam guide (Amazon), task 2.2; Azure Solutions Architect study guide, AZ-305 (Microsoft), identity, governance and monitoring; Azure Administrator study guide, AZ-104 (Microsoft), monitoring and maintenance; Microservice patterns (Richardson), distributed tracing.
+- After **Service Communication and Contracts**: a trace follows one request through service calls.
+- After ***Deployment and Operations***: the main topic introduces monitoring.
+
+**Cloud Cost Management**, row 7. Must be outside Elasticity and Auto-Scaling (row 6). Source: AWS Solutions Architect Associate exam guide (Amazon), tasks 4.1 to 4.4; FinOps Framework (FinOps Foundation), allocation, rate optimization, forecasting, sustainability; Azure Administrator study guide, AZ-104 (Microsoft), identities and governance; Professional Cloud Architect exam guide (Google), section 1.1; National University of Singapore CS5224 Cloud Computing, cloud economics.
+- After **Elasticity and Auto-Scaling**: unused servers can be removed when demand falls.
+- After **Choosing Cloud Storage**: storage types have different prices.
+
+**Designing and Sizing Large Systems**, row 7. Must be outside Overload and Cascading Failures (row 6). Source: The Site Reliability Workbook (Google), chapter 12; Designing Data-Intensive Applications (Kleppmann), chapter 1; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SF-Performance; Azure Solutions Architect study guide, AZ-305 (Microsoft), compute.
+- After **Overload and Cascading Failures**: the design must survive busy times.
+- After **High Availability Across Zones and Regions**: it is spread over several places.
+- After **Distributed Caching**: caches cut the needed database capacity.
+
+**Byzantine Fault Tolerance**, row 8. Must be outside Consensus Algorithms (row 7). Source: MIT 6.5840 Distributed Systems, lecture 21; Cambridge Distributed Systems lecture notes (Kleppmann), section 2.2; Distributed Systems, 3rd edition (van Steen and Tanenbaum), section 8.2; Cloud Computing and Distributed Systems (IIT Patna), week 5; EPFL CS-451 Distributed algorithms, Byzantine fault tolerance; ETH Zurich Distributed Systems, Byzantine fault tolerance; Stanford CS244b Distributed Systems, Streamlet.
+- After **Consensus Algorithms**: it keeps the goal of agreement and allows worse failures than crashes.
+
+**Conflict-Free Replicated Data Types**, row 8. Must be outside Linearizability and Weaker Guarantees (row 7). Source: Cambridge Distributed Systems lecture notes (Kleppmann), section 8.1; Designing Data-Intensive Applications (Kleppmann), chapter 5.
+- After **Linearizability and Weaker Guarantees**: it accepts temporary differences between copies and guarantees that they meet again.
+
+**Commit Protocols and Global Transactions**, row 8. Must be outside Consensus Algorithms (row 7). Source: MIT 6.5840 Distributed Systems, lectures 11 to 12; Cambridge Distributed Systems lecture notes (Kleppmann), sections 7.1, 8.2; Distributed Systems, 3rd edition (van Steen and Tanenbaum), section 8.5; Washington CSE 452 Distributed Systems, atomic commit; Stanford CS244b Distributed Systems, Spanner; Illinois CS 425 Distributed Systems, lectures 19 to 20; EPFL CS-451 Distributed algorithms, atomic commit.
+- After **Consensus Algorithms**: a group that agrees can replace a coordinator that may crash.
+- After **Linearizability and Weaker Guarantees**: readers need a clear promise about order.
+- After ***Databases***: the main topic introduces transactions.
+
+**Coordination Services**, row 8. Must be outside Consensus Algorithms (row 7). Source: MIT 6.5840 Distributed Systems, lecture 9; Cloud Computing and Distributed Systems (IIT Patna), week 3; Stanford CS244b Distributed Systems, ZooKeeper; Patterns of Distributed Systems (Joshi), consistent core, lease, state watch.
+- After **Consensus Algorithms**: it keeps its own data on several nodes by consensus.
+- After **Distributed Mutual Exclusion**: its locks solve the same problem in practice.
+
+**Distributed Shared Memory**, row 8. Must be outside Linearizability and Weaker Guarantees (row 7). Source: Illinois CS 425 Distributed Systems, lecture 25; Distributed Systems (IIT Patna), week 4; KTH ID2203 Distributed Systems, Advanced Course, shared memory; EPFL CS-451 Distributed algorithms, shared memory; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), PDC-Communication item 5.
+- After **Linearizability and Weaker Guarantees**: the rules for what a read returns are consistency guarantees.
+- After ***Computer Architecture***: it extends caches and coherence to a network.
+
+**Event Sourcing and Separate Read Models**, row 8. Must be outside Messaging and Event-Driven Services (row 7). Source: Cloud design patterns (Microsoft), event sourcing, CQRS; Microservice patterns (Richardson), event sourcing, CQRS; Designing Data-Intensive Applications (Kleppmann), chapter 11.
+- After **Messaging and Event-Driven Services**: the stored changes are the kind of events that services share.
+
+**Service Level Objectives and Alerting**, row 8. Must be outside Observability and Distributed Tracing (row 7). Source: Site Reliability Engineering (Google), chapters 3 to 4, 6; The Site Reliability Workbook (Google), chapters 2, 5; Professional Cloud DevOps Engineer exam guide (Google), sections 3.1, 4.3; Cloud Computing and Distributed Systems (IIT Patna), week 5; Azure Administrator study guide, AZ-104 (Microsoft), monitoring and maintenance.
+- After **Observability and Distributed Tracing**: targets are checked with collected measurements.
+- After ***Statistics***: they are stated as percentages and percentiles.
+
+**Reliability Testing and Chaos Engineering**, row 8. Must be outside Observability and Distributed Tracing (row 7). Source: Site Reliability Engineering (Google), chapter 17; Building Microservices, 2nd edition (Newman), chapter 12; AWS Well-Architected Framework (Amazon), reliability group 12.
+- After **Timeouts, Retries and Circuit Breakers**: it tests whether timeouts, retries and breakers work.
+- After **Observability and Distributed Tracing**: the result is read from metrics and traces.
+
+**Verifying Distributed Systems**, row 9. Must be outside Consensus Algorithms (row 7). Source: MIT 6.5840 Distributed Systems, lecture 15; Washington CSE 452 Distributed Systems, formal methods at AWS; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), PDC-Evaluation item 6; KTH ID2203 Distributed Systems, Advanced Course, TLA+.
+- After **Consensus Algorithms**: agreement protocols are the usual examples, and their rules can be stated precisely.
+
+**Sagas and Workflows Across Services**, row 9. Must be outside Messaging and Event-Driven Services (row 7). Source: Building Microservices, 2nd edition (Newman), chapter 6; Microservice patterns (Richardson), saga; Cloud design patterns (Microsoft), saga, compensating transaction; AWS Solutions Architect Associate exam guide (Amazon), task 2.1.
+- After **Messaging and Event-Driven Services**: messages can start each next step, and carry the news when a step fails.
+
+**On-Call Work and Postmortems**, row 9. Must be outside Service Level Objectives and Alerting (row 8). Source: Site Reliability Engineering (Google), chapters 11 to 15; The Site Reliability Workbook (Google), chapters 8 to 10; AWS Well-Architected Framework (Amazon), operations groups 10 to 11; AWS DevOps Engineer Professional exam guide (Amazon), task 5.3.
+- After **Service Level Objectives and Alerting**: alerts decide when a person is called.
 
 
 ## Electrical and Computer specializations
