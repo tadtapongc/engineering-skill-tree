@@ -8,7 +8,7 @@ const positions = layout as unknown as Record<string, [number, number]>;
 const all = specializations.flatMap((specialization) => specialization.topics);
 
 test("specializations add to the main tree without changing it", () => {
-  assert.equal(specializations.length, 21);
+  assert.equal(specializations.length, 23);
   assert.equal(topics.size, nodes.size + all.length);
   for (const node of nodes.values()) for (const id of [...node.needs, ...node.unlocks]) assert.ok(nodes.has(id), `${node.id} -> ${id}`);
 });

@@ -99,3 +99,108 @@ secsupply: packages and builds are signed | the automatic build is a main target
 cloudsec: most cloud access is decided by accounts and roles | customers share machines that must stay separate
 iotsec: many devices cannot be updated, so the network around them must protect them
 aisec: it applies threat modeling to a new kind of software | attacks target the data, the training and the model
+sqladv: the main topic introduces tables, queries and joins
+schemadep: the main topic introduces normalization
+pagestore: it shows what lies under a table | it uses files, memory and caching
+dbindex: index entries are stored in pages and point to rows in pages
+colstore: it is a different way to lay out the same pages
+queryexec: many steps read through an index | a query is run as a tree of relational operations
+queryopt: the optimizer chooses among these algorithms
+txncontrol: the main topic introduces transactions | locks and deadlock work as they do between threads
+dbrecover: a crash loses changed pages that were only in memory
+replica: the main topic introduces systems spread over many machines
+shard: the main topic introduces systems spread over many machines
+distcommit: copies stay equal only if machines agree on the order of changes | it extends transactions to many machines
+nosqlstore: these stores spread records over machines by key
+graphdb: it is one kind of nonrelational database
+semistruct: it relaxes the fixed rows and columns taught there
+schemaevo: formats such as JSON are the starting point for encoding
+spatialdata: spatial indexes extend the tree index to two or more dimensions
+vectorsearch: both need special indexes | similarity is a distance or angle between vectors
+distfiles: each block is copied to survive failures | files are split across machines
+mapreduce: it reads blocks from the machines that store them
+dataflow: it generalizes the map and reduce steps
+clusterres: the jobs that share a cluster are split into map and reduce tasks | it applies capacity planning to data jobs
+bigsketch: the error of each answer is a probability | sketches build on hashing
+parquery: the plan must now count the cost of moving data | each machine works on its own part of the data
+graphproc: graph steps run as repeated dataflow jobs
+dimmodel: the main topic introduces data warehouses and table design
+olapcube: a cube is built from facts and dimensions | its totals use grouping operations in SQL
+clouddw: each query runs on many rented machines | the data is stored by column | shared object storage holds the tables
+lakehouse: tables are sets of columnar files | the files sit in object storage
+dataarch: it applies architecture trade-offs to a data platform
+ingestion: the design names the sources and the place the data must reach
+datamigrate: the move is one large load, followed by loads of the changes
+dataclean: it checks and changes values in tables | outliers are judged against the spread of the data
+entityres: names and addresses must be in one form before they are compared
+transform: it works on the data that was brought in | many steps are written in SQL
+orchestr: it schedules the loading and transformation steps
+pipetest: the whole scheduled pipeline is tested and released | it uses releases, environments and infrastructure as code
+pipewatch: it watches each scheduled run | it uses monitoring, alerts and incident response
+dataqual: checks run between pipeline steps | it turns single fixes into standing rules
+eventlog: the log is copied so that events are not lost | it is split so that many readers can share the work
+streamproc: events are read from a log | it runs dataflow steps on data without an end
+metacat: lineage traces a table back through its transformation steps
+datagov: owners and rules are recorded for each data set in the catalog
+dataprivacy: every place that holds data needs protection | the main topic introduces security practices
+dataretain: the life cycle sets how long each kind of data is needed
+dataserve: reports read fact and dimension tables | finished tables come from the pipelines
+mlpipes: features are made by transformation steps | the main topic introduces training data and models
+affine3d: each move is a matrix multiplied by a vector
+camproj: viewing and perspective are matrices applied after the object's own moves
+scenegraph: each part's position is a chain of matrices | the scene is stored as a tree or graph
+rasterize: triangles must first be projected onto the screen
+antialias: one sample per pixel is what makes jagged edges
+gpupipe: shaders run inside the steps that draw triangles | a GPU is a parallel processor with its own memory
+texturing: distant textures shimmer unless they are filtered
+lightshade: a color is computed for each visible point
+colortone: changing between linear color spaces is a matrix multiplication
+imageproc: compression keeps brightness more carefully than color
+pbrmat: it replaces simple shading formulas with measured physics | light is added up over all directions
+raytrace: each hit point is shaded
+accelstruct: testing every ray against every triangle is too slow | the boxes form a search tree
+pathtrace: each path is a chain of traced rays | each bounce uses the material's reflection function | the average of random samples estimates the light
+volrender: light paths now also bounce inside a volume
+neuralrender: the scene is drawn as a volume | the scene's values are learned with gradient descent
+shadowmap: the scene is drawn once from the light on the GPU | the distances are stored in a texture
+rtglobal: blocked surrounding light is a wide, soft shadow | stored light is matched to the material
+postfx: each effect is a shader over the screen | the picture is read as a texture | glow comes from very bright values
+defershade: it splits drawing into two shader passes | surface data is saved in textures | lighting is computed in the second pass
+renderopt: the aim is to send less work to the GPU | hidden groups are skipped with a tree | simpler models come from reducing meshes
+stylized: shaders draw the outlines and flat color bands
+curvesurf: pieces join smoothly when their slopes match
+meshproc: corners, edges and faces are linked records | corners are points in 3D
+subdiv: the limit is often a smooth spline surface | each step splits the faces of a mesh
+implicit: these shapes are often turned into a mesh to draw them
+procgen: the rules produce meshes | random values give variety with chosen odds
+keyframe: values follow smooth curves between keys | objects are moved and turned at each key
+skelanim: each joint is animated with keys | the joints form a tree
+invkin: it works backward from the position of the last joint
+mocap: recorded points are fitted to a skeleton
+partsim: small time steps solve the equations of motion | force and mass give each acceleration
+collide: the shapes tested are meshes or simple shapes around them
+rigidsim: contact points tell where to push bodies apart | motion is updated in the same small steps | spin depends on mass moment of inertia
+clothfluid: cloth must not pass through the body | cloth is a net of masses and springs
+gameloop: it is the design choice that the rest of a game is built around
+enginearch: the engine runs its parts from the loop
+gamemem: the engine gives memory to all other parts | speed depends on the cache
+gameassets: the engine's resource manager loads and frees them
+gameobj: the engine creates and updates these objects
+gamescript: scripts and editors control the objects in the game world
+gameinput: input is read once in each pass of the loop
+gameaudio: sounds are started and moved as the world updates
+gameai: each character is a game object that is updated over time | the main topic introduces search and decisions
+netgame: each machine runs its own loop | it sends messages with the main internet protocols
+netlag: it hides delays in the messages between machines
+gamedesign: designing for the user becomes designing for the player
+playtest: a prototype tests one idea about the rules
+gamebalance: balance is changed by adjusting the rules | dice and cards follow known odds
+gamestory: the story must fit the player's choices
+gameui: the interface shows the state of the game
+gameprod: the plan starts from a design | it uses iterative development
+seriousgames: a purpose outside the game must be reached through its rules
+vrdisplay: the GPU must draw two views in a very short time
+vrtrack: a camera model turns points seen in an image into a position
+vrinteract: delay and mismatched motion in the display can make people sick | tracked hands point and grab | it tests a design with users
+visdesign: charts show distributions and relations | the chart must suit its reader and task
+visinteract: it adds movement and several views to one well-made chart

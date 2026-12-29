@@ -39,7 +39,7 @@ function draw<K extends keyof SVGElementTagNameMap>(tag: K, attributes: Record<s
 const treeRadius = Math.max(...[...nodes.keys()].map((id) => Math.hypot(...positions[id])));
 const wedgeRadius = treeRadius + 200; // Room for the names below the outermost topics.
 const badgeRadius = wedgeRadius + 270;
-const badgeRoom = 130; // How far a badge may move outward to clear its neighbors.
+const badgeRoom = 260; // How far a badge may move outward to clear its neighbors.
 const worldRadius = badgeRadius + badgeRoom + 70;
 let worldAcross = worldRadius; // Wide badges at the sides reach further than the circle.
 let labelScale = 0;
@@ -86,22 +86,23 @@ const places = new Map<Specialization, Place>();
 for (const [i, major] of MAJORS.entries()) {
   const own = specializations.filter((specialization) => specialization.major === major.id);
   const badges: { x: number; y: number; width: number; height: number }[] = [];
-  // Four buttons leave no gap wide enough for a long name, so they all stand further out, clear of it.
-  const start = badgeRadius + (own.length === 4 && major.name.length > 20 ? badgeRoom : 0);
   own.forEach((specialization, k) => {
     const angle = i * sector - Math.PI / 2 + ((k + 0.5) / own.length - 0.5) * sector;
     const [ux, uy] = [Math.cos(angle), Math.sin(angle)];
     const lines = wrap(specialization.name, 17);
     const width = Math.max(...lines.map((line) => line.length)) * 42.5 + 70;
     const height = lines.length * 80 + 40;
-    let out = start;
+    // Four buttons leave no gap wide enough for a long name, so the middle two stand further out, clear of it.
+    // Under a short name all four start a little further out, clear of the next major's last button.
+    const clearsName = major.name.length > 20 ? (k === 1 || k === 2 ? 130 : 0) : 30;
+    let out = badgeRadius + (own.length === 4 ? clearsName : 0);
     const touches = (other: (typeof badges)[number]) =>
       Math.abs(other.x - out * ux) < (other.width + width) / 2 + 20 && Math.abs(other.y - out * uy) < (other.height + height) / 2 + 20;
     while (out < badgeRadius + badgeRoom && badges.some(touches)) out += 10;
     badges.push({ x: out * ux, y: out * uy, width, height });
     worldAcross = Math.max(worldAcross, Math.abs(out * ux) + width / 2 + 20);
     // The small tree starts past its badge.
-    const inner = Math.max(badgeRadius + badgeRoom + 330, out + (Math.abs(ux) * width + Math.abs(uy) * height) / 2 + 400);
+    const inner = Math.max(badgeRadius + 460, out + (Math.abs(ux) * width + Math.abs(uy) * height) / 2 + 460);
     let [halfWidth, depth] = [0, 0];
     for (const { id } of specialization.topics) {
       const [across, outward] = (specializationLayout as unknown as Record<string, [number, number]>)[id];

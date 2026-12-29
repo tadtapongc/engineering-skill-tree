@@ -252,7 +252,7 @@ main { position: relative; min-height: 0; overflow: hidden; }
 #popup h2 { margin: 0 28px 6px 0; font-size: 20px; line-height: 1.25; outline: none; }
 #popup h3 { margin: 14px 0 6px; font-size: 13px; font-weight: 650; }
 #popup p { margin: 0 0 8px; }
-#popup .kind { margin: 0; font-size: 13px; color: var(--region); font-weight: 600; }
+#popup .kind { margin: 0 28px 0 0; font-size: 13px; color: var(--region); font-weight: 600; }
 #popup .topics p { color: var(--muted); font-size: 14px; }
 #popup .source { margin: 14px 0 0; padding-top: 10px; border-top: 1px solid var(--line); color: var(--muted); font-size: 13px; }
 #popup .source a, #popup .basis a { color: inherit; }

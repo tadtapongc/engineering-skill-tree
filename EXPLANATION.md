@@ -1,6 +1,6 @@
 # Why each topic is where it is
 
-This covers all 757 topics and all 1247 links: 252 topics and 400 links in the main tree, and 505 topics and 847 links in the specializations.
+This covers all 862 topics and all 1407 links: 252 topics and 400 links in the main tree, and 610 topics and 1007 links in the specializations.
 
 ## How to read a position
 
@@ -1314,6 +1314,382 @@ A topic with no link inside its small tree can be on any row, so its row has no 
 
 **Anonymous Communication**, row 7. Must be outside Secure Communication Protocols (row 6). Source: Berkeley CS 161 Computer Security textbook, chapter 39; Stanford CS155 Computer and Network Security, lecture 17; MIT 6.566 Computer Systems Security, lecture 20; Cyber Security Body of Knowledge (CyBOK), Privacy & Online Rights.
 - After **Secure Communication Protocols**: messages pass through several relays, each with its own encrypted channel.
+
+
+### Data Engineering
+
+**Functional Dependencies and Normal Forms**, row 1. It needs only the main tree. Source: Database System Concepts, 7th edition (Silberschatz, Korth and Sudarshan), chapters 7, 28; MIT 6.5830 Database Systems, lecture 9; Berkeley Data 101 Data Engineering, lectures 14 to 15; Data Base Management System (IIT Kharagpur), week 4; Fundamentals of Database Systems (IIT Kanpur); Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), DM-Relational items 5 to 8.
+- After ***Databases***: the main topic introduces normalization.
+
+**Disk Storage and Buffer Management**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: Database System Concepts, 7th edition (Silberschatz, Korth and Sudarshan), chapters 12 to 13; Berkeley CS 186 Database Systems, lectures 3, 8; MIT 6.5830 Database Systems, lecture 4; Data Base Management System (IIT Kharagpur), week 5; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), DM-Processing items 1, 3; DM-Internals item 1.
+- After ***Databases***: it shows what lies under a table.
+- After ***Operating Systems***: it uses files, memory and caching.
+
+**Graph Databases**, row 1. It needs only the main tree. Source: The Big Data Textbook, 3rd edition (Fourny, ETH Zurich), chapter 13; Designing Data-Intensive Applications (Kleppmann), chapter 2; Berkeley Data 101 Data Engineering, lecture 25; Fundamentals of Database Systems (IIT Kanpur); Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), DM-NoSQL item 5; DM-Modeling item 8.
+- After ***Databases***: it is one kind of nonrelational database.
+
+**Sampling and Data Sketches**, row 1. It needs only the main tree. Source: Mining of Massive Datasets, 3rd edition (Leskovec, Rajaraman and Ullman), chapter 4; MIT 6.5830 Database Systems, lecture 21; Berkeley Data 101 Data Engineering, lecture 19; AWS Data Engineer Associate exam guide (Amazon), item 3.4.4; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), DM-Modeling item 8; Computing Competencies for Data Science, 2021 (ACM), big data techniques, data reduction and compression.
+- After ***Probability***: the error of each answer is a probability.
+- After ***Data Structures***: sketches build on hashing.
+
+**Data Architecture and Life Cycle**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: Fundamentals of Data Engineering (Reis and Housley), chapters 2 to 4; Data Management Body of Knowledge, 2nd edition (DAMA), data architecture; Berkeley Data 101 Data Engineering, lecture 1; Professional Data Engineer exam guide (Google), sections 1.3, 3.1, 3.4; AWS Data Engineer Associate exam guide (Amazon), item 2.1; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), DM-Data item 1.
+- After ***Software Architecture***: it applies architecture trade-offs to a data platform.
+
+**Relational Algebra and Advanced SQL**, row 2. It needs only the main tree, but must come before the topics that build on it. Source: Database System Concepts, 7th edition (Silberschatz, Korth and Sudarshan), chapters 2, 5, 27; Berkeley Data 101 Data Engineering, lectures 3 to 5; Data Base Management System (IIT Kharagpur), week 3; Fundamentals of Database Systems (IIT Kanpur); Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), DM-Querying items 2 to 3.
+- After ***Databases***: the main topic introduces tables, queries and joins.
+
+**Index Structures and Log-Structured Storage**, row 2. Must be outside Disk Storage and Buffer Management (row 1). Source: Database System Concepts, 7th edition (Silberschatz, Korth and Sudarshan), chapters 14, 24; Berkeley CS 186 Database Systems, lectures 4 to 6; MIT 6.5830 Database Systems, lecture 5; Designing Data-Intensive Applications (Kleppmann), chapter 3; Fundamentals of Database Systems (IIT Kanpur); Data Base Management System (IIT Kharagpur), week 6; Stanford CS245 Principles of Data-Intensive Systems, lectures on storage; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), DM-Processing item 2.
+- After **Disk Storage and Buffer Management**: index entries are stored in pages and point to rows in pages.
+
+**Database Concurrency Control**, row 2. It needs only the main tree, but must come before the topics that build on it. Source: Database System Concepts, 7th edition (Silberschatz, Korth and Sudarshan), chapters 17 to 18; Berkeley CS 186 Database Systems, lectures 14 to 15; MIT 6.5830 Database Systems, lectures 11 to 12; Data Base Management System (IIT Kharagpur), weeks 7 to 8; Fundamentals of Database Systems (IIT Kanpur); Stanford CS245 Principles of Data-Intensive Systems, lectures on concurrency; Designing Data-Intensive Applications (Kleppmann), chapter 7; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), DM-Internals items 2 to 3, 5.
+- After ***Databases***: the main topic introduces transactions.
+- After ***Concurrency***: locks and deadlock work as they do between threads.
+
+**Logging and Crash Recovery**, row 2. Must be outside Disk Storage and Buffer Management (row 1). Source: Database System Concepts, 7th edition (Silberschatz, Korth and Sudarshan), chapter 19; Berkeley CS 186 Database Systems, lectures 16 to 17; MIT 6.5830 Database Systems, lectures 13 to 14; Data Base Management System (IIT Kharagpur), week 8; Fundamentals of Database Systems (IIT Kanpur); Stanford CS245 Principles of Data-Intensive Systems, lectures on recovery; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), DM-Internals items 4, 6.
+- After **Disk Storage and Buffer Management**: a crash loses changed pages that were only in memory.
+
+**Data Replication and Consistency Models**, row 2. It needs only the main tree, but must come before the topics that build on it. Source: Designing Data-Intensive Applications (Kleppmann), chapter 5; MIT 6.5830 Database Systems, lecture 18; Fundamentals of Database Systems (IIT Kanpur); Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), DM-NoSQL items 4, 6; DM-Distributed item 2; Database System Concepts, 7th edition (Silberschatz, Korth and Sudarshan), chapter 21; Professional Data Engineer exam guide (Google), section 5.5.
+- After ***Software Architecture***: the main topic introduces systems spread over many machines.
+
+**Data Ingestion**, row 2. Must be outside Data Architecture and Life Cycle (row 1). Source: Fundamentals of Data Engineering (Reis and Housley), chapters 5, 7; AWS Data Engineer Associate exam guide (Amazon), item 1.1; Professional Data Engineer exam guide (Google), sections 2.1 to 2.2; Fabric Data Engineer study guide, DP-700 (Microsoft), loading patterns; Data Engineer Associate exam guide (Databricks), chapter 2; Computing Competencies for Data Science, 2021 (ACM), data acquisition and governance; Data Management Body of Knowledge, 2nd edition (DAMA), data integration.
+- After **Data Architecture and Life Cycle**: the design names the sources and the place the data must reach.
+
+**Protecting Personal Data in Platforms**, row 2. Must be outside Data Architecture and Life Cycle (row 1). Source: Professional Data Engineer exam guide (Google), section 1.1; AWS Data Engineer Associate exam guide (Amazon), items 4.2 to 4.5; Fabric Data Engineer study guide, DP-700 (Microsoft), security and governance; Data Management Body of Knowledge, 2nd edition (DAMA), data security; Fundamentals of Data Engineering (Reis and Housley), chapter 10; Stanford CS245 Principles of Data-Intensive Systems, lecture on privacy; Computing Competencies for Data Science, 2021 (ACM), data privacy and security; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), DM-Security items 1 to 5.
+- After **Data Architecture and Life Cycle**: every place that holds data needs protection.
+- After ***Software Security***: the main topic introduces security practices.
+
+**Data Retention and Storage Tiers**, row 2. Must be outside Data Architecture and Life Cycle (row 1). Source: AWS Data Engineer Associate exam guide (Amazon), item 2.3; Professional Data Engineer exam guide (Google), section 3.1; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), DM-Data item 1.
+- After **Data Architecture and Life Cycle**: the life cycle sets how long each kind of data is needed.
+
+**Query Execution and Join Algorithms**, row 3. Must be outside Index Structures and Log-Structured Storage (row 2). Source: Database System Concepts, 7th edition (Silberschatz, Korth and Sudarshan), chapter 15; Berkeley CS 186 Database Systems, lectures 9 to 11; MIT 6.5830 Database Systems, lectures 6 to 7; Fundamentals of Database Systems (IIT Kanpur); Data Base Management System (IIT Kharagpur), week 6; Stanford CS245 Principles of Data-Intensive Systems, lectures on query execution; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), DM-Processing item 4.
+- After **Index Structures and Log-Structured Storage**: many steps read through an index.
+- After **Relational Algebra and Advanced SQL**: a query is run as a tree of relational operations.
+
+**Partitioning and Sharding**, row 3. It needs only the main tree, but must come before the topics that build on it. Source: Designing Data-Intensive Applications (Kleppmann), chapter 6; Database System Concepts, 7th edition (Silberschatz, Korth and Sudarshan), chapter 21; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), DM-NoSQL item 4; DM-Distributed item 1; AWS Data Engineer Associate exam guide (Amazon), items 2.4.5, 3.4.5.
+- After ***Software Architecture***: the main topic introduces systems spread over many machines.
+
+**Distributed Transactions and Consensus**, row 3. Must be outside Data Replication and Consistency Models (row 2). Source: Database System Concepts, 7th edition (Silberschatz, Korth and Sudarshan), chapter 23; Berkeley CS 186 Database Systems, lectures 19 to 21; MIT 6.5830 Database Systems, lectures 15 to 16; Designing Data-Intensive Applications (Kleppmann), chapter 9; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), DM-Internals item 2; DM-Distributed item 1.
+- After **Data Replication and Consistency Models**: copies stay equal only if machines agree on the order of changes.
+- After **Database Concurrency Control**: it extends transactions to many machines.
+
+**Text and Vector Search**, row 3. Must be outside Index Structures and Log-Structured Storage (row 2). Source: MIT 6.5830 Database Systems, lecture 17; Berkeley CS 186 Database Systems, lecture 7; AWS Data Engineer Associate exam guide (Amazon), items 2.1.3, 2.1.8, 2.4.6; Professional Data Engineer exam guide (Google), section 4.2; Mining of Massive Datasets, 3rd edition (Leskovec, Rajaraman and Ullman), chapter 3; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), DM-Unstructured items 1 to 2.
+- After **Index Structures and Log-Structured Storage**: both need special indexes.
+- After ***Linear Algebra***: similarity is a distance or angle between vectors.
+
+**Dimensional Modeling**, row 3. It needs only the main tree, but must come before the topics that build on it. Source: Dimensional modeling techniques (Kimball Group), fundamental concepts, fact tables, dimension tables, conformed dimensions, slowly changing dimensions; Database System Concepts, 7th edition (Silberschatz, Korth and Sudarshan), chapter 11; Fundamentals of Data Engineering (Reis and Housley), chapter 8; Fabric Data Engineer study guide, DP-700 (Microsoft), loading patterns; Professional Data Engineer exam guide (Google), section 3.2; Data Management Body of Knowledge, 2nd edition (DAMA), data warehousing.
+- After ***Databases***: the main topic introduces data warehouses and table design.
+
+**Data Migration**, row 3. Must be outside Data Ingestion (row 2). Source: Professional Data Engineer exam guide (Google), section 1.4; AWS Data Engineer Associate exam guide (Amazon), items 2.1.4 to 2.1.5, 2.4.3.
+- After **Data Ingestion**: the move is one large load, followed by loads of the changes.
+
+**Columnar Storage and File Formats**, row 4. Must be outside Disk Storage and Buffer Management (row 1). Source: Stanford CS245 Principles of Data-Intensive Systems, lectures on storage; MIT 6.5830 Database Systems, lecture 10; Designing Data-Intensive Applications (Kleppmann), chapter 3; Fundamentals of Data Engineering (Reis and Housley), chapter 6; AWS Data Engineer Associate exam guide (Amazon), items 1.2.6, 2.4.5.
+- After **Disk Storage and Buffer Management**: it is a different way to lay out the same pages.
+
+**Query Optimization and Tuning**, row 4. Must be outside Query Execution and Join Algorithms (row 3). Source: Database System Concepts, 7th edition (Silberschatz, Korth and Sudarshan), chapter 16; Berkeley CS 186 Database Systems, lectures 12 to 13; Berkeley Data 101 Data Engineering, lectures 6 to 8; MIT 6.5830 Database Systems, lectures 8, 21; Stanford CS245 Principles of Data-Intensive Systems, lectures on query optimization; Data Base Management System (IIT Kharagpur), week 7; Fundamentals of Database Systems (IIT Kanpur); Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), DM-Processing items 5 to 6, 8; Fabric Data Engineer study guide, DP-700 (Microsoft), optimizing performance; Professional Data Engineer exam guide (Google), section 4.1.
+- After **Query Execution and Join Algorithms**: the optimizer chooses among these algorithms.
+
+**Key-Value, Document and Wide-Column Stores**, row 4. Must be outside Partitioning and Sharding (row 3). Source: The Big Data Textbook, 3rd edition (Fourny, ETH Zurich), chapters 6, 11; Database System Concepts, 7th edition (Silberschatz, Korth and Sudarshan), chapter 10; Designing Data-Intensive Applications (Kleppmann), chapter 2; Berkeley CS 186 Database Systems, lectures 22 to 23; Berkeley Data 101 Data Engineering, lectures 17 to 18; Big Data Computing (IIT Patna), week 4; Fundamentals of Database Systems (IIT Kanpur); Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), DM-NoSQL items 1 to 3.
+- After **Partitioning and Sharding**: these stores spread records over machines by key.
+
+**Distributed File Systems and Object Storage**, row 4. Must be outside Partitioning and Sharding (row 3). Source: The Big Data Textbook, 3rd edition (Fourny, ETH Zurich), chapters 3 to 4; Mining of Massive Datasets, 3rd edition (Leskovec, Rajaraman and Ullman), chapter 2; Big Data Computing (IIT Patna), week 4; Fundamentals of Data Engineering (Reis and Housley), chapter 6; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), DM-NoSQL item 8; Database System Concepts, 7th edition (Silberschatz, Korth and Sudarshan), chapter 21.
+- After **Data Replication and Consistency Models**: each block is copied to survive failures.
+- After **Partitioning and Sharding**: files are split across machines.
+
+**Data Cubes and Analytical Queries**, row 4. Must be outside Dimensional Modeling (row 3). Source: The Big Data Textbook, 3rd edition (Fourny, ETH Zurich), chapter 14; Database System Concepts, 7th edition (Silberschatz, Korth and Sudarshan), chapter 11; Berkeley Data 101 Data Engineering, lecture 23; MIT 6.5830 Database Systems, lecture 10; Dimensional modeling techniques (Kimball Group), fundamental concepts.
+- After **Dimensional Modeling**: a cube is built from facts and dimensions.
+- After **Relational Algebra and Advanced SQL**: its totals use grouping operations in SQL.
+
+**Data Cleaning and Outliers**, row 4. It needs only the main tree, but must come before the topics that build on it. Source: Berkeley Data 101 Data Engineering, lectures 11 to 13; Computing Competencies for Data Science, 2021 (ACM), data cleaning; Professional Data Engineer exam guide (Google), sections 1.2, 2.2; AWS Data Engineer Associate exam guide (Amazon), item 3.2.2; Fabric Data Engineer study guide, DP-700 (Microsoft), batch data.
+- After ***Databases***: it checks and changes values in tables.
+- After ***Statistics***: outliers are judged against the spread of the data.
+
+**Data Transformation Pipelines**, row 4. Must be outside Data Ingestion (row 2). Source: Fundamentals of Data Engineering (Reis and Housley), chapter 8; AWS Data Engineer Associate exam guide (Amazon), item 1.2; Professional Data Engineer exam guide (Google), section 2.2; Fabric Data Engineer study guide, DP-700 (Microsoft), batch data; Data Engineer Associate exam guide (Databricks), chapter 3; Berkeley Data 101 Data Engineering, lecture 10; Data Engineering Zoomcamp (DataTalks.Club), module 4; Computing Competencies for Data Science, 2021 (ACM), data transformation.
+- After **Data Ingestion**: it works on the data that was brought in.
+- After **Relational Algebra and Advanced SQL**: many steps are written in SQL.
+
+**Event Logs and Message Brokers**, row 4. Must be outside Partitioning and Sharding (row 3). Source: Designing Data-Intensive Applications (Kleppmann), chapter 11; Big Data Computing (IIT Patna), week 5; AWS Data Engineer Associate exam guide (Amazon), items 1.1.1, 1.1.10 to 1.1.11; Professional Data Engineer exam guide (Google), section 2.2.
+- After **Data Replication and Consistency Models**: the log is copied so that events are not lost.
+- After **Partitioning and Sharding**: it is split so that many readers can share the work.
+
+**Spatial Data and Indexes**, row 5. Must be outside Index Structures and Log-Structured Storage (row 2). Source: Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), DM-Modeling item 8; DM-Unstructured item 2; Berkeley CS 186 Database Systems, lecture 7; Database System Concepts, 7th edition (Silberschatz, Korth and Sudarshan), chapter 24.
+- After **Index Structures and Log-Structured Storage**: spatial indexes extend the tree index to two or more dimensions.
+
+**MapReduce**, row 5. Must be outside Distributed File Systems and Object Storage (row 4). Source: The Big Data Textbook, 3rd edition (Fourny, ETH Zurich), chapter 8; Mining of Massive Datasets, 3rd edition (Leskovec, Rajaraman and Ullman), chapter 2; Database System Concepts, 7th edition (Silberschatz, Korth and Sudarshan), chapter 10; Berkeley Data 101 Data Engineering, lectures 19 to 20; Berkeley CS 186 Database Systems, lecture 24; Designing Data-Intensive Applications (Kleppmann), chapter 10; Big Data Computing (IIT Patna); Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), DM-NoSQL item 7; Computing Competencies for Data Science, 2021 (ACM), big data programming models.
+- After **Distributed File Systems and Object Storage**: it reads blocks from the machines that store them.
+
+**Parallel Query Processing**, row 5. Must be outside Query Optimization and Tuning (row 4). Source: Database System Concepts, 7th edition (Silberschatz, Korth and Sudarshan), chapter 22; Berkeley CS 186 Database Systems, lecture 18; MIT 6.5830 Database Systems, lecture 15; Stanford CS245 Principles of Data-Intensive Systems, lectures on distributed systems; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), DM-Processing item 7; DM-Distributed items 1 to 2.
+- After **Query Optimization and Tuning**: the plan must now count the cost of moving data.
+- After **Partitioning and Sharding**: each machine works on its own part of the data.
+
+**Data Lakes and Lakehouses**, row 5. Must be outside Columnar Storage and File Formats (row 4). Source: Professional Data Engineer exam guide (Google), section 3.3; AWS Data Engineer Associate exam guide (Amazon), item 2.1.7; Fabric Data Engineer study guide, DP-700 (Microsoft), optimizing performance; Data Engineer Associate exam guide (Databricks), chapter 3; Data Engineering Zoomcamp (DataTalks.Club), module 3; Fundamentals of Data Engineering (Reis and Housley), chapter 3; Stanford CS245 Principles of Data-Intensive Systems, guest lecture on lakehouses.
+- After **Columnar Storage and File Formats**: tables are sets of columnar files.
+- After **Distributed File Systems and Object Storage**: the files sit in object storage.
+
+**Data Integration and Entity Resolution**, row 5. Must be outside Data Cleaning and Outliers (row 4). Source: Berkeley Data 101 Data Engineering, lecture 14; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), DM-Analytics item 8; Computing Competencies for Data Science, 2021 (ACM), data integration, data cleaning; AWS Data Engineer Associate exam guide (Amazon), item 1.2.3; Data Management Body of Knowledge, 2nd edition (DAMA), data integration.
+- After **Data Cleaning and Outliers**: names and addresses must be in one form before they are compared.
+
+**Data Quality Management**, row 5. Must be outside Data Transformation Pipelines (row 4). Source: Data Management Body of Knowledge, 2nd edition (DAMA), data quality; AWS Data Engineer Associate exam guide (Amazon), item 3.4; Professional Data Engineer exam guide (Google), section 1.2; Computing Competencies for Data Science, 2021 (ACM), data cleaning.
+- After **Data Transformation Pipelines**: checks run between pipeline steps.
+- After **Data Cleaning and Outliers**: it turns single fixes into standing rules.
+
+**Serving and Sharing Data**, row 5. Must be outside Data Transformation Pipelines (row 4). Source: Fundamentals of Data Engineering (Reis and Housley), chapter 9; Professional Data Engineer exam guide (Google), sections 4.1, 4.3; AWS Data Engineer Associate exam guide (Amazon), items 1.2.8, 4.5.1; Data Engineer Associate exam guide (Databricks), chapter 5; Berkeley Data 101 Data Engineering, lecture 23.
+- After **Dimensional Modeling**: reports read fact and dimension tables.
+- After **Data Transformation Pipelines**: finished tables come from the pipelines.
+
+**Data Pipelines for Machine Learning**, row 5. Must be outside Data Transformation Pipelines (row 4). Source: Professional Data Engineer exam guide (Google), section 4.2; Fundamentals of Data Engineering (Reis and Housley), chapter 9; AWS Data Engineer Associate exam guide (Amazon), item 2.4.6.
+- After **Data Transformation Pipelines**: features are made by transformation steps.
+- After ***Machine Learning***: the main topic introduces training data and models.
+
+**Semi-Structured Data and Validation**, row 6. It needs only the main tree, but must come before the topics that build on it. Source: The Big Data Textbook, 3rd edition (Fourny, ETH Zurich), chapters 5, 7; Database System Concepts, 7th edition (Silberschatz, Korth and Sudarshan), chapter 8; Berkeley Data 101 Data Engineering, lectures 16 to 17; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), DM-Modeling item 4; DM-Unstructured item 2.
+- After ***Databases***: it relaxes the fixed rows and columns taught there.
+
+**Dataflow Processing**, row 6. Must be outside MapReduce (row 5). Source: The Big Data Textbook, 3rd edition (Fourny, ETH Zurich), chapter 10; Mining of Massive Datasets, 3rd edition (Leskovec, Rajaraman and Ullman), chapter 2; Database System Concepts, 7th edition (Silberschatz, Korth and Sudarshan), chapter 10; MIT 6.5830 Database Systems, lecture 19; Berkeley CS 186 Database Systems, lecture 24; Big Data Computing (IIT Patna), week 7; Fabric Data Engineer study guide, DP-700 (Microsoft), batch data, optimizing performance; Data Engineer Associate exam guide (Databricks), chapter 3.
+- After **MapReduce**: it generalizes the map and reduce steps.
+
+**Cluster Resources and Capacity**, row 6. Must be outside MapReduce (row 5). Source: The Big Data Textbook, 3rd edition (Fourny, ETH Zurich), chapter 9; Professional Data Engineer exam guide (Google), sections 5.1, 5.3; Data Engineer Associate exam guide (Databricks), chapter 3; AWS Data Engineer Associate exam guide (Amazon), item 3.2.5; Computing Competencies for Data Science, 2021 (ACM), software support for big data.
+- After **MapReduce**: the jobs that share a cluster are split into map and reduce tasks.
+- After ***Deployment and Operations***: it applies capacity planning to data jobs.
+
+**Cloud Data Warehouses**, row 6. Must be outside Parallel Query Processing (row 5). Source: MIT 6.5830 Database Systems, lecture 20; Stanford CS245 Principles of Data-Intensive Systems, lecture on cloud systems; Professional Data Engineer exam guide (Google), section 3.2; Data Engineering Zoomcamp (DataTalks.Club), module 3; Fabric Data Engineer study guide, DP-700 (Microsoft), optimizing performance; AWS Data Engineer Associate exam guide (Amazon), item 2.1.1.
+- After **Parallel Query Processing**: each query runs on many rented machines.
+- After **Columnar Storage and File Formats**: the data is stored by column.
+- After **Distributed File Systems and Object Storage**: shared object storage holds the tables.
+
+**Workflow Orchestration**, row 6. Must be outside Data Transformation Pipelines (row 4). Source: AWS Data Engineer Associate exam guide (Amazon), items 1.3, 3.1.1; Professional Data Engineer exam guide (Google), sections 2.3, 5.2; Fabric Data Engineer study guide, DP-700 (Microsoft), orchestration; Data Engineer Associate exam guide (Databricks), chapter 4; Data Engineering Zoomcamp (DataTalks.Club), module 2; Berkeley Data 101 Data Engineering, lecture 21; Fundamentals of Data Engineering (Reis and Housley), chapter 2.
+- After **Data Transformation Pipelines**: it schedules the loading and transformation steps.
+
+**Metadata, Catalogs and Lineage**, row 6. Must be outside Data Transformation Pipelines (row 4). Source: Data Management Body of Knowledge, 2nd edition (DAMA), metadata; AWS Data Engineer Associate exam guide (Amazon), items 2.2, 2.4.4; Professional Data Engineer exam guide (Google), sections 1.3, 3.4; Data Engineer Associate exam guide (Databricks), chapter 5; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), DM-SEP item 7.
+- After **Data Transformation Pipelines**: lineage traces a table back through its transformation steps.
+
+**Data Encoding and Schema Evolution**, row 7. Must be outside Semi-Structured Data and Validation (row 6). Source: Designing Data-Intensive Applications (Kleppmann), chapter 4; AWS Data Engineer Associate exam guide (Amazon), item 2.4.2.
+- After **Semi-Structured Data and Validation**: formats such as JSON are the starting point for encoding.
+
+**Large-Scale Graph Processing**, row 7. Must be outside Dataflow Processing (row 6). Source: Big Data Computing (IIT Patna), week 8; Mining of Massive Datasets, 3rd edition (Leskovec, Rajaraman and Ullman), chapters 5, 10.
+- After **Dataflow Processing**: graph steps run as repeated dataflow jobs.
+
+**Pipeline Testing and Deployment**, row 7. Must be outside Workflow Orchestration (row 6). Source: AWS Data Engineer Associate exam guide (Amazon), item 1.4; Professional Data Engineer exam guide (Google), section 2.3; Fabric Data Engineer study guide, DP-700 (Microsoft), lifecycle management; Data Engineer Associate exam guide (Databricks), chapter 4; Data Engineering Zoomcamp (DataTalks.Club), module 6; Berkeley Data 101 Data Engineering, lecture 21.
+- After **Workflow Orchestration**: the whole scheduled pipeline is tested and released.
+- After ***Deployment and Operations***: it uses releases, environments and infrastructure as code.
+
+**Pipeline Monitoring and Recovery**, row 7. Must be outside Workflow Orchestration (row 6). Source: AWS Data Engineer Associate exam guide (Amazon), item 3.3; Professional Data Engineer exam guide (Google), sections 5.4 to 5.5; Fabric Data Engineer study guide, DP-700 (Microsoft), monitoring, errors; Data Engineer Associate exam guide (Databricks), chapter 4; Data Engineering Zoomcamp (DataTalks.Club), module 6.
+- After **Workflow Orchestration**: it watches each scheduled run.
+- After ***Deployment and Operations***: it uses monitoring, alerts and incident response.
+
+**Stream Processing**, row 7. Must be outside Dataflow Processing (row 6). Source: Designing Data-Intensive Applications (Kleppmann), chapter 11; Big Data Computing (IIT Patna), week 5; Database System Concepts, 7th edition (Silberschatz, Korth and Sudarshan), chapter 10; Stanford CS245 Principles of Data-Intensive Systems, lecture on streaming; Professional Data Engineer exam guide (Google), section 2.2; Fabric Data Engineer study guide, DP-700 (Microsoft), streaming data.
+- After **Event Logs and Message Brokers**: events are read from a log.
+- After **Dataflow Processing**: it runs dataflow steps on data without an end.
+
+**Data Governance and Master Data**, row 7. Must be outside Metadata, Catalogs and Lineage (row 6). Source: Data Management Body of Knowledge, 2nd edition (DAMA), data governance, data ethics, reference and master data; Professional Data Engineer exam guide (Google), sections 1.1, 3.4; AWS Data Engineer Associate exam guide (Amazon), item 4.5.7; Data Engineer Associate exam guide (Databricks), chapter 5; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), DM-Analytics item 4.
+- After **Metadata, Catalogs and Lineage**: owners and rules are recorded for each data set in the catalog.
+
+
+### Games and Computer Graphics
+
+**3D Transformations and Quaternions**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: Fundamentals of Computer Graphics, 5th edition (Marschner and Shirley), chapter 7; Real-Time Rendering, 4th edition (Akenine-Möller, Haines, Hoffman and others), chapter 4; Game Engine Architecture, 4th edition (Gregory), sections 5.2 to 5.5; Berkeley CS 184 Computer Graphics and Imaging, lecture 4; Stanford CS248A Computer Graphics, lecture 3; MIT 6.837 Computer Graphics, lecture 4; Computer Graphics (IIT Madras), chapters 2 to 3; Introduction to Computer Graphics (IIT Delhi), unit 3; Computer Graphics (IIT Guwahati), week 3; Virtual Reality (LaValle), chapter 3; Physically Based Rendering, 4th edition (Pharr, Jakob and Humphreys), chapter 3; Cornell CS4620 Introduction to Computer Graphics; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), GIT-Rendering item 1.
+- After ***Linear Algebra***: each move is a matrix multiplied by a vector.
+
+**Game Mechanics and Player Experience**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: Game Design Workshop, 5th edition (Fullerton), chapters 1 to 5; The Art of Game Design, 3rd edition (Schell), chapters 2 to 5, 9 to 12; MIT CMS.608 Game Design, sessions 1 to 4, 7; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SPD-Game item 5.
+- After ***Usability***: designing for the user becomes designing for the player.
+
+**Cameras and Projection**, row 2. Must be outside 3D Transformations and Quaternions (row 1). Source: Fundamentals of Computer Graphics, 5th edition (Marschner and Shirley), chapter 8; Stanford CS248A Computer Graphics, lecture 3; Computer Graphics (IIT Madras), chapters 3 to 4; Computer Graphics (IIT Guwahati), week 5; Physically Based Rendering, 4th edition (Pharr, Jakob and Humphreys), chapter 5; Berkeley CS 184 Computer Graphics and Imaging, lecture 15; Cornell CS4620 Introduction to Computer Graphics; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), GIT-Rendering item 2.
+- After **3D Transformations and Quaternions**: viewing and perspective are matrices applied after the object's own moves.
+
+**Curves and Curved Surfaces**, row 2. It needs only the main tree, but must come before the topics that build on it. Source: Berkeley CS 184 Computer Graphics and Imaging, lecture 7; MIT 6.837 Computer Graphics, lectures 2 to 3; Fundamentals of Computer Graphics, 5th edition (Marschner and Shirley), chapter 15; Real-Time Rendering, 4th edition (Akenine-Möller, Haines, Hoffman and others), chapter 17; Computer Graphics (IIT Madras), chapter 9; Introduction to Computer Graphics (IIT Delhi), unit 4; Computer Graphics (IIT Guwahati), week 2; Physically Based Rendering, 4th edition (Pharr, Jakob and Humphreys), section 6.7; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), GIT-Modeling item 2.
+- After ***Calculus***: pieces join smoothly when their slopes match.
+
+**Mesh Structures and Processing**, row 2. Must be outside 3D Transformations and Quaternions (row 1). Source: Berkeley CS 184 Computer Graphics and Imaging, lecture 8; Stanford CS248A Computer Graphics, lectures 6 to 7; Fundamentals of Computer Graphics, 5th edition (Marschner and Shirley), chapter 12; Real-Time Rendering, 4th edition (Akenine-Möller, Haines, Hoffman and others), chapter 16; Physically Based Rendering, 4th edition (Pharr, Jakob and Humphreys), section 6.5; Cornell CS5625 Interactive Computer Graphics; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), GIT-Modeling item 2.
+- After ***Data Structures***: corners, edges and faces are linked records.
+- After **3D Transformations and Quaternions**: corners are points in 3D.
+
+**Game Loop and Time Steps**, row 2. It needs only the main tree, but must come before the topics that build on it. Source: Game Engine Architecture, 4th edition (Gregory), chapter 8; Game Programming Patterns (Nystrom), Game Loop, Update Method; Gaffer On Games articles (Fiedler), Fix Your Timestep; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SPD-Game item 2.
+- After ***Software Design***: it is the design choice that the rest of a game is built around.
+
+**Game Prototyping and Playtesting**, row 2. Must be outside Game Mechanics and Player Experience (row 1). Source: Game Design Workshop, 5th edition (Fullerton), chapters 6 to 9; The Art of Game Design, 3rd edition (Schell), chapters 7 to 8, 28; MIT CMS.608 Game Design, session 3; MIT CMS.611J Creating Video Games, sessions 2, 7; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SPD-Game item 4.
+- After **Game Mechanics and Player Experience**: a prototype tests one idea about the rules.
+
+**Game Balance and Chance**, row 2. Must be outside Game Mechanics and Player Experience (row 1). Source: Game Design Workshop, 5th edition (Fullerton), chapter 10; The Art of Game Design, 3rd edition (Schell), chapter 13; MIT CMS.608 Game Design, sessions 5, 9.
+- After **Game Mechanics and Player Experience**: balance is changed by adjusting the rules.
+- After ***Probability***: dice and cards follow known odds.
+
+**Stories, Worlds and Levels**, row 2. Must be outside Game Mechanics and Player Experience (row 1). Source: Game Design Workshop, 5th edition (Fullerton), chapter 4; The Art of Game Design, 3rd edition (Schell), chapters 17 to 21; MIT CMS.611J Creating Video Games, sessions 18, 20.
+- After **Game Mechanics and Player Experience**: the story must fit the player's choices.
+
+**Game Interfaces and Feedback**, row 2. Must be outside Game Mechanics and Player Experience (row 1). Source: The Art of Game Design, 3rd edition (Schell), chapter 15; Game Engine Architecture, 4th edition (Gregory), section 12.8; Game Design Workshop, 5th edition (Fullerton), chapter 11; MIT CMS.608 Game Design, session 6; MIT CMS.611J Creating Video Games, session 10.
+- After **Game Mechanics and Player Experience**: the interface shows the state of the game.
+
+**Scene Graphs**, row 3. Must be outside 3D Transformations and Quaternions (row 1). Source: MIT 6.837 Computer Graphics, lecture 5; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), GIT-Rendering item 1; Fundamentals of Computer Graphics, 5th edition (Marschner and Shirley), chapter 12; Cornell CS4620 Introduction to Computer Graphics; Computer Animation, 3rd edition (Parent), section 5.1; Introduction to Computer Graphics (IIT Delhi), unit 3.
+- After **3D Transformations and Quaternions**: each part's position is a chain of matrices.
+- After ***Data Structures***: the scene is stored as a tree or graph.
+
+**Rasterization and Hidden Surfaces**, row 3. Must be outside Cameras and Projection (row 2). Source: Berkeley CS 184 Computer Graphics and Imaging, lectures 2, 6; Stanford CS248A Computer Graphics, lectures 2, 5; MIT 6.837 Computer Graphics, lectures 22 to 23; Fundamentals of Computer Graphics, 5th edition (Marschner and Shirley), chapter 9; Computer Graphics (IIT Madras), chapters 5, 7; Introduction to Computer Graphics (IIT Delhi), units 2, 5; Computer Graphics (IIT Guwahati), weeks 6 to 7; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), GIT-Rendering item 4.
+- After **Cameras and Projection**: triangles must first be projected onto the screen.
+
+**Subdivision Surfaces**, row 3. Must be outside Curves and Curved Surfaces (row 2). Source: Real-Time Rendering, 4th edition (Akenine-Möller, Haines, Hoffman and others), chapter 17; Stanford CS148 Introduction to Computer Graphics and Imaging.
+- After **Curves and Curved Surfaces**: the limit is often a smooth spline surface.
+- After **Mesh Structures and Processing**: each step splits the faces of a mesh.
+
+**Procedural Modeling**, row 3. Must be outside Mesh Structures and Processing (row 2). Source: Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), GIT-Modeling item 4; GIT-Simulation items 2, 5 to 6; SPD-Game item 2; Introduction to Computer Graphics (IIT Delhi), unit 4.
+- After **Mesh Structures and Processing**: the rules produce meshes.
+- After ***Probability***: random values give variety with chosen odds.
+
+**Keyframe Animation**, row 3. Must be outside Curves and Curved Surfaces (row 2). Source: Computer Animation, 3rd edition (Parent), chapters 3 to 4; Fundamentals of Computer Graphics, 5th edition (Marschner and Shirley), chapter 16; Berkeley CS 184 Computer Graphics and Imaging, lecture 18; Introduction to Computer Graphics (IIT Delhi), unit 8; Cornell CS4620 Introduction to Computer Graphics; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), GIT-Animation items 1 to 3.
+- After **Curves and Curved Surfaces**: values follow smooth curves between keys.
+- After **3D Transformations and Quaternions**: objects are moved and turned at each key.
+
+**Particle and Mass-Spring Systems**, row 3. It needs only the main tree, but must come before the topics that build on it. Source: MIT 6.837 Computer Graphics, lectures 8 to 10; Berkeley CS 184 Computer Graphics and Imaging, lecture 17, homework 4; Computer Animation, 3rd edition (Parent), sections 7.2 to 7.3; Game Physics Engine Development, 2nd edition (Millington), parts 1 to 2; Cornell CS5625 Interactive Computer Graphics; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), GIT-Simulation item 3.
+- After ***Numerical Methods***: small time steps solve the equations of motion.
+- After ***Newton's Laws***: force and mass give each acceleration.
+
+**Collision Detection**, row 3. Must be outside Mesh Structures and Processing (row 2). Source: Real-Time Collision Detection (Ericson), chapters 4 to 9; Game Engine Architecture, 4th edition (Gregory), section 14.3; Game Physics Engine Development, 2nd edition (Millington), part 4; Real-Time Rendering, 4th edition (Akenine-Möller, Haines, Hoffman and others), chapter 22; MIT 6.837 Computer Graphics, lectures 10 to 11; Berkeley CS 184 Computer Graphics and Imaging, homework 4; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), GIT-Simulation item 1; SPD-Game item 2.
+- After **Mesh Structures and Processing**: the shapes tested are meshes or simple shapes around them.
+
+**Game Audio**, row 3. Must be outside Game Loop and Time Steps (row 2). Source: Game Engine Architecture, 4th edition (Gregory), chapter 15; Virtual Reality (LaValle), chapter 11; MIT CMS.611J Creating Video Games, session 19; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SPD-Game item 2.
+- After **Game Loop and Time Steps**: sounds are started and moved as the world updates.
+
+**Multiplayer Game Networking**, row 3. Must be outside Game Loop and Time Steps (row 2). Source: Multiplayer Game Programming (Glazer and Madhav), chapters 2 to 6, 9 to 10; Gaffer On Games articles (Fiedler), Reading and Writing Packets, Client Server Connection, Reliable Ordered Messages; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SPD-Game item 4.
+- After **Game Loop and Time Steps**: each machine runs its own loop.
+- After ***Computer Networks***: it sends messages with the main internet protocols.
+
+**Serious Games and Responsible Design**, row 3. Must be outside Game Mechanics and Player Experience (row 1). Source: The Art of Game Design, 3rd edition (Schell), chapters 33 to 34; MIT CMS.611J Creating Video Games, session 13; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SPD-Game item 5.
+- After **Game Mechanics and Player Experience**: a purpose outside the game must be reached through its rules.
+
+**Sampling and Antialiasing**, row 4. Must be outside Rasterization and Hidden Surfaces (row 3). Source: Berkeley CS 184 Computer Graphics and Imaging, lecture 3; Stanford CS248A Computer Graphics, lecture 2; MIT 6.837 Computer Graphics, lecture 18; Fundamentals of Computer Graphics, 5th edition (Marschner and Shirley), chapters 10, 13; Physically Based Rendering, 4th edition (Pharr, Jakob and Humphreys), chapter 8; Computer Graphics (IIT Madras), chapter 11; Computer Graphics (IIT Guwahati), week 7; Cornell CS5625 Interactive Computer Graphics; Learn OpenGL (de Vries), Advanced OpenGL; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), GIT-Rendering item 4.
+- After **Rasterization and Hidden Surfaces**: one sample per pixel is what makes jagged edges.
+
+**Lighting and Shading Models**, row 4. Must be outside Rasterization and Hidden Surfaces (row 3). Source: Fundamentals of Computer Graphics, 5th edition (Marschner and Shirley), chapter 5; Real-Time Rendering, 4th edition (Akenine-Möller, Haines, Hoffman and others), chapter 5; MIT 6.837 Computer Graphics, lecture 16; Computer Graphics (IIT Madras), chapter 8; Introduction to Computer Graphics (IIT Delhi), unit 6; Computer Graphics (IIT Guwahati), week 4; Learn OpenGL (de Vries), Lighting; Cornell CS4620 Introduction to Computer Graphics.
+- After **Rasterization and Hidden Surfaces**: a color is computed for each visible point.
+
+**Implicit Surfaces and Solid Modeling**, row 4. Must be outside Mesh Structures and Processing (row 2). Source: Fundamentals of Computer Graphics, 5th edition (Marschner and Shirley), chapter 21; Stanford CS248A Computer Graphics, lecture 6; Stanford CS148 Introduction to Computer Graphics and Imaging; Computer Graphics (IIT Madras), chapter 6; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), GIT-Modeling item 3.
+- After **Mesh Structures and Processing**: these shapes are often turned into a mesh to draw them.
+
+**Character Skeletons and Skinning**, row 4. Must be outside Keyframe Animation (row 3). Source: Game Engine Architecture, 4th edition (Gregory), sections 13.2 to 13.6; MIT 6.837 Computer Graphics, lecture 7; Computer Animation, 3rd edition (Parent), sections 5.1 to 5.2; Cornell CS5625 Interactive Computer Graphics; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), GIT-Animation items 4 to 5.
+- After **Keyframe Animation**: each joint is animated with keys.
+- After **Scene Graphs**: the joints form a tree.
+
+**Rigid Body Simulation**, row 4. Must be outside Collision Detection (row 3). Source: Game Physics Engine Development, 2nd edition (Millington), parts 3, 5; Game Engine Architecture, 4th edition (Gregory), section 14.4; Computer Animation, 3rd edition (Parent), section 7.4; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), GIT-Simulation item 3.
+- After **Collision Detection**: contact points tell where to push bodies apart.
+- After **Particle and Mass-Spring Systems**: motion is updated in the same small steps.
+- After ***Rigid Body Motion***: spin depends on mass moment of inertia.
+
+**Cloth and Fluid Simulation**, row 4. Must be outside Collision Detection (row 3). Source: Computer Animation, 3rd edition (Parent), chapter 8, section 7.5; Berkeley CS 184 Computer Graphics and Imaging, homework 4; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), GIT-Simulation items 3 to 5.
+- After **Collision Detection**: cloth must not pass through the body.
+- After **Particle and Mass-Spring Systems**: cloth is a net of masses and springs.
+
+**Game Engine Architecture**, row 4. Must be outside Game Loop and Time Steps (row 2). Source: Game Engine Architecture, 4th edition (Gregory), chapters 1, 6, 10; MIT CMS.611J Creating Video Games, session 1; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SPD-Game item 4.
+- After **Game Loop and Time Steps**: the engine runs its parts from the loop.
+
+**Player Input**, row 4. Must be outside Game Loop and Time Steps (row 2). Source: Game Engine Architecture, 4th edition (Gregory), chapter 9; Game Programming Patterns (Nystrom), Command; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SPD-Game item 1; GIT-Interaction items 1, 4.
+- After **Game Loop and Time Steps**: input is read once in each pass of the loop.
+
+**Latency Hiding and State Synchronization**, row 4. Must be outside Multiplayer Game Networking (row 3). Source: Multiplayer Game Programming (Glazer and Madhav), chapters 7 to 8; Gaffer On Games articles (Fiedler), Snapshot Interpolation, Deterministic Lockstep, State Synchronization.
+- After **Multiplayer Game Networking**: it hides delays in the messages between machines.
+
+**Game Production and Teams**, row 4. Must be outside Game Mechanics and Player Experience (row 1). Source: Game Design Workshop, 5th edition (Fullerton), chapters 12 to 14; The Art of Game Design, 3rd edition (Schell), chapters 26 to 27; MIT CMS.611J Creating Video Games, sessions 3 to 6, 16 to 17, 22; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SPD-Game items 4 to 5.
+- After **Game Mechanics and Player Experience**: the plan starts from a design.
+- After ***Development Processes***: it uses iterative development.
+
+**GPUs and Shader Programming**, row 5. Must be outside Rasterization and Hidden Surfaces (row 3). Source: Real-Time Rendering, 4th edition (Akenine-Möller, Haines, Hoffman and others), chapters 3, 23; Game Engine Architecture, 4th edition (Gregory), section 11.4; Fundamentals of Computer Graphics, 5th edition (Marschner and Shirley), chapter 17; Stanford CS248A Computer Graphics, lecture 5; MIT 6.837 Computer Graphics, lecture 25; Computer Graphics (IIT Guwahati), week 8; Learn OpenGL (de Vries), Getting started; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), GIT-Rendering item 4; GIT-Shading item 12.
+- After **Rasterization and Hidden Surfaces**: shaders run inside the steps that draw triangles.
+- After ***Computer Architecture***: a GPU is a parallel processor with its own memory.
+
+**Texture Mapping**, row 5. Must be outside Sampling and Antialiasing (row 4). Source: Berkeley CS 184 Computer Graphics and Imaging, lecture 5; Stanford CS248A Computer Graphics, lecture 4; Real-Time Rendering, 4th edition (Akenine-Möller, Haines, Hoffman and others), chapter 6; Fundamentals of Computer Graphics, 5th edition (Marschner and Shirley), chapter 11; MIT 6.837 Computer Graphics, lecture 17; Physically Based Rendering, 4th edition (Pharr, Jakob and Humphreys), chapter 10; Learn OpenGL (de Vries), Getting started; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), GIT-Rendering item 4.
+- After **Sampling and Antialiasing**: distant textures shimmer unless they are filtered.
+
+**Color and Tone Mapping**, row 5. It needs only the main tree, but must come before the topics that build on it. Source: Berkeley CS 184 Computer Graphics and Imaging, lectures 20 to 21; Stanford CS248A Computer Graphics, lecture 17; MIT 6.837 Computer Graphics, lecture 6; Fundamentals of Computer Graphics, 5th edition (Marschner and Shirley), chapters 18, 20; Real-Time Rendering, 4th edition (Akenine-Möller, Haines, Hoffman and others), chapter 8; Physically Based Rendering, 4th edition (Pharr, Jakob and Humphreys), section 4.6; Stanford CS148 Introduction to Computer Graphics and Imaging; Cornell CS4620 Introduction to Computer Graphics; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), GIT-Fundamentals items 3, 6.
+- After ***Linear Algebra***: changing between linear color spaces is a matrix multiplication.
+
+**Ray Tracing**, row 5. Must be outside Lighting and Shading Models (row 4). Source: Berkeley CS 184 Computer Graphics and Imaging, lecture 9; Stanford CS248A Computer Graphics, lecture 8; MIT 6.837 Computer Graphics, lectures 12 to 14; Fundamentals of Computer Graphics, 5th edition (Marschner and Shirley), chapter 4; Introduction to Computer Graphics (IIT Delhi), unit 7; Physically Based Rendering, 4th edition (Pharr, Jakob and Humphreys), section 1.2; Stanford CS148 Introduction to Computer Graphics and Imaging; Cornell CS4620 Introduction to Computer Graphics; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), GIT-Rendering item 4.
+- After **Lighting and Shading Models**: each hit point is shaded.
+
+**Inverse Kinematics**, row 5. Must be outside Character Skeletons and Skinning (row 4). Source: Computer Animation, 3rd edition (Parent), section 5.3; Virtual Reality (LaValle), chapter 9; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), GIT-Animation item 4.
+- After **Character Skeletons and Skinning**: it works backward from the position of the last joint.
+
+**Motion Capture**, row 5. Must be outside Character Skeletons and Skinning (row 4). Source: Computer Animation, 3rd edition (Parent), chapter 6; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), GIT-Animation item 6.
+- After **Character Skeletons and Skinning**: recorded points are fitted to a skeleton.
+
+**Memory and Data Layout for Games**, row 5. Must be outside Game Engine Architecture (row 4). Source: Game Engine Architecture, 4th edition (Gregory), sections 3.3 to 3.5, 6.2; Real-Time Collision Detection (Ericson), chapter 13; Game Programming Patterns (Nystrom), Data Locality, Object Pool.
+- After **Game Engine Architecture**: the engine gives memory to all other parts.
+- After ***Computer Architecture***: speed depends on the cache.
+
+**Asset Pipelines and World Streaming**, row 5. Must be outside Game Engine Architecture (row 4). Source: Game Engine Architecture, 4th edition (Gregory), chapter 7, sections 1.6, 17.3 to 17.4; Learn OpenGL (de Vries), Model Loading.
+- After **Game Engine Architecture**: the engine's resource manager loads and frees them.
+
+**Head and Hand Tracking**, row 5. Must be outside Cameras and Projection (row 2). Source: Virtual Reality (LaValle), chapter 9; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), GIT-Immersion item 5.
+- After **Cameras and Projection**: a camera model turns points seen in an image into a position.
+
+**Image Processing and Compression**, row 6. Must be outside Color and Tone Mapping (row 5). Source: Stanford CS248A Computer Graphics, lecture 18; Computer Graphics (IIT Madras), chapter 12; Berkeley CS 184 Computer Graphics and Imaging, lecture 26; Cornell CS4620 Introduction to Computer Graphics; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), GIT-Image items 2 to 3, 5.
+- After **Color and Tone Mapping**: compression keeps brightness more carefully than color.
+
+**Spatial Acceleration Structures**, row 6. Must be outside Ray Tracing (row 5). Source: Berkeley CS 184 Computer Graphics and Imaging, lecture 10; Stanford CS248A Computer Graphics, lecture 9; MIT 6.837 Computer Graphics, lecture 15; Physically Based Rendering, 4th edition (Pharr, Jakob and Humphreys), chapter 7; Real-Time Rendering, 4th edition (Akenine-Möller, Haines, Hoffman and others), chapter 19; Real-Time Collision Detection (Ericson), chapters 6 to 8; Stanford CS148 Introduction to Computer Graphics and Imaging; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), GIT-Rendering item 4.
+- After **Ray Tracing**: testing every ray against every triangle is too slow.
+- After ***Algorithms***: the boxes form a search tree.
+
+**Real-Time Shadows**, row 6. Must be outside GPUs and Shader Programming (row 5). Source: Real-Time Rendering, 4th edition (Akenine-Möller, Haines, Hoffman and others), chapter 7; MIT 6.837 Computer Graphics, lecture 24; Stanford CS248A Computer Graphics, lecture 14; Learn OpenGL (de Vries), Shadows; Cornell CS5625 Interactive Computer Graphics; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), GIT-Shading item 3.
+- After **GPUs and Shader Programming**: the scene is drawn once from the light on the GPU.
+- After **Texture Mapping**: the distances are stored in a texture.
+
+**Image-Space Effects**, row 6. Must be outside GPUs and Shader Programming (row 5). Source: Real-Time Rendering, 4th edition (Akenine-Möller, Haines, Hoffman and others), chapter 12; Game Engine Architecture, 4th edition (Gregory), section 12.7; Learn OpenGL (de Vries), Bloom, Framebuffers; Cornell CS5625 Interactive Computer Graphics; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), GIT-Shading item 2.
+- After **GPUs and Shader Programming**: each effect is a shader over the screen.
+- After **Texture Mapping**: the picture is read as a texture.
+- After **Color and Tone Mapping**: glow comes from very bright values.
+
+**Deferred and Efficient Shading**, row 6. Must be outside GPUs and Shader Programming (row 5). Source: Real-Time Rendering, 4th edition (Akenine-Möller, Haines, Hoffman and others), chapter 20; Cornell CS5625 Interactive Computer Graphics; Learn OpenGL (de Vries), Deferred Shading.
+- After **GPUs and Shader Programming**: it splits drawing into two shader passes.
+- After **Texture Mapping**: surface data is saved in textures.
+- After **Lighting and Shading Models**: lighting is computed in the second pass.
+
+**Stylized Rendering**, row 6. Must be outside GPUs and Shader Programming (row 5). Source: Real-Time Rendering, 4th edition (Akenine-Möller, Haines, Hoffman and others), chapter 15; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), GIT-Shading item 10.
+- After **GPUs and Shader Programming**: shaders draw the outlines and flat color bands.
+
+**Game Objects and Components**, row 6. Must be outside Game Engine Architecture (row 4). Source: Game Engine Architecture, 4th edition (Gregory), chapters 16 to 17; Game Programming Patterns (Nystrom), Component, Type Object, Event Queue.
+- After **Game Engine Architecture**: the engine creates and updates these objects.
+
+**Physically Based Materials**, row 7. Must be outside Lighting and Shading Models (row 4). Source: Berkeley CS 184 Computer Graphics and Imaging, lectures 11, 14; Stanford CS248A Computer Graphics, lectures 10 to 11; Real-Time Rendering, 4th edition (Akenine-Möller, Haines, Hoffman and others), chapter 9; Fundamentals of Computer Graphics, 5th edition (Marschner and Shirley), chapter 14; Physically Based Rendering, 4th edition (Pharr, Jakob and Humphreys), chapters 4, 9; Cornell CS5625 Interactive Computer Graphics; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), GIT-Rendering item 3; GIT-Shading item 5.
+- After **Lighting and Shading Models**: it replaces simple shading formulas with measured physics.
+- After ***Multivariable Calculus***: light is added up over all directions.
+
+**Culling and Level of Detail**, row 7. Must be outside Spatial Acceleration Structures (row 6). Source: Real-Time Rendering, 4th edition (Akenine-Möller, Haines, Hoffman and others), chapters 18 to 19; Game Engine Architecture, 4th edition (Gregory), section 11.5; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), GIT-Shading item 4; GIT-Modeling item 5; SPD-Game item 2.
+- After **GPUs and Shader Programming**: the aim is to send less work to the GPU.
+- After **Spatial Acceleration Structures**: hidden groups are skipped with a tree.
+- After **Mesh Structures and Processing**: simpler models come from reducing meshes.
+
+**Scripting and World Editors**, row 7. Must be outside Game Objects and Components (row 6). Source: Game Engine Architecture, 4th edition (Gregory), sections 16.3 to 16.4, 17.9; Game Programming Patterns (Nystrom), Bytecode; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SPD-Game item 3.
+- After **Game Objects and Components**: scripts and editors control the objects in the game world.
+
+**Game Artificial Intelligence**, row 7. Must be outside Game Objects and Components (row 6). Source: AI for Games, 3rd edition (Millington), chapters 3 to 6; Game Programming Patterns (Nystrom), State; Computer Animation, 3rd edition (Parent), part on flocking and crowds; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SPD-Game item 2; GIT-Simulation item 3.
+- After **Game Objects and Components**: each character is a game object that is updated over time.
+- After ***Artificial Intelligence***: the main topic introduces search and decisions.
+
+**Virtual and Augmented Reality Rendering**, row 7. Must be outside GPUs and Shader Programming (row 5). Source: Virtual Reality (LaValle), chapters 4, 7; Stanford CS248A Computer Graphics, lecture 19; Berkeley CS 184 Computer Graphics and Imaging, lectures 22 to 23; Real-Time Rendering, 4th edition (Akenine-Möller, Haines, Hoffman and others), chapter 21; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), GIT-Immersion items 1 to 6.
+- After **GPUs and Shader Programming**: the GPU must draw two views in a very short time.
+
+**Global Illumination and Path Tracing**, row 8. Must be outside Physically Based Materials (row 7). Source: Berkeley CS 184 Computer Graphics and Imaging, lectures 12 to 13; Stanford CS248A Computer Graphics, lectures 12 to 13; MIT 6.837 Computer Graphics, lecture 19; Physically Based Rendering, 4th edition (Pharr, Jakob and Humphreys), chapters 2, 13; Real-Time Rendering, 4th edition (Akenine-Möller, Haines, Hoffman and others), chapter 11; Stanford CS148 Introduction to Computer Graphics and Imaging; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), GIT-Shading item 1.
+- After **Ray Tracing**: each path is a chain of traced rays.
+- After **Physically Based Materials**: each bounce uses the material's reflection function.
+- After ***Probability***: the average of random samples estimates the light.
+
+**Real-Time Global Illumination**, row 8. Must be outside Physically Based Materials (row 7). Source: Real-Time Rendering, 4th edition (Akenine-Möller, Haines, Hoffman and others), chapters 10 to 11; Stanford CS248A Computer Graphics, lecture 14; MIT 6.837 Computer Graphics, lecture 20; Game Engine Architecture, 4th edition (Gregory), section 12.6; Learn OpenGL (de Vries), PBR, SSAO; Cornell CS5625 Interactive Computer Graphics; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), GIT-Shading item 9.
+- After **Real-Time Shadows**: blocked surrounding light is a wide, soft shadow.
+- After **Physically Based Materials**: stored light is matched to the material.
+
+**Interaction and Comfort in Virtual Reality**, row 8. Must be outside Virtual and Augmented Reality Rendering (row 7). Source: Virtual Reality (LaValle), chapters 8, 10, 12; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), GIT-Immersion items 8 to 11.
+- After **Virtual and Augmented Reality Rendering**: delay and mismatched motion in the display can make people sick.
+- After **Head and Hand Tracking**: tracked hands point and grab.
+- After ***Usability***: it tests a design with users.
+
+**Data Visualization Design**, row 8. It needs only the main tree, but must come before the topics that build on it. Source: Visualization Analysis and Design (Munzner), chapters 1 to 10; Fundamentals of Computer Graphics, 5th edition (Marschner and Shirley), chapter 23; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), GIT-Visualization items 1 to 3, 6 to 7.
+- After ***Statistics***: charts show distributions and relations.
+- After ***Usability***: the chart must suit its reader and task.
+
+**Volume Rendering and Scattering**, row 9. Must be outside Global Illumination and Path Tracing (row 8). Source: Physically Based Rendering, 4th edition (Pharr, Jakob and Humphreys), chapters 11, 14; Stanford CS248A Computer Graphics, lecture 15; Real-Time Rendering, 4th edition (Akenine-Möller, Haines, Hoffman and others), chapter 14; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), GIT-Shading item 6; GIT-Visualization item 2.
+- After **Global Illumination and Path Tracing**: light paths now also bounce inside a volume.
+
+**Interactive and Scientific Visualization**, row 9. Must be outside Data Visualization Design (row 8). Source: Visualization Analysis and Design (Munzner), chapters 8, 11 to 14; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), GIT-Visualization items 2 to 5.
+- After **Data Visualization Design**: it adds movement and several views to one well-made chart.
+
+**Neural Rendering and Radiance Fields**, row 10. Must be outside Volume Rendering and Scattering (row 9). Source: Stanford CS248A Computer Graphics, lectures 15 to 16; Berkeley CS 184 Computer Graphics and Imaging, lecture 19.
+- After **Volume Rendering and Scattering**: the scene is drawn as a volume.
+- After ***Machine Learning***: the scene's values are learned with gradient descent.
 
 
 ## Electrical and Computer specializations
