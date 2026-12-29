@@ -226,13 +226,15 @@ try {
 
   await tab.run(enter("[data-specialization=water]"));
   await tab.run(press("[data-key=also]"));
-  for (const [width, height] of [[1280, 720], [760, 800]]) {
+  for (const [width, height] of [[1280, 720], [760, 800], [390, 800]]) {
     await tab.size(width, height);
-    const [bar, top, bottom, end] = await tab.run(`(() => {
-      const box = (id) => document.querySelector(id).getBoundingClientRect();
-      return [box("#specializations").bottom, box("#panel").top, box("#panel").bottom, box("main").bottom];
-    })()`);
-    check(`the list stays between the bar and the edge at ${width} px`, top >= bar && bottom <= end, { bar, top, bottom, end });
+    const [bar, list, area] = await tab.run(`["#specializations", "#panel", "main"].map((id) => {
+      const { left, right, top, bottom } = document.querySelector(id).getBoundingClientRect();
+      return { left, right, top, bottom };
+    })`);
+    const clear = list.left >= bar.right || list.top >= bar.bottom;
+    const inside = list.left >= area.left && list.right <= area.right && list.top >= area.top && list.bottom <= area.bottom;
+    check(`the list stays clear of the bar and inside the window at ${width} px`, clear && inside, { bar, list, area });
   }
   await tab.size(1280, 720);
 

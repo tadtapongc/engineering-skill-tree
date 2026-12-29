@@ -68,7 +68,7 @@ export const specializations: Specialization[] = specializationData.map((data) =
     for (const id of node.needs) {
       const needed = topics.get(id);
       if (!needed) throw new Error(`${node.id} needs unknown topic: ${id}`);
-      // Main-tree popups list only main-tree topics under "Leads to".
+      // A main-tree topic lists only main-tree topics, because scripts/layout.ts places that tree on its own.
       if (needed.specialization) needed.unlocks.push(node.id);
     }
   }

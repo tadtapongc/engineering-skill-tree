@@ -81,7 +81,7 @@ Software is the seventh major. NCEES has no software exam. The specializations f
 | Cloud and Distributed Systems | No exam. Sources for each topic are in [cloud-distributed.txt](software/cloud-distributed.txt) |
 | Web and Mobile Development | No exam. Sources for each topic are in [web-mobile.txt](software/web-mobile.txt) |
 
-Without an exam, the coverage script cannot be used. Instead, leave out `url` and `alsoOnExam`'s topics in the data, and give each topic its sources. The app then shows "About the sources" in place of "Also on this exam", and a test checks that two publishers name each topic.
+Without an exam, the coverage script cannot be used. Instead, leave out `url` and `alsoOnExam`'s topics in the data, and give each topic its sources. The app then shows "About the sources" in place of "Extra topics for the PE exam", and a test checks that two publishers name each topic.
 
 ## 2. Sort every item
 
@@ -164,7 +164,7 @@ Show the owner what was accepted, rejected and why. **Stop here until the owner 
 ## 7. Test
 
 - `npm test`, `npm run build` and `npm run test:browser`
-- In a browser, at desktop and phone size: each badge opens and closes, no names overlap, a topic lights its path in both trees, search finds the new topics, "Also on this exam" and the learning path open, and marking a topic marks its path.
+- In a browser, at desktop and phone size: each badge opens and closes, no names overlap, a topic lights its path in both trees, search finds the new topics, "Extra topics for the PE exam" and the learning path open, and marking a topic marks its path.
 - Look at screenshots as well. For Civil, badges that touched each other and unreadably small text were found this way.
 
 ## 8. Explain in writing
