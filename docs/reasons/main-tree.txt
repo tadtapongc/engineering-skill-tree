@@ -1,229 +1,224 @@
-vectors: splitting a vector into parts uses sine and cosine
-linalg: matrices extend the idea of a vector to many numbers at once
-calculus: derivatives and integrals are worked out by rearranging algebra
-multivar: it repeats derivatives and integrals for several variables | positions and slopes in 3D are written as vectors
-ode: the equations are built from derivatives and solved by integrating
-complex: they come from solving equations and are drawn with angles
-numerical: many methods step through a differential equation | large problems become systems of matrix equations | the methods are loops run on a computer
-probability: chances are combined with fractions and formulas
-statistics: distributions describe how likely results are | areas under a distribution curve are integrals
-regression: judging a fit relies on averages, spread and error
-hypothesis: the test compares a result with a statistical distribution
-newton: you must be able to describe motion before explaining what changes it
-energy: work is force acting over a distance
-em: voltage is energy per unit of charge, and charges exert forces
-gases: temperature must be absolute and units must match | amounts of gas are counted in moles and turned into mass
-reactions: a reaction rearranges atoms and bonds | balancing is solving for unknown amounts
-chemistry: acids, equilibrium and batteries are all kinds of reactions
-matprops: strength and stiffness are measured quantities
-materials: it explains the properties already measured | bonds and atoms explain the structure of a material
-corrosion: it is a chemical attack that depends on the metal's structure | rusting is oxidation, and it works like a galvanic cell
-fluidprops: weight, pressure and viscosity are all described with forces
-fluidstatics: pressure depends on density | the water force on a wall is found with the center and inertia of its area
-bernoulli: the equation is conservation of energy | pressure and height already trade places in a still fluid
-fluids: moving flow is analyzed with this energy balance | speed and pressure change in space, so slopes in several directions are used | the force of a jet comes from its change in momentum
-pipeflow: friction loss depends on smooth or turbulent flow
-pumps: a pump must overcome the losses in the pipes
-thermolaws: gases are the standard working substance | the first law is conservation of energy
-thermo: every machine or process is analyzed with these laws
-tvm: interest formulas are rearranged exponentials
-econ: costs at different dates must be converted to compare them | you must know which costs matter
-practice: professional duties start from the codes
-drawing: every dimension on a drawing needs a unit and precision
-controlflow: decisions and loops act on basic variables and instructions
-proglang: languages are compared by how they write functions, decisions and loops
-datastruct: structures are built and searched with loops and functions | trees and sets are discrete mathematics
-complexity: you count how often loops run | growth is expressed by counting
-algorithms: most algorithms depend on how data is stored | you need a way to compare algorithms
-databases: indexes and tables are large data structures
-os: it manages the processor and memory directly | the system keeps its tasks and memory in queues, lists and tables
-concurrency: threads and processes are provided by the operating system
-netsec: you must know how traffic flows before protecting it
-unittest: a unit test checks one function
-testing: larger tests build on small automatic checks
-modeling: the model describes the system the requirements ask for | class diagrams use the object, class and inheritance concepts taught there
-patterns: patterns organize functions and decisions
-softdesign: a design is worked out as a model
-architecture: it is design at the scale of whole systems | storing data is a major choice | parts communicate over networks
-codequality: reviews judge code against design principles | automatic tests are part of quality
-cicd: each saved change starts the process | the process runs the tests
-operations: releases come out of the automated build
-maintenance: safe changes require understanding the design | tests show whether a change broke something | history shows what changed and why
-softsecurity: security has to be designed in | many attacks arrive over the network | injection attacks go through database queries
-ml: fitting a line is the simplest learning model | data and models are stored as matrices | training follows slopes in many variables | training repeats the same steps in a loop
-dc: voltage and current are defined there
-thevenin: the equivalent is found with Ohm's and Kirchhoff's laws
-phasors: AC circuits obey the same circuit laws | a phasor is a complex number
-circuits: simplifying a circuit is a main tool | AC analysis is half of the subject | capacitors and inductors make the circuit follow a differential equation
-semiconductors: electrons shared in bonds are what doping changes | energy bands come from how electrons behave as waves
-transistors: they are made from semiconductor junctions | they only do something useful inside a circuit
-opamps: an amplifier is built from transistors
-electronics: most useful circuits combine amplifier stages
-powerelec: it uses electronic devices as fast switches | many converters use a transformer to change voltage and isolate | switching makes harmonics, which are found with Fourier series
-fourier: wave amounts are found by integrating | waves are written compactly as complex numbers
-laplace: its purpose is to solve these equations | the transform variable is complex
-signals: it describes a signal by its frequencies | it describes how a system responds
-dsp: digital filters copy ideas from continuous signals | a digital filter is a loop over samples
-feedback: loops are analyzed with transfer functions
-stability: feedback is what can make a system unstable
-controls: a controller is useless if the system is unstable | state-space models describe a system with matrices
-pid: it is a specific type of controller | a digital controller repeats its calculation in a loop
-sensors: most sensors output a small electrical signal | every reading has a margin of error
-uncertainty: random error is described with averages and spread | precision depends on units and significant figures
-impulse: it is Newton's second law applied over a period of time
-vessels: the load is the pressure of the fluid inside | the wall is checked by its stress
-combustion: the heat released is tracked with energy and enthalpy | fuel-cell chemistry and burning draw on oxidation-reduction and chemical reactions
-waterdist: pumps supply the pressure in the network | demand decides the size of pipes and tanks
-stormwater: the design starts from how much rain runs off | the water is carried in channels and drains
-depreciation: it adjusts the cash flows used to compare options
-threephase: it is three AC circuits analyzed together
-transformers: power transformers are connected in three-phase groups
-motors: most large motors run on three-phase supply
-power: grids change voltage for transmission | load flow and symmetrical components use matrix methods
-maxwell: waves come from linked electric and magnetic fields | the field equations use derivatives in space
-txlines: signals on a line behave as waves | the line is modeled as many small circuits
-comms: modulation shifts a signal's frequency | noise is described with the normal distribution
-statemachines: gates decide the next state
-digital: larger hardware combines logic with memory
-fpga: you load a digital design onto the chip | the design is written as code
-computerarch: a processor is a large digital system | loops and decisions are what branch instructions carry out
-embedded: you work close to the processor | the device reads the world through sensors
-forces: it applies Newton's idea of force to many forces at once
-equilibrium: you add up the forces and set the total to zero
-centroids: a spread-out load is replaced by one force at its center
-statics: finding supports is its central method
-kinematics: distance, time and speed need consistent units | velocity has a direction | velocity and acceleration are derivatives
-rigidbody: resistance to spin depends on how mass is spread
-dynamics: real parts move and rotate together | energy methods solve many motion problems faster | collisions are solved with momentum
-vibrations: a vibration is a repeating motion | the motion follows a differential equation | systems with several masses become matrix equations
-mechanisms: each link of a mechanism moves and turns as a rigid body
-stress: internal force comes from a balance of external forces | stiffness links stress to strain
-bending: bending creates stress that varies across a beam | bending stress needs the center and inertia of the cross-section
-torsion: twisting creates shear stress | twisting stress needs the polar moment of inertia
-mom: beams are half of the subject
-mohr: bending gives one of the stresses to combine | twisting gives the shear stress to combine
-fatigue: failure is judged from the combined stress | cracks depend on the material's structure
-machine: a part must survive its loads | parts must fit together | shafts and springs are sized from bending and twisting | shaft critical speeds follow from natural frequency and resonance
-gears: gear ratios are about how motion is passed on | gear teeth and bearings fail after many load cycles
-joining: bolts and welds are sized by the stress in them
-gdt: tolerances are written on drawings
-conduction: heat flows from hot to cold | temperature over time follows a differential equation
-convection: heat first conducts into the fluid | the fluid's motion carries the heat away
-radiation: it is energy transfer driven by temperature, and it must obey the energy balance
-heattransfer: fluid cooling is one of its main modes | radiation completes the three modes
-heatex: they combine convection and conduction in one device
-powercycles: a cycle is a chain of thermodynamic processes
-hvac: refrigeration is a cycle run in reverse | rooms gain and lose heat
-compressible: density and temperature change with speed | it extends ordinary flow
-trusses: frame members carry shear and bending as well as push and pull
-loads: loads are traced by balancing each member
-deflection: bending stress and stiffness set the curve
-buckling: it depends on stiffness and cross-section shape
-structural: trusses are a basic structure type | you must know the loads first | movement is checked as well as force
-indeterminate: it extends ordinary analysis | the extra unknowns form a matrix
-steel: member forces come from the analysis | thin steel members often fail by buckling | bolted and welded connections are sized with bolt and weld strength
-concretemix: a mix is chosen to reach a target strength
-concrete: member forces come from the analysis | concrete strength comes from the mix
-soils: soils are sorted by measured properties | soil is broken-down rock
-effstress: unit weight depends on the soil type | water pressure carries part of the load
-soilstrength: soil strength depends on stress between grains | sliding is studied with Mohr's circle
-consolidation: soil compresses as effective stress rises
-geotech: ground must not slide | ground must not sink too far
-foundations: the footing is sized from soil strength and settlement | a footing is a reinforced concrete slab
-slopes: a slope fails when the soil's strength is passed
-leveling: angles are turned into distances | precision matters in every reading
-surveying: maps are built from these measurements
-earthwork: volumes come from surveyed ground levels
-roads: a road is fitted to surveyed land | a car stays on a curve because of friction and banking
-traffic: vehicle arrivals are random
-transport: safe geometry is one half | capacity is the other half
-pavement: the soil below carries the load | rigid pavement and aggregate mixes draw on concrete materials and aggregate proportioning
-openchannel: it is fluid flow with a free surface
-waterres: supplying water is one half | managing excess water is the other half | wells are one of the main water supplies
-estimating: quantities are measured from drawings | quantities are multiplied by the right costs
-construction: a job starts with an estimate | the work is run as a project | builders and owners are bound by contracts
-watercycle: it is a balance of volumes, needing only consistent units ~
-runoff: runoff is the part of rain that does not soak in | storms are described by how often they occur
-hydrology: rivers respond to the runoff they collect
-groundwater: hydraulic head is the same energy idea, height plus pressure | flow depends on the soil type
-partitioning: it depends on solubility and equilibrium
-transportcontam: pollution moves with the groundwater | it also sticks to soil or evaporates | pollution also breaks down at a certain rate
-remediation: a cleanup depends on where the pollution went | cleanup levels are set from the risk to people
-waterquality: BOD decay and the oxygen sag follow first-order reaction rates
-microbiology: microbes live on chemical reactions | you need to know how cells work
-phystreat: you must know which particles to remove | settling depends on fluid drag
-chemtreat: the dose depends on what is in the water
-biotreat: microbes do the cleaning | the waste is their food | tank size comes from a balance on waste and microbes
-watertreat: solids are removed first | dissolved substances and germs need chemicals | organic waste needs microbes
-sludge: sludge is left over from treatment
-reuse: water must be treated before reuse
-airpollutants: concentrations depend on temperature and pressure | pollutants form and change by reactions
-dispersion: you need the source and type of pollutant | the spread is modeled as a bell curve
-aircontrol: the equipment depends on the pollutant | exhaust must flow through it
-airquality: it predicts where pollution goes | it reduces pollution at the source | a simple air model balances what enters and leaves
-landfill: a landfill holds solid waste | leaks travel in groundwater
-hazwaste: danger comes from chemical properties
-waste: most waste ends in disposal | dangerous waste needs its own route | the amount of future waste depends on population | a waste plan compares the costs of trucks, plants and closing
-toxicology: effects depend on the chemical | dose and response are fitted to data | harm happens inside cells and organs
-riskassess: risk combines exposure with how toxic something is
-envhealth: legal limits are based on toxic effects | its aim is protecting the public
-energyimpact: energy sources differ in efficiency | burning fuel releases pollutants
-massbalance: reactions decide what is used and made
-recycle: a recycle loop is a mass balance with a return stream
-energybalance: energy travels with the mass flows | it is the first law applied to a process
-balances: real plants reuse material | real plants also need heat accounted for
-phaseeq: mixtures depend on how molecules interact | two phases are in balance when fugacities are equal
-rxneq: you need to know the reaction | free energy sets how far a reaction goes
-chemthermo: it extends energy and entropy to mixtures
-organic: it applies bonding and reactions to carbon compounds
-biochem: proteins and sugars are organic molecules | these reactions happen inside cells
-kinetics: rates depend on concentration | a rate is a derivative
-catalysis: a catalyst changes the reaction rate | pore diffusion and catalyst effectiveness follow Fick's law
-reactors: size depends on reaction speed | the design equation is a mass balance
-rxneng: you choose and size a reactor type | an energy balance shows how hot the reactor gets | equilibrium limits the possible yield
-bioprocess: cells and enzymes do the work | they grow inside a reactor | you need to know how microbes grow and what they need | cells need oxygen to pass from bubbles into the liquid
-diffusion: the spread follows a differential equation | molecules move because concentration differs
-masstransfer: molecules diffuse across the final thin layer | moving fluid carries substance the same way it carries heat
-distillation: separation relies on vapor and liquid differing | each stage is balanced
-absorption: the substance must cross between fluids | equilibrium limits how much can move | the operating line is a mass balance
-separations: it is the most common method | it covers cases where boiling does not work well
-drying: heat is needed to evaporate liquid | vapor must be carried away | the water removed is found with a balance
-solids: powders are often moved by air or liquid | behavior depends on size and hardness
-processdesign: the diagram is the plan | the reactor makes the product | the product must be purified | heat must be added and recovered | fluids must be moved | the plant must be worth building
-processcontrol: PID is the usual controller in plants | balances predict how the process responds
-hazop: the review goes through the diagram line by line | the goal is preventing harm
-processsafety: protection is designed for the hazards found | runaway reactions are a rate problem | the flow from a leak is found with an energy balance
-doe: results are judged with hypothesis tests
-lp: the simplex method solves systems of linear equations with matrices
-queues: arrivals and service times are random
-opsresearch: it finds the best plan under fixed limits | it handles randomness and waiting
-simulation: most models are networks of queues | the model is a program
-forecasting: a trend is a line fitted to past data
-inventory: orders depend on expected demand | holding and shortage costs are compared
-mfg: heating and shaping change the structure of the metal
-prodplanning: plans use current stock and orders | the best product mix is a linear program
-production: it decides what flows through the system | it decides how the work flows
-supplychain: stock is held at each point in the chain | locations and routes are optimized
-timestudy: the method must be fixed before timing it | many timings are averaged
-lean: waste is found by studying the work
-workdesign: a fair pace needs measured times | the work must suit the body | larger jobs, teams and pay incentives build on motivation
-ergonomics: loads on the back and joints are found with moments
-controlcharts: the limits come from normal variation
-quality: it detects when a process changes | tolerances define what is acceptable
-sixsigma: it improves an existing quality system | experiments find the cause
-projmgmt: time is managed with the schedule | the budget must be tracked
-decisions: outcomes are weighted by their chances
-reliability: failure times follow distributions
-fmea: failures are ranked partly by how often they occur | they are also ranked by the harm they cause
-systems: the system is built to meet them
-schedulingcpm: uncertain task times are described with a mean and variance
-waves: light is an electric and magnetic wave, and electrons are held by electric force
-engdesign: designs are made in teams and must be explained to others | codes and standards limit what a design may be
-analytical: most methods use solutions, reactions and electrochemistry | a line fitted to known samples turns a signal into an amount
-ai: finding a plan is a search through a graph | modern language and image programs are trained models
-mixing: stirring power and flow patterns depend on the Reynolds number
-plantops: you must know why the plant was built this way | operators work through the control system | procedures and repairs must keep the protections working
-construct: a failing test shows where to start debugging
-popdemand: growth is calculated with formulas and powers
-accounting: accounting sorts and records these costs
-theory: it uses running time to group problems
+vectors: splitting vectors into components and finding angles uses trigonometry and sine and cosine laws
+linalg: orthogonality, bases and linear transformations use vector components, dot products and unit vectors
+calculus: differentiating and integrating powers, logs and sines uses algebra rules and trigonometric identities
+multivar: partial derivatives, multiple integrals and gradient optimization extend single-variable derivatives and integrals | gradient, curl, divergence and surface integrals use vector components, dot products and cross products
+ode: solving differential equations uses derivatives, antiderivatives, integration methods and series
+complex: quadratic formulas, powers, roots and polar angles come from algebra and trigonometry
+numerical: step-by-step differential equation solutions use initial conditions and boundary value setups from differential equations | numerical goals need short scripts that compute, store results and print answers using variables and expressions
+probability: algebra has no combinations; counting sits in discrete and probability's own permutation item
+statistics: distributions, expected values and variance of samples come from probability rules
+regression: least-squares slopes, correlation and residuals use sums, means and standard deviations of data
+hypothesis: compares sample means using standard deviation, t distribution and chi-square distribution
+uncertainty: combining repeated readings uses standard deviation and confidence ranges from statistics | reporting a result and its precision uses significant figures and unit rules
+kinematics: displacement, velocity, relative motion and projectile paths use vector components and addition | finding velocity and position from acceleration graphs uses derivatives and integrals
+newton: acceleration, circular motion and velocity changes from kinematics are used to apply Newton's second law
+energy: work and the work-energy theorem use force, friction and gravity from Newton's laws
+em: integrals and derivatives evaluate Gauss's, Faraday's and capacitance relations | electric fields, Coulomb forces and magnetic forces on wires use vector components and cross products
+waves: wave functions, the Schrödinger equation and particle energy levels use derivatives and integrals
+gases: the ideal gas law and kinetic theory formulas are rearranged to solve for pressure, volume or temperature | temperature scales, pressure units and gas constants need unit conversion and consistent units
+reactions: formulas, element symbols and molar masses come from atoms and chemical names | balancing equations and finding limiting reactants uses algebra to solve for unknown amounts | stoichiometry, molar mass and yield calculations use unit conversion and dimensional analysis
+chemistry: moles, molar mass, balanced equations and reaction types are needed for solutions and equilibrium
+matprops: density, stress, strength and conductivity values need consistent units and significant figures
+materials: crystal structure, bonding and atomic arrangement explain grains, defects and material families | stiffness, strength, ductility and conductivity are compared when selecting and strengthening materials
+corrosion: oxidation, reduction, galvanic cells and pH explain corrosion cells, anodes and Pourbaix diagrams | material properties and chemical properties explain how metals degrade and which coatings work
+fluidprops: viscosity and shear stress describe drag forces between fluid layers using force and motion | density, specific weight, viscosity and vapor pressure need consistent units and conversions
+fluidstatics: vapor pressure plays no role in fluidstatics items such as pressure-depth, manometers or buoyancy
+bernoulli: pressure, elevation and pressure head in flowing fluid build on hydrostatic pressure and manometers | the equation is conservation of energy per unit volume using kinetic and potential energy
+fluids: streamlines, continuity and the energy equation extend Bernoulli's equation to real flow with losses
+pipeflow: laminar and turbulent flow, the energy equation and Reynolds number explain friction losses in pipes
+pumps: system curves, friction losses, minor losses and flow meters come from pipe flow analysis
+thermolaws: internal energy, heat, boundary work and the first law use work and conservation of energy | temperature, heat capacity, phase changes and gas pressure give the working fluid for heat engines
+thermo: enthalpy, entropy changes, isentropic efficiency and steady-flow devices apply the first and second laws
+tvm: compound interest, annuities and present worth use exponential functions, logarithms and equation solving
+econ: present worth, annual worth, rate of return and payback use time value of money formulas | break-even, replacement, life-cycle cost and incremental analysis compare fixed, variable and sunk costs
+practice: engineer's public duty, conflicts of interest and professional rights come from codes of ethics | regulations, risk, codes and standards shape safe and responsible engineering practice
+engdesign: sustainability, life-cycle analysis and professional responsibility motivate design objectives and production choices
+controlflow: conditions, loops and functions build on variables and expressions
+datastruct: implementing linked lists, trees and recursion uses loops and functions
+proglang: functions, scope and recursion explain functional and event-driven languages
+complexity: counting operations in loops and functions needs control flow knowledge | growth rates compare exponentials, logarithms and polynomials
+algorithms: sorting, searching and graph algorithms operate on data structures | choosing fast methods and verifying their cost uses big-O analysis | correctness proofs, induction and graph concepts support algorithm design
+databases: indexes, tables and query structures build on data structures
+os: processes, interrupts, memory and buses run on computer hardware | scheduling queues, page tables and file trees use data structures
+concurrency: threads, scheduling and shared memory build on operating system processes
+netsec: firewalls, ports and secure connections depend on network protocols
+unittest: tests call functions and check their return values and error handling
+testing: structure-based tests follow code paths, branches and loops
+patterns: objects and classes organize the functions and data written in code
+softdesign: design principles, interfaces and patterns shape the system parts | class, sequence and state models describe the design
+architecture: architectural styles build on designed parts, interfaces and trade-offs | client-server, microservices and distributed systems communicate over networks
+codequality: reviewing and rewriting code requires reading functions, loops and conditions
+cicd: frequent integration merges small changes from version control branches | automated tests on every change run unit test suites
+operations: deployment pipelines deliver built and tested software to servers
+maintenance: reading and fixing unfamiliar code requires understanding functions and control flow
+softsecurity: secure design and threat modeling are part of software design | encryption, authentication and vulnerability concepts come from network security
+ml: measuring models, sampling data and overfitting use statistics | data sets, neural network weights and gradients are vectors and matrices | gradient descent and training minimize functions using derivatives
+ai: search, game playing and planning use graph search algorithms | language models, computer vision and reinforcement learning build on machine learning
+construct: debugging and defensive programming work on functions, loops and error handling
+theory: formal languages, grammars and proofs come from discrete mathematics | problems in P and NP and reductions use growth of functions and hard problems
+dc: dc entry point needs algebra to rearrange Ohm's law and solve series-parallel equations
+thevenin: uses Ohm's law and series-parallel reduction of resistive circuits
+phasors: alternating-current circuits use Ohm's law and Kirchhoff's laws just like DC circuits | phasors are complex numbers and impedance adds in rectangular or polar form
+circuits: node and mesh analysis with impedances extends Kirchhoff's laws to AC | capacitor and inductor transients are first-order differential equations
+semiconductors: covalent bonding and valence electrons explain crystals and doping | drift and diffusion use electric fields moving charged carriers | energy bands and tunneling come from quantum wave behavior
+transistors: diodes and transistors rely on PN junctions and doped regions | biasing, load lines and switches use basic DC circuit analysis
+opamps: the common-emitter amplifier and differential stages use transistors | capacitor and resistor circuits, frequency response and impedance shape amplifier behavior
+electronics: active filters, oscillators and instrumentation amplifiers use op amps
+powerelec: switching devices and transistor switches are the building blocks of converters | converters, rectifiers and inverters use AC and DC circuit analysis
+fourier: finding Fourier coefficients needs integration and tests for series convergence
+laplace: the Laplace transform solves linear differential equations with initial conditions
+signals: frequency response and filtering are described by Fourier components | impulse response, convolution and transfer functions come from transform analysis | resonance and analog filters use RLC circuit behavior
+dsp: sampling, discrete-time systems and frequency response build on signal analysis
+feedback: block diagrams simplify into transfer functions using Laplace transform algebra
+stability: the Nyquist criterion tests the stability of a feedback loop
+controls: margins, root locus and stability limits use stability tests
+pid: tuning and response measures come from control system analysis
+sensors: bridge circuits and voltage dividers use resistance and Ohm's law | accuracy, error sources and calibration follow measurement uncertainty practice
+threephase: real, reactive and apparent power relationships come from AC power analysis
+transformers: mutual inductance, magnetic flux and Faraday's law explain the transformer | three-phase transformers connect windings in delta or wye
+motors: force on a conductor and back EMF come from electromagnetism | rotating magnetic fields and induction motors need three-phase concepts
+power: per-unit bases are taught in power itself, not among transformers items | fault currents are often found from a network Thevenin equivalent
+maxwell: the four Maxwell equations combine electric and magnetic laws from physics | divergence, curl and surface integrals express Maxwell's equations compactly | wave equation solutions describe traveling plane waves
+txlines: wavelength, propagation speed and plane waves decide when a wire is a line | characteristic impedance, reflection and matching use impedance concepts
+comms: sampling, quantization and digital filters carry digital messages | channel noise, detection and error rates use probability models
+statemachines: latches, next-state logic and state encoding use gates and Boolean algebra
+digital: sequential logic, flip-flops and timing come from state machines
+fpga: programmable logic implements combinational and sequential digital circuits
+computerarch: processor datapaths, registers and memory are built from digital circuits
+embedded: embedded programs use conditions, loops and functions | microcontrollers, registers, memory and interrupts follow processor architecture
+forces: force components in 3D and moments use vector components and cross products
+equilibrium: setting the sum of forces and moments to zero uses resultants and couples | free-body diagrams and friction laws are required for supports and slipping or tipping
+centroids: centroid and area moment integrals use definite integration from calculus
+statics: truss, frame and machine problems apply equilibrium equations to connected parts
+rigidbody: kinematics and Newton's laws link force and moment to rigid body acceleration | moments and couples cause rotational acceleration of a rigid body | mass moment of inertia measures resistance to angular acceleration
+impulse: impulse and momentum follow from force acting over time in Newton's law
+dynamics: rotational and general plane motion give the kinematics of moving machine parts | collisions and momentum principles solve rigid body impact problems | work, kinetic energy and power give the energy method for rigid bodies
+vibrations: second-order differential equations with damping and forcing model vibrating systems | the mass-spring equation of motion comes from Newton's second law
+mechanisms: link velocities and instantaneous centers use relative motion analysis of rigid bodies
+stress: internal axial forces come from cutting a member and applying equilibrium | elastic modulus and stress-strain behavior come from material properties
+bending: internal beam forces come from cuts and statics methods | the neutral axis and area moment of inertia use centroid properties | bending and shear stress formulas use normal and shear stress definitions
+torsion: internal torque along a shaft comes from cuts and equilibrium | torsional shear stress and angle of twist use shear stress and shear modulus | polar moment of inertia describes how a round shaft resists twisting
+mom: beam deflection and statically indeterminate beams build on beam bending theory | strain energy and impact loads require work and energy conservation principles
+vessels: hoop and longitudinal stresses use normal stress and Hooke's law
+mohr: shafts under bending contribute normal stresses to combined loading | twisting contributes shear stress in combined loading problems
+fatigue: yield theories and combined loading checks use principal and maximum shear stresses
+machine: shaft life and stress concentration come from fatigue and failure analysis | critical speed of shafts and resonance use vibration analysis | brakes, clutches and flywheels use rotational energy and power equations
+gears: bearing life and tooth surface durability are fatigue calculations | lubricant viscosity controls the film that separates bearing surfaces
+joining: bolt, weld and bearing stresses use normal and shear stress formulas
+gdt: reading tolerances, datums and geometric symbols on drawings uses drawing conventions
+conduction: energy balances and the first law give the heat conduction equation
+convection: boundary layers, turbulence and dimensionless groups describe moving fluid flow | thermal boundary layers and heat transfer coefficients build on conduction
+radiation: heat transfer by thermal radiation uses energy and absolute temperature concepts
+heattransfer: surface coefficients and boundary layers combine convective heat transfer with conduction | radiative exchange adds a surface heat loss path to combined heat transfer
+heatex: overall heat transfer coefficients and combined heat transfer give exchanger performance | energy balances on both fluids use enthalpy and steady-flow properties
+powercycles: steam tables, enthalpy and isentropic processes give power cycle analysis
+combustion: balancing fuel with oxygen and stoichiometry uses chemical reaction principles | enthalpies of formation and energy balances give heat release and flame temperature
+hvac: refrigerant properties, phase changes and enthalpy drive refrigeration and psychrometric calculations
+compressible: control-volume conservation laws give the equations for compressible gas flow | isentropic processes, enthalpy and entropy changes describe high-speed gas flow
+trusses: method of joints and sections are required to solve truss and frame member forces
+loads: tributary areas and load paths use equilibrium to distribute loads to supports
+deflection: beam curvature and deflections come from bending moments and beam theory | frame member forces from frame analysis feed frame deflection calculations
+buckling: the elastic curve and beam differential equation give Euler's buckling formula
+structural: frame analysis and internal member forces come from truss and frame methods | moving load analysis and load paths come from load studies
+indeterminate: determinate analysis and reactions come from structural analysis | compatibility and force methods use beam and frame deflections
+steel: member forces and moment diagrams for steel design come from structural analysis | compression members use column buckling and slenderness concepts | bolted and welded connection strengths come from joining methods
+concrete: concrete compressive strength and material behavior come from concrete materials | flexural and shear design use beam bending stress and shear stress | strength design and beam sizing require factored load combinations and building code loads
+effstress: soil phases, unit weights and water content give total stress and pore pressure | pore water pressure below the water table follows hydrostatic pressure with depth
+soilstrength: drained and undrained strength depends on effective stress and pore pressure | friction angle and cohesion describe shear strength using shear stress concepts
+consolidation: consolidation and settlement depend on effective stress and pore water pressure
+geotech: shear strength and field strength tests guide ground behavior checks | settlement predictions and stress increase with depth come from consolidation
+foundations: bearing capacity comes from soil shear strength parameters | settlement of footings comes from consolidation and compression analysis | reinforced concrete footing design uses flexural and shear design
+slopes: slope safety factors and wall pressures use soil shear strength
+surveying: benchmarks, field notes and distance measurement come from leveling | bearings, coordinates and areas use trigonometry and analytic geometry
+earthwork: cross-sections and ground elevations for volume calculations come from surveying
+roads: stopping distance and curve friction use motion equations and Newton's laws
+traffic: random vehicle arrivals and headway variability use probability models
+transport: signal timing, capacity and traffic control devices use traffic flow theory | project evaluation and benefit-cost comparisons come from engineering economics
+pavement: subgrade support and soil strength come from soil strength analysis | equivalent single axle loads come from traffic volume and vehicle mix
+openchannel: energy, momentum and dimensionless groups give open channel flow equations
+waterdist: pumping head, system curves and storage pressure come from pump analysis | average, peak and fire demands come from population and demand projections
+stormwater: flood routing, storage basins and design storms come from hydrology | gutter, sewer and spillway flows use open channel equations
+waterres: flood control, dams and reservoir routing come from stormwater management | wells, aquifers and safe pumping come from groundwater flow | future water demand and reservoir sizing need demand projections | comparing supply options uses benefit-cost and present-worth analysis
+estimating: quantity takeoff and reading specifications use engineering drawing conventions | unit prices, labor, equipment and overhead costs come from cost types
+construction: bids, cost control and budget comparisons use construction estimating | contract administration and project delivery use contract principles | task order, critical path and schedule crashing use project scheduling methods | site safety planning and accident prevention use public safety principles
+runoff: starts from precipitation, infiltration and watersheds in the water cycle
+hydrology: turns rainfall losses and runoff estimates into river flow and floods | flood frequency estimates use exceedance probability and return periods
+groundwater: starts from infiltration, storage, baseflow and watersheds in the water cycle
+partitioning: uses solubility and chemical equilibrium to predict pollutant distribution
+transportcontam: advection and plumes move with groundwater flow toward wells | retardation and decay depend on sorption and chemical partitioning
+remediation: finding how far pollution spread uses contaminant transport and plumes
+waterquality: uses pH, alkalinity, solubility and equilibrium to interpret water tests | explains oxygen use by microbes, nutrients and algal growth
+microbiology: starts from cell structure, metabolism and the main groups of microbes
+phystreat: settling velocity and tank overflow rate use density and viscosity
+chemtreat: hardness, alkalinity and microbial tests set treatment targets
+biotreat: uses microbial growth, oxygen needs and biofilms to treat waste | waste strength and oxygen demand are measured by BOD and solids | sizing tanks and sludge balances use mass balances | secondary clarifiers and sludge settling use physical treatment
+watertreat: adds chemical treatment steps such as disinfection and softening | adds biological secondary treatment and sludge handling
+sludge: sludge comes from settling and biological wastewater treatment
+reuse: reclaimed water comes from a complete treatment train
+airpollutants: identifies pollutants and the reactions that form ozone and acid rain | standard conditions and ppm conversions use gas laws
+dispersion: wind turbulence and boundary layers carry and mix pollution | gaussian plume concentrations use the normal distribution
+aircontrol: device choice depends on whether the pollutant is dust or gas
+airquality: outdoor air quality uses dispersion to estimate pollutant concentrations | emission controls reduce the pollutants that air quality rules limit | air mass balance and the indoor box model use mass balances
+solidwaste: waste generation, recycling and disposal are counted with mass balances | collection and recycling choices compare fixed and variable costs
+landfill: landfill design handles the waste left after reduction and recycling | liners, leachate and monitoring wells protect groundwater | site exploration, permeability and settlement guide liner and slope design
+hazwaste: hazardous properties, compatibility and treatment depend on chemical reactivity
+waste: burying is one option in an integrated waste plan | waste laws cover both normal and hazardous waste | future waste amounts use population and per-person generation forecasts
+toxicology: dose and exposure act on cells, organs and ecosystems
+riskassess: toxicity values and dose-response set safe doses for people | exposure pathways follow pollution from its source to people
+envhealth: occupational health, protective controls and regulations use safety principles | exposure limits and health effects rest on dose and toxicity | decibel calculations use logarithms and powers of ten
+energyimpact: compares power, efficiency and energy use across sources
+popdemand: arithmetic, geometric and logistic growth formulas use algebra
+massbalance: stoichiometry, limiting reactant and yield set up balances
+recycle: multiunit, recycle and purge balances extend mass balances
+energybalance: energy balances are written per stream amount using mass balances | closed and open energy balances use the first law
+balances: combined mass and energy balances extend energy balances
+phaseeq: solution equilibrium and solubility support phase equilibrium calculations | vapor pressure and phase changes are gas-liquid basics
+rxneq: gibbs energy of reaction and temperature effects require chemical thermodynamics beyond phase equilibrium
+chemthermo: equations of state and real-fluid properties extend thermodynamics | activity models and excess properties extend phase equilibrium
+organic: functional groups, acids and bases build on general chemistry
+analytical: titrations, redox and equilibrium are the basis of analysis | experimental errors, accuracy and uncertainty affect measured results | calibration curves and unknown amounts use least-squares fitting
+biochem: starts from cell molecules, respiration and photosynthesis | functional groups and reactions explain biomolecule structure and behavior
+kinetics: reaction rates, concentration and stoichiometry come from chemistry | integrated rate laws and half-life use derivatives and integrals
+catalysis: rate laws, elementary steps and rate-limiting steps describe catalysis | catalysts speed reactions without changing the final equilibrium | pore diffusion and effectiveness factor use diffusion inside pellets
+reactors: reactor sizing uses material balances on batch and flow reactors | conversion and reactor volume depend on reaction rate
+rxneng: reactor types and sizing set conversion and residence time | energy balances on reactors find temperature and heat exchange
+bioprocess: microbial growth curves and oxygen needs drive bioprocesses | fermenter operation uses batch, continuous and stirred tank reactors
+diffusion: species conservation is a mass balance for one substance | fick's law and unsteady diffusion use derivatives and integrals
+masstransfer: fick's law and diffusion coefficients underlie mass transfer | film theory and dimensionless correlations mirror convective heat transfer
+distillation: vapor-liquid equilibrium and boiling diagrams set the separation | reboiler and condenser duties come from energy balances
+absorption: gas solubility and liquid-liquid equilibrium set solvent capacity | packed column height and transfer units use mass transfer
+separations: distillation provides a key boiling-based separation method | absorption and extraction provide key fluid separation methods
+drying: latent heat and heat balances set drying energy needs | humidification and drying rates depend on mass transfer
+solids: flow through packed and fluidized beds uses fluid mechanics | particle size distribution uses distributions and histograms
+mixing: impeller flow, power number and turbulence use fluid mechanics
+processdesign: combined material and energy balances underpin process design | choosing separation steps and sizing equipment uses separation processes | choosing reaction steps and sizing reactors uses reactor design | capital cost, profitability and replacement choices use engineering economics
+processcontrol: proportional, integral and derivative loops and tuning are the basis of process control | process sensors supply temperature, pressure, level and flow measurements
+hazop: hazard and operability studies examine piping and instrument diagrams node by node | hazard identification and protective safeguards use safety principles
+processsafety: hazard and operability studies identify hazards and safeguards to design against | gas cloud dispersion predicts where a leak travels | runaway heating and relief loads come from energy balances | runaway reactions depend on how reaction rate rises with temperature
+plantops: safe limits, emergency procedures and management of change use process safety
+doe: randomization, blocking and variance reduction use statistics
+lp: simplex method and duality use matrix algebra
+queues: exponential arrivals and service times need continuous distributions taught in statistics
+opsresearch: linear programming underpins transportation, assignment and integer models | network, integer and dynamic programming use discrete structures | markov chains and decision processes use probability
+simulation: input distributions, variance reduction and output analysis use statistics | simulation programs need loops, conditions and functions absent from programming basics
+forecasting: moving averages, trend and seasonal decomposition use statistics
+inventory: holding, ordering and setup costs are cost concepts | safety stock and service level calculations need normal distribution from statistics
+mfg: casting, forming, machining and molding are chosen from material behavior
+prodplanning: plans start from demand forecasts and sales estimates | lot sizing and material ordering use inventory control
+production: line balancing and work cells arrange machines and workstations
+supplychain: risk pooling, safety stock and stock placement use inventory control | demand information and the bullwhip effect use forecasting | network design and vehicle routing use operations research
+timestudy: work sampling, sample size and average times use statistics
+workdesign: body sizes, posture and fatigue set safe work design | staffing and work standards use measured task times
+ergonomics: muscles, joints and body systems respond to work demands | moments and forces model loads on the back and joints | anthropometric design uses population measurements and percentiles
+humanfactors: usability testing and user-centered design evaluate human interaction | accident causes and prevention use safety principles
+controlcharts: control limits and process variation use sampling and standard deviation
+quality: robust design and process improvement use designed experiments
+sixsigma: define, measure, analyze, improve and control projects apply quality tools | showing a change worked uses significance tests
+schedulingcpm: network diagrams and critical paths use graph concepts | pert deadline probability needs normal distribution and standard deviation from statistics
+projmgmt: task networks, critical path and float support project schedules | budgets and earned value use cost concepts
+depreciation: replacement and payback decisions after tax use engineering economics
+decisions: expected values, decision trees and risk use probability
+reliability: failure rates, life testing and distributions use statistics
+fmea: risk ranking and fault-tree chances use probability | accident prevention and hazard controls use safety principles
+systems: requirements specification, validation and traceability drive systems engineering | conceptual design, alternatives and trade studies use engineering design
+accounting: overhead, direct and indirect costs, and contribution margin use cost concepts

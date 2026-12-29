@@ -1,54 +1,54 @@
-airmet: the main topic introduces wind, stability and plumes, and this one goes deeper
-atmchem: you must know the first pollutants | reaction rates tell how fast they change
-deposit: reactions in the air make the acids | wind and stability carry pollution to the surfaces where it deposits
-aerosol: you must know what particulate matter is | drag from the air controls the movement | a log-normal size plot and its spread need statistics
-airmonitor: you must know what to measure | every reading has an error
-stacktest: it uses the same kinds of measurement in hot, moving gas | a Pitot tube gives the gas speed
-emisinv: it extends mass balances and emission factors to a whole area
-apportion: it starts from monitoring data
-airmodel: the model needs weather data | it also needs the emission of each source | grid models with chemistry and city ozone build on atmospheric reactions
-airhealth: you must know the pollutants | the size of the harm is judged as a risk
-airlaw: the rules use the ideas of outdoor air quality and emission control | comparing measurements with a standard uses monitoring averages
-indoorair: it extends the indoor box model
-captsys: the system feeds a control device | choosing an exhaust fan uses fan and system curves
-cyclone: particle size decides what is caught | the main topic explains the idea of the device
-precip: particle size changes how fast they move | the main topic explains the idea of the device | an electric field moves the particles
-baghouse: particles are caught in several ways that depend on size | the main topic explains the idea of the device
-wetscrub: drops hit large particles more easily than small ones | the main topic explains the idea of the device
-gasabs: it is one of the ways to control gases | tower size comes from transfer units
-gasads: it is one of the ways to control gases | gas must reach the surface of the solid
-oxid: it is one of the ways to control gases | it is controlled burning | a catalyst lowers the temperature needed
-biofilt: it is one of the ways to control gases | living microbes do the work
-sox: most plants wash the gas with a lime or limestone mixture | the sulfur comes from the fuel
-nox: it is an emission control | much of it forms in hot flames | a catalyst speeds the cleanup
-vehicle: it is an emission control | the pollutants form while fuel burns | the exhaust passes over a catalyst
-cleaner: prevention is compared with adding a control device | comparing options by life-cycle cost and benefit uses engineering economics
-carbon: you must know where the gases come from | capture often uses a liquid that absorbs the gas | carbon dioxide from burning fuels needs combustion stoichiometry and heating values
-airdesign: the system needs hoods and a fan | cheap, but only for coarse dust | suits very large gas flows | catches fine dust, but not wet gas | handles wet or sticky dust | for gases that dissolve | for small amounts of vapor | for vapors that burn | cost decides between devices that all work | cement plant control systems also need nitrogen oxide control
-cleanlaw: the main topic introduces cleanup levels and laws
-esa: it is the first step of the process in the main topic
-contam: partitioning tells where each chemical goes | toxicology tells why it matters | the total mass depends on the grains, water and air in the soil
-subsurv: the first assessment shows where to look
-napl: some of the liquid dissolves and spreads as a plume | fuels and solvents are the usual examples
-vapor: vapors spread and stick as dissolved chemicals do | only some chemicals evaporate easily
-plumemodel: the model solves the transport equations | it solves them in small steps
-cleangoal: it joins health risk with the cleanup levels in the main topic
-landcontrol: the limits depend on how clean the site will be | the law makes the limits binding
-barrier: containment is introduced in the main topic
-pumptreat: the main topic introduces the method | the wells need pumps
-extreat: the water must be brought up first | air stripping and carbon are physical steps | oxidation and precipitation are chemical steps
-reactwall: impermeable walls often guide the water to it
-sve: the method depends on how vapors move | the main topic introduces treatment in the ground
-chemrem: the main topic introduces treatment in the ground
-stabil: the main topic introduces treatment of soil
-biorem: the main topic introduces treatment in the ground | you must know what microbes need
-mna: microbes usually do most of the lasting work
-phyto: the main topic introduces treatment in the ground
-thermal: it is often used where oils and solvents are trapped | the main topic introduces treatment methods | you must know how heat spreads in the ground
-washing: soaps free trapped oils | the main topic introduces treatment methods
-electro: the main topic introduces treatment in the ground | charged particles move in an electric field
-excav: it is the simplest way to remove a source | the soil often goes to a landfill | some soil is hazardous waste by law
-sediment: a clean cap can cover the mud | dredging is digging under water
-remselect: a method must reach the goal | pumping and treating holds a plume but is slow | a reactive wall works without power | vapor extraction suits chemicals that evaporate | injected chemicals work fast but cost more | cement holds metals but does not remove them | letting nature work is cheap but slow | plants suit shallow, light pollution | heat reaches trapped solvents but uses much energy | washing suits sandy soil | digging is quick for small, shallow sources | methods run for years, so cost over time matters
-longterm: you must know the chosen method and its goal | monitoring wells give the proof
-greenrem: it adds one more way to compare methods | comparing cleanup carbon footprints uses greenhouse gas accounting
+airmet: lapse rate, stability and turbulence set mixing height and plume spread | temperature, pressure and gas laws explain potential temperature and stability
+atmchem: ozone, acid rain and pollutant classes frame photochemical smog chemistry | reaction rates and steady state explain lifetimes and photochemical cycles
+deposit: boundary layer turbulence and stability control deposition velocity and scavenging | acid rain and airborne particles provide the pollutants that deposit
+aerosol: drag, boundary layers and creeping flow govern particle settling and impaction | log-normal distributions describe dust size spread around a median
+airmonitor: calibration, blanks and detection limits underpin trustworthy air measurements | criteria pollutants and standard conditions define what monitors measure
+stacktest: duct flow and traverse profiles support Pitot surveys and velocity calculations | standard conditions and pollutant units convert stack samples to emission rates
+emisinv: material balance estimates track conserved sulfur, solvent or carbon through a site | inventories rest on emission factors and source classes; stack testing is only helpful context
+apportion: filter sampling and quality assurance produce the chemical data used in receptor models | linear systems and eigenvectors solve mass balances and factor analysis
+airmodel: stability, mixing height and wind profiles supply dispersion model meteorology | ozone and particle chemistry require photochemical reaction mechanisms
+airhealth: dose-response and cancer concepts explain pollutant health effects | criteria pollutants, particles and toxics are the pollutants whose effects are matched
+airlaw: best available control technology depends on what control devices can achieve | environmental law, exposure limits and enforcement frame air regulation
+indoorair: indoor box models and air exchange rates size ventilation and predict decay
+captsys: fan curves, system curves and duct losses select exhaust fans and pressure
+cyclone: cut diameter and size-weighted efficiency require particle size and settling behavior
+precip: electric fields and corona charging drive particle migration toward plates | gas ions and free electrons explain how corona discharge charges dust | particle size controls charging and the collection efficiency curve
+baghouse: fiber capture by impaction, interception and diffusion depends on particle size | humid gas cooling to dew point causes condensation and mud on bags
+wetscrub: droplet capture depends on particle inertia, diffusion and size | hot gas evaporating water creates a wet plume and cooling
+gasabs: packed-tower absorption supplies transfer units, flooding and solvent flow methods
+gasads: carbon mass and vapor loading follow species and steady-state balances
+oxid: fuel-air ratio and energy balances determine auxiliary fuel and explosive limits | reaction rates and activation energy explain temperature-time destruction efficiency
+biofilt: fixed-film growth, nutrients and oxygen control microbial pollutant removal
+sox: limestone reactions, acidity and oxidation determine sulfur capture stoichiometry | burning coal and oil releases sulfur dioxide in flue gas
+nox: flame temperature, excess air and staging govern thermal NOx formation | temperature-dependent reaction rates explain NOx formation and SCR/SNCR
+vehicle: air-fuel mixture and combustion products determine engine pollutant emissions | catalyst redox chemistry and oxygen sensors balance oxidation and reduction
+cleaner: source prevention targets the pollutants and sources in the air inventory | benefit-cost and life-cycle cost compare source change with add-on controls | sustainability and life-cycle analysis support green design and pollution prevention
+carbon: fuel heating value and combustion products determine carbon dioxide released | capture regeneration and energy penalty need heat and mass energy balances | carbon cycle, sinks, global warming potential and cleaner energy frame greenhouse policy
+airdesign: emission limits, permits and BACT define required control efficiency | uncontrolled emission estimates establish the removal needed and waste mass | capital recovery and annual costs compare control systems fairly
+cleanlaw: cleanup levels, remedial investigation and containment frame legal cleanup steps | environmental law and occupational safety shape cleanup rules and worker plans
+esa: phase ii and iii sampling and extent planning require subsurface sampling plans and drilling
+contam: phase equilibrium, Henry's law and sorption predict floating, sinking, sticking and evaporation | three-phase soil relationships and bulk density convert concentration to total mass
+subsurv: site sampling and remedial investigation set goals for wells and borings | soil classification and phase relationships help log cores and design screens | data quality blanks, duplicates and detection limits require analytical chemistry quality-control foundations
+napl: mixture phase equilibrium and Raoult's law govern dissolution and evaporation | water-table flow, porosity and Darcy's law control NAPL migration and recovery | capillary pressure and relative permeability depend on surface tension and viscosity
+vapor: vapor pressure, partial pressure and gas density drive soil gas concentrations | sorption and Henry's law control how chemicals enter soil vapor | vapor spreading through dry and wet soil follows Fick's law and diffusion coefficients
+plumemodel: advection, dispersion, retardation and decay define the groundwater transport equation | finite element grids, boundary conditions and stability require numerical methods | multiphase site models need napl capillary pressure, relative permeability and residual saturation
+cleangoal: exposure pathways, daily intake and cancer risk set risk-based cleanup targets
+landcontrol: cleanup records and legal steps authorize long-term land and groundwater limits
+barrier: groundwater flow and Darcy's law estimate seepage through clay and cutoff walls | clay, soil classification and phase relationships govern liner and slurry wall behavior
+pumptreat: pump-and-treat overview of containment and cleanup frames wellfield design
+extreat: treatment trains, removal efficiency and discharge permits order extracted-water steps | carbon adsorbers and incineration frame off-gas treatment choices
+reactwall: seepage velocity and flow nets set residence time and funnel capture | redox chemistry comes from chemistry, not kinetics; kinetics only supports reaction-rate thickness
+sve: groundwater flow, permeability and unsaturated zone conditions govern gas movement and well spacing | vapor pressure, diffusion and soil gas behavior control extraction and rebound
+chemrem: groundwater flow, diffusion and contaminant transport control amendment contact | strong oxidants need hazard data, protective equipment and safe handling rules
+stabil: waste compatibility, treatment and disposal rules constrain binder and waste choices | cement hydration, fly ash and strength testing guide binder mixes and trials
+biorem: microbial metabolism, electron acceptors and nutrient needs drive biodegradation | stoichiometry is a reactions item, not a chemistry item; redox and ph support the link
+mna: advection, dispersion, diffusion and decay explain natural plume attenuation | microbial breakdown and daughter products provide evidence of natural attenuation | log concentration slopes and trend tests estimate attenuation rate and cleanup time
+phyto: groundwater flow and soil water uptake determine tree hydraulic control | evidence wrongly cites phytostabilization and uptake; microbiology only supports rhizosphere breakdown
+thermal: thermal conduction and heat capacity determine soil heating energy and time | resistive heating depends on current, soil resistance and electrical power | fast groundwater flow cools heated soil and requires flow barriers
+washing: grain-size distribution and clay content decide if washing separates contamination | injection flow, transport and capture prevent pushing contamination past wells
+electro: electric fields and current drive ion migration and electro-osmosis | acidity, pH and ion solubility determine metal movement and precipitation | clay particle size and surface behavior explain why electrokinetics suits clay
+excav: sampling plans, data quality and well data prove pit limits and clean endpoints | slope stability and earth pressure keep excavation walls and supports safe | waste classification, transport tracking and disposal rules govern sorted soil
+sediment: containment, treatment and monitoring concepts frame sediment remedy choices | flood flows and stream erosion determine sediment stability and cap design
+remselect: cleanup law, ARARs and public process set must-pass remedy criteria | risk-based cleanup goals and remedial objectives anchor alternative screening | present-worth and annual-cost methods compare remedy costs across alternatives
+longterm: remediation methods and cleanup levels define performance goals and closure proof | trend lines, slopes and residuals show whether concentrations truly decline | significance tests separate real changes from normal monitoring variability
+greenrem: remedy types and site cleanup stages determine the footprint being compared | sustainability, life-cycle analysis and resilience frame sustainable cleanup decisions | energy use, carbon footprint and emissions quantify cleanup footprint and carbon comparisons

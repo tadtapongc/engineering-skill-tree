@@ -1,116 +1,116 @@
-lpmodel: the main topic introduces the model types that you now build yourself
-lpadv: the revised and dual simplex methods improve the simplex method, and interior-point methods solve the same model in another way
-transassign: the main topic introduces both problems
-netflow: the main topic introduces network models
-ipmodel: you must first be able to build a model with ordinary variables
-ipsolve: these methods solve the models built there
-routing: exact tours are found by branch and bound | places and roads form a network
-decomp: column generation extends the revised simplex method | Lagrangian relaxation gives bounds for integer programs
-metaheur: the main topic introduces metaheuristics as optimization search methods
-dynprog: the main topic introduces the idea of stages
-uncopt: the main topic introduces nonlinear models | the slopes are partial derivatives
-conopt: the conditions extend the zero-slope rule to problems with limits
-markovch: the main topic introduces states and chance jumps
-queuemod: a queue is a Markov chain that counts customers
-stochopt: the uncertain values are the numbers of an ordinary model
-mdp: each action gives its own Markov chain | the best policy is found with Bellman's equation
-adp: it approximates the exact methods | training a learning agent requires writing code with loops, functions and lists
-gamemod: the main topic introduces games, and linear programming solves them
-mcda: it extends factor rating from the main tree | goal programming is a linear program with targets
-simbuild: you need the parts of a simulation before a full study | tests show whether an input pattern fits the data
-simout: only a checked model is worth analyzing
-sysdyn: stocks, flows and delays behave like systems of differential equations
-qtools: they add planning tools to the basic charts in the main topic
-rootcause: it goes deeper than the fishbone diagram in the main topic
-qms: the main topic introduces quality standards
-supplierq: a supplier is judged by its own quality system
-measlab: calibration corrects the systematic errors that the main topic describes | the tolerance decides which gauge is exact enough
-msa: it separates kinds of measurement error | the usual method is an analysis of variance
-capab: the main topic introduces capability
-spcadv: they extend the basic charts | combined values come from matrices and eigenvectors
-samplans: the main topic introduces sampling and its operating curve
-robustdoe: robust design starts from the idea of loss in the main topic | the runs are a designed experiment | the curved surface is a regression fitted to the results
-dfss: it applies the same thinking before the process exists
-lifedist: the main topic introduces failure rate and the Weibull model
-lifedata: you fit one of these models | goodness-of-fit tests check the choice
-sysrel: the main topic introduces series and parallel systems
-repairsys: a system is up or down depending on its parts | repeated failures need the failure rate over time
-stressstr: load and strength are both described by distributions
-physfail: it explains how each failure mode happens | the damage happens inside the material
-accel: the results are life data that must be carried back to normal conditions
-reltest: the number of items and hours comes from a life model
-degrad: it predicts life with the same acceleration models, but from slow changes instead of failures
-relgrow: it uses the models of repeated failures, now with a rate that falls because faults are fixed for good
-reldesign: targets are divided with a system model | parts are chosen with enough margin | the worst failure modes are designed out
-riskpra: the calculation combines the chances of the parts | the main topic introduces fault trees
-maintopt: the best time depends on how the failure rate grows | spare parts planning uses holding costs, reorder levels and safety stock
-warranty: return data contains many items that have not failed | repaired items can fail again
-scstrategy: the main topic introduces strategy | removing waste is one of the choices
-scmetrics: the main topic introduces performance measures | financial supply chain measures come from balance sheets and income statements
-custserv: the chain in the main topic is what keeps the service promise
-demandplan: it adds decisions across companies to the forecasting methods you already know
-invstoch: it calculates the reorder point and safety stock that the main topic introduces
-lotdyn: it relaxes the single item and steady demand of the basic order quantity | the cheapest order plan is found with dynamic programming
-availpost: the profit is calculated from expected sales, shortages and leftovers
-multiech: safety stock is set for each level | order timing is matched between levels | the main topic introduces the levels
-drp: it uses the logic of material requirements planning | the needs come from several levels of warehouses
-sccoord: it gives the cures for the bullwhip effect
-contractsc: a contract is one way to make separate companies act as one
-sourcing: it goes deeper into make or buy
-revmgmt: saving a seat for a later buyer uses the single-period model
-scnetwork: the main topic introduces the question, and this topic solves it with models
-distchan: it compares ways to pass through the distribution levels
-globalsc: it adds countries to the network decision | evaluating location choices under currency risk uses decision trees
-scrisk: it goes deeper into supply chain risk
-freight: it goes deeper into the transportation modes
-logprov: you must know what freight services exist | hiring a provider is a buying decision
-whdesign: it applies layout and storage systems to one building | the space needed depends on stock levels
-orderpick: the walking distance depends on where goods are stored
-crossdock: a cross-dock is a warehouse with almost no storage, so it builds on warehouse design | its value comes from combining loads
-whsystems: the system gives orders to the picking process
-whperf: picking uses the most labor, so its data show where to improve | comparing sites with several inputs and outputs is solved as a linear program
-scinfo: the data follow goods between companies | the systems connect with enterprise resource planning
-revlogist: return drop-off locations and center sizing are network design under uncertain volumes
-greensc: it goes deeper into the sustainable supply chain
-dfsc: modular parts make postponement possible | product size and weight change the transport and storage in the main topic
-scfinance: the cash conversion cycle is one of the metrics | comparing an early-payment discount with a loan uses interest and present value
-hfmethods: the main topic gives the questions to study | tests show whether a difference is real
-taskanalysis: you look for what the person must notice, decide and do
-hcdesign: requirements come from the tasks people must do
-usabeval: a user test is a small study with people | it tests the prototypes of the design process
-vispercep: seeing is the first step of information processing
-hearsense: these senses also start information processing
-sigdetect: it describes one decision step | signal and noise are two normal curves
-attention: it goes deeper into one limit of information processing
-memskill: it goes deeper into remembering
-hdecision: people often decide by comparing with remembered cases
-movecontrol: it goes deeper into the action step | Fitts's and Hick-Hyman laws are calculated with logarithms
-displaydes: the size and color must be easy to see | the layout must guide attention
-audiodisp: signals must be easy to hear or feel | they work because attention can move to another sense
-warnings: a warning must first be noticed | it must match what people already know
-controldes: size and distance follow movement laws | a control must match its display
-interactdes: it is a human-centered process | the screen is a visual display
-workload: workload comes from limited attention | measures need a fair test
-sitaware: you must first notice events | you then hold and combine them in memory
-automhf: automation changes workload | people who only watch can lose the picture | trust is a judgment under uncertainty
-teamperf: the main topic introduces how groups work | a team needs a shared picture
-trainsys: practice is planned from how skill grows | the content comes from the task
-hperfmodel: the model needs decision rules | it also needs movement times
-humerror: an error is a step that differs from the task | lapses come from memory | slips come from attention
-hreliab: you must first name the possible errors | the chances combine like those of parts
-accinvest: it traces errors back to the system
-resileng: it answers the limits of simple accident models
-anthrodes: the main topic introduces body measurements | sizes are chosen with percentiles
-divusers: designing for the average person or the usual percentiles leaves some people out
-biomechoc: it calculates the forces that the main topic introduces
-workphys: muscles need energy and oxygen to keep working
-manualhand: one limit is the force on the back | another is the energy used
-reptask: the damage depends on force, posture and repetition
-postwork: heights and reach come from body sizes | posture changes the load on the back
-circadian: sleep loss adds to the fatigue from work
-thermalenv: physical work makes body heat
-lightvis: the need for light depends on how the eye works | it goes deeper into workplace lighting
-noisexp: damage depends on how the ear works | it goes deeper into workplace noise
-vibexp: it goes deeper into workplace vibration
-sociotech: it goes deeper into macroergonomics | change depends on groups and culture
-ergoprog: risky lifting jobs are found this way | so are risky repeated tasks | a program needs managers and workers | ROI and the cost-benefit case use payback and benefit-cost analysis
+lpmodel: diet and blending models are linear programs built from variables, limits and a goal
+lpadv: matrix and revised simplex methods extend the simplex steps and duality learned in linear programming
+transassign: transportation and assignment methods are special linear programs solved by simplex and duality ideas
+netflow: shortest paths, spanning trees and cuts need graph and path concepts | maximum flow and minimum cost flow use linear programming duality and simplex ideas
+ipmodel: integer models relax to linear programs and need objective and constraint formulations | binary variables, set covering and packing use sets and counting ideas
+ipsolve: branch and bound and cutting planes solve integer programs built from binary and integer variables
+routing: tour and vehicle routing formulations use binary variables and subtour elimination constraints
+decomp: column generation and Dantzig-Wolfe decomposition rest on simplex steps and linear programming duality
+metaheur: metaheuristics sit inside the operations research survey of heuristic optimization methods
+dynprog: dynamic programming is a core operations research method for multistage decisions
+uncopt: gradients, curvature and local extrema for unconstrained minimization come from multivariable calculus | solving Newton and conjugate gradient steps needs matrix systems and eigenvectors
+conopt: the KKT tests, quadratic programming and barrier methods extend unconstrained optimality and gradient ideas
+markovch: transition chances, conditional steps and long-run behavior build on basic probability | transition matrices, matrix powers and stationary vectors are linear algebra operations
+queuemod: birth-and-death queues, priority queues and queueing networks extend basic waiting line models
+stochopt: two-stage, multistage and chance-constrained models are linear programs with extra scenario or risk terms | scenarios, chances and expected values need probability distributions
+mdp: sequential decisions under chance are modeled by Markov decision processes in operations research
+adp: approximate value functions and learned policies approximate the solutions of Markov decision processes
+gamemod: mixed strategy games are solved by linear programming and duality | mixed strategies and expected payoffs need planned chances and expected values
+mcda: goal programming and priority trade-offs are solved with linear programming models
+simbuild: simulation study steps, input distributions and validation extend the basic simulation model cycle
+simout: replications, warm-up and design comparisons extend simulation output and variance reduction methods
+sysdyn: stocks, flows, delays and oscillations are modeled with coupled rate equations
+qtools: quality planning tools support quality improvement, process mapping and team problem solving
+rootcause: root cause analysis, containment and corrective action are core quality improvement practices
+qms: quality systems, standards, audits and document control extend quality engineering practice
+supplierq: supplier qualification, traceability and material review extend quality control and inspection practice
+measlab: calibration, traceability and gauge choice depend on accuracy, errors and uncertainty reporting
+msa: repeatability, reproducibility, bias and gauge error share the measurement error framework
+capab: process capability, natural limits and Taguchi target loss belong to quality engineering | capability studies require checking that the process is statistically stable first
+spcadv: multivariate, short-run and autocorrelated charts extend basic control chart limits and signals | multivariate Hotelling charts, covariance matrices and principal components rely on matrix operations and eigenvectors
+samplans: acceptance sampling plans, operating characteristic curves and inspection risks are quality engineering tools
+robustdoe: response surface, central composite, Box-Behnken and Taguchi designs extend basic experimental design
+dfss: the DMADV and DMADOV steps adapt the six sigma define-measure-analyze-design-verify framework to new designs | design for X and design reviews use engineering design objectives, constraints and production choices
+lifedist: hazard rates, survival functions and Weibull life models extend basic reliability measures
+lifedata: censored life data analysis fits and tests the life distributions and hazard models chosen earlier
+sysrel: block diagrams, redundancy, standby and k-out-of-n systems extend basic series, parallel and reliability measures
+repairsys: availability, repair rates and repairable system reliability extend basic reliability and maintainability measures | trend tests decide statistically whether a repair rate is rising or falling
+stressstr: load-strength overlap, safety margin and derating assess failure probability and reliability
+physfail: failure mechanisms such as corrosion, creep, fatigue and delamination depend on material structure and damage processes | physics of failure explains the failure mechanisms behind reliability curves and life test results
+accel: acceleration factors and life-stress models project life distributions from high stress back to normal use | choosing high test levels that preserve the same failure mechanism requires physics of failure knowledge
+reltest: demonstration tests, burn-in and reliability targets extend reliability measures and life testing
+degrad: degradation paths and thresholds extend life data analysis from failure times to gradual wear measures
+relgrow: reliability growth tracks failure trends and power law processes across development tests
+reldesign: reliability targets, allocation and parts count predictions build on reliability functions and system structures
+riskpra: probabilistic risk assessment builds accident sequences from fault trees, risk ranking and uncertainty
+maintopt: age replacement, service intervals and random-failure behavior depend on life distributions and hazard rates
+warranty: warranty claims prediction fits life models to claims data with censoring, confidence limits and competing failures
+scstrategy: strategic fit, lean versus agile chains and push-pull boundaries are core supply chain strategy choices
+scmetrics: supply chain drivers, SCOR processes and linked performance measures are core supply chain management | cash-to-cash time, turns and return on assets need financial statements and inventory valuation
+custserv: customer segmentation, service policies and backorder priorities are supply chain service decisions
+demandplan: demand planning extends forecasts with aggregation, promotion effects and new product methods
+invstoch: uncertain demand inventory models extend reorder points, safety stock, service levels and periodic review
+lotdyn: joint replenishment, time-varying lot sizing and exchange curves extend ordering, setup and holding cost trade-offs
+availpost: critical ratio, overage and underage costs and expected leftovers extend the single-period inventory model
+multiech: echelon inventory, safety stock placement, risk pooling and distribution levels are core supply chain design ideas
+drp: time-phased order points, safety stock and replenishment planning extend inventory ordering rules | location forecasts at each warehouse drive distribution requirements
+sccoord: bullwhip causes, information sharing and supply chain coordination are core supply chain topics
+contractsc: double marginalization, buyback and revenue sharing analyze ordering risk with single-period inventory and cost trade-offs
+sourcing: total cost, outsourcing, sourcing portfolios and supplier relationships extend make-buy and supplier selection strategy
+revmgmt: protection levels, booking limits and overbooking extend single-period inventory and service level decisions under uncertain demand
+scnetwork: network trade-offs, facility location, distribution tiers and network design are core supply chain decisions | gravity location, distance metrics and facility location come from plant layout methods
+distchan: distribution channels, last-mile delivery and omnichannel choices extend distribution levels and transportation modes
+globalsc: offshoring, global network design, total cost and supply chain risk extend supply chain strategy and network choices | comparing locations over several uncertain years uses decision trees and expected values
+scrisk: risk types, risk pooling, redundancy and resilience extend supply chain risk and network design
+freight: truckload, intermodal, consolidation and transport-stock trade-offs extend transportation modes and network design
+logprov: third-party logistics, carrier selection and outsourcing extend make-buy and supplier relationship strategy
+whdesign: storage systems, material handling, space counts and distance metrics come from facility layout
+orderpick: picking routes, batch picking and fast-pick areas build on warehouse aisles, product placement and slotting
+crossdock: cross-dock layout, flow and storage trade-offs build on warehouse purpose, racks and aisle design | cross-docking relies on freight consolidation, truckload movements and intermodal transfer
+whsystems: warehouse software and automation depend on storage layout, racks, picking areas and slotting choices
+whperf: warehouse activity profiling, popular items and lines per order guide storage and picking design | data envelopment analysis and the efficient frontier are computed with linear programming
+scinfo: information systems for scanning, transport, visibility and analytics support supply chain coordination and performance
+revlogist: returns, disposition, remanufacturing and return networks extend network design and sustainable supply chain choices
+greensc: carbon footprint, sustainability by driver and green logistics extend sustainable supply chain strategy and network choices
+dfsc: design for logistics, supplier involvement and product life cycle planning link product design to supply chain choices | design for X, packaging constraints and design objectives come from engineering design practice
+scfinance: working capital, cash flow, receivables and income come from financial accounting statements | early payment discounts, payment terms and trade credit compare cash flows across time
+hfmethods: experimental design and counterbalancing build on randomized designs and blocking | informed consent and privacy duties build on professional ethics and confidentiality
+taskanalysis: process charts and operation analysis break jobs into observable steps | cognitive engineering and information processing explain decisions, information needs, and function allocation
+hcdesign: user-centered design and low-fidelity prototypes are core to human-centered system design | human systems integration and staged validation follow systems engineering life-cycle practice
+usabeval: usability heuristics, thinking aloud, and testing methods are the direct toolkit for evaluation | user tests need valid measures, controlled comparisons, and unbiased task observations
+vispercep: human information processing and display design explain perception limits and pattern recognition | visual angle and letter-size calculations use trigonometry and similar triangles
+hearsense: sensation, sound displays, and information processing explain hearing, touch, and balance limits
+sigdetect: sensitivity d-prime and ROC curves use normal distributions and standard scores | signal detection explains inspection and vigilance within human information processing
+attention: selective attention, distraction, and display design build on human information processing
+memskill: working memory and expertise build on human information processing and cognitive engineering
+hdecision: normative decision theory, utility, and decision support build on decision analysis | biases, stress effects, and metacognition build on cognitive engineering
+movecontrol: tracking, control lag, gain, and pilot-induced oscillation build on feedback control | reaction time, choice laws, and movement limits build on human information processing
+displaydes: legibility, contrast, color coding, and grouping depend on visual perception limits | visual search and clutter control depend on selective attention and change detection
+audiodisp: auditory masking, loudness, speech intelligibility, and touch determine display choice
+warnings: warning perception, comprehension, compliance, and testing build on human factors foundations
+controldes: control types, compatibility, feedback, and panel layout build on human factors foundations
+interactdes: interface structure, feedback, error prevention, and form flow build on usability principles
+workload: divided attention, resource limits, and task switching underpin mental workload | rating scales and task comparisons need reliable measures and controlled designs
+sitaware: noticing facts and losing the picture depend on attention and change detection | understanding and predicting depend on working memory, mental models, and expertise
+automhf: supervisory control, mode confusion, and taking back control depend on situation awareness | adaptive automation and out-of-loop monitoring depend on mental workload assessment
+teamperf: closed-loop communication and team coordination build on communication and teamwork skills | team roles, leadership, and shared expectations build on group and organizational behavior
+trainsys: training needs analysis and objectives start from detailed task and information analysis | practice spacing, retention, and transfer of training build on memory and skill learning
+hperfmodel: task networks and keystroke models start from task descriptions and information needs | keystroke and pointing time estimates build on predetermined time systems | model validation needs reliable measures and controlled comparison with real users
+humerror: slips, lapses, and skill-based behavior depend on working memory and skill learning
+hreliab: error identification and performance shaping factors build on human error classification | error probability ranges and data variability need distributions and confidence intervals
+accinvest: error classification and performance shaping factors support finding system causes
+resileng: accident models, hindsight bias, and near misses ground resilience theory comparison | organizational slack, mindfulness, and culture build on organizational behavior
+anthrodes: anthropometry, population variation, and fitting trials build on ergonomics foundations
+divusers: accessibility and inclusive design build on usability heuristics and user-centered design | wheelchair access and adjustable spaces use percentiles, reach, and population variation
+biomechoc: body levers, joint moments, back loading, and tissue tolerance build on ergonomics
+workphys: energy expenditure, oxygen uptake, heart rate, and work-rest schedules build on ergonomics
+manualhand: low-back compression, shear, and tissue tolerance underpin lifting limits | energy use, fatigue, and work-rest limits inform acceptable load tables and pace
+reptask: joint moments, muscle activity, and tissue tolerance underpin upper-limb disorder risk | repetition, rest, and muscle fatigue inform RULA, REBA, and job rotation
+postwork: seat height, working height, and reach ranges depend on percentiles and body dimensions | neutral posture and sit-stand strain depend on joint moments and tissue tolerance
+circadian: circadian rhythms and sleep stages are biological, not derived from human information processing
+thermalenv: energy expenditure, heart rate, and work-rest schedules underpin heat-work limits
+lightvis: lighting metrics and glare control build on ergonomics lighting foundations | contrast sensitivity, color vision, and acuity determine lighting and glare requirements
+noisexp: noise exposure, hearing protection, and noise control build on ergonomics noise foundations | loudness, masking, and speech intelligibility explain noise effects and hearing damage
+vibexp: vibration exposure, body resonance, and vibration control build on ergonomics
+sociotech: work system analysis and mapping people, tools, and tasks build on task analysis | organizational levels, change, and psychosocial factors build on organizational behavior
+ergoprog: injury records, hazard controls, and safety regulations build on public safety principles | cost-benefit cases, payback, and return on investment use engineering economics | ranking ergonomic risks requires hazard knowledge from ergonomics, not just safety and economics

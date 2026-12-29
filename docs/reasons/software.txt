@@ -1,342 +1,342 @@
-linmodels: the main topic introduces classification and gradient descent
-traindata: the main topic introduces preparing data and splitting it
-infotheory: every measure is an average over chances
-modelsel: penalty strength is the first setting to tune
-genclass: it is a second way to do the classification taught there
-svm: it starts from a linear boundary
-ensembles: bagging lowers variance and boosting lowers bias
-learntheory: it proves limits for the gap between training and test error
-dimred: it is unsupervised learning, which the main topic introduces
-mixem: each group is a probability model fitted by maximum likelihood
-recsys: the classic method factors the ratings table into a few hidden features
-backprop: each unit is a linear model followed by a bend
-dltrain: every optimizer uses these gradients | dropout and early stopping fight overfitting, judged on validation data
-scaletrain: it speeds up the same training loop | processors must share work and wait for each other
-cnn: they are deep networks trained with the same methods
-seqmodels: the repeated steps make gradients vanish or explode, so training methods matter
-wordembed: logistic regression both classifies text and trains word vectors
-attnnet: they are very deep networks | their input is a list of token vectors
-selfsup: a network trained on many images is the standard starting point
-detseg: detectors are built on convolution layers
-vision3d: networks for video and 3D shapes extend convolution
-genmodels: common image generators use convolution layers | they learn the probability of the data, as generative classifiers do | their training compares two probability distributions
-llmpretrain: modern language models are transformers
-vislang: image and text pairs are matched by contrastive learning | a transformer reads the words
-seqlabel: parsers use context-free grammars | parsing uses dynamic programming and graph algorithms such as CYK
-translation: an encoder reads the source text and a decoder writes the new one
-speech: sound arrives as a long sequence of short frames | current systems use attention between sound and text
-retrieval: the model writes the final answer from the documents found
-llmagents: instructions and tool calls steer a model that already predicts text
-heursearch: the main topic introduces search, heuristics and game trees
-satsolve: the main topic introduces constraint problems and logic
-infer: the main topic introduces logical reasoning
-ontology: categories and exceptions are written as logic
-autoplan: the main topic introduces logic, search and heuristics, which planners combine
-bayesnet: the main topic introduces probabilistic reasoning
-causal: the arrows of the network now mean cause and effect
-hmmfilter: the model is a Bayesian network repeated for each time step
-decnet: a decision network adds choices and utilities to a Bayesian network
-multiagent: each agent tries to raise its own expected utility
-bandits: the main topic introduces learning from rewards
-rlvalue: a bandit is the case with only one situation
-deeprl: the networks estimate the same values | the training is less stable than ordinary deep learning
-imitate: a learned reward is then used to train a policy
-llmtune: it starts from the pretrained model | human preferences become the reward
-pomdp: the belief is updated by filtering | the best policy is found over beliefs
-robmap: the position is hidden and tracked with Kalman or particle filters
-robmotion: the main topic introduces search with heuristics, here used on robot positions | tracking and optimal control rely on feedback, stability and state-space models
-interpret: tree ensembles are too complex to read directly | saliency maps use the gradients of a network
-advrobust: the attack follows the gradient used in training
-fairness: the fairness measures compare error rates between groups
-aigov: unfair results are a main harm to measure | people must be able to question a decision
-mldeploy: the model must be chosen and tested first | the live system must prepare inputs the same way | the main topic teaches releases and servers
-mlmonitor: it watches a model that is already in use
-accessmodel: the main topic introduces access control
-cryptomath: it continues the study of integers, sets and proofs
-symcipher: the main topic introduces encryption | a cipher is secure when guessing gives almost no advantage
-hashmac: several tags are built from block ciphers, and encryption needs a tag to be safe
-pubkey: security rests on factoring and discrete logarithms | the agreed key is then used in a fast cipher
-signature: the maker uses a private key and others check with the public key | the hash of the message is what gets signed
-pki: a certificate is a signed statement about a key
-secchannel: the two sides check certificates before they trust the keys
-cryptanalysis: attacks on factoring set safe key sizes | birthday attacks set safe hash lengths
-pqcrypto: it replaces today's key exchange and signatures | many new schemes use grids of points called lattices
-cryptoproto: proofs of knowledge are closely related to signature schemes
-blockchain: each payment is signed and each block holds the hash of the one before
-userauth: passwords are stored as salted hashes, and login codes use message tags
-identity: a trusted service checks the person once | roles decide what each account may do
-memattack: the main topic introduces common software weaknesses | you need to know how a process gets and uses memory
-memdefense: each defense blocks one step of an attack
-isolation: each part gets only the rights it needs | processes and virtual memory make the walls
-vulnfind: it extends ordinary software tests
-formalsec: symbolic execution already treats program paths as formulas | what a checker can decide has limits
-reveng: you must already read assembly code and the stack
-malware: hostile programs come without source code and hide what they do
-hwsec: a side channel is another way to find a key | Spectre and similar attacks use caches and guessed instructions
-websec: the main topic introduces injection and login weaknesses
-mobilesec: each app runs in its own sandbox
-netattack: the main topic introduces secure connections and port scanning
-ddos: many floods use faked addresses
-wifisec: nearby attackers can fake packets and access points | the joining handshake proves the key with message tags
-netdefense: each layer is placed to stop a known attack
-attackers: threat modeling in the main topic asks who might attack
-secmonitor: traffic alarms look for known network attacks | alerts are matched to known tactics | false-alarm counts when attacks are rare follow conditional probability
-pentest: websites are a common way in | programs with memory bugs can be taken over | the network must be mapped and entered
-forensics: files and memory are read as the system stored them | evidence must follow legal rules
-incident: it starts when monitoring raises an alarm | the cause is found from the evidence
-secrisk: threats and weaknesses from the main topic are what you rate
-sececon: it asks who pays for the risks you have listed
-secgov: policies and controls are chosen from the risk decisions
-continuity: the impact on the business sets what to restore first
-cyberlaw: the main topic introduces contracts, liability and legal duties
-privacyeng: privacy laws set the requirements | differential privacy adds measured random noise to results
-anonym: messages pass through several relays, each with its own encrypted channel
-socialeng: a tricked person hands over the logins and access that the main topic protects | security screens need the same tests as other screens
-physsec: doors and zones need the same rules about who may enter
-dbsec: views and roles apply access rules inside a database
-secassure: the main topic introduces the separate practices | they are placed in the stages of a development process
-secsupply: packages and builds are signed | the automatic build is a main target
-cloudsec: most cloud access is decided by accounts and roles | customers share machines that must stay separate
-iotsec: many devices cannot be updated, so the network around them must protect them
-aisec: it applies threat modeling to a new kind of software | attacks target the data, the training and the model
-sqladv: the main topic introduces tables, queries and joins
-schemadep: the main topic introduces normalization
-pagestore: it shows what lies under a table | it uses files, memory and caching
-dbindex: index entries are stored in pages and point to rows in pages
-colstore: it is a different way to lay out the same pages
-queryexec: many steps read through an index | a query is run as a tree of relational operations
-queryopt: the optimizer chooses among these algorithms | join ordering uses dynamic programming over join trees
-txncontrol: the main topic introduces transactions | locks and deadlock work as they do between threads
-dbrecover: a crash loses changed pages that were only in memory
-replica: the main topic introduces systems spread over many machines
-shard: the main topic introduces systems spread over many machines
-distcommit: copies stay equal only if machines agree on the order of changes | it extends transactions to many machines
-nosqlstore: these stores spread records over machines by key
-graphdb: it is one kind of nonrelational database
-semistruct: it relaxes the fixed rows and columns taught there
-schemaevo: formats such as JSON are the starting point for encoding
-spatialdata: spatial indexes extend the tree index to two or more dimensions
-vectorsearch: both need special indexes | similarity is a distance or angle between vectors
-distfiles: each block is copied to survive failures | files are split across machines
-mapreduce: it reads blocks from the machines that store them
-dataflow: it generalizes the map and reduce steps
-clusterres: the jobs that share a cluster are split into map and reduce tasks | it applies capacity planning to data jobs
-bigsketch: the error of each answer is a probability | sketches build on hashing
-parquery: the plan must now count the cost of moving data | each machine works on its own part of the data
-graphproc: graph steps run as repeated dataflow jobs | page scores are found by repeating a matrix multiplication
-dimmodel: the main topic introduces data warehouses and table design
-olapcube: a cube is built from facts and dimensions | its totals use grouping operations in SQL
-clouddw: each query runs on many rented machines | the data is stored by column | shared object storage holds the tables
-lakehouse: tables are sets of columnar files | the files sit in object storage
-dataarch: it applies architecture trade-offs to a data platform
-ingestion: the design names the sources and the place the data must reach
-datamigrate: the move is one large load, followed by loads of the changes
-dataclean: it checks and changes values in tables | outliers are judged against the spread of the data
-entityres: names and addresses must be in one form before they are compared
-transform: it works on the data that was brought in | many steps are written in SQL
-orchestr: it schedules the loading and transformation steps
-pipetest: the whole scheduled pipeline is tested and released | it uses releases, environments and infrastructure as code
-pipewatch: it watches each scheduled run | it uses monitoring, alerts and incident response
-dataqual: checks run between pipeline steps | it turns single fixes into standing rules
-eventlog: the log is copied so that events are not lost | it is split so that many readers can share the work
-streamproc: events are read from a log | it runs dataflow steps on data without an end
-metacat: lineage traces a table back through its transformation steps
-datagov: owners and rules are recorded for each data set in the catalog
-dataprivacy: every place that holds data needs protection | the main topic introduces security practices
-dataretain: the life cycle sets how long each kind of data is needed
-dataserve: reports read fact and dimension tables | finished tables come from the pipelines
-mlpipes: features are made by transformation steps | the main topic introduces training data and models
-affine3d: each move is a matrix multiplied by a vector
-camproj: viewing and perspective are matrices applied after the object's own moves
-scenegraph: each part's position is a chain of matrices | the scene is stored as a tree or graph
-rasterize: triangles must first be projected onto the screen
-antialias: one sample per pixel is what makes jagged edges
-gpupipe: shaders run inside the steps that draw triangles | a GPU is a parallel processor with its own memory
-texturing: distant textures shimmer unless they are filtered | normal maps change the surface normals that lighting uses
-lightshade: a color is computed for each visible point
-colortone: changing between linear color spaces is a matrix multiplication
-imageproc: compression keeps brightness more carefully than color
-pbrmat: it replaces simple shading formulas with measured physics | light is added up over all directions
-raytrace: each hit point is shaded
-accelstruct: testing every ray against every triangle is too slow | the boxes form a search tree
-pathtrace: each path is a chain of traced rays | each bounce uses the material's reflection function | the average of random samples estimates the light
-volrender: light paths now also bounce inside a volume
-neuralrender: the scene is drawn as a volume | the scene's values are learned with gradient descent
-shadowmap: the scene is drawn once from the light on the GPU | the distances are stored in a texture
-rtglobal: stored light is matched to the material | games trace a few rays with the same method
-postfx: each effect is a shader over the screen | the picture is read as a texture | glow comes from very bright values
-defershade: it splits drawing into two shader passes | surface data is saved in textures
-renderopt: the aim is to send less work to the GPU | hidden groups are skipped with a tree | simpler models come from reducing meshes
-stylized: shaders draw the outlines and flat color bands | flat tones replace the smooth shading taught there
-curvesurf: pieces join smoothly when their slopes match
-meshproc: corners, edges and faces are linked records | mesh corners are points and vectors in 3D space
-subdiv: the limit is often a smooth spline surface | each step splits the faces of a mesh
-implicit: these shapes are often turned into a mesh to draw them
-procgen: the rules produce meshes | random values give variety with chosen odds
-keyframe: values follow smooth curves between keys | objects are moved and turned at each key
-skelanim: each joint is animated with keys | the joints form a tree
-invkin: it works backward from the position of the last joint
-mocap: recorded points are fitted to a skeleton | each camera view must be turned back into positions in space
-partsim: small time steps solve the equations of motion | force and mass give each acceleration
-collide: boxes, separating axes and closest points are vector geometry
-rigidsim: contact points tell where to push bodies apart | motion is updated in the same small steps | spin depends on mass moment of inertia | bouncy contacts use impulse and restitution to find speeds after a hit
-clothfluid: cloth must not pass through the body | cloth is a net of masses and springs | pressure projection uses partial derivatives and divergence of a flow field
-gameloop: it is the design choice that the rest of a game is built around
-enginearch: the engine runs its parts from the loop
-gamemem: the engine gives memory to all other parts | speed depends on the cache | pools and free lists are built from pointers, arrays and linked lists
-gameassets: the engine's resource manager loads and frees them
-gameobj: the engine creates and updates these objects
-gamescript: scripts and editors control the objects in the game world | scripts run as bytecode on a small interpreter
-gameinput: input is read once in each pass of the loop
-gameaudio: sounds are started and moved as the world updates
-gameai: each character is a game object that is updated over time | the main topic introduces search and decisions
-netgame: each machine runs its own loop | it sends messages with the main internet protocols
-netlag: it hides delays in the messages between machines
-gamedesign: designing for the user becomes designing for the player
-playtest: a prototype tests one idea about the rules
-gamebalance: balance is changed by adjusting the rules | dice and cards follow known odds
-gamestory: the story must fit the player's choices
-gameui: the interface shows the state of the game
-gameprod: the plan starts from a design | it uses iterative development
-seriousgames: a purpose outside the game must be reached through its rules
-vrdisplay: the GPU must draw two views in a very short time
-vrtrack: a camera model turns points seen in an image into a position
-vrinteract: delay and mismatched motion in the display can make people sick | tracked hands point and grab | it tests a design with users
-visdesign: charts show distributions and relations | the chart must suit its reader and task
-visinteract: it adds movement and several views to one well-made chart
-remotecall: the call travels as network messages that can be lost or delayed
-faultmodel: a call without an answer shows that a slow computer and a failed one look the same
-physclock: clocks are compared by messages whose travel time is uncertain
-logicalclock: real clocks still differ after synchronization, so they can put events in the wrong order
-globalsnap: a recorded state is meaningful only if it respects cause and effect
-gossip: it is designed to work while nodes crash and messages are lost | its spread is described with probabilities
-faildetect: large groups can spread the list of members by gossip
-election: an election starts when the old leader is suspected to have failed
-distmutex: some algorithms order requests by logical timestamps | the main topic introduces critical sections and locks
-broadcast: causal order uses logical clocks | the guarantees depend on which failures are allowed
-groupcomm: messages are sent to the group by broadcast | failure detectors suggest which members to remove
-replproto: copies that apply the same commands in the same order stay equal
-linearize: each way of updating copies gives readers a different promise
-consensusalg: Raft chooses a leader first | agreement on a log keeps the copies equal
-byzantine: it keeps the goal of agreement and allows worse failures than crashes
-crdt: it accepts temporary differences between copies and guarantees that they meet again
-geotxn: a group that agrees can replace a coordinator that may crash | readers need a clear promise about order | the main topic introduces transactions
-coordsvc: it keeps its own data on several nodes by consensus | its locks solve the same problem in practice
-rollback: a safe restart point is a consistent state of all nodes | the method depends on which failures are expected
-dht: nodes join and leave, so neighbors must be checked | it spreads a hash table over many nodes
-sharedmem: the rules for what a read returns are consistency guarantees | distributed shared memory extends virtual memory and paging across machines
-selfstab: the algorithms are judged by rounds, messages and faults | the main topic introduces graph algorithms
-verifydist: invariants and temporal logic build on predicate logic, sets and proofs
-svcnaming: a caller must know where to send each call
-taillatency: one user request may wait for many remote calls | delays are described by distributions and percentiles
-distcache: a cache saves slower remote calls | it holds copies of rows that may change
-cloudmodel: rented computers are reached over a network
-datacenter: servers are built from processors, memory and storage
-virtmach: a hypervisor shares hardware among whole operating systems, much as a system shares it among programs
-containerimg: containers are compared with virtual machines | the main topic introduces containers as a way to release software
-sdn: virtual machines need virtual switches
-cloudnet: the network is one of the rented resources | subnets are protected by firewall rules
-loadbalance: the balancer joins public addresses to servers in private subnets
-autoscale: new servers get work through the balancer | it uses monitoring and capacity planning
-cloudstore: storage is one of the rented services, with its own limits and prices | the main topic introduces databases and queries
-cloudgovern: the customer must control its own side of the shared duties | it applies least privilege
-configsecret: roles decide who may read a secret | each environment has its own settings
-iacstate: the resources it creates are cloud services | the main topic introduces infrastructure as code
-opsauto: the main topic introduces releases, monitoring and other work that is repeated
-serverless: functions run in containers or small virtual machines | the platform scales them with demand
-edgefog: it extends the idea of serving content from nearby places
-orchestration: it manages many containers built from images | containers move, so they are found by service name
-clustersched: the scheduler is the part that chooses a machine for each group of containers
-containernet: each group of containers gets its own address in the cluster | outside traffic arrives through a balancer
-containervol: the cluster attaches a volume wherever the container runs | volumes use block or file storage
-svcboundary: the main topic introduces styles of architecture, and this is one of them
-svccontract: it connects the services that were split | direct calls are one of the choices
-svctest: a contract test checks the agreed interface | it extends the levels of testing
-eventarch: it develops the choice of messages instead of direct calls
-saga: messages can start each next step, and carry the news when a step fails
-eventsource: the stored changes are the kind of events that services share
-apigateway: it handles calls between services and from outside | it extends a balancer with routing rules
-resilience: it protects the calls between services | each method answers a certain kind of failure
-overload: careless retries add load | traffic from a failed server moves to the others | waiting grows quickly near full use
-multiregion: traffic must move to a healthy place | data needs copies in each place | availability targets and redundancy from failure models are combined across regions
-cloudbackup: pilot light and warm standby build on failover and spare capacity in another region
-deploystrat: traffic is shared between the old and new versions | it uses releases, monitoring and rollback | multi-step schema changes assume tables and migrations
-observability: a trace follows one request through service calls | the main topic introduces monitoring
-sloalert: targets are checked with collected measurements | they are stated as percentages and percentiles
-oncall: alerts decide when a person is called
-chaostest: it tests whether timeouts, retries and breakers work | the result is read from metrics and traces
-cloudcost: unused servers can be removed when demand falls | storage types have different prices
-cloudmigrate: old and new sites must be connected | data needs a suitable new store
-sysscale: the design must survive busy times | it is spread over several places | caches cut the needed database capacity
-webbasics: web pages travel over the internet with an application protocol
-htmlpage: a page is the usual answer to a web request
-cssstyle: style rules select elements of the page
-csslayout: a layout arranges the boxes that style rules create
-responsive: the layout changes with the space available
-uivisual: good looks must also support easy use
-uxresearch: the main topic introduces user-centered design and usability tests
-uxexperiment: an experiment needs a question about real users | the paired t test and its null hypothesis come from hypothesis testing
-persuasive: the effect on real users must be studied | judging it needs ethical principles
-jslang: it adds its own rules to the usual conditions and loops
-domevents: the browser turns the page into a tree of objects | the code that changes it is JavaScript
-jsasync: it builds on functions passed to other functions
-webfetch: the answer is shown by changing the page | it arrives later
-webforms: checks run on browser events | fields need clear styles for focus and errors
-webaccess: fields and controls need names, focus and clear errors | the main topic introduces accessibility
-webmedia: the best file depends on the screen and the layout
-webgraphics: code draws and starts movement after events | transitions change style values over time
-webstorage: page code reads and writes the stored values
-typescript: it is JavaScript with type descriptions added
-jsbuild: the tools join, check and shorten JavaScript files
-uicomponents: a component replaces hand-written changes to the page tree
-webcomps: a new element is a class with a page tree inside | its styles are kept apart from the page
-designsystem: the shared parts are components | they must fit different screens | colors and type follow visual rules
-clientstate: several components may need the same data | part of the data is a copy from the server
-webspa: data must survive when the view changes
-webserver: it is the other side of a web request | a handler is ordinary code with conditions
-webtemplates: a request handler chooses the page | a template is HTML with gaps for data
-webdata: request handlers read and save the data | the main topic introduces tables, queries and other databases
-webapi: resources often come from stored records | the main topic introduces API design
-graphqlapi: it is another way to offer an API
-websession: sessions and accounts are saved as records | the main topic introduces authentication
-websignin: both methods end in a normal session | the browser exchanges messages with the server
-realtime: it starts from normal requests and their delays | the server keeps connections open
-httpdelivery: it looks inside the requests and responses of the web
-browserrender: scripts and events change the page tree | styles set the size and place of boxes
-webperf: late drawing delays the page | images are often the largest files | scripts can be split | caching avoids downloads
-webrender: it runs browser components on the server | it returns to sending complete pages
-seo: search engines read links, headings and page descriptions
-webi18n: names and dates are often typed into fields | translated text needs flexible layouts
-offlineweb: files and data are kept on the device | a service worker answers page requests | the installed app must fit any screen
-webprivacy: cookies and stored values can identify a visitor | embedded scripts send data to other sites | people have a right to fair treatment
-webtest: components are tested alone first | server answers are replaced by fake ones | server routes are tested too | the main topic introduces test levels
-webdeploy: the server and database must run somewhere | the main topic introduces releases and environments
-webarch: it chooses where pages are built | the parts talk through APIs | the main topic introduces architecture styles
-aifeatures: the server hides the model's key behind its own API | answers arrive late | users need feedback and control
-mobilelang: both use classes, interfaces and shared behavior
-mobileplatform: a phone system controls app processes, memory and files
-mobileui: the screen is written in Swift or Kotlin | it is built and previewed with the platform's tools
-mobilenav: each destination is a screen made of views
-applifecycle: the system creates and removes the screens
-mobilearch: state must survive when a screen is recreated | screens share and pass data | the main topic introduces layered design and data persistence
-mobilemotion: a new control joins the same tree of views
-platformdesign: each system has its own way of moving between screens | it sets rules for type, color and spacing
-adaptiveui: a large window can show a list and its details together | resizing or turning the device recreates the screen and needs saved state
-appsurfaces: the system decides when it is updated
-mobileaccess: the platform's standard controls already include much of this support
-mobileasync: the owner of the data starts and cancels the work | the main topic introduces threads and race conditions
-mobilestorage: the data part of the app hides how records are saved | the main topic introduces tables and queries
-mobilenet: requests must not stop the screen | they use the web's request and response messages
-offlinesync: the local database is read first | changes are exchanged when the network returns
-mobilebackground: the work may continue after the screen that started it is gone
-appnotify: a notice often comes while the app is hidden | a server sends push messages through the network
-apppermission: the answer can change while the app is hidden
-mobilesensors: location and health data need the user's permission
-mobilecamera: the camera and microphone need the user's permission
-phonear: motion sensors help track the phone | the camera shows the room | positions and turns are described with vectors
-crossplatform: web-style components are one common base | the result must still use each system's screens
-mobiletest: tests must wait for work that finishes later | the main topic introduces test levels
-mobileperf: background jobs use power after the screen closes | radio use is a large cost on phones
-appsecure: secrets may be left in local storage | data can be read on the way | the main topic introduces threat modeling and secure design
-apprelease: a crash can lead to rejection | stores ask which data is collected and why | the main topic introduces automated builds
-apppayment: products are set up in the store with the app | the receipt is sent to a server
+linmodels: regularized linear models extend supervised learning and overfitting control from machine learning | ridge and lasso penalties extend least-squares regression and robust fits address outliers
+traindata: data cleaning and feature preparation are core machine learning steps
+infotheory: entropy, expected information and divergence are built from probability distributions
+modelsel: validation, bias and variance extend the train-test split and overfitting ideas
+genclass: generative classifiers are supervised classification methods built on probability models
+svm: support vector machines extend supervised classification and linear decision boundaries | svm dual and soft-margin derivation need lagrange multipliers and gradients from multivariable calculus
+ensembles: tree ensembles combine decision trees to reduce overfitting
+learntheory: generalization bounds explain why models trained on samples work on new data
+dimred: pca and tsne do not build on clustering; evidence should cite unsupervised learning variance
+mixem: clustering and nearest-neighbor grouping are core unsupervised learning ideas
+recsys: recommenders apply supervised prediction, nearest neighbors and matrix factorization
+backprop: multilayer networks extend neural network training and gradient descent | backpropagation applies the chain rule and gradients to many variables
+dltrain: training deep networks optimizes the gradients computed by backpropagation | early stopping and overfitting checks rely on validation and bias-variance ideas
+scaletrain: large-scale training scales batch sizes, optimizers and memory of deep training
+cnn: training image networks uses the deep network optimizers and regularization
+seqmodels: recurrent network training uses backpropagation and gradient stabilization
+wordembed: text classification applies supervised learning and nearest-neighbor similarity
+attnnet: attention extends encoder-decoder sequence models and language modeling
+selfsup: freezing layers and adapters reuse network training, not the cited dropout and weight decay
+detseg: detectors and segmentation networks extend convolutional feature extractors
+vision3d: neural implicit shapes use fully connected networks, not convolutional layers or residual connections
+genmodels: training generative networks uses deep network optimizers and regularization | variational objectives and likelihood training use entropy and kl divergence
+llmpretrain: pretraining language models builds on transformer blocks, masking and attention
+vislang: vision-language models connect attention over images with transformer language models
+seqlabel: language parsing and information extraction extend knowledge representation and nlp
+translation: encoder-decoder attention and masking are the core of neural translation models
+speech: attention between sound and text uses encoder-decoder attention mechanisms | spectrograms come from short-time fourier analysis of the audio signal
+retrieval: vector space models and dense retrieval build on word and document embeddings | retrieval-augmented generation feeds found pages to a pretrained language model
+llmagents: prompting and tool use act through pretrained language model generation
+heursearch: local search and game tree search extend classical search and game playing
+satsolve: constraint satisfaction and sat solving extend search and logical reasoning
+infer: logical inference and rule systems extend knowledge representation and reasoning
+ontology: ontologies extend knowledge representation with categories, events and beliefs
+autoplan: planning algorithms extend search, heuristics and knowledge representation
+bayesnet: bayesian networks extend probabilistic reasoning and knowledge representation
+causal: causal networks and the back-door criterion extend bayesian network structure
+hmmfilter: dynamic bayesian networks and filtering extend bayesian network inference
+decnet: decision networks combine chance nodes from bayesian networks with choices | expected utility and value of perfect information extend decision analysis
+multiagent: multi-agent systems extend intelligent agents, game playing and planning
+bandits: expected rewards and action values are expectations over random outcomes
+rlvalue: reinforcement learning frames sequential decisions through states, actions and rewards
+deeprl: deep reinforcement learning replaces tables with function approximators for values and policies | training q-networks and policy networks uses deep network optimizers
+imitate: imitation and feedback methods use policies, rewards and policy gradients
+llmtune: fine-tuning and alignment start from a pretrained language model | learning from human feedback and reward models come from preference learning | adapters and freezing layers explain parameter-efficient fine-tuning of pretrained models
+pomdp: pomdp planning extends markov decision processes with hidden state and beliefs | belief updates from actions and observations reuse probabilistic filtering
+robmap: monte carlo localization and slam apply particle filtering to robot poses
+robmotion: motion planning searches configuration space and uses planning heuristics | tracking and optimal control keep a robot on its planned path
+interpret: explanation methods require a trained supervised model and its predictions
+advrobust: gradient attacks rely on backprop gradients, not the cited vanishing and exploding gradients
+fairness: fairness criteria compare error rates using confusion matrices and precision recall
+aigov: professional practice covers computer ethics, research honesty and ai in practice
+mldeploy: deployment serves trained models and preserves their measured performance | release, monitoring and rollback practices carry over to ml services | serving a model as a service relies on network protocols and addresses
+mlmonitor: monitoring and retraining watch deployed models and their safe fallbacks | checking a retrained model uses validation, bias-variance and error analysis
+accessmodel: access control models and security principles deepen software security foundations
+cryptomath: modular arithmetic, groups, number theory, and proofs underpin cryptographic number theory
+symcipher: shared-key encryption and secure communication build on network security foundations
+hashmac: hash functions, message authentication, and signatures build on network security | birthday collisions and hash length choices use probability calculations
+pubkey: public-key encryption and key exchange build on network security encryption concepts | modular powers, discrete logarithms, and elliptic curves underpin Diffie-Hellman, RSA, and ECC
+signature: rsa and elliptic curve signatures build on public-key cryptosystems | signing the hash and signature forgery depend on cryptographic hash functions
+pki: certificates, chains of trust, and revocation build on digital signatures
+secchannel: certificates and chains of trust establish identities in secure channel handshakes | session encryption and authenticated modes protect traffic after key agreement
+cryptanalysis: frequency, differential, and linear attacks analyze classical and block ciphers | factoring and discrete-log attacks target RSA, Diffie-Hellman, and elliptic curve schemes
+pqcrypto: post-quantum key exchange and signatures replace current public-key methods | symmetric ciphers survive quantum attacks but need longer keys
+cryptoproto: zero-knowledge proofs, sigma protocols, and threshold cryptography use public-key groups | commitments and challenge-response proofs use cryptographic hashes and tags
+blockchain: signed transactions, wallets, and block hashes build on digital signatures | deciding against a normal database needs tables, transactions, and integrity concepts
+userauth: authentication, access control, and security requirements frame user authentication | salt and slow hashing protect stored passwords using hash functions | passkeys and biometric-backed device keys use public and private key pairs
+identity: role rights, least privilege, and separation of duties underpin account access | single sign-on and identity proofing build on authentication methods and sessions
+memattack: call stack layout, return addresses, and machine code underpin memory corruption | arrays, pointers, and heap storage explain overflow and use-after-free bugs
+memdefense: stack canaries, bounds checks, and CFI defend against memory corruption attacks
+isolation: virtual machines, containers, and privilege separation build on operating system protection
+vulnfind: security testing, vulnerability management, and secure coding frame vulnerability discovery | test planning, bug reports, and structure-based tests underpin program analysis findings
+formalsec: logic, proofs, and induction underpin precise security properties and verification | information flow and security requirements frame formal security goals
+reveng: disassembly and code shapes depend on instruction sets, registers, and calling conventions | recognizing loops, branches, and functions in assembly builds on program control flow
+malware: static checks, unpacking, and behavior analysis build on reverse engineering skills | safe labs, persistence, and file or registry changes build on operating system behavior
+hwsec: cache, pipelining, and speculative execution create side-channel attack surfaces | side-channel timing, power, and cache items target cipher implementations covered in block ciphers
+websec: injection, access control, and security requirements frame web application security | sql queries, tables, and data integrity explain database injection attacks
+mobilesec: app sandboxes, separate views, and trusted execution build on isolation principles | encrypted storage and weak phone networks build on encryption and secure connection basics
+netattack: protocol attacks and defenses build on network security and attack testing foundations
+ddos: flooding, amplification, and rate-limit defenses build on network security
+wifisec: wi-fi handshakes, encryption, and password protection build on secure protocols
+netdefense: segmentation, DMZ design, and honeypots respond to network protocol attacks | least privilege, separation of duties, and fail-safe defaults guide zero trust and firewall rules
+attackers: attack tactics and defenses build on network security and security testing foundations
+secmonitor: log collection, intrusion detection, and monitoring build on network security | base-rate calculations for rare attacks use conditional probability
+pentest: scanning, exploitation, and penetration testing build on network security foundations
+forensics: disk images, deleted files, and system traces depend on file systems and memory | hash integrity checks and network evidence build on network security
+incident: triage, containment, and security reporting build on network security response | cleaning infected systems and restoring service build on processes and file systems
+secrisk: threats, weaknesses, and security controls build on network security foundations | risk ranking, accident prevention, and risk monitoring underpin security risk management
+sececon: investment limits, cost-benefit analysis, and risk frame security economics | criminal business models and underground markets explain attacker incentives
+secgov: security policies, controls, privacy, and logging build on software security
+continuity: disaster recovery, rollback, and incident response build on deployment and operations
+cyberlaw: regulations, standards, and harm prevention frame legal duties around technology | contracts, liability, and confidentiality underpin digital contracts and data duties
+privacyeng: privacy requirements and access control frame privacy engineering | joining tables and masking fields are core to reidentification and privacy | differential privacy and reidentification risk rely on probability and randomness
+anonym: onion routing and mix networks build on secure channel encryption and key exchange
+socialeng: phishing susceptibility, warning fatigue, and usable security build on human factors
+physsec: fire protection, power safety, and keeping people safe build on public safety
+dbsec: table permissions, views, queries, and encryption build on database systems | database roles, least privilege, and access control lists guide permissions and views
+secassure: security gates and secure lifecycle models build on development process stages | security requirements, secure design, and security testing build assurance activities
+secsupply: supply chain risk, security requirements, and vulnerability management frame supply chain threats | dependency management and automated builds frame protected builds and composition analysis
+cloudsec: access control, security configuration, privacy, and logging frame cloud security | multi-tenant separation and virtual service isolation build on isolation topics
+iotsec: small devices, limited memory, sensors, and secure updates build on embedded systems | networked control systems and lightweight cryptography build on network security | safety before secrecy and physical consequences of attacks build on public safety
+aisec: language models, vision models, and AI limits frame attacks on AI systems | injection, privacy, and security testing frame defenses for AI systems
+sqladv: advanced sql builds on tables, joins and basic sql queries
+schemadep: normal forms use relational schemas, keys and normalization concepts
+pagestore: pages, buffer pool and replacement build on paging and memory management | heap files and sorted files store rows and keys from tables
+dbindex: b+ tree pages, splits and lookups build on page layout and i/o counting
+colstore: row groups, column blocks and read cost build on pages and i/o counting
+queryexec: sorting, hashing and join costs rely on pages, buffer pool and i/o counting
+queryopt: rewriting plans uses relational equivalence rules and sql query structure | costing plans requires join algorithms and operator evaluation models
+txncontrol: transactions, schedules and isolation extend database transaction basics | locks, deadlocks and conflicting operations come from concurrent programming
+dbrecover: write-ahead logging protects dirty pages flushed from the buffer pool
+replica: replicating tables and logs starts from database data and transactions | copies talk over unreliable networks and must handle partitions
+shard: partitioning splits tables, rows and secondary indexes across machines
+distcommit: distributed transactions extend atomic transactions across multiple databases | nodes exchange prepare, commit and consensus messages over unreliable networks
+nosqlstore: key-value, document and wide-column stores trade away relational database features
+graphdb: graph models store nodes and links beside relational tables and queries
+semistruct: nested records are converted to and from relational tables and keys
+schemaevo: schemas, nested records and data formats start from semi-structured data models
+spatialdata: spatial tables and indexes extend relational tables and index structures
+vectorsearch: inverted indexes and vector stores store and look up documents | minhashing and lsh need collision probability, not statistics topics like sampling methods and standard deviation
+distfiles: file systems, blocks and storage devices build on operating system file systems | chunks and replicas move between machines across a network
+mapreduce: input splits, data movement and task placement run on distributed storage
+dataflow: distributed datasets, shuffles and fault recovery extend mapreduce execution | data frames, filters, joins and aggregations use relational table operations
+clusterres: scheduling processes, containers and memory limits build on operating systems
+bigsketch: sampling and error estimates rely on probability and statistics | bloom filters and sketches use hash tables and compact arrays
+parquery: partitioned joins, sorting and aggregation extend single-machine query execution | parallel plans split tables by keys across machines like sharding
+graphproc: pagerank and power iteration use matrices, eigenvectors and sparse matrix arithmetic | shortest paths, iterative rounds and graph traversal build on graph algorithms
+dimmodel: fact and dimension tables, keys and schemas build on relational tables
+olapcube: cube measures, dimensions and drilling across build on dimensional models
+clouddw: micro-partitions and query skipping use columnar storage and file layout
+lakehouse: parquet files, column layout and pruning support lakehouse table formats | object storage and large raw files host lakehouse data files
+dataarch: choosing data stores and mapping designs uses database data models
+ingestion: incremental loads read tables, keys and change logs from databases
+datamigrate: full loads, ongoing changes and replay use ingestion patterns
+dataclean: outlier limits, trimming and imputation use descriptive statistics and robustness
+entityres: matching records and building a unified view uses schemas, keys and joins
+transform: elt steps, models and marts use sql queries, joins and tables
+orchestr: orchestration schedules transformation steps and their dependencies
+pipetest: tests check transformation logic, sql models and data outputs | automated checks, deployment pipelines and versioning follow continuous integration practice
+pipewatch: run history, alerts, repair and reruns follow orchestrated workflow tasks | monitoring, logging and incident response follow operations practices
+dataqual: quality rules and tests between tables use keys and joins
+eventlog: brokers deliver messages between distributed producers and consumers over networks
+streamproc: streams, partitions, offsets and delivery promises come from event logs
+metacat: cataloging schemas, tables and columns starts from relational data models
+datagov: governing data sets, master data and reference data needs relational tables
+dataprivacy: privacy, access control, encryption and inference attacks come from security basics | row and column limits and pseudonymized tables operate on database records
+dataretain: storage classes, versions and lifecycle rules apply to stored objects and files
+dataserve: published data sets, views and sharing use database tables and access
+mlpipes: feature pipelines, enrichment and point-in-time joins extend transformation pipelines | training and serving data must match the machine learning lifecycle
+affine3d: translation, rotation and scaling are matrices using inverse and transpose
+camproj: view transformations and coordinate frames use affine matrices and homogeneous points
+scenegraph: local and world node transforms come from composing affine matrices | tree nodes, traversal and the transformation stack are core data structures
+rasterize: screen positions, clipping and perspective divide come from camera projection
+antialias: pixel sampling artifacts and supersampling build on rasterized pixel coverage | frequency limits and low-pass filtering explain sampling and reconstruction
+gpupipe: pipeline stages run triangles to pixels through rasterization and framebuffers | shader code needs variables, expressions and basic program syntax | parallel graphics hardware and draw-call processor cost follow computer architecture
+texturing: perspective-correct UV interpolation across triangles needs rasterization weights
+lightshade: interpolated normals, colors and pixel shading build on rasterized triangles
+colortone: linear-light shading adds light contributions before gamma encoding to screen
+imageproc: convolution and frequency filtering of images come from Fourier analysis
+pbrmat: reflectance models and microfacet theory generalize diffuse and specular shading
+raytrace: shadow rays and reflected hits need surface normals, lights and shading models
+accelstruct: ray-box traversal and early termination accelerate ray scene intersection queries | bounded volume hierarchies and k-d trees are tree data structures
+pathtrace: path tracing follows recursive rays for reflection, transmission and shadow visibility | the rendering equation and importance sampling use surface BRDFs | averaging random samples for light uses variance and expected value | path tracing integrates light and samples densities, requiring calculus integrals
+volrender: ray marching and volume scattering extend traced rays through participating media | transmittance and ray-marched light integrals use exponential and integral methods
+neuralrender: neural radiance fields render density and color along marched camera rays | fitting networks to photos uses training, gradients and neural network models
+shadowmap: two-pass shadow maps render depth and compare pixels through rasterization
+rtglobal: global illumination, light transport and sampling ground baked and live lighting
+postfx: full-screen effects draw into textures using shaders and framebuffers | grading, bloom and auto exposure work in linear high dynamic range color | bloom, blur and lens effects apply image convolutions to rendered pixels
+defershade: deferred shading stores surface buffers and lights pixels with shaders | stored normals and material data are lit with shading models
+renderopt: culling, batching and bottleneck analysis target the graphics pipeline and draw calls
+stylized: toon shading quantizes diffuse light into a few flat tones | outline and stylized effects are written in vertex and pixel shaders | image-space edges, hatching and brush strokes filter the rendered image
+curvesurf: tangents, curvature, parametric curves and continuity use derivatives | control points, surface normals and sweeps use vectors in space
+meshproc: half-edge adjacency and neighbor traversal need linked structures and graphs | vertex positions, normals and smoothing displacements use 3D vectors
+subdiv: corner cutting, limit surfaces and smoothness follow curve and surface theory | subdivision refines mesh connectivity and averages neighboring vertices
+implicit: implicit surfaces and signed distance gradients come from multivariable calculus
+procgen: space partitioning, dungeon graphs and level checks use trees and traversal | rewriting rules and mission grammars are formal grammars and graph problems
+keyframe: pose transforms and smooth orientation interpolation rely on quaternions and matrices | easing, motion along paths and interpolation use curves and tangents
+skelanim: skeleton bones form a transform hierarchy with parent child joints | animation clips, blending and keyframe poses provide the motion being skinned
+invkin: inverse kinematics solves joint angles for skeletons using forward kinematics and joints
+mocap: multi-camera marker reconstruction needs camera projection and calibration geometry | fitting marker points to joint angles is an inverse kinematics solve
+partsim: particle forces such as gravity, drag and collision response follow Newton's laws | particle motion stepping with Euler and midpoint methods comes from differential equations
+collide: broad-phase sorting, grids and trees organize pairs for collision tests | boxes, separating axes and closest points use vector dot and cross products
+rigidsim: torque, angular momentum, impulses and friction follow rigid body dynamics | contact generation and penetration resolution need collision detection queries | time stepping and constraint stabilization build on particle integration methods
+clothfluid: mass-spring cloth and particle collision extend particle and spring simulation | grid fluids, advection and pressure projection follow fluid conservation laws
+gameloop: input update render loops use conditions, loops and functions | fixed and variable time steps change numerical integration stability
+enginearch: engine layers, subsystems and settings are software architecture and design choices
+gamemem: allocators, free lists and object pools use pointers, arrays and linked storage | cache locality, alignment and vector instructions depend on memory hardware
+gameassets: background loading, streaming and saving rely on file systems and memory management
+gameobj: components, type objects and events apply composition and behavioral design patterns | entity component arrays and object lookups use arrays, hash tables and pointers
+gamescript: embedded scripting languages, bytecode and virtual machines implement game scripts
+gameinput: polling, event handlers and edge detection use event driven programming | remapping, accessibility and feedback follow usability and accessibility principles
+gameaudio: sound waves, interference and speed propagation explain audio behavior | three-dimensional sound direction and distance use vector math
+gameai: pathfinding and navigation meshes use graph search and shortest paths | steering and group movement use vector directions and forces
+netgame: packets, TCP, UDP, addressing and routing underpin multiplayer networking
+netlag: prediction, interpolation and buffers build on snapshots and state updates
+gamedesign: player experience, feedback, paper prototypes and testing follow user-centered design
+playtest: playtesting evaluates rules, mechanics and prototypes created during game design
+gamebalance: expected value, dice, card probabilities and chance reasoning drive balance
+gamestory: drama, dialogue and characters rely on clear audience-focused writing | branching and emergent stories depend on game rules, choices and player experience
+gameui: on-screen information, feedback, readable text and accessibility follow usability principles
+gameprod: development stages, iterative builds, scrum and effort estimation plan production | vision statements, product backlogs and feature priorities are requirements work | team roles, design documents and pitches need clear collaborative communication
+seriousgames: learning goals, gamification and transformational games build on game mechanics design | measuring change before and after play needs hypothesis tests and paired samples
+vrdisplay: stereo rendering, frame timing and time warp depend on the real-time graphics pipeline
+vrtrack: camera tracking and pose estimation use camera projection and known image points | accelerometer and gyroscope integration produce velocity, displacement and drift
+vrinteract: vection, sickness and visual comfort stem from VR display latency and stereo cues | testing with people, safety and accessible interaction choices follow usability practice
+visdesign: charts, data kinds and honest summaries depend on basic statistical displays
+visinteract: interactive views extend visual encoding, chart choice and color scale design | filtering, aggregation and linked selections need arrays, maps and indexed data
+remotecall: remote calls travel as messages between computers over unreliable links | stubs present remote functions like local functions with parameters
+faultmodel: models describe how links lose, delay or partition messages
+physclock: clock sync exchanges time messages across networks with delays
+logicalclock: events are ordered across nodes that exchange messages
+globalsnap: consistent cuts depend on ordering sends and receives across processes
+gossip: gossip spreads news by nodes exchanging messages over links
+faildetect: detectors guess crashes under asynchronous delay and partition models
+election: elections replace coordinators after crashes in asynchronous systems
+distmutex: mutual exclusion protects a critical section shared by processes | request ordering uses timestamps to decide who enters first
+broadcast: causal and total delivery orders rely on happened-before knowledge | reliable broadcast must agree when the sender crashes midway
+groupcomm: atomic multicast and ordered delivery extend reliable broadcast | view changes happen when membership notices joins or failures
+replproto: copies hide crashes and partitions that redundancy addresses
+linearize: multiple copies need a rule for what reads may observe
+consensusalg: raft and paxos choose a leader and use numbered terms | replicated logs and state machines rely on replication primitives
+byzantine: pbft extends agreement with faulty leaders and multiple rounds
+crdt: copies accept changes locally and merge them later | strong eventual consistency does not use timestamps; link rests on last writer wins and version clocks
+geotxn: global transactions extend local transactions, locking and serializability | commit must handle coordinator crashes and message loss
+coordsvc: leases and session expiry depend on clocks and timeouts
+rollback: recovery lines are consistent global states of the computation | recovery starts from crash and failure assumptions
+dht: peers form an overlay network and route lookup messages | hash tables map keys to peers and finger tables are lookup tables
+sharedmem: shared pages rely on virtual memory, paging and page faults | a page fault fetches the page from another machine over the network
+selfstab: graph coloring, bfs trees and spanning trees are graph algorithms | nodes know only their neighbors in a network graph
+verifydist: a specification is a state model with allowed steps | invariants and temporal properties use logic and sets
+svcnaming: names resolve to changing addresses using dns and routing
+taillatency: percentiles, medians and distributions describe slow request tails
+distcache: cache misses read and writes update the underlying database
+cloudmodel: cloud services follow client server and distributed system styles
+datacenter: racks and clusters connect through switches and layered networks | servers group processors and memory into racks and clusters
+virtmach: a hypervisor shares processes, memory protection and privileged instructions
+containerimg: containers are processes limited by namespaces, cgroups and a shared kernel
+sdn: sdn controls switching, routing and packet forwarding
+cloudnet: vpcs use addresses, subnets, routes, nat and vpn tunnels
+loadbalance: load balancing and client server styles are architecture topics | dns name lookup returns different addresses with time to live
+autoscale: cloud elasticity and measured service make autoscaling possible
+cloudstore: most items are cloud storage services; databases covers one item and evidence mismatches
+cloudgovern: iam policies, roles and mfa are access control and authentication
+configsecret: configuration changes in each environment are part of deployment
+iacstate: infrastructure as code is part of deployment and operations
+opsauto: operations work includes manual repeated deployment and response tasks
+serverless: serverless is a cloud service paying only for measured use
+edgefog: edge and fog extend cloud services closer to devices
+orchestration: orchestrators schedule and restart containers built from images
+clustersched: the scheduler places pods onto worker nodes in a cluster
+containernet: services and pods get stable addresses and endpoints | pods use ip addresses, ports, dns and routing rules
+containervol: pods, claims and stateful workload types define volume lifecycles
+svcboundary: microservices, coupling and trade-offs define service boundaries
+svccontract: contracts define calls between separately owned services
+svctest: microservice tests include integration, system and end to end tests | stand-ins and test doubles replace collaborating services | consumer driven contracts extend service interface agreements
+eventarch: event driven design and microservices shape asynchronous messaging | the outbox table stores messages with database changes atomically
+saga: sagas replace distributed transactions with local steps and compensation | choreography and message driven steps use events and brokers
+eventsource: domain events and message delivery carry state changes between services
+apigateway: gateways route and combine service api calls for clients
+resilience: timeouts, retries and idempotent requests extend rpc calls | only transient faults are worth retrying and delays can pile up
+overload: retries multiply load and circuits break under failure | queueing delay and utilization explain overload and goodput
+multiregion: regions and availability zones are the places copies run | zone and region designs rely on failure assumptions and availability
+cloudbackup: backups keep older versions and restore lost data | recovery targets address crashes, deletions and disasters
+deploystrat: release engineering, rollback and environments frame safe releases
+observability: monitoring and root cause analysis motivate telemetry
+sloalert: slis and alerts are computed from metrics, logs and traces
+oncall: incident response, root cause and monitoring inform on call work
+chaostest: experiments inject crashes, partitions and slow links | steady state and stopping rules rely on measured health signals
+cloudcost: cloud billing follows measured service and on demand use | cost allocation separates direct and shared costs
+cloudmigrate: migration choices depend on cloud service and deployment models | cutover, checks and rollback are release and operations tasks
+sysscale: sizing three places to survive one loss uses zone failure math | estimates of traffic, latency and bottlenecks use queueing metrics
+webbasics: web requests travel over tcp ip networks and application protocols
+htmlpage: html pages are served through web addresses and http responses
+cssstyle: css rules select and style html elements in the page tree
+csslayout: flexbox and grid layout arrange boxes whose sizes and styles follow css rules
+responsive: fluid layout and breakpoints adapt flexbox and grid containers to window sizes
+uivisual: visual design choices serve usable, consistent and error-resistant interfaces
+uxresearch: interviews, personas and wireframes follow user-centered design and prototype methods
+uxexperiment: paired t tests, null hypotheses and significance levels come from hypothesis testing | user experiments measure the success and ease of use of interfaces
+persuasive: judging nudges and deceptive patterns requires ethical reasoning about right action
+jslang: javascript variables, functions, loops and scope build on basic control flow
+domevents: finding elements uses css selectors and page presentation rules | dom scripting uses javascript functions, objects and closures for listeners
+jsasync: callbacks, arrow functions and closures are the basis of asynchronous javascript
+webfetch: fetch sends http requests and checks methods, headers and status codes | fetch returns promises and is used with async await and rejection handling
+webforms: form fields, labels and grouping are built from html elements and attributes | conditions and text strings belong to controlflow and programming, not jslang
+webaccess: aria roles, focus management, live regions and keyboard handlers use dom scripting and events
+webmedia: images, audio and video are embedded through html elements and attributes
+webgraphics: canvas drawing, svg events and animation frames use dom and javascript apis
+webstorage: cookies are sent with requests and storage is kept per origin | handling errors is a controlflow item, not part of the javascript language topic
+typescript: typescript adds types on top of javascript values, objects and functions
+jsbuild: modules, imports and build steps operate on javascript source files
+uicomponents: components render dom nodes, attach event listeners and update on state changes
+webcomps: custom elements, shadow dom and slots extend dom nodes and browser events
+designsystem: style guides and limited type styles apply visual design principles consistently | component libraries package reusable interface parts with code and states
+clientstate: state ownership, props and events are managed inside component trees
+webspa: single-page views change the dom and respond to clicks and history events | loading view code on demand is asynchronous work
+webserver: a server listens for http requests and answers with headers, status codes and bodies | server route code uses functions, conditions, loops and error handling
+webtemplates: page templates are html with placeholders, loops and conditions | controllers run inside the web server route handling code
+webdata: orm models map to tables, relationships, keys and migrations | database access code runs inside server request handlers and settings
+webapi: api endpoints are routes on a server returning status codes and payloads
+graphqlapi: graphql compares with resource-based interfaces and shares paging, versioning and input checks | resolvers load linked records and face the repeated query problem
+websession: session identifiers live in cookies whose lifetime and flags must be set | accounts, password hashes and permissions are stored and queried through the data layer
+websignin: public-key credentials, challenges and signed identity tokens use key pairs and signatures | passkeys and delegated sign-in replace or extend account login and sessions
+realtime: polling, long polling and websocket callbacks are asynchronous javascript work | live updates require server code that holds connections and broadcasts to rooms
+httpdelivery: caching, compression and persistent connections use http headers and statuses
+browserrender: the style tree, render tree and layout use parsed html and css rules
+webperf: paint, layout and render-blocking files determine when content appears | network latency, caching and compressed transfer determine first-byte and file waits | long tasks, event loop blocking and worker offloading are asynchronous javascript concerns
+webrender: hydration attaches events and state to components rendered as html | server html is parsed and painted by the browser during hydration | server rendering, static generation and streaming produce pages on a server
+seo: crawlers read page titles, headings, links, metadata and semantic structure
+webi18n: right-to-left layout, logical properties and text growth use css styling | text strings is a programming basics item, not a jslang item
+offlineweb: caching strategies decide between stored copies and network freshness | service workers and background sync run asynchronous event-driven javascript | cached files, manifest data and queued actions persist on the device
+webprivacy: tracking cookies, local storage and third-party scripts operate through browser storage
+webtest: web unit and component tests use assertions, boundary values and test doubles | route and end-to-end tests apply integration and system testing levels | component tests render components and find elements as users do | route tests send requests to server handlers and check status and data
+webdeploy: deploying a database-backed site involves connection settings and schema migrations | hosting, monitoring, rollback and release automation are deployment operations
+webarch: tiers, monolith versus services and trade-offs are software architecture decisions | micro-frontends and shared shells divide a single-page frontend into parts | multi-tenant shared databases and data isolation rely on data access and queries
+aifeatures: the page calls model services through fetch and handles json and response errors | keeping api keys secret requires a server endpoint that calls the model
+mobilelang: swift and kotlin functions, loops, conditions and closures build on control flow
+mobileplatform: building and running a phone app requires swift or kotlin code
+mobileui: declarative mobile screens are written with swiftui or compose language features
+mobilenav: lists, detail screens, tabs and dialogs are built with declarative mobile views and state
+applifecycle: app components, process importance and system process death drive screen lifecycle | lifecycle state is saved, restored and observed through declarative ui state
+mobilearch: mobile layers organize screens, state, events and redraws from declarative ui | layered, domain-driven design and data persistence guide mobile app structure
+mobilemotion: custom views use composable layout, state, modifiers, drawing and redraw
+platformdesign: visual hierarchy, alignment and meaningful color guide platform interface design | standard controls, themes and text styles are implemented through declarative views
+adaptiveui: list and detail navigation patterns and navigation bars change place across sizes | configuration changes, window resizing and state restoration drive adaptive layouts
+appsurfaces: widgets and watch screens are small declarative views with state and previews | widgets and watches are app components constrained by system versions and resources
+mobileaccess: accessible mobile controls are built from composable views, modifiers and state
+mobileasync: main thread rules, process limits and app platform lifecycle motivate mobile concurrency
+mobilestorage: local mobile databases use tables, keys, queries, relationships and migrations | storage choices follow saved state, persistent storage and process death decisions
+mobilenet: network calls must run off the main thread with async work, retries and cancellation | mobile http clients need http basics, not browser fetch, cors and preflight rules
+offlinesync: local data as the source of truth requires persistent device storage | synchronization sends and receives changes over mobile network requests
+mobilebackground: foreground, background, stopped and destroyed states define when background work runs
+appnotify: device token registration and notification updates use mobile network requests | push notifications originate from a server that sends messages to devices
+apppermission: app manifest permissions and the app sandbox define runtime permission needs
+mobilesensors: sensor apis, sampling limits and device platform versions shape sensor apps
+mobilecamera: camera and audio resources open with the screen and release when hidden | camera and microphone access requires runtime permissions and refusal handling
+phonear: augmented reality uses camera preview, captured frames and frame analysis | world tracking fuses camera images with motion sensor readings
+crossplatform: cross-platform apps still use platform components, features and manifests | shared screens and native components build on declarative mobile ui concepts
+mobiletest: mobile unit and component tests use assertions, doubles and coverage ideas | mobiletest has no end-to-end tests item; that item belongs to webtest | device tests require emulators, real devices, build variants and device versions | screen tests find visible items by text or label and simulate user actions
+mobileperf: main-thread work, dispatchers and coroutine cancellation determine frame and startup responsiveness | scrolling performance depends on lazy lists and stable item keys
+appsecure: secure mobile apps apply threat modeling, authentication, access control and cryptographic rules | app sandbox, app components and build variants define the mobile attack surface
+apprelease: signing, version codes, app packages and build variants come from the mobile build tools
+apppayment: purchase and restore flows exchange requests and states with app servers and stores

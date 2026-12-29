@@ -1,55 +1,55 @@
-instrchar: you compare sensors by their accuracy and speed | the fluid can attack the parts that touch it
-pressuremeas: the instrument must have the right range and material | level is found from the pressure under a liquid
-flowmeter: many flow meters use a differential pressure transmitter | a meter causes a pressure drop, and its reading depends on the flow in the pipe | the volume of a gas changes with pressure and temperature
-tempmeas: you choose between sensors by range, speed and accuracy | swirls behind the well depend on speed and Reynolds number | the well must not shake at its natural frequency
-analyzers: analyzers also drift and need calibration | most use laboratory methods, made automatic
-firegas: detectors are chosen by speed, reliability and surroundings | flammability limits and gas clouds decide what to detect, and where
-machmon: each sensor suits a certain range and speed | the readings are vibrations of a turning machine
-instinstall: flow meters need straight pipe and careful tubing | a thermowell needs the right place and depth
-instdiag: the drawings show control loops | they add detail to the piping and instrumentation diagram | logic diagrams use logic gates
-unitcontrol: each strategy combines basic control loops | a reactor can run away if heat is not removed | you must know what makes a column separate | evaporators and dryers have their own balances | an exchanger is controlled with its flows or a bypass | a pump must be protected from low flow
-sequence: sequences work together with the control loops | a sequence is a set of states with conditions between them
-hmi: the screens show the loops and alarms of a process | displays must fit how people see and decide
-ctrlarch: the system must run the control loops of the plant | its parts talk over networks | backup parts are chosen by how often things fail
-ctrlsec: you protect the parts and networks of this system | the basic protections are the same as in other networks
-ctrlvalves: the valve is the part of a loop that acts | its pressure drop is shared with the pipe | the material must resist the fluid
-valvesizing: the size depends on the type and trim of the valve | gas can reach the speed of sound inside a valve
-actuators: the actuator must fit the valve and its forces
-regulators: a regulator is a valve and a controller in one, so valve types come first ~
-reliefdev: relief protects against the hazards found | the inlet and outlet pipes cause pressure drops | gas flow through an open relief valve is usually choked
-loopwiring: the signal starts as the output of a sensor
-instpower: noise and voltage drop act on the signal loops
-fieldbus: digital networks replace or share the current loop | they use the same ideas of addresses, layers and packets
-commission: the installation is checked first | a loop test sends signals through the wiring | valves are stroked as a part of the test | acceptance tests check the whole system
-siscycle: the life cycle starts from the hazards that were found
-lopa: this is one phase of the life cycle | failure rates give the chance that a layer fails
-sisdesign: the design must reach the chosen integrity level | the last part is a valve that must move | the logic runs on a special controller
-sisops: you test what was designed | validation uses the same loop tests and records
-enzbio: enzymes are proteins | their speed is described with rate laws
-immob: the same rate laws apply | cells can be fixed too | pores slow the reaction, as in solid catalysts
-growthstoich: you must know what cells use and make | growing cells give off heat
-growthkin: the models use yields to join growth, food and product
-media: a balance shows how much of each nutrient is needed
-steril: you must know why other microbes ruin a batch | liquids are often sterilized in heat exchangers
-oxygen: it uses the two-film theory for a growing culture | stirring breaks up the bubbles
-bioreactor: growth models give the size and feed | oxygen often sets the limit
-bioscale: you scale a chosen reactor | large tanks are hard to cool
-biocontrol: you control the way the reactor is run | it uses control loops
-recdna: genes carry the code for proteins | microbes are the usual workhorses
-hostsys: the new genes must work in the chosen cell | cells that lose the genes can grow faster
-proteng: a protein is changed through its gene | you compare its speed before and after
-metaeng: the paths are changed through genes | balances show where the carbon goes
-animalcell: the cells need gentle reactors | they also need complex media
-plantcell: the slow, fragile cells need a suitable reactor | they also need their own medium | genetic change of plant cells uses gene transfer and selection
-mixedcult: each species has its own growth model
-therapy: both grow animal cells | gene therapy delivers a changed gene
-downstream: you must know what the broth contains | you choose between separation methods
-cellremoval: it is the first step of the plan
-disrupt: it is needed only when the plan starts with a product inside the cell
-bioextract: these are often early steps in the plan
-memfilt: membranes are used at several places in the plan
-biochrom: it is often the main purifying step of the plan
-finishing: it is the last step of the plan | many products are dried | others are crystals
-biotest: you must know what the cells make and what else is in the broth | it uses calibration, light and chromatography
-gmp: every purification step must be proven | so must clean and sterile operation | a batch is released only after its tests
-biodesign: the rules shape the building | tank size affects the cost | it uses normal process design and cost methods
+instrchar: transducers, calibration, accuracy and dynamic response define instrument performance | chemical and material properties determine wetted-part suitability for dirty or corrosive service
+pressuremeas: sensor selection, range, suitability and error limits guide pressure and level transmitters | hydrostatic pressure, depth and buoyancy explain level measurement with pressure
+flowmeter: differential-pressure transmitters and impulse pressure measurement underpin many flow meters | orifice and Venturi flow equations come from Bernoulli and continuity
+tempmeas: range, accuracy, drift, damping and suitability guide temperature sensor selection
+analyzers: analyzer range, accuracy, drift, plugging and suitability guide instrument selection | pH, redox, conductivity, chromatography and optical methods are analytical chemistry techniques
+firegas: detector range, suitability, temperature effects and calibration guide fire and gas selection | gas concentration, mixtures and partial pressure explain explosive and toxic thresholds | fire and gas protection follows safety codes, regulations and hazard controls
+machmon: sensor selection, temperature effects, damping and traceability shape machinery monitoring | vibration measurement, natural frequency and resonance explain shaft and bearing monitoring
+instinstall: installation detail drawings use dimensions, sections, plans and sketching conventions | safe isolation, venting and maintenance access follow safety codes and protective practice | installation depends on differential-pressure transmitter hardware, not flowmeter sizing, beta ratio or meter selection
+instdiag: piping and instrumentation tags, equipment symbols and stream tables are the drawings being read | logic diagrams and cause-and-effect tables use Boolean conditions and truth tables
+unitcontrol: loop pairing, process dynamics, control valves and control computers frame equipment strategies | pump curves, operating point and cavitation explain pump and compressor control
+sequence: controller scan, structured text, exception handling and batch steps need program control flow | sequential function charts, steps and timers are state-machine concepts
+hmi: displays, controls, cognitive load and usability explain operator screens and alarms | alarms, interlocks, sensors and control computers define what an operator must see
+ctrlarch: control computers, process sensors, alarms and control valves define control architecture needs | buses, interfaces, interrupts and parallel processors underline controllers and I/O cards | redundancy, availability and maintainability determine which controllers need backups
+ctrlsec: control-system architecture and controllers define the plant attack surface | network security controls, filtering, monitoring and incident response protect plant networks
+ctrlvalves: control loops, valve action and process dynamics guide valve type and characteristic | pressure drop, friction and piping changes set installed valve characteristics and erosion
+valvesizing: valve type, trim and flow characteristic are prerequisites for control-valve sizing | gas expansion, flashing and Joule-Thomson cooling need phase and enthalpy thermodynamics
+actuators: valve trim, packing, seat leakage and flow direction set actuator force needs
+regulators: self-operated regulators use diaphragm or piston actuators against a spring | regulator sizing uses flow coefficient, pressure drop and choked-flow limits
+reliefdev: relief cases, relief sizing and explosion prevention are process-safety topics | inlet pressure drop, back pressure and chatter depend on pipe pressure losses | corrosive or dirty fluids dictate relief-valve materials, bellows and rupture devices
+loopwiring: instrument range, span and error types are needed to scale and troubleshoot loops
+instpower: loop power, signal cables and fusing build on instrument loop wiring | electric and magnetic fields, inductance and capacitance explain cable coupling and grounding
+fieldbus: two-wire power, 4 to 20 mA signals and HART build on loop wiring | network topologies, protocol layers and addresses frame industrial bus networks
+commission: loop tests, range checks and signal simulation use instrument loop wiring | flow-loop tests need orifice, square-root and flow-computer behavior | valve stroke tests compare actuator travel with the control signal
+siscycle: process hazards, risk and safety lifecycle goals frame instrumented safety systems | system life cycle, requirements and verification structure safety lifecycle phases
+lopa: safety integrity levels, safety functions and lifecycle phases belong to the safety lifecycle framework | failure probability, redundancy and independence determine protection-layer performance
+sisdesign: layer analysis sets the required safety integrity level and independence before design
+sisops: proof tests, bypass limits and failure records depend on designed safety functions | proof tests and validation before start-up use loop, calibration and valve stroke testing
+enzbio: enzyme action, protein structure and metabolic regulation explain enzyme behavior and applications | rate laws, half-life and temperature dependence fit enzyme kinetics and deactivation
+immob: immobilized enzyme kinetics modifies Michaelis-Menten rates and inhibition behavior | external mass transfer, diffusion and film theory set bead substrate supply
+growthstoich: element balances, degrees of freedom and energy balances structure growth stoichiometry | cell composition, ATP pathways and macromolecule building blocks set growth stoichiometry
+growthkin: batch growth, growth rate models and continuous culture introduce cell kinetics | yield, maintenance and oxygen demand link substrate uptake to growth and product
+media: microbial nutrient needs and growth factors determine medium composition | dissolving salts, setting pH and preparing media use solution and acid-base chemistry | medium optimization and limiting nutrient tests need designed experiments
+steril: sterilization principles, batch vs continuous operation and fermentation context introduce aseptic processing
+oxygen: oxygen transfer, fermentation and scale-up establish bioreactor oxygen supply needs | kLa, interfacial area and film theory govern gas-to-liquid oxygen transfer | stirrer power, impellers and broth viscosity set gas dispersion and bubble hold-up
+bioreactor: cultivation method, fed-batch feeding and cell recycle rely on growth and product kinetics
+bioscale: scale-up starts from reactor configurations, operating modes and construction limits | kLa, oxygen supply and mixing times set scale-up criteria and gradients | cooling surface area and heat removal limit large tank heat generation
+biocontrol: sensor, controller and final element loops guide bioreactor monitoring and control | dissolved oxygen measurement and oxygen uptake rates drive oxygen and feed control | tank operation and feeding strategies set the control objectives and disturbances
+recdna: genetic material, protein synthesis and enzyme action are the molecular basis for gene cloning
+hostsys: plasmid constructs, promoters, markers and transformation underlie host choice and stability | plasmid loss, growth advantage and stability calculations use specific growth rates
+proteng: site-directed mutagenesis, variant libraries and screening build on gene cloning methods | enzyme kinetics, inhibition and stability determine which protein variants are better
+metaeng: removing or adding genes and genetic circuits uses gene cloning and transformation tools | metabolic flux analysis solves species and element balances around reaction networks
+animalcell: gentle mixing, microcarriers and reactor performance build on bioreactor design | serum and serum-free media design uses nutrient, growth factor and medium composition rules | gentle aeration without bubbles uses oxygen transfer and bubble damage concepts
+plantcell: gentle mixing of clumped plant cells uses bioreactor types and operating modes | genetic change of plant cells and hairy roots uses transformation and gene vectors | plant cell culture economics and product value decide whether a process makes sense
+mixedcult: competition, coexistence and washout in mixed cultures use growth kinetics | coupled predator-prey and coexistence rates require systems of differential equations
+therapy: tissue growth and viral vector production use animal cell culture and reactors | viral vectors are built by gene cloning and vector design methods
+downstream: product recovery, fermentation and yield coefficients frame downstream process stages | protein size, charge, solubility and stability properties govern separation choices | separation selection, purity and ordering rules organize downstream processing trains
+cellremoval: cell settling and centrifugation apply settling velocity and sedimentation principles | cake filtration, compressible cakes and filter aid use packed bed and particle concepts
+disrupt: cell wall structure, protein folding and inclusion bodies depend on protein and cell biochemistry | product release per pass or minute follows first-order rate and half-life relations
+bioextract: protein charge, solubility and isoelectric behavior govern precipitation and extraction | liquid-liquid extraction and partition equilibria size solvent extraction steps
+memfilt: membrane separation and filtration fundamentals govern flux, rejection and membrane area
+biochrom: adsorption, chromatography and purity recovery principles underlie column design | protein charge, size, hydrophobicity and binding govern chromatographic selectivity
+finishing: film evaporation, freeze drying, spray drying and vacuum drying use drying principles | protein stability, folding and sugar interactions explain formulation protection | shelf life from storage tests uses degradation rate laws and temperature dependence
+biotest: assay precision, specificity, validation and calibration use analytical chemistry methods | protein chemistry and enzyme activity underpin protein, activity and antibody tests | sterility, bioburden and endotoxin tests depend on bacteria and microbial control
+gmp: quality systems, inspection points and quality standards underlie batch release and validation | fermentation, sterilization and recovery steps are what batch records and validation cover
+biodesign: plant design, capital cost, profitability and scale-up methods size bioprocess plants | matching upstream and downstream, yield and concentration effects use downstream strategy | finding the limiting process step uses throughput and bottleneck analysis

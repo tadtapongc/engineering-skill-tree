@@ -1,86 +1,86 @@
-pipemat: a pipe must withstand the pressure in the network | metal pipes fail when they corrode
-loading: the limits are set for settling and filtering tanks | loads are flow times concentration, in and out
-flowmeas: weirs and flumes turn water depth into flow | flow meter accuracy combines error sources into measurement uncertainty
-critical: both are kinds of flow with a free surface
-dissip: water loses energy when it jumps from fast to slow flow
-storms: storm size and frequency come from rainfall records
-hydrograph: a storm is the input that produces the flow curve
-gauging: a stream gauge turns water depth into flow | rainfall and streamflow are the parts being measured
-culverts: the storm sets how much water must pass | the type of flow decides what limits the culvert | it introduces the inlets and storm sewers you size here
-greenstorm: these features also store and release runoff | the aim is to remove pollutants, so you must know what they are
-erosion: runoff is what carries the soil | the speed of water in a channel decides whether it erodes | grain size decides how easily soil moves
-wells: pumping makes groundwater flow toward the well
-stream: oxygen level is a basic measure of water quality | oxygen used and oxygen gained must be balanced
-tmdl: the limit comes from a water quality standard | the allowed load is shared between all sources
-demandstore: tanks exist to keep the network supplied at peak use | storage is the running balance between supply and use
-coag: added chemicals make the particles stick | the clumps are then removed by settling and filtering | flocculation tank mixing time and power use stirrer-power methods
-membrane: it is a much finer form of filtering
-dbp: they form when disinfectants react with matter in the water
-advtreat: these steps are added after the usual treatment
-sewers: most sewers flow partly full, like channels | a lift station is a set of pumps | the number of people decides the flow
-nutrient: microbes do most of the work | chemical phosphorus removal uses coagulation and precipitation dosing
-los: the grades are based on speed, spacing and volume
-studies: you must know which traffic measures matter before counting
-demand: forecasts start from counted trips | trip numbers are fitted to things like population
-roadsafety: a crash rate divides crashes by the traffic counted
-intcap: it applies the same capacity and service ideas to a junction | vehicles waiting at a junction form a queue
-signaltime: green time is shared according to each approach's capacity
-signaldesign: the design includes a timing plan | the case for a signal rests on traffic counts
-crosssec: widths are added to a road whose line is already set
-roadside: the clear area begins at the edge of the lanes and shoulders | crash data shows where protection is needed
-walkbike: paths and bike lanes share the road's width
-superelev: the tilt depends on curve radius and speed
-curves: the tilt must change smoothly from one curve to the next
-intdesign: the lanes and sidewalks of each road meet here | capacity decides how many lanes are needed
-interchange: ramps often end in ordinary intersections | curved ramps need banking
-signs: signs are placed using speed and sight distance
-workzone: it uses the same signs and markings for a short time | temporary walking routes and wheelchair access use pedestrian access rules
-subgrade: planning subgrade borings and soil treatment uses site exploration and stabilization
-rehab: you compare the damaged pavement with how it was designed to work | repair plans are compared by their cost over many years
-sitesafety: rules exist to protect workers and the public
-sitelayout: it uses survey measurements to mark the plan on the ground | building layout and staking are read from plans and dimensions
-equipment: machines are chosen to suit the building method | the volume of soil sets how much work there is | rent, lease or buy decisions compare costs over time
-earned: the planned cost comes from the estimate | the planned progress comes from the schedule
-linear: it is another way to draw a schedule, for work that repeats
-resources: tasks are moved within the slack in the schedule | finishing sooner trades one cost for another
-mattest: concrete tests check what the mix was designed to do | soil tests start from the type of soil | test results are judged by their average and spread
-qaqc: test results show whether work passes | the checks are built into the construction steps | material control charts and trend signals use control limits
-weldbolt: the design says which joints are needed
-placement: the mix controls how concrete flows and hardens
-formwork: pouring speed sets the pressure on the mold | the mold must carry the concrete, workers and equipment | the mold's boards and beams are checked for bending
-falsework: it holds up the formwork | thin posts can buckle | people work on it and under it
-cranes: lifting is one of the main dangers on a site | a crane tips when its loads are out of balance | the center of gravity decides if a lift is stable
-erection: cranes put the parts in place | parts without bracing can buckle | the unfinished structure must be analyzed at each stage
-siteplan: you must know which soil behavior matters before deciding where to look
-drilling: the plan says where and how deep to drill
-insitu: many tests are done in or beside drilled holes
-rock: ratings are based on the rock cores recovered
-corrosive: soil type and water content control these properties | it explains why buried metal is attacked
-problem: they are exceptions to normal soil behavior
-compaction: how well a soil compacts depends on its type
-seepage: it is groundwater flow around a structure | dewatering raises effective stress and can settle nearby buildings
-instrument: you must know which movements and pressures are warnings
-quakesite: test results show how stiff the ground is | shaking grows when it matches the ground's own rhythm
-liquefaction: the check needs the shaking expected at the site | earthquake forces are added to a normal slope check
-improve: the aim is to change strength and settlement | several methods work by making soil denser
-geosyn: the sheets and grids hold back soil that would slide | they are placed between compacted layers
-dams: the sides must not slide | water must not carry soil out from inside | they are built in compacted layers
-rockslopes: cracks in the rock decide how it fails | the idea of driving and resisting forces is the same
-excsupport: the wall resists the push of the soil | water pressure and leaks must be controlled
-anchors: many of them hold back excavation walls
-underpin: the digging is what puts nearby buildings at risk | you must know how the existing foundation carries its load | watching nearby buildings during underpinning uses monitoring instruments and warning levels
-utilities: the pipe carries the weight of soil and can settle | the backfill must be compacted
-deepfound: they are used when shallow foundations are not enough | pile strength is often estimated from field tests
-pileinstall: you must know the types before choosing how to install them
-piletest: results are compared with the strength used in design
-windseis: they are followed down to the ground like other loads | a building's shaking depends on its natural rhythm
-combos: wind and earthquake loads are main parts of the combinations
-moving: influence lines are a tool of structural analysis | repeated traffic loads can crack steel bridges
-prestress: it adds steel tension to ordinary reinforced concrete
-timber: you need the force in each member | wood columns can buckle
-masonry: reinforced masonry walls and lintels use steel tension, flexure and shear checks like reinforced concrete
-composite: the steel beam carries tension | the slab carries compression
-concanchor: the steel bolt or plate can fail | the concrete around the bolt can break out
-lateral: the walls and frames are sized for combined loads | braced frames are usually steel | shear walls and floors are often concrete
-collapse: a damaged building is checked with its own load combinations | extra supports give loads another path
-inspections: the checks happen at set stages of construction
+pipemat: pipe material strength, stiffness and chemical resistance come from material properties
+loading: settling tank loading uses overflow rate and particle settling from physical treatment | peak flow and tank sizing depend on demand projections and peak factors
+flowmeas: weirs and channel flow give the open channel meter equations for flow measurement | flow readings need uncertainty statements from measurement uncertainty methods
+critical: critical depth, Froude number and hydraulic jumps come from open channel flow
+dissip: stilling basin design needs supercritical flow and hydraulic jump depth relations
+storms: design storms use rainfall intensity, duration, frequency and return period | exceedance chance and lifetime risk need basic probability rules
+hydrograph: hydrograph parts, unit hydrographs and routing are hydrology core topics
+gauging: rating curves need measured discharge from velocity-area and meter methods | stream stage is referenced to vertical datum and leveling benchmarks
+culverts: inlet and outlet control depend on critical depth and channel control sections | culvert and inlet sizing start from a chosen design storm
+greenstorm: detention, retention and low-impact design are stormwater treatment topics | infiltration basins and permeable pavement depend on soil water movement
+erosion: rainfall runoff and land cover drive soil erosion on bare sites | channel lining sizing uses uniform flow and channel lining methods | soil type and particle size explain why different soils erode easily
+wells: well drawdown, flow to wells and aquifer properties come from groundwater flow | unsteady flow and pumping test analysis use differential equation solutions
+stream: oxygen saturation, deficit and sag follow water quality oxygen dynamics | mixing river and waste flows needs mass balance calculations
+tmdl: daily pollutant limits use stream oxygen sag and waste assimilative capacity
+demandstore: storage tanks and service pressure are part of water distribution design
+coag: coagulant dosing, pH and flocculation follow chemical treatment principles | flocculation tank power and mixing time use stirred tank mixing methods
+membrane: membrane types, flux and fouling are physical treatment topics | osmotic pressure and salt rejection depend on solution chemistry
+dbp: chlorine disinfection and byproduct formation are core chemical treatment topics
+advtreat: carbon adsorption, filtration and membrane steps come from physical treatment | ozone, ultraviolet and advanced oxidation come from chemical treatment
+sewers: partly full sewer flow and self-cleaning speed use open channel hydraulics | lift stations, wet wells and force mains use pump curves and head | sewer design flow starts from projected population and peak flow
+nutrient: nitrification, denitrification and biological phosphorus removal use biological treatment | chemical phosphorus removal uses precipitation and chemical dosing
+los: highway level of service uses traffic flow, density and capacity relationships
+studies: traffic studies use flow, speed and headway concepts to plan counts | average and 85th-percentile speeds need sampling and percentile statistics
+demand: travel demand forecasting extends transportation planning and trip generation principles
+roadsafety: crash rates need traffic counts and exposure data from traffic studies | driver perception and attention explain what drivers see and miss
+intcap: intersection capacity uses level of service, flow rate and delay analysis
+signaltime: timing plans use detector layout, left-turn treatment and signal hardware from signal design | yellow and all-red clearance times use design speed and reaction distance
+signaldesign: signal warrants and hardware layout use intersection capacity, delay and level of service | warrant checks need traffic volumes, speeds and counting data from studies
+crosssec: road cross-section dimensions and cross slope follow road geometry and design speed
+roadside: clear zones and barrier needs depend on design speed and road curves
+walkbike: accessible paths, sidewalks and bike lanes use street cross-section dimensions | traffic calming and cycling comfort depend on traffic speed and flow
+superelev: superelevation rate and minimum radius use horizontal curve and friction theory
+curves: spiral transitions and curve widening build on superelevation and basic curve design
+intdesign: sight triangles and crossing angles use sight distance and road geometry | comparing roundabouts with signals uses intersection capacity and level of service
+interchange: interchange weaving, merging and lane balance use freeway level of service analysis | ramp design uses horizontal curves, vertical curves and design speed
+signs: warning sign placement uses stopping sight distance and reaction distance | legibility and sign clutter depend on visual perception and attention
+workzone: work zone signs, markings and tapers follow temporary traffic control rules | temporary walking routes must meet accessible path width and slope rules
+subgrade: subgrade strength, sampling and soil treatment use geotechnical engineering methods
+rehab: pavement condition, distress and repair choices use pavement design knowledge | life-cycle comparison of repair plans uses engineering economics methods
+sitesafety: site safety rules, protective equipment and accident causes build on public safety
+sitelayout: staking, control points and as-built surveys use surveying calculations | building layout and stake readings start from dimensions on engineering drawings
+equipment: equipment production rates and hourly costs use construction estimating methods | rent, lease or buy choices use replacement and option comparison economics
+earned: earned value variances and forecasts use project management cost controls
+linear: linear schedules use critical path, float and activity sequencing concepts
+resources: resource leveling and crashing use critical path, float and task duration | time-cost trade-offs compare direct and indirect costs over time
+mattest: steel, aggregate, asphalt and wood tests use material structure and properties | slump, air and concrete strength tests use concrete material knowledge | test variation and failed test decisions need sampling and variation statistics
+qaqc: quality checks act on concrete, steel and soil test results and failures | material control charts and trends use control limits and out-of-control signals | quality assurance, inspection checklists and acceptance decisions use quality engineering
+weldbolt: bolt preload, slip-critical joints and weld types come from joining methods
+placement: fresh concrete placing, curing and early strength use concrete material behavior
+formwork: form removal and pour rate depend on concrete early strength and placement sequence | form studs, wales and ties need beam bending, deflection and column checks | formwork loads combine live, machine and wind loads using load types and combinations
+falsework: falsework and shoring support formwork loads and fresh concrete pressure | scaffold rules and worker lifts need public safety codes and protective equipment
+cranes: crane stability, outrigger loads and sling forces use equilibrium and force resolution
+erection: temporary cable forces and frame stability use statics and equilibrium | erection sequence and temporary load cases use load paths and loads
+siteplan: desk study and site visit use geologic maps, rocks and site hazards | ground model and expected layers need soil formation and classification
+drilling: rock coring and boring logs depend on rock types, weathering and rock structure | disturbed and undisturbed samples need soil structure and classification basics
+insitu: in situ tests interpret soil strength, drainage and sensitivity
+rock: rock core recovery and rock quality designation need rock coring methods | intact rock strength and joint condition use material strength and hardness concepts
+corrosive: aggressive soil, sulfate attack and buried steel protection use corrosion science | soil moisture, clay and three phases affect resistivity and thermal conductivity
+problem: expansive, collapsible, peat and sensitive soils need soil type and classification | karst and frost related ground behaviour need rock and weathering basics
+compaction: compaction curves and optimum water content use soil phases and clay behavior
+seepage: uplift, critical gradient and piping use effective stress and flowing water | seepage quantity and dewatering use Darcy's law, flow nets and hydraulic head
+instrument: inclinometers, settlement plates and piezometers use transducers and data acquisition
+quakesite: seismic waves and site conditions build on earthquake and fault geology | ground and building period, damping and resonance need vibration theory
+liquefaction: pseudostatic slope analysis and seismic slope movement use slope stability methods | cyclic resistance and settlement estimates use SPT and CPT field test data
+improve: ground improvement methods use geotechnical compaction, consolidation and stabilization knowledge
+geosyn: reinforced wall and slope stability use earth pressure and slope stability | geotextile, geogrid and geomembrane behavior depends on polymer properties
+dams: rapid drawdown and steady seepage stability checks use slope stability methods | embankment settlement and stress spread use consolidation and settlement analysis | seepage control, internal erosion and filters use seepage and piping principles
+rockslopes: planar and wedge failures depend on discontinuities, joint condition and rock strength | sliding block safety and slope drainage use slope stability and stabilization methods
+excsupport: cantilever and braced wall earth pressures use lateral earth pressure theories | wet sand, bottom failure and dewatering need seepage and uplift control
+anchors: nailed wall stability and anchor forces use slope stability and earth pressure
+underpin: existing footings, load transfer and settlement limits use foundation design | ground movement near a dig and nearby support use excavation support behavior
+utilities: trench backfill, soil load and settlement use geotechnical engineering principles
+deepfound: pile bearing capacity, settlement and structural capacity use foundation design | pile capacity from field tests uses SPT and CPT test results and correlations
+pileinstall: driven piles, drilled shafts and micropile installation follow deep foundation types
+piletest: pile load tests and integrity tests measure capacity, side resistance and defects
+windseis: wind pressure, earthquake force and load combinations use structural loads | structural response, damping, period and drift use vibration theory
+combos: load factors, load combinations and live load placement use structural loads
+moving: worst truck position, influence lines and load sharing use structural analysis | repeated truck loads and bridge details need fatigue and S-N concepts
+prestress: prestressed beams use concrete flexural strength, stress limits and deflection behavior
+timber: wood grain, moisture and engineered wood properties come from materials science | evidence cites beam deflection from deflection and topic title, not buckling items
+masonry: masonry units, mortar and grout properties depend on ceramic and binder materials | reinforced masonry walls, lintels and shear walls use reinforced concrete design principles
+composite: composite beams use steel beam design, shear studs and connection behavior | composite slabs and columns use reinforced concrete strength and slab behavior
+concanchor: anchor breakout, pullout and reinforcement checks use reinforced concrete design
+lateral: lateral load paths and ductile systems respond to wind and earthquake forces | diaphragm, shear wall and braced frame forces use structural analysis
+collapse: alternate path analysis, column removal and tie forces use structural analysis
+inspections: special inspection, hold points and failed work use quality engineering controls | shop drawings and submittals are checked against design dimensions and views

@@ -1,15 +1,15 @@
 # Why each topic is where it is
 
-This covers all 999 topics and all 1670 links: 253 topics and 398 links in the main tree, and 746 topics and 1272 links in the specializations.
+This covers all 999 topics and all 1592 links: 253 topics and 376 links in the main tree, and 746 topics and 1216 links in the specializations.
 
 ## How to read a position
 
 This is about the main tree. The specializations are explained in their own section at the end.
 
 - **Direction** shows the major. Each major has its own wedge, and majors that share many topics are neighbors.
-- **Distance from the center (the ring)** shows learning order. A topic is always on a ring outside everything it needs. Ring 1 is the innermost and ring 15 the outermost.
+- **Distance from the center (the ring)** shows learning order. A topic is always on a ring outside everything it needs. Ring 1 is the innermost and ring 13 the outermost.
 - **The exact spot has no meaning.** A program chose it to shorten links and keep names apart. Two topics being close together does not mean they are related; only a line does.
-- **An outer ring does not mean harder.** 84 topics sit further out than they had to, to make room or shorten links.
+- **An outer ring does not mean harder.** 103 topics sit further out than they had to, to make room or shorten links.
 - **Gray topics** are shared by several majors. They start in the center, but later ones reach into the wedges.
 
 ## How to read a link
@@ -22,10 +22,7 @@ The links and reasons are Claude's own judgment, not copied from the exam lists,
 
 Check these first. They are the ones easiest to argue against:
 
-- **Units and Measurement → Water Cycle:** it is a balance of volumes, needing only consistent units.
-- **PID Control → HVAC Controls** (HVAC and Refrigeration): most room and coil loops use PI or PID control.
-- **Mechanics of Materials → Finite Element Analysis** (Machine Design and Materials): beam elements use deflection and strain energy.
-- **Control Valve Selection and Installation → Self-Acting Regulators** (Control Systems): a regulator is a valve and a controller in one, so valve types come first.
+
 
 ## Shared foundation
 
@@ -35,924 +32,902 @@ Check these first. They are the ones easiest to argue against:
 
 **Atoms and Bonding**, ring 1. Starting point, needs nothing first.
 
+**Codes of Ethics**, ring 1. Starting point, needs nothing first.
+
 **Public Safety**, ring 1. Starting point, needs nothing first.
 
-**Contracts and Intellectual Property**, ring 1. Starting point, needs nothing first.
-
 **Vectors**, ring 2. Must be outside Algebra and Trigonometry (ring 1).
-- After **Algebra and Trigonometry**: splitting a vector into parts uses sine and cosine.
+- After **Algebra and Trigonometry**: splitting vectors into components and finding angles uses trigonometry and sine and cosine laws.
 
 **Calculus** (core), ring 2. Must be outside Algebra and Trigonometry (ring 1).
-- After **Algebra and Trigonometry**: derivatives and integrals are worked out by rearranging algebra.
+- After **Algebra and Trigonometry**: differentiating and integrating powers, logs and sines uses algebra rules and trigonometric identities.
 
 **Discrete Mathematics**, ring 2. Starting point, needs nothing first. Ring 1 was allowed; the layout moved it out to make room or shorten links.
 
 **Probability**, ring 2. Must be outside Algebra and Trigonometry (ring 1).
-- After **Algebra and Trigonometry**: chances are combined with fractions and formulas.
+- After **Algebra and Trigonometry**: algebra has no combinations; counting sits in discrete and probability's own permutation item.
 
 **Chemical Reactions**, ring 2. Must be outside Atoms and Bonding (ring 1).
-- After **Atoms and Bonding**: a reaction rearranges atoms and bonds.
-- After **Algebra and Trigonometry**: balancing is solving for unknown amounts.
+- After **Atoms and Bonding**: formulas, element symbols and molar masses come from atoms and chemical names.
+- After **Algebra and Trigonometry**: balancing equations and finding limiting reactants uses algebra to solve for unknown amounts.
+- After **Units and Measurement**: stoichiometry, molar mass and yield calculations use unit conversion and dimensional analysis.
 
 **Basic Biology**, ring 2. Starting point, needs nothing first. Ring 1 was allowed; the layout moved it out to make room or shorten links.
-
-**Material Properties**, ring 2. Must be outside Units and Measurement (ring 1).
-- After **Units and Measurement**: strength and stiffness are measured quantities.
 
 **Programming Basics**, ring 2. Starting point, needs nothing first. Ring 1 was allowed; the layout moved it out to make room or shorten links.
 
 **Types of Cost**, ring 2. Starting point, needs nothing first. Ring 1 was allowed; the layout moved it out to make room or shorten links.
 
-**Codes of Ethics**, ring 2. Starting point, needs nothing first. Ring 1 was allowed; the layout moved it out to make room or shorten links.
+**Contracts and Intellectual Property**, ring 2. Starting point, needs nothing first. Ring 1 was allowed; the layout moved it out to make room or shorten links.
+
+**Professional Practice** (core), ring 2. Must be outside Codes of Ethics (ring 1).
+- After **Codes of Ethics**: engineer's public duty, conflicts of interest and professional rights come from codes of ethics.
+- After **Public Safety**: regulations, risk, codes and standards shape safe and responsible engineering practice.
 
 **Communication and Teamwork**, ring 2. Starting point, needs nothing first. Ring 1 was allowed; the layout moved it out to make room or shorten links.
 
-**Multivariable Calculus**, ring 3. Must be outside Calculus (ring 2).
-- After **Calculus**: it repeats derivatives and integrals for several variables.
-- After **Vectors**: positions and slopes in 3D are written as vectors.
+**Engineering Drawing**, ring 2. Starting point, needs nothing first. Ring 1 was allowed; the layout moved it out to make room or shorten links.
+
+**Linear Algebra** (core), ring 3. Must be outside Vectors (ring 2).
+- After **Vectors**: orthogonality, bases and linear transformations use vector components, dot products and unit vectors.
 
 **Differential Equations** (core), ring 3. Must be outside Calculus (ring 2).
-- After **Calculus**: the equations are built from derivatives and solved by integrating.
+- After **Calculus**: solving differential equations uses derivatives, antiderivatives, integration methods and series.
 
 **Complex Numbers**, ring 3. Must be outside Algebra and Trigonometry (ring 1). Ring 2 was allowed; the layout moved it out to make room or shorten links.
-- After **Algebra and Trigonometry**: they come from solving equations and are drawn with angles.
+- After **Algebra and Trigonometry**: quadratic formulas, powers, roots and polar angles come from algebra and trigonometry.
 
 **Statistics** (core), ring 3. Must be outside Probability (ring 2).
-- After **Probability**: distributions describe how likely results are.
-- After **Calculus**: areas under a distribution curve are integrals.
+- After **Probability**: distributions, expected values and variance of samples come from probability rules.
 
 **Kinematics**, ring 3. Must be outside Vectors (ring 2).
-- After **Units and Measurement**: distance, time and speed need consistent units.
-- After **Vectors**: velocity has a direction.
-- After **Calculus**: velocity and acceleration are derivatives.
+- After **Vectors**: displacement, velocity, relative motion and projectile paths use vector components and addition.
+- After **Calculus**: finding velocity and position from acceleration graphs uses derivatives and integrals.
 
-**Temperature and Gases**, ring 3. Must be outside Chemical Reactions (ring 2).
-- After **Units and Measurement**: temperature must be absolute and units must match.
-- After **Chemical Reactions**: amounts of gas are counted in moles and turned into mass.
+**Waves and Quantum Basics**, ring 3. Must be outside Calculus (ring 2).
+- After **Calculus**: wave functions, the Schrödinger equation and particle energy levels use derivatives and integrals.
+
+**Temperature and Gases**, ring 3. Must be outside Algebra and Trigonometry (ring 1). Ring 2 was allowed; the layout moved it out to make room or shorten links.
+- After **Algebra and Trigonometry**: the ideal gas law and kinetic theory formulas are rearranged to solve for pressure, volume or temperature.
+- After **Units and Measurement**: temperature scales, pressure units and gas constants need unit conversion and consistent units.
 
 **General Chemistry** (core), ring 3. Must be outside Chemical Reactions (ring 2).
-- After **Chemical Reactions**: acids, equilibrium and batteries are all kinds of reactions.
+- After **Chemical Reactions**: moles, molar mass, balanced equations and reaction types are needed for solutions and equilibrium.
 
-**Materials Science** (core), ring 3. Must be outside Material Properties (ring 2).
-- After **Material Properties**: it explains the properties already measured.
-- After **Atoms and Bonding**: bonds and atoms explain the structure of a material.
+**Material Properties**, ring 3. Must be outside Units and Measurement (ring 1). Ring 2 was allowed; the layout moved it out to make room or shorten links.
+- After **Units and Measurement**: density, stress, strength and conductivity values need consistent units and significant figures.
 
 **Time Value of Money**, ring 3. Must be outside Algebra and Trigonometry (ring 1). Ring 2 was allowed; the layout moved it out to make room or shorten links.
-- After **Algebra and Trigonometry**: interest formulas are rearranged exponentials.
+- After **Algebra and Trigonometry**: compound interest, annuities and present worth use exponential functions, logarithms and equation solving.
 
-**Engineering Design**, ring 3. Must be outside Communication and Teamwork (ring 2).
-- After **Communication and Teamwork**: designs are made in teams and must be explained to others.
-- After **Public Safety**: codes and standards limit what a design may be.
+**Engineering Design**, ring 3. Must be outside Professional Practice (ring 2).
+- After **Professional Practice**: sustainability, life-cycle analysis and professional responsibility motivate design objectives and production choices.
 
-**Engineering Drawing**, ring 3. Must be outside Units and Measurement (ring 1). Ring 2 was allowed; the layout moved it out to make room or shorten links.
-- After **Units and Measurement**: every dimension on a drawing needs a unit and precision.
+**Multivariable Calculus**, ring 4. Must be outside Calculus (ring 2). Ring 3 was allowed; the layout moved it out to make room or shorten links. Shared topic, drawn on the Mechanical side.
+- After **Calculus**: partial derivatives, multiple integrals and gradient optimization extend single-variable derivatives and integrals.
+- After **Vectors**: gradient, curl, divergence and surface integrals use vector components, dot products and cross products.
 
-**Linear Algebra** (core), ring 4. Must be outside Vectors (ring 2). Ring 3 was allowed; the layout moved it out to make room or shorten links. Shared topic, drawn on the Electrical and Computer side.
-- After **Vectors**: matrices extend the idea of a vector to many numbers at once.
+**Numerical Methods**, ring 4. Must be outside Differential Equations (ring 3). Shared topic, drawn on the Electrical and Computer side.
+- After **Differential Equations**: step-by-step differential equation solutions use initial conditions and boundary value setups from differential equations.
+- After **Programming Basics**: numerical goals need short scripts that compute, store results and print answers using variables and expressions.
 
 **Regression**, ring 4. Must be outside Statistics (ring 3). Shared topic, drawn on the Chemical side.
-- After **Statistics**: judging a fit relies on averages, spread and error.
+- After **Statistics**: least-squares slopes, correlation and residuals use sums, means and standard deviations of data.
 
-**Measurement Uncertainty**, ring 4. Must be outside Statistics (ring 3). Shared topic, drawn on the Mechanical side.
-- After **Statistics**: random error is described with averages and spread.
-- After **Units and Measurement**: precision depends on units and significant figures.
+**Measurement Uncertainty**, ring 4. Must be outside Statistics (ring 3). Shared topic, drawn on the Chemical side.
+- After **Statistics**: combining repeated readings uses standard deviation and confidence ranges from statistics.
+- After **Units and Measurement**: reporting a result and its precision uses significant figures and unit rules.
 
 **Newton's Laws**, ring 4. Must be outside Kinematics (ring 3). Shared topic, drawn on the Mechanical side.
-- After **Kinematics**: you must be able to describe motion before explaining what changes it.
+- After **Kinematics**: acceleration, circular motion and velocity changes from kinematics are used to apply Newton's second law.
 
-**Corrosion**, ring 4. Must be outside Materials Science (ring 3). Shared topic, drawn on the Environmental side.
-- After **Materials Science**: it is a chemical attack that depends on the metal's structure.
-- After **General Chemistry**: rusting is oxidation, and it works like a galvanic cell.
+**Electricity and Magnetism** (core), ring 4. Must be outside Calculus (ring 2). Ring 3 was allowed; the layout moved it out to make room or shorten links. Shared topic, drawn on the Mechanical side.
+- After **Calculus**: integrals and derivatives evaluate Gauss's, Faraday's and capacitance relations.
+- After **Vectors**: electric fields, Coulomb forces and magnetic forces on wires use vector components and cross products.
 
-**Engineering Economics** (core), ring 4. Must be outside Time Value of Money (ring 3). Shared topic, drawn on the Industrial and Systems side.
-- After **Time Value of Money**: costs at different dates must be converted to compare them.
-- After **Types of Cost**: you must know which costs matter.
+**Materials Science** (core), ring 4. Must be outside Material Properties (ring 3). Shared topic, drawn on the Mechanical side.
+- After **Atoms and Bonding**: crystal structure, bonding and atomic arrangement explain grains, defects and material families.
+- After **Material Properties**: stiffness, strength, ductility and conductivity are compared when selecting and strengthening materials.
 
-**Professional Practice** (core), ring 4. Must be outside Codes of Ethics (ring 2). Ring 3 was allowed; the layout moved it out to make room or shorten links. Shared topic, drawn on the Civil side.
-- After **Codes of Ethics**: professional duties start from the codes.
+**Work and Energy**, ring 5. Must be outside Newton's Laws (ring 4). Shared topic, drawn on the Civil side.
+- After **Newton's Laws**: work and the work-energy theorem use force, friction and gravity from Newton's laws.
 
-**Numerical Methods**, ring 5. Must be outside Linear Algebra (ring 4). Shared topic, drawn on the Electrical and Computer side.
-- After **Differential Equations**: many methods step through a differential equation.
-- After **Linear Algebra**: large problems become systems of matrix equations.
-- After **Functions and Control Flow**: the methods are loops run on a computer.
+**Fluid Properties**, ring 5. Must be outside Newton's Laws (ring 4). Shared topic, drawn on the Mechanical side.
+- After **Newton's Laws**: viscosity and shear stress describe drag forces between fluid layers using force and motion.
+- After **Units and Measurement**: density, specific weight, viscosity and vapor pressure need consistent units and conversions.
 
-**Work and Energy**, ring 5. Must be outside Newton's Laws (ring 4). Shared topic, drawn on the Mechanical side.
-- After **Newton's Laws**: work is force acting over a distance.
+**Corrosion**, ring 6. Must be outside General Chemistry (ring 3). Ring 4 was allowed; the layout moved it out to make room or shorten links. Shared topic, drawn on the Environmental side.
+- After **General Chemistry**: oxidation, reduction, galvanic cells and pH explain corrosion cells, anodes and Pourbaix diagrams.
+- After **Material Properties**: material properties and chemical properties explain how metals degrade and which coatings work.
 
-**Fluid Properties**, ring 5. Must be outside Newton's Laws (ring 4). Shared topic, drawn on the Civil side.
-- After **Newton's Laws**: weight, pressure and viscosity are all described with forces.
+**Fluid Statics**, ring 6. Must be outside Fluid Properties (ring 5). Shared topic, drawn on the Civil side.
+- After **Fluid Properties**: vapor pressure plays no role in fluidstatics items such as pressure-depth, manometers or buoyancy.
 
-**Hypothesis Testing**, ring 6. Must be outside Statistics (ring 3). Ring 4 was allowed; the layout moved it out to make room or shorten links. Shared topic, drawn on the Chemical side.
-- After **Statistics**: the test compares a result with a statistical distribution.
+**Laws of Thermodynamics**, ring 6. Must be outside Work and Energy (ring 5). Shared topic, drawn on the Civil side.
+- After **Work and Energy**: internal energy, heat, boundary work and the first law use work and conservation of energy.
+- After **Temperature and Gases**: temperature, heat capacity, phase changes and gas pressure give the working fluid for heat engines.
 
-**Electricity and Magnetism** (core), ring 6. Must be outside Work and Energy (ring 5). Shared topic, drawn on the Electrical and Computer side.
-- After **Work and Energy**: voltage is energy per unit of charge, and charges exert forces.
+**Engineering Economics** (core), ring 6. Must be outside Time Value of Money (ring 3). Ring 4 was allowed; the layout moved it out to make room or shorten links. Shared topic, drawn on the Chemical side.
+- After **Time Value of Money**: present worth, annual worth, rate of return and payback use time value of money formulas.
+- After **Types of Cost**: break-even, replacement, life-cycle cost and incremental analysis compare fixed, variable and sunk costs.
 
-**Laws of Thermodynamics**, ring 6. Must be outside Work and Energy (ring 5). Shared topic, drawn on the Mechanical side.
-- After **Temperature and Gases**: gases are the standard working substance.
-- After **Work and Energy**: the first law is conservation of energy.
+**Hypothesis Testing**, ring 7. Must be outside Statistics (ring 3). Ring 4 was allowed; the layout moved it out to make room or shorten links. Shared topic, drawn on the Chemical side.
+- After **Statistics**: compares sample means using standard deviation, t distribution and chi-square distribution.
 
-**Fluid Statics**, ring 7. Must be outside Centroids and Moments of Inertia (ring 6). Shared topic, drawn on the Civil side.
-- After **Fluid Properties**: pressure depends on density.
-- After **Centroids and Moments of Inertia**: the water force on a wall is found with the center and inertia of its area.
+**Bernoulli's Equation**, ring 7. Must be outside Fluid Statics (ring 6). Shared topic, drawn on the Civil side.
+- After **Fluid Statics**: pressure, elevation and pressure head in flowing fluid build on hydrostatic pressure and manometers.
+- After **Work and Energy**: the equation is conservation of energy per unit volume using kinetic and potential energy.
 
-**Thermodynamics** (core), ring 7. Must be outside Laws of Thermodynamics (ring 6). Shared topic, drawn on the Mechanical side.
-- After **Laws of Thermodynamics**: every machine or process is analyzed with these laws.
+**Thermodynamics** (core), ring 7. Must be outside Laws of Thermodynamics (ring 6). Shared topic, drawn on the Civil side.
+- After **Laws of Thermodynamics**: enthalpy, entropy changes, isentropic efficiency and steady-flow devices apply the first and second laws.
 
-**Waves and Quantum Basics**, ring 8. Must be outside Electricity and Magnetism (ring 6). Ring 7 was allowed; the layout moved it out to make room or shorten links. Shared topic, drawn on the Electrical and Computer side.
-- After **Electricity and Magnetism**: light is an electric and magnetic wave, and electrons are held by electric force.
+**Fluid Mechanics** (core), ring 8. Must be outside Bernoulli's Equation (ring 7). Shared topic, drawn on the Civil side.
+- After **Bernoulli's Equation**: streamlines, continuity and the energy equation extend Bernoulli's equation to real flow with losses.
 
-**Bernoulli's Equation**, ring 8. Must be outside Fluid Statics (ring 7). Shared topic, drawn on the Civil side.
-- After **Work and Energy**: the equation is conservation of energy.
-- After **Fluid Statics**: pressure and height already trade places in a still fluid.
+**Pipe Flow**, ring 9. Must be outside Fluid Mechanics (ring 8). Shared topic, drawn on the Civil side.
+- After **Fluid Mechanics**: laminar and turbulent flow, the energy equation and Reynolds number explain friction losses in pipes.
 
-**Fluid Mechanics** (core), ring 9. Must be outside Bernoulli's Equation (ring 8). Shared topic, drawn on the Civil side.
-- After **Bernoulli's Equation**: moving flow is analyzed with this energy balance.
-- After **Multivariable Calculus**: speed and pressure change in space, so slopes in several directions are used.
-- After **Impulse and Momentum**: the force of a jet comes from its change in momentum.
-
-**Pipe Flow**, ring 11. Must be outside Fluid Mechanics (ring 9). Ring 10 was allowed; the layout moved it out to make room or shorten links. Shared topic, drawn on the Environmental side.
-- After **Fluid Mechanics**: friction loss depends on smooth or turbulent flow.
-
-**Pumps**, ring 12. Must be outside Pipe Flow (ring 11). Shared topic, drawn on the Environmental side.
-- After **Pipe Flow**: a pump must overcome the losses in the pipes.
+**Pumps**, ring 10. Must be outside Pipe Flow (ring 9). Shared topic, drawn on the Civil side.
+- After **Pipe Flow**: system curves, friction losses, minor losses and flow meters come from pipe flow analysis.
 
 
 ## Software
 
-**Functions and Control Flow**, ring 4. Ring 4 is the first ring for major topics.
-- After **Programming Basics**: decisions and loops act on basic variables and instructions.
-
 **Version Control**, ring 4. Starting point, needs nothing first.
 
-**Development Processes**, ring 4. Starting point, needs nothing first.
+**Requirements**, ring 4. Starting point, needs nothing first.
+
+**Software Modeling**, ring 4. Starting point, needs nothing first.
+
+**Functions and Control Flow**, ring 5. Ring 4 is the first ring for major topics. Ring 4 was allowed; the layout moved it out to make room or shorten links.
+- After **Programming Basics**: conditions, loops and functions build on variables and expressions.
 
 **Computer Networks** (core), ring 5. Starting point, needs nothing first. Ring 4 was allowed; the layout moved it out to make room or shorten links.
 
-**Requirements**, ring 5. Starting point, needs nothing first. Ring 4 was allowed; the layout moved it out to make room or shorten links.
-
 **Usability**, ring 5. Starting point, needs nothing first. Ring 4 was allowed; the layout moved it out to make room or shorten links.
 
-**Machine Learning**, ring 5. Must be outside Regression (ring 4).
-- After **Regression**: fitting a line is the simplest learning model.
-- After **Linear Algebra**: data and models are stored as matrices.
-- After **Multivariable Calculus**: training follows slopes in many variables.
-- After **Functions and Control Flow**: training repeats the same steps in a loop.
+**Development Processes**, ring 5. Starting point, needs nothing first. Ring 4 was allowed; the layout moved it out to make room or shorten links.
 
-**Data Structures**, ring 6. Must be outside Functions and Control Flow (ring 4). Ring 5 was allowed; the layout moved it out to make room or shorten links.
-- After **Functions and Control Flow**: structures are built and searched with loops and functions.
-- After **Discrete Mathematics**: trees and sets are discrete mathematics.
+**Data Structures**, ring 6. Must be outside Functions and Control Flow (ring 5).
+- After **Functions and Control Flow**: implementing linked lists, trees and recursion uses loops and functions.
 
-**Programming Languages**, ring 6. Must be outside Functions and Control Flow (ring 4). Ring 5 was allowed; the layout moved it out to make room or shorten links.
-- After **Functions and Control Flow**: languages are compared by how they write functions, decisions and loops.
+**Programming Languages**, ring 6. Must be outside Functions and Control Flow (ring 5).
+- After **Functions and Control Flow**: functions, scope and recursion explain functional and event-driven languages.
 
-**Algorithm Efficiency**, ring 6. Must be outside Functions and Control Flow (ring 4). Ring 5 was allowed; the layout moved it out to make room or shorten links.
-- After **Functions and Control Flow**: you count how often loops run.
-- After **Discrete Mathematics**: growth is expressed by counting.
-
-**Design Principles and Patterns**, ring 6. Must be outside Functions and Control Flow (ring 4). Ring 5 was allowed; the layout moved it out to make room or shorten links.
-- After **Functions and Control Flow**: patterns organize functions and decisions.
+**Algorithm Efficiency**, ring 6. Must be outside Functions and Control Flow (ring 5).
+- After **Functions and Control Flow**: counting operations in loops and functions needs control flow knowledge.
+- After **Algebra and Trigonometry**: growth rates compare exponentials, logarithms and polynomials.
 
 **Algorithms** (core), ring 7. Must be outside Data Structures (ring 6).
-- After **Data Structures**: most algorithms depend on how data is stored.
-- After **Algorithm Efficiency**: you need a way to compare algorithms.
+- After **Data Structures**: sorting, searching and graph algorithms operate on data structures.
+- After **Algorithm Efficiency**: choosing fast methods and verifying their cost uses big-O analysis.
+- After **Discrete Mathematics**: correctness proofs, induction and graph concepts support algorithm design.
 
-**Unit Testing**, ring 7. Must be outside Functions and Control Flow (ring 4). Ring 5 was allowed; the layout moved it out to make room or shorten links.
-- After **Functions and Control Flow**: a unit test checks one function.
+**Design Principles and Patterns**, ring 7. Must be outside Functions and Control Flow (ring 5). Ring 6 was allowed; the layout moved it out to make room or shorten links.
+- After **Functions and Control Flow**: objects and classes organize the functions and data written in code.
 
-**Software Modeling**, ring 7. Must be outside Design Principles and Patterns (ring 6).
-- After **Requirements**: the model describes the system the requirements ask for.
-- After **Design Principles and Patterns**: class diagrams use the object, class and inheritance concepts taught there.
+**Code Quality and Review**, ring 7. Must be outside Functions and Control Flow (ring 5). Ring 6 was allowed; the layout moved it out to make room or shorten links.
+- After **Functions and Control Flow**: reviewing and rewriting code requires reading functions, loops and conditions.
 
-**Theory of Computation**, ring 7. Must be outside Algorithm Efficiency (ring 6).
-- After **Algorithm Efficiency**: it uses running time to group problems.
+**Machine Learning**, ring 7. Must be outside Statistics (ring 3). Ring 4 was allowed; the layout moved it out to make room or shorten links.
+- After **Statistics**: measuring models, sampling data and overfitting use statistics.
+- After **Linear Algebra**: data sets, neural network weights and gradients are vectors and matrices.
+- After **Calculus**: gradient descent and training minimize functions using derivatives.
+
+**Software Construction**, ring 7. Must be outside Functions and Control Flow (ring 5). Ring 6 was allowed; the layout moved it out to make room or shorten links.
+- After **Functions and Control Flow**: debugging and defensive programming work on functions, loops and error handling.
 
 **Network Security**, ring 8. Must be outside Computer Networks (ring 5). Ring 6 was allowed; the layout moved it out to make room or shorten links.
-- After **Computer Networks**: you must know how traffic flows before protecting it.
+- After **Computer Networks**: firewalls, ports and secure connections depend on network protocols.
 
-**Software Testing** (core), ring 8. Must be outside Unit Testing (ring 7).
-- After **Unit Testing**: larger tests build on small automatic checks.
+**Unit Testing**, ring 8. Must be outside Functions and Control Flow (ring 5). Ring 6 was allowed; the layout moved it out to make room or shorten links.
+- After **Functions and Control Flow**: tests call functions and check their return values and error handling.
 
-**Software Design** (core), ring 8. Must be outside Software Modeling (ring 7).
-- After **Software Modeling**: a design is worked out as a model.
+**Software Testing** (core), ring 8. Must be outside Functions and Control Flow (ring 5). Ring 6 was allowed; the layout moved it out to make room or shorten links.
+- After **Functions and Control Flow**: structure-based tests follow code paths, branches and loops.
 
-**Continuous Integration**, ring 8. Must be outside Unit Testing (ring 7).
-- After **Version Control**: each saved change starts the process.
-- After **Unit Testing**: the process runs the tests.
+**Software Design** (core), ring 8. Must be outside Design Principles and Patterns (ring 7).
+- After **Design Principles and Patterns**: design principles, interfaces and patterns shape the system parts.
+- After **Software Modeling**: class, sequence and state models describe the design.
 
-**Artificial Intelligence**, ring 8. Must be outside Algorithms (ring 7).
-- After **Algorithms**: finding a plan is a search through a graph.
-- After **Machine Learning**: modern language and image programs are trained models.
+**Software Maintenance**, ring 8. Must be outside Functions and Control Flow (ring 5). Ring 6 was allowed; the layout moved it out to make room or shorten links.
+- After **Functions and Control Flow**: reading and fixing unfamiliar code requires understanding functions and control flow.
 
 **Databases**, ring 9. Must be outside Data Structures (ring 6). Ring 7 was allowed; the layout moved it out to make room or shorten links.
-- After **Data Structures**: indexes and tables are large data structures.
+- After **Data Structures**: indexes, tables and query structures build on data structures.
 
-**Deployment and Operations**, ring 9. Must be outside Continuous Integration (ring 8).
-- After **Continuous Integration**: releases come out of the automated build.
+**Software Architecture** (core), ring 9. Must be outside Software Design (ring 8).
+- After **Software Design**: architectural styles build on designed parts, interfaces and trade-offs.
+- After **Computer Networks**: client-server, microservices and distributed systems communicate over networks.
 
-**Software Maintenance**, ring 9. Must be outside Software Design (ring 8).
-- After **Software Design**: safe changes require understanding the design.
-- After **Software Testing**: tests show whether a change broke something.
-- After **Version Control**: history shows what changed and why.
+**Continuous Integration**, ring 9. Must be outside Unit Testing (ring 8).
+- After **Version Control**: frequent integration merges small changes from version control branches.
+- After **Unit Testing**: automated tests on every change run unit test suites.
 
-**Software Construction**, ring 9. Must be outside Unit Testing (ring 7). Ring 8 was allowed; the layout moved it out to make room or shorten links.
-- After **Unit Testing**: a failing test shows where to start debugging.
+**Software Security** (core), ring 9. Must be outside Software Design (ring 8).
+- After **Software Design**: secure design and threat modeling are part of software design.
+- After **Network Security**: encryption, authentication and vulnerability concepts come from network security.
 
-**Operating Systems**, ring 10. Must be outside Computer Architecture (ring 9).
-- After **Computer Architecture**: it manages the processor and memory directly.
-- After **Data Structures**: the system keeps its tasks and memory in queues, lists and tables.
+**Theory of Computation**, ring 9. Must be outside Algorithm Efficiency (ring 6). Ring 7 was allowed; the layout moved it out to make room or shorten links.
+- After **Discrete Mathematics**: formal languages, grammars and proofs come from discrete mathematics.
+- After **Algorithm Efficiency**: problems in P and NP and reductions use growth of functions and hard problems.
 
-**Software Architecture** (core), ring 10. Must be outside Databases (ring 9).
-- After **Software Design**: it is design at the scale of whole systems.
-- After **Databases**: storing data is a major choice.
-- After **Computer Networks**: parts communicate over networks.
+**Deployment and Operations**, ring 10. Must be outside Continuous Integration (ring 9).
+- After **Continuous Integration**: deployment pipelines deliver built and tested software to servers.
 
-**Code Quality and Review**, ring 10. Must be outside Software Testing (ring 8). Ring 9 was allowed; the layout moved it out to make room or shorten links.
-- After **Design Principles and Patterns**: reviews judge code against design principles.
-- After **Software Testing**: automatic tests are part of quality.
+**Artificial Intelligence**, ring 10. Must be outside Algorithms (ring 7). Ring 8 was allowed; the layout moved it out to make room or shorten links.
+- After **Algorithms**: search, game playing and planning use graph search algorithms.
+- After **Machine Learning**: language models, computer vision and reinforcement learning build on machine learning.
 
-**Software Security** (core), ring 10. Must be outside Databases (ring 9).
-- After **Software Design**: security has to be designed in.
-- After **Network Security**: many attacks arrive over the network.
-- After **Databases**: injection attacks go through database queries.
+**Operating Systems**, ring 11. Must be outside Computer Architecture (ring 10).
+- After **Computer Architecture**: processes, interrupts, memory and buses run on computer hardware.
+- After **Data Structures**: scheduling queues, page tables and file trees use data structures.
 
-**Concurrency**, ring 11. Must be outside Operating Systems (ring 10).
-- After **Operating Systems**: threads and processes are provided by the operating system.
+**Concurrency**, ring 12. Must be outside Operating Systems (ring 11).
+- After **Operating Systems**: threads, scheduling and shared memory build on operating system processes.
 
 
 ## Electrical and Computer
 
-**Laplace Transforms**, ring 4. Must be outside Differential Equations (ring 3).
-- After **Differential Equations**: its purpose is to solve these equations.
-- After **Complex Numbers**: the transform variable is complex.
+**DC Circuits**, ring 4. Ring 4 is the first ring for major topics.
+- After **Algebra and Trigonometry**: dc entry point needs algebra to rearrange Ohm's law and solve series-parallel equations.
 
-**Fourier Analysis**, ring 5. Must be outside Complex Numbers (ring 3). Ring 4 was allowed; the layout moved it out to make room or shorten links.
-- After **Calculus**: wave amounts are found by integrating.
-- After **Complex Numbers**: waves are written compactly as complex numbers.
+**Laplace Transforms**, ring 4. Must be outside Differential Equations (ring 3).
+- After **Differential Equations**: the Laplace transform solves linear differential equations with initial conditions.
+
+**AC Circuits and Phasors**, ring 5. Must be outside DC Circuits (ring 4).
+- After **DC Circuits**: alternating-current circuits use Ohm's law and Kirchhoff's laws just like DC circuits.
+- After **Complex Numbers**: phasors are complex numbers and impedance adds in rectangular or polar form.
+
+**Semiconductors**, ring 5. Must be outside Electricity and Magnetism (ring 4).
+- After **Atoms and Bonding**: covalent bonding and valence electrons explain crystals and doping.
+- After **Electricity and Magnetism**: drift and diffusion use electric fields moving charged carriers.
+- After **Waves and Quantum Basics**: energy bands and tunneling come from quantum wave behavior.
+
+**Sensors and Instrumentation**, ring 5. Must be outside DC Circuits (ring 4).
+- After **DC Circuits**: bridge circuits and voltage dividers use resistance and Ohm's law.
+- After **Measurement Uncertainty**: accuracy, error sources and calibration follow measurement uncertainty practice.
 
 **Boolean Logic**, ring 5. Starting point, needs nothing first. Ring 4 was allowed; the layout moved it out to make room or shorten links.
 
-**Signals and Systems** (core), ring 6. Must be outside Fourier Analysis (ring 5).
-- After **Fourier Analysis**: it describes a signal by its frequencies.
-- After **Laplace Transforms**: it describes how a system responds.
+**Circuit Analysis** (core), ring 6. Must be outside AC Circuits and Phasors (ring 5).
+- After **AC Circuits and Phasors**: node and mesh analysis with impedances extends Kirchhoff's laws to AC.
+- After **Differential Equations**: capacitor and inductor transients are first-order differential equations.
+
+**Fourier Analysis**, ring 6. Ring 4 is the first ring for major topics. Ring 4 was allowed; the layout moved it out to make room or shorten links.
+- After **Calculus**: finding Fourier coefficients needs integration and tests for series convergence.
 
 **Feedback**, ring 6. Must be outside Laplace Transforms (ring 4). Ring 5 was allowed; the layout moved it out to make room or shorten links.
-- After **Laplace Transforms**: loops are analyzed with transfer functions.
+- After **Laplace Transforms**: block diagrams simplify into transfer functions using Laplace transform algebra.
 
 **State Machines**, ring 6. Must be outside Boolean Logic (ring 5).
-- After **Boolean Logic**: gates decide the next state.
+- After **Boolean Logic**: latches, next-state logic and state encoding use gates and Boolean algebra.
 
-**DC Circuits**, ring 7. Must be outside Electricity and Magnetism (ring 6).
-- After **Electricity and Magnetism**: voltage and current are defined there.
+**Equivalent Circuits**, ring 7. Must be outside DC Circuits (ring 4). Ring 5 was allowed; the layout moved it out to make room or shorten links.
+- After **DC Circuits**: uses Ohm's law and series-parallel reduction of resistive circuits.
 
-**Digital Signal Processing**, ring 7. Must be outside Signals and Systems (ring 6).
-- After **Signals and Systems**: digital filters copy ideas from continuous signals.
-- After **Functions and Control Flow**: a digital filter is a loop over samples.
+**Signals and Systems** (core), ring 7. Must be outside Fourier Analysis (ring 6).
+- After **Fourier Analysis**: frequency response and filtering are described by Fourier components.
+- After **Laplace Transforms**: impulse response, convolution and transfer functions come from transform analysis.
+- After **Circuit Analysis**: resonance and analog filters use RLC circuit behavior.
 
 **Stability**, ring 7. Must be outside Feedback (ring 6).
-- After **Feedback**: feedback is what can make a system unstable.
+- After **Feedback**: the Nyquist criterion tests the stability of a feedback loop.
 
-**Digital Systems** (core), ring 7. Must be outside State Machines (ring 6).
-- After **State Machines**: larger hardware combines logic with memory.
+**Electromagnetic Waves**, ring 7. Must be outside Electricity and Magnetism (ring 4). Ring 5 was allowed; the layout moved it out to make room or shorten links.
+- After **Electricity and Magnetism**: the four Maxwell equations combine electric and magnetic laws from physics.
+- After **Multivariable Calculus**: divergence, curl and surface integrals express Maxwell's equations compactly.
+- After **Waves and Quantum Basics**: wave equation solutions describe traveling plane waves.
 
-**Equivalent Circuits**, ring 8. Must be outside DC Circuits (ring 7).
-- After **DC Circuits**: the equivalent is found with Ohm's and Kirchhoff's laws.
+**Diodes and Transistors**, ring 8. Must be outside Semiconductors (ring 5). Ring 6 was allowed; the layout moved it out to make room or shorten links.
+- After **Semiconductors**: diodes and transistors rely on PN junctions and doped regions.
+- After **DC Circuits**: biasing, load lines and switches use basic DC circuit analysis.
 
-**AC Circuits and Phasors**, ring 8. Must be outside DC Circuits (ring 7).
-- After **DC Circuits**: AC circuits obey the same circuit laws.
-- After **Complex Numbers**: a phasor is a complex number.
+**Control Systems** (core), ring 8. Must be outside Stability (ring 7).
+- After **Stability**: margins, root locus and stability limits use stability tests.
 
-**Electromagnetic Waves**, ring 8. Must be outside Electricity and Magnetism (ring 6). Ring 7 was allowed; the layout moved it out to make room or shorten links.
-- After **Electricity and Magnetism**: waves come from linked electric and magnetic fields.
-- After **Multivariable Calculus**: the field equations use derivatives in space.
+**Three-Phase Power**, ring 8. Must be outside Circuit Analysis (ring 6). Ring 7 was allowed; the layout moved it out to make room or shorten links.
+- After **Circuit Analysis**: real, reactive and apparent power relationships come from AC power analysis.
 
-**Communications** (core), ring 8. Must be outside Signals and Systems (ring 6). Ring 7 was allowed; the layout moved it out to make room or shorten links.
-- After **Signals and Systems**: modulation shifts a signal's frequency.
-- After **Statistics**: noise is described with the normal distribution.
+**Transmission Lines**, ring 8. Must be outside Electromagnetic Waves (ring 7).
+- After **Electromagnetic Waves**: wavelength, propagation speed and plane waves decide when a wire is a line.
+- After **AC Circuits and Phasors**: characteristic impedance, reflection and matching use impedance concepts.
 
-**Programmable Logic**, ring 8. Must be outside Digital Systems (ring 7).
-- After **Digital Systems**: you load a digital design onto the chip.
-- After **Programming Basics**: the design is written as code.
+**Power Electronics**, ring 9. Must be outside Diodes and Transistors (ring 8).
+- After **Diodes and Transistors**: switching devices and transistor switches are the building blocks of converters.
+- After **Circuit Analysis**: converters, rectifiers and inverters use AC and DC circuit analysis.
 
-**Circuit Analysis** (core), ring 9. Must be outside Equivalent Circuits (ring 8).
-- After **Equivalent Circuits**: simplifying a circuit is a main tool.
-- After **AC Circuits and Phasors**: AC analysis is half of the subject.
-- After **Differential Equations**: capacitors and inductors make the circuit follow a differential equation.
+**PID Control**, ring 9. Must be outside Control Systems (ring 8).
+- After **Control Systems**: tuning and response measures come from control system analysis.
 
-**Control Systems** (core), ring 9. Must be outside Stability (ring 7). Ring 8 was allowed; the layout moved it out to make room or shorten links.
-- After **Stability**: a controller is useless if the system is unstable.
-- After **Linear Algebra**: state-space models describe a system with matrices.
+**Transformers**, ring 9. Must be outside Three-Phase Power (ring 8).
+- After **Electricity and Magnetism**: mutual inductance, magnetic flux and Faraday's law explain the transformer.
+- After **Three-Phase Power**: three-phase transformers connect windings in delta or wye.
 
-**Computer Architecture** (core), ring 9. Must be outside Digital Systems (ring 7). Ring 8 was allowed; the layout moved it out to make room or shorten links.
-- After **Digital Systems**: a processor is a large digital system.
-- After **Functions and Control Flow**: loops and decisions are what branch instructions carry out.
+**Motors and Generators**, ring 9. Must be outside Three-Phase Power (ring 8).
+- After **Electricity and Magnetism**: force on a conductor and back EMF come from electromagnetism.
+- After **Three-Phase Power**: rotating magnetic fields and induction motors need three-phase concepts.
 
-**Semiconductors**, ring 10. Must be outside Waves and Quantum Basics (ring 8). Ring 9 was allowed; the layout moved it out to make room or shorten links.
-- After **Atoms and Bonding**: electrons shared in bonds are what doping changes.
-- After **Waves and Quantum Basics**: energy bands come from how electrons behave as waves.
+**Digital Systems** (core), ring 9. Must be outside State Machines (ring 6). Ring 7 was allowed; the layout moved it out to make room or shorten links.
+- After **State Machines**: sequential logic, flip-flops and timing come from state machines.
 
-**PID Control**, ring 10. Must be outside Control Systems (ring 9).
-- After **Control Systems**: it is a specific type of controller.
-- After **Functions and Control Flow**: a digital controller repeats its calculation in a loop.
+**Amplifiers**, ring 10. Must be outside Diodes and Transistors (ring 8). Ring 9 was allowed; the layout moved it out to make room or shorten links.
+- After **Diodes and Transistors**: the common-emitter amplifier and differential stages use transistors.
+- After **Circuit Analysis**: capacitor and resistor circuits, frequency response and impedance shape amplifier behavior.
 
-**Sensors and Instrumentation**, ring 10. Must be outside Circuit Analysis (ring 9).
-- After **Circuit Analysis**: most sensors output a small electrical signal.
-- After **Measurement Uncertainty**: every reading has a margin of error.
+**Digital Signal Processing**, ring 10. Must be outside Signals and Systems (ring 7). Ring 8 was allowed; the layout moved it out to make room or shorten links.
+- After **Signals and Systems**: sampling, discrete-time systems and frequency response build on signal analysis.
 
-**Transmission Lines**, ring 10. Must be outside Circuit Analysis (ring 9).
-- After **Electromagnetic Waves**: signals on a line behave as waves.
-- After **Circuit Analysis**: the line is modeled as many small circuits.
+**Power Systems** (core), ring 10. Must be outside Transformers (ring 9).
+- After **Transformers**: per-unit bases are taught in power itself, not among transformers items.
+- After **Equivalent Circuits**: fault currents are often found from a network Thevenin equivalent.
 
-**Diodes and Transistors**, ring 11. Must be outside Semiconductors (ring 10).
-- After **Semiconductors**: they are made from semiconductor junctions.
-- After **Circuit Analysis**: they only do something useful inside a circuit.
+**Programmable Logic**, ring 10. Must be outside Digital Systems (ring 9).
+- After **Digital Systems**: programmable logic implements combinational and sequential digital circuits.
 
-**Embedded Systems**, ring 11. Must be outside Sensors and Instrumentation (ring 10).
-- After **Computer Architecture**: you work close to the processor.
-- After **Sensors and Instrumentation**: the device reads the world through sensors.
+**Computer Architecture** (core), ring 10. Must be outside Digital Systems (ring 9).
+- After **Digital Systems**: processor datapaths, registers and memory are built from digital circuits.
 
-**Amplifiers**, ring 12. Must be outside Diodes and Transistors (ring 11).
-- After **Diodes and Transistors**: an amplifier is built from transistors.
+**Electronics** (core), ring 11. Must be outside Amplifiers (ring 10).
+- After **Amplifiers**: active filters, oscillators and instrumentation amplifiers use op amps.
 
-**Three-Phase Power**, ring 12. Must be outside Circuit Analysis (ring 9). Ring 10 was allowed; the layout moved it out to make room or shorten links.
-- After **Circuit Analysis**: it is three AC circuits analyzed together.
+**Communications** (core), ring 11. Must be outside Digital Signal Processing (ring 10).
+- After **Digital Signal Processing**: sampling, quantization and digital filters carry digital messages.
+- After **Probability**: channel noise, detection and error rates use probability models.
 
-**Electronics** (core), ring 13. Must be outside Amplifiers (ring 12).
-- After **Amplifiers**: most useful circuits combine amplifier stages.
-
-**Transformers**, ring 13. Must be outside Three-Phase Power (ring 12).
-- After **Three-Phase Power**: power transformers are connected in three-phase groups.
-
-**Motors and Generators**, ring 13. Must be outside Three-Phase Power (ring 12).
-- After **Three-Phase Power**: most large motors run on three-phase supply.
-
-**Power Electronics**, ring 14. Must be outside Electronics (ring 13).
-- After **Electronics**: it uses electronic devices as fast switches.
-- After **Transformers**: many converters use a transformer to change voltage and isolate.
-- After **Fourier Analysis**: switching makes harmonics, which are found with Fourier series.
-
-**Power Systems** (core), ring 14. Must be outside Transformers (ring 13).
-- After **Transformers**: grids change voltage for transmission.
-- After **Linear Algebra**: load flow and symmetrical components use matrix methods.
+**Embedded Systems**, ring 11. Must be outside Computer Architecture (ring 10).
+- After **Functions and Control Flow**: embedded programs use conditions, loops and functions.
+- After **Computer Architecture**: microcontrollers, registers, memory and interrupts follow processor architecture.
 
 
 ## Mechanical
 
-**Tolerances and Fits**, ring 4. Must be outside Engineering Drawing (ring 3).
-- After **Engineering Drawing**: tolerances are written on drawings.
+**Force Systems**, ring 4. Ring 4 is the first ring for major topics.
+- After **Vectors**: force components in 3D and moments use vector components and cross products.
 
-**Force Systems**, ring 5. Must be outside Newton's Laws (ring 4).
-- After **Newton's Laws**: it applies Newton's idea of force to many forces at once.
+**Equilibrium**, ring 6. Must be outside Force Systems (ring 4). Ring 5 was allowed; the layout moved it out to make room or shorten links.
+- After **Force Systems**: setting the sum of forces and moments to zero uses resultants and couples.
+- After **Newton's Laws**: free-body diagrams and friction laws are required for supports and slipping or tipping.
 
-**Equilibrium**, ring 6. Must be outside Force Systems (ring 5).
-- After **Force Systems**: you add up the forces and set the total to zero.
+**Centroids and Moments of Inertia**, ring 6. Ring 4 is the first ring for major topics. Ring 4 was allowed; the layout moved it out to make room or shorten links.
+- After **Calculus**: centroid and area moment integrals use definite integration from calculus.
 
-**Centroids and Moments of Inertia**, ring 6. Must be outside Force Systems (ring 5).
-- After **Force Systems**: a spread-out load is replaced by one force at its center.
+**Impulse and Momentum**, ring 6. Must be outside Newton's Laws (ring 4). Ring 5 was allowed; the layout moved it out to make room or shorten links.
+- After **Newton's Laws**: impulse and momentum follow from force acting over time in Newton's law.
+
+**Vibrations**, ring 6. Must be outside Newton's Laws (ring 4). Ring 5 was allowed; the layout moved it out to make room or shorten links.
+- After **Differential Equations**: second-order differential equations with damping and forcing model vibrating systems.
+- After **Newton's Laws**: the mass-spring equation of motion comes from Newton's second law.
+
+**Tolerances and Fits**, ring 6. Ring 4 is the first ring for major topics. Ring 4 was allowed; the layout moved it out to make room or shorten links.
+- After **Engineering Drawing**: reading tolerances, datums and geometric symbols on drawings uses drawing conventions.
 
 **Statics** (core), ring 7. Must be outside Equilibrium (ring 6).
-- After **Equilibrium**: finding supports is its central method.
+- After **Equilibrium**: truss, frame and machine problems apply equilibrium equations to connected parts.
 
 **Rigid Body Motion**, ring 7. Must be outside Centroids and Moments of Inertia (ring 6).
-- After **Centroids and Moments of Inertia**: resistance to spin depends on how mass is spread.
+- After **Newton's Laws**: kinematics and Newton's laws link force and moment to rigid body acceleration.
+- After **Force Systems**: moments and couples cause rotational acceleration of a rigid body.
+- After **Centroids and Moments of Inertia**: mass moment of inertia measures resistance to angular acceleration.
 
-**Impulse and Momentum**, ring 7. Must be outside Newton's Laws (ring 4). Ring 5 was allowed; the layout moved it out to make room or shorten links.
-- After **Newton's Laws**: it is Newton's second law applied over a period of time.
+**Stress and Strain**, ring 7. Must be outside Equilibrium (ring 6).
+- After **Equilibrium**: internal axial forces come from cutting a member and applying equilibrium.
+- After **Material Properties**: elastic modulus and stress-strain behavior come from material properties.
 
 **Conduction**, ring 7. Must be outside Laws of Thermodynamics (ring 6).
-- After **Laws of Thermodynamics**: heat flows from hot to cold.
-- After **Differential Equations**: temperature over time follows a differential equation.
+- After **Laws of Thermodynamics**: energy balances and the first law give the heat conduction equation.
 
-**Dynamics** (core), ring 8. Must be outside Rigid Body Motion (ring 7).
-- After **Rigid Body Motion**: real parts move and rotate together.
-- After **Work and Energy**: energy methods solve many motion problems faster.
-- After **Impulse and Momentum**: collisions are solved with momentum.
+**Mechanisms**, ring 8. Must be outside Rigid Body Motion (ring 7).
+- After **Rigid Body Motion**: link velocities and instantaneous centers use relative motion analysis of rigid bodies.
 
-**Stress and Strain**, ring 8. Must be outside Statics (ring 7).
-- After **Statics**: internal force comes from a balance of external forces.
-- After **Material Properties**: stiffness links stress to strain.
+**Shear and Bending**, ring 8. Must be outside Statics (ring 7).
+- After **Statics**: internal beam forces come from cuts and statics methods.
+- After **Centroids and Moments of Inertia**: the neutral axis and area moment of inertia use centroid properties.
+- After **Stress and Strain**: bending and shear stress formulas use normal and shear stress definitions.
 
-**Thermal Radiation**, ring 8. Must be outside Laws of Thermodynamics (ring 6). Ring 7 was allowed; the layout moved it out to make room or shorten links.
-- After **Laws of Thermodynamics**: it is energy transfer driven by temperature, and it must obey the energy balance.
+**Torsion**, ring 8. Must be outside Statics (ring 7).
+- After **Statics**: internal torque along a shaft comes from cuts and equilibrium.
+- After **Stress and Strain**: torsional shear stress and angle of twist use shear stress and shear modulus.
+- After **Centroids and Moments of Inertia**: polar moment of inertia describes how a round shaft resists twisting.
 
-**Combustion**, ring 8. Must be outside Thermodynamics (ring 7).
-- After **Thermodynamics**: the heat released is tracked with energy and enthalpy.
-- After **General Chemistry**: fuel-cell chemistry and burning draw on oxidation-reduction and chemical reactions.
+**Power Cycles**, ring 8. Must be outside Thermodynamics (ring 7).
+- After **Thermodynamics**: steam tables, enthalpy and isentropic processes give power cycle analysis.
 
-**Vibrations**, ring 9. Must be outside Dynamics (ring 8).
-- After **Dynamics**: a vibration is a repeating motion.
-- After **Differential Equations**: the motion follows a differential equation.
-- After **Linear Algebra**: systems with several masses become matrix equations.
+**Dynamics** (core), ring 9. Must be outside Rigid Body Motion (ring 7). Ring 8 was allowed; the layout moved it out to make room or shorten links.
+- After **Rigid Body Motion**: rotational and general plane motion give the kinematics of moving machine parts.
+- After **Impulse and Momentum**: collisions and momentum principles solve rigid body impact problems.
+- After **Work and Energy**: work, kinetic energy and power give the energy method for rigid bodies.
 
-**Shear and Bending**, ring 9. Must be outside Stress and Strain (ring 8).
-- After **Stress and Strain**: bending creates stress that varies across a beam.
-- After **Centroids and Moments of Inertia**: bending stress needs the center and inertia of the cross-section.
+**Combined Stress**, ring 9. Must be outside Shear and Bending (ring 8).
+- After **Shear and Bending**: shafts under bending contribute normal stresses to combined loading.
+- After **Torsion**: twisting contributes shear stress in combined loading problems.
 
-**Torsion**, ring 9. Must be outside Stress and Strain (ring 8).
-- After **Stress and Strain**: twisting creates shear stress.
-- After **Centroids and Moments of Inertia**: twisting stress needs the polar moment of inertia.
+**Convection**, ring 9. Must be outside Fluid Mechanics (ring 8).
+- After **Fluid Mechanics**: boundary layers, turbulence and dimensionless groups describe moving fluid flow.
+- After **Conduction**: thermal boundary layers and heat transfer coefficients build on conduction.
 
-**Pressure Vessels**, ring 9. Must be outside Stress and Strain (ring 8).
-- After **Fluid Statics**: the load is the pressure of the fluid inside.
-- After **Stress and Strain**: the wall is checked by its stress.
+**Combustion**, ring 9. Must be outside Thermodynamics (ring 7). Ring 8 was allowed; the layout moved it out to make room or shorten links.
+- After **Chemical Reactions**: balancing fuel with oxygen and stoichiometry uses chemical reaction principles.
+- After **Thermodynamics**: enthalpies of formation and energy balances give heat release and flame temperature.
 
-**Power Cycles**, ring 9. Must be outside Thermodynamics (ring 7). Ring 8 was allowed; the layout moved it out to make room or shorten links.
-- After **Thermodynamics**: a cycle is a chain of thermodynamic processes.
+**Refrigeration and HVAC**, ring 9. Must be outside Thermodynamics (ring 7). Ring 8 was allowed; the layout moved it out to make room or shorten links.
+- After **Thermodynamics**: refrigerant properties, phase changes and enthalpy drive refrigeration and psychrometric calculations.
 
-**Mechanisms**, ring 10. Must be outside Rigid Body Motion (ring 7). Ring 8 was allowed; the layout moved it out to make room or shorten links.
-- After **Rigid Body Motion**: each link of a mechanism moves and turns as a rigid body.
+**Compressible Flow**, ring 9. Must be outside Fluid Mechanics (ring 8).
+- After **Fluid Mechanics**: control-volume conservation laws give the equations for compressible gas flow.
+- After **Thermodynamics**: isentropic processes, enthalpy and entropy changes describe high-speed gas flow.
 
-**Mechanics of Materials** (core), ring 10. Must be outside Shear and Bending (ring 9).
-- After **Shear and Bending**: beams are half of the subject.
+**Pressure Vessels**, ring 10. Must be outside Stress and Strain (ring 7). Ring 8 was allowed; the layout moved it out to make room or shorten links.
+- After **Stress and Strain**: hoop and longitudinal stresses use normal stress and Hooke's law.
 
-**Combined Stress**, ring 10. Must be outside Shear and Bending (ring 9).
-- After **Shear and Bending**: bending gives one of the stresses to combine.
-- After **Torsion**: twisting gives the shear stress to combine.
+**Failure and Fatigue**, ring 10. Must be outside Combined Stress (ring 9).
+- After **Combined Stress**: yield theories and combined loading checks use principal and maximum shear stresses.
 
-**Convection**, ring 10. Must be outside Fluid Mechanics (ring 9).
-- After **Conduction**: heat first conducts into the fluid.
-- After **Fluid Mechanics**: the fluid's motion carries the heat away.
+**Joining Methods**, ring 10. Must be outside Stress and Strain (ring 7). Ring 8 was allowed; the layout moved it out to make room or shorten links.
+- After **Stress and Strain**: bolt, weld and bearing stresses use normal and shear stress formulas.
 
-**Compressible Flow**, ring 10. Must be outside Fluid Mechanics (ring 9).
-- After **Thermodynamics**: density and temperature change with speed.
-- After **Fluid Mechanics**: it extends ordinary flow.
+**Thermal Radiation**, ring 10. Must be outside Laws of Thermodynamics (ring 6). Ring 7 was allowed; the layout moved it out to make room or shorten links.
+- After **Laws of Thermodynamics**: heat transfer by thermal radiation uses energy and absolute temperature concepts.
 
-**Failure and Fatigue**, ring 11. Must be outside Combined Stress (ring 10).
-- After **Combined Stress**: failure is judged from the combined stress.
-- After **Materials Science**: cracks depend on the material's structure.
+**Mechanics of Materials** (core), ring 11. Must be outside Shear and Bending (ring 8). Ring 9 was allowed; the layout moved it out to make room or shorten links.
+- After **Shear and Bending**: beam deflection and statically indeterminate beams build on beam bending theory.
+- After **Work and Energy**: strain energy and impact loads require work and energy conservation principles.
 
-**Heat Transfer** (core), ring 11. Must be outside Convection (ring 10).
-- After **Convection**: fluid cooling is one of its main modes.
-- After **Thermal Radiation**: radiation completes the three modes.
+**Machine Design** (core), ring 11. Must be outside Failure and Fatigue (ring 10).
+- After **Failure and Fatigue**: shaft life and stress concentration come from fatigue and failure analysis.
+- After **Vibrations**: critical speed of shafts and resonance use vibration analysis.
+- After **Dynamics**: brakes, clutches and flywheels use rotational energy and power equations.
 
-**Machine Design** (core), ring 12. Must be outside Failure and Fatigue (ring 11).
-- After **Failure and Fatigue**: a part must survive its loads.
-- After **Tolerances and Fits**: parts must fit together.
-- After **Mechanics of Materials**: shafts and springs are sized from bending and twisting.
-- After **Vibrations**: shaft critical speeds follow from natural frequency and resonance.
+**Bearings and Gears**, ring 11. Must be outside Failure and Fatigue (ring 10).
+- After **Failure and Fatigue**: bearing life and tooth surface durability are fatigue calculations.
+- After **Fluid Properties**: lubricant viscosity controls the film that separates bearing surfaces.
 
-**Bearings and Gears**, ring 12. Must be outside Failure and Fatigue (ring 11).
-- After **Mechanisms**: gear ratios are about how motion is passed on.
-- After **Failure and Fatigue**: gear teeth and bearings fail after many load cycles.
-
-**Joining Methods**, ring 12. Must be outside Stress and Strain (ring 8). Ring 9 was allowed; the layout moved it out to make room or shorten links.
-- After **Stress and Strain**: bolts and welds are sized by the stress in them.
+**Heat Transfer** (core), ring 11. Must be outside Thermal Radiation (ring 10).
+- After **Convection**: surface coefficients and boundary layers combine convective heat transfer with conduction.
+- After **Thermal Radiation**: radiative exchange adds a surface heat loss path to combined heat transfer.
 
 **Heat Exchangers**, ring 12. Must be outside Heat Transfer (ring 11).
-- After **Heat Transfer**: they combine convection and conduction in one device.
-
-**Refrigeration and HVAC**, ring 12. Must be outside Heat Transfer (ring 11).
-- After **Thermodynamics**: refrigeration is a cycle run in reverse.
-- After **Heat Transfer**: rooms gain and lose heat.
+- After **Heat Transfer**: overall heat transfer coefficients and combined heat transfer give exchanger performance.
+- After **Thermodynamics**: energy balances on both fluids use enthalpy and steady-flow properties.
 
 
 ## Civil
 
-**Distances and Leveling**, ring 4. Ring 4 is the first ring for major topics.
-- After **Algebra and Trigonometry**: angles are turned into distances.
-- After **Units and Measurement**: precision matters in every reading.
+**Concrete Materials**, ring 4. Starting point, needs nothing first.
+
+**Construction Estimating**, ring 4. Ring 4 is the first ring for major topics.
+- After **Engineering Drawing**: quantity takeoff and reading specifications use engineering drawing conventions.
+- After **Types of Cost**: unit prices, labor, equipment and overhead costs come from cost types.
 
 **Geology for Engineers**, ring 4. Starting point, needs nothing first.
 
-**Surveying** (core), ring 5. Must be outside Distances and Leveling (ring 4).
-- After **Distances and Leveling**: maps are built from these measurements.
+**Soil Classification**, ring 5. Starting point, needs nothing first. Ring 4 was allowed; the layout moved it out to make room or shorten links.
 
-**Construction Estimating**, ring 5. Must be outside Engineering Drawing (ring 3). Ring 4 was allowed; the layout moved it out to make room or shorten links.
-- After **Engineering Drawing**: quantities are measured from drawings.
-- After **Types of Cost**: quantities are multiplied by the right costs.
+**Distances and Leveling**, ring 5. Starting point, needs nothing first. Ring 4 was allowed; the layout moved it out to make room or shorten links.
 
-**Concrete Materials**, ring 6. Ring 4 is the first ring for major topics. Ring 4 was allowed; the layout moved it out to make room or shorten links.
-- After **Material Properties**: a mix is chosen to reach a target strength.
+**Construction Engineering** (core), ring 5. Must be outside Construction Estimating (ring 4).
+- After **Construction Estimating**: bids, cost control and budget comparisons use construction estimating.
+- After **Contracts and Intellectual Property**: contract administration and project delivery use contract principles.
+- After **Project Scheduling**: task order, critical path and schedule crashing use project scheduling methods.
+- After **Public Safety**: site safety planning and accident prevention use public safety principles.
 
-**Road Geometry**, ring 6. Must be outside Surveying (ring 5).
-- After **Surveying**: a road is fitted to surveyed land.
-- After **Newton's Laws**: a car stays on a curve because of friction and banking.
+**Surveying** (core), ring 6. Must be outside Distances and Leveling (ring 5).
+- After **Distances and Leveling**: benchmarks, field notes and distance measurement come from leveling.
+- After **Algebra and Trigonometry**: bearings, coordinates and areas use trigonometry and analytic geometry.
 
-**Construction Engineering** (core), ring 6. Must be outside Construction Estimating (ring 5).
-- After **Construction Estimating**: a job starts with an estimate.
-- After **Project Management**: the work is run as a project.
-- After **Contracts and Intellectual Property**: builders and owners are bound by contracts.
+**Traffic Flow**, ring 6. Ring 4 is the first ring for major topics. Ring 4 was allowed; the layout moved it out to make room or shorten links.
+- After **Probability**: random vehicle arrivals and headway variability use probability models.
 
-**Soil Classification**, ring 7. Must be outside Geology for Engineers (ring 4). Ring 5 was allowed; the layout moved it out to make room or shorten links.
-- After **Material Properties**: soils are sorted by measured properties.
-- After **Geology for Engineers**: soil is broken-down rock.
+**Earthwork**, ring 7. Must be outside Surveying (ring 6).
+- After **Surveying**: cross-sections and ground elevations for volume calculations come from surveying.
 
-**Earthwork**, ring 7. Must be outside Surveying (ring 5). Ring 6 was allowed; the layout moved it out to make room or shorten links.
-- After **Surveying**: volumes come from surveyed ground levels.
+**Transportation Engineering** (core), ring 7. Must be outside Traffic Flow (ring 6).
+- After **Traffic Flow**: signal timing, capacity and traffic control devices use traffic flow theory.
+- After **Engineering Economics**: project evaluation and benefit-cost comparisons come from engineering economics.
 
-**Traffic Flow**, ring 7. Must be outside Statistics (ring 3). Ring 4 was allowed; the layout moved it out to make room or shorten links.
-- After **Statistics**: vehicle arrivals are random.
+**Loads and Load Paths**, ring 8. Must be outside Equilibrium (ring 6). Ring 7 was allowed; the layout moved it out to make room or shorten links.
+- After **Equilibrium**: tributary areas and load paths use equilibrium to distribute loads to supports.
 
-**Transportation Engineering** (core), ring 8. Must be outside Traffic Flow (ring 7).
-- After **Road Geometry**: safe geometry is one half.
-- After **Traffic Flow**: capacity is the other half.
+**Effective Stress**, ring 8. Must be outside Fluid Statics (ring 6). Ring 7 was allowed; the layout moved it out to make room or shorten links.
+- After **Soil Classification**: soil phases, unit weights and water content give total stress and pore pressure.
+- After **Fluid Statics**: pore water pressure below the water table follows hydrostatic pressure with depth.
 
-**Pavement Design**, ring 8. Must be outside Soil Classification (ring 7).
-- After **Soil Classification**: the soil below carries the load.
-- After **Concrete Materials**: rigid pavement and aggregate mixes draw on concrete materials and aggregate proportioning.
+**Road Geometry**, ring 8. Must be outside Newton's Laws (ring 4). Ring 5 was allowed; the layout moved it out to make room or shorten links.
+- After **Newton's Laws**: stopping distance and curve friction use motion equations and Newton's laws.
 
-**Loads and Load Paths**, ring 9. Must be outside Statics (ring 7). Ring 8 was allowed; the layout moved it out to make room or shorten links.
-- After **Statics**: loads are traced by balancing each member.
+**Trusses and Frames**, ring 9. Must be outside Statics (ring 7). Ring 8 was allowed; the layout moved it out to make room or shorten links.
+- After **Statics**: method of joints and sections are required to solve truss and frame member forces.
 
-**Effective Stress**, ring 9. Must be outside Soil Classification (ring 7). Ring 8 was allowed; the layout moved it out to make room or shorten links.
-- After **Soil Classification**: unit weight depends on the soil type.
-- After **Fluid Statics**: water pressure carries part of the load.
+**Reinforced Concrete Design**, ring 9. Must be outside Shear and Bending (ring 8).
+- After **Concrete Materials**: concrete compressive strength and material behavior come from concrete materials.
+- After **Shear and Bending**: flexural and shear design use beam bending stress and shear stress.
+- After **Loads and Load Paths**: strength design and beam sizing require factored load combinations and building code loads.
 
-**Settlement**, ring 10. Must be outside Effective Stress (ring 9).
-- After **Effective Stress**: soil compresses as effective stress rises.
+**Open Channel Flow**, ring 9. Must be outside Fluid Mechanics (ring 8).
+- After **Fluid Mechanics**: energy, momentum and dimensionless groups give open channel flow equations.
 
-**Open Channel Flow**, ring 10. Must be outside Fluid Mechanics (ring 9).
-- After **Fluid Mechanics**: it is fluid flow with a free surface.
+**Beam Deflection**, ring 10. Must be outside Trusses and Frames (ring 9).
+- After **Shear and Bending**: beam curvature and deflections come from bending moments and beam theory.
+- After **Trusses and Frames**: frame member forces from frame analysis feed frame deflection calculations.
 
-**Trusses and Frames**, ring 11. Must be outside Shear and Bending (ring 9). Ring 10 was allowed; the layout moved it out to make room or shorten links.
-- After **Shear and Bending**: frame members carry shear and bending as well as push and pull.
+**Structural Analysis** (core), ring 10. Must be outside Trusses and Frames (ring 9).
+- After **Trusses and Frames**: frame analysis and internal member forces come from truss and frame methods.
+- After **Loads and Load Paths**: moving load analysis and load paths come from load studies.
 
-**Beam Deflection**, ring 11. Must be outside Mechanics of Materials (ring 10).
-- After **Mechanics of Materials**: bending stress and stiffness set the curve.
+**Soil Strength**, ring 10. Must be outside Effective Stress (ring 8). Ring 9 was allowed; the layout moved it out to make room or shorten links.
+- After **Effective Stress**: drained and undrained strength depends on effective stress and pore pressure.
+- After **Stress and Strain**: friction angle and cohesion describe shear strength using shear stress concepts.
 
-**Soil Strength**, ring 11. Must be outside Combined Stress (ring 10).
-- After **Effective Stress**: soil strength depends on stress between grains.
-- After **Combined Stress**: sliding is studied with Mohr's circle.
+**Settlement**, ring 10. Must be outside Effective Stress (ring 8). Ring 9 was allowed; the layout moved it out to make room or shorten links.
+- After **Effective Stress**: consolidation and settlement depend on effective stress and pore water pressure.
 
-**Stormwater and Flood Control**, ring 11. Must be outside Open Channel Flow (ring 10).
-- After **Hydrology**: the design starts from how much rain runs off.
-- After **Open Channel Flow**: the water is carried in channels and drains.
+**Stormwater and Flood Control**, ring 10. Must be outside Open Channel Flow (ring 9).
+- After **Hydrology**: flood routing, storage basins and design storms come from hydrology.
+- After **Open Channel Flow**: gutter, sewer and spillway flows use open channel equations.
 
-**Column Buckling**, ring 12. Must be outside Mechanics of Materials (ring 10). Ring 11 was allowed; the layout moved it out to make room or shorten links.
-- After **Mechanics of Materials**: it depends on stiffness and cross-section shape.
+**Column Buckling**, ring 11. Must be outside Beam Deflection (ring 10).
+- After **Beam Deflection**: the elastic curve and beam differential equation give Euler's buckling formula.
 
-**Structural Analysis** (core), ring 12. Must be outside Trusses and Frames (ring 11).
-- After **Trusses and Frames**: trusses are a basic structure type.
-- After **Loads and Load Paths**: you must know the loads first.
-- After **Beam Deflection**: movement is checked as well as force.
+**Indeterminate Structures**, ring 11. Must be outside Structural Analysis (ring 10).
+- After **Structural Analysis**: determinate analysis and reactions come from structural analysis.
+- After **Beam Deflection**: compatibility and force methods use beam and frame deflections.
 
-**Geotechnical Engineering** (core), ring 12. Must be outside Soil Strength (ring 11).
-- After **Soil Strength**: ground must not slide.
-- After **Settlement**: ground must not sink too far.
+**Geotechnical Engineering** (core), ring 11. Must be outside Soil Strength (ring 10).
+- After **Soil Strength**: shear strength and field strength tests guide ground behavior checks.
+- After **Settlement**: settlement predictions and stress increase with depth come from consolidation.
 
-**Slopes and Retaining Walls**, ring 12. Must be outside Soil Strength (ring 11).
-- After **Soil Strength**: a slope fails when the soil's strength is passed.
+**Foundation Design**, ring 11. Must be outside Soil Strength (ring 10).
+- After **Soil Strength**: bearing capacity comes from soil shear strength parameters.
+- After **Settlement**: settlement of footings comes from consolidation and compression analysis.
+- After **Reinforced Concrete Design**: reinforced concrete footing design uses flexural and shear design.
 
-**Indeterminate Structures**, ring 13. Must be outside Structural Analysis (ring 12).
-- After **Structural Analysis**: it extends ordinary analysis.
-- After **Linear Algebra**: the extra unknowns form a matrix.
+**Pavement Design**, ring 11. Must be outside Soil Strength (ring 10).
+- After **Soil Strength**: subgrade support and soil strength come from soil strength analysis.
+- After **Traffic Flow**: equivalent single axle loads come from traffic volume and vehicle mix.
 
-**Steel Design**, ring 13. Must be outside Structural Analysis (ring 12).
-- After **Structural Analysis**: member forces come from the analysis.
-- After **Column Buckling**: thin steel members often fail by buckling.
-- After **Joining Methods**: bolted and welded connections are sized with bolt and weld strength.
+**Water Distribution**, ring 11. Must be outside Pumps (ring 10).
+- After **Pumps**: pumping head, system curves and storage pressure come from pump analysis.
+- After **Population and Demand Projections**: average, peak and fire demands come from population and demand projections.
 
-**Reinforced Concrete Design**, ring 13. Must be outside Structural Analysis (ring 12).
-- After **Structural Analysis**: member forces come from the analysis.
-- After **Concrete Materials**: concrete strength comes from the mix.
+**Water Resources** (core), ring 11. Must be outside Stormwater and Flood Control (ring 10).
+- After **Stormwater and Flood Control**: flood control, dams and reservoir routing come from stormwater management.
+- After **Groundwater Flow**: wells, aquifers and safe pumping come from groundwater flow.
+- After **Population and Demand Projections**: future water demand and reservoir sizing need demand projections.
+- After **Engineering Economics**: comparing supply options uses benefit-cost and present-worth analysis.
 
-**Water Distribution**, ring 13. Must be outside Pumps (ring 12).
-- After **Pumps**: pumps supply the pressure in the network.
-- After **Population and Demand Projections**: demand decides the size of pipes and tanks.
+**Steel Design**, ring 12. Must be outside Column Buckling (ring 11).
+- After **Structural Analysis**: member forces and moment diagrams for steel design come from structural analysis.
+- After **Column Buckling**: compression members use column buckling and slenderness concepts.
+- After **Joining Methods**: bolted and welded connection strengths come from joining methods.
 
-**Foundation Design**, ring 14. Must be outside Reinforced Concrete Design (ring 13).
-- After **Geotechnical Engineering**: the footing is sized from soil strength and settlement.
-- After **Reinforced Concrete Design**: a footing is a reinforced concrete slab.
-
-**Water Resources** (core), ring 14. Must be outside Water Distribution (ring 13).
-- After **Water Distribution**: supplying water is one half.
-- After **Stormwater and Flood Control**: managing excess water is the other half.
-- After **Groundwater Flow**: wells are one of the main water supplies.
+**Slopes and Retaining Walls**, ring 12. Must be outside Soil Strength (ring 10). Ring 11 was allowed; the layout moved it out to make room or shorten links.
+- After **Soil Strength**: slope safety factors and wall pressures use soil shear strength.
 
 
 ## Environmental
 
-**Toxicology**, ring 4. Must be outside General Chemistry (ring 3).
-- After **General Chemistry**: effects depend on the chemical.
-- After **Statistics**: dose and response are fitted to data.
-- After **Basic Biology**: harm happens inside cells and organs.
+**Air Pollutants**, ring 4. Must be outside General Chemistry (ring 3).
+- After **General Chemistry**: identifies pollutants and the reactions that form ozone and acid rain.
+- After **Temperature and Gases**: standard conditions and ppm conversions use gas laws.
 
-**Water Cycle**, ring 5. Ring 4 is the first ring for major topics. Ring 4 was allowed; the layout moved it out to make room or shorten links.
-- After **Units and Measurement**: it is a balance of volumes, needing only consistent units. *(weak link)*
+**Toxicology**, ring 4. Ring 4 is the first ring for major topics.
+- After **Basic Biology**: dose and exposure act on cells, organs and ecosystems.
 
-**Environmental Microbiology**, ring 5. Must be outside General Chemistry (ring 3). Ring 4 was allowed; the layout moved it out to make room or shorten links.
-- After **General Chemistry**: microbes live on chemical reactions.
-- After **Basic Biology**: you need to know how cells work.
+**Water Cycle**, ring 5. Starting point, needs nothing first. Ring 4 was allowed; the layout moved it out to make room or shorten links.
 
-**Solid Waste**, ring 5. Starting point, needs nothing first. Ring 4 was allowed; the layout moved it out to make room or shorten links.
+**Water Quality**, ring 5. Must be outside General Chemistry (ring 3). Ring 4 was allowed; the layout moved it out to make room or shorten links.
+- After **General Chemistry**: uses pH, alkalinity, solubility and equilibrium to interpret water tests.
+- After **Basic Biology**: explains oxygen use by microbes, nutrients and algal growth.
 
 **Environmental Health and Regulations**, ring 5. Must be outside Toxicology (ring 4).
-- After **Toxicology**: legal limits are based on toxic effects.
-- After **Public Safety**: its aim is protecting the public.
+- After **Public Safety**: occupational health, protective controls and regulations use safety principles.
+- After **Toxicology**: exposure limits and health effects rest on dose and toxicity.
+- After **Algebra and Trigonometry**: decibel calculations use logarithms and powers of ten.
 
 **Rainfall and Runoff**, ring 6. Must be outside Water Cycle (ring 5).
-- After **Water Cycle**: runoff is the part of rain that does not soak in.
-- After **Statistics**: storms are described by how often they occur.
+- After **Water Cycle**: starts from precipitation, infiltration and watersheds in the water cycle.
 
-**Hazardous Waste**, ring 6. Must be outside General Chemistry (ring 3). Ring 4 was allowed; the layout moved it out to make room or shorten links.
-- After **General Chemistry**: danger comes from chemical properties.
+**Chemical Partitioning**, ring 6. Must be outside General Chemistry (ring 3). Ring 4 was allowed; the layout moved it out to make room or shorten links.
+- After **General Chemistry**: uses solubility and chemical equilibrium to predict pollutant distribution.
 
-**Health Risk Assessment** (core), ring 6. Must be outside Toxicology (ring 4). Ring 5 was allowed; the layout moved it out to make room or shorten links.
-- After **Toxicology**: risk combines exposure with how toxic something is.
+**Emission Controls**, ring 6. Must be outside Air Pollutants (ring 4). Ring 5 was allowed; the layout moved it out to make room or shorten links.
+- After **Air Pollutants**: device choice depends on whether the pollutant is dust or gas.
 
-**Chemical Partitioning**, ring 7. Must be outside General Chemistry (ring 3). Ring 4 was allowed; the layout moved it out to make room or shorten links.
-- After **General Chemistry**: it depends on solubility and equilibrium.
+**Hydrology** (core), ring 7. Must be outside Rainfall and Runoff (ring 6).
+- After **Rainfall and Runoff**: turns rainfall losses and runoff estimates into river flow and floods.
+- After **Probability**: flood frequency estimates use exceedance probability and return periods.
 
-**Air Pollutants**, ring 7. Must be outside Temperature and Gases (ring 3). Ring 4 was allowed; the layout moved it out to make room or shorten links.
-- After **Temperature and Gases**: concentrations depend on temperature and pressure.
-- After **General Chemistry**: pollutants form and change by reactions.
+**Environmental Microbiology**, ring 7. Ring 4 is the first ring for major topics. Ring 4 was allowed; the layout moved it out to make room or shorten links.
+- After **Basic Biology**: starts from cell structure, metabolism and the main groups of microbes.
+
+**Hazardous Waste**, ring 7. Must be outside General Chemistry (ring 3). Ring 4 was allowed; the layout moved it out to make room or shorten links.
+- After **General Chemistry**: hazardous properties, compatibility and treatment depend on chemical reactivity.
 
 **Population and Demand Projections**, ring 7. Ring 4 is the first ring for major topics. Ring 4 was allowed; the layout moved it out to make room or shorten links.
-- After **Algebra and Trigonometry**: growth is calculated with formulas and powers.
+- After **Algebra and Trigonometry**: arithmetic, geometric and logistic growth formulas use algebra.
 
-**Hydrology** (core), ring 8. Must be outside Rainfall and Runoff (ring 6). Ring 7 was allowed; the layout moved it out to make room or shorten links.
-- After **Rainfall and Runoff**: rivers respond to the runoff they collect.
+**Groundwater Flow**, ring 8. Must be outside Water Cycle (ring 5). Ring 6 was allowed; the layout moved it out to make room or shorten links.
+- After **Water Cycle**: starts from infiltration, storage, baseflow and watersheds in the water cycle.
 
-**Water Quality**, ring 8. Must be outside Reaction Rates (ring 6). Ring 7 was allowed; the layout moved it out to make room or shorten links.
-- After **Reaction Rates**: BOD decay and the oxygen sag follow first-order reaction rates.
+**Chemical Treatment**, ring 8. Must be outside Water Quality (ring 5). Ring 6 was allowed; the layout moved it out to make room or shorten links.
+- After **Water Quality**: hardness, alkalinity and microbial tests set treatment targets.
 
-**Air Dispersion**, ring 8. Must be outside Air Pollutants (ring 7).
-- After **Air Pollutants**: you need the source and type of pollutant.
-- After **Statistics**: the spread is modeled as a bell curve.
+**Solid Waste**, ring 8. Must be outside Mass Balances (ring 6). Ring 7 was allowed; the layout moved it out to make room or shorten links.
+- After **Mass Balances**: waste generation, recycling and disposal are counted with mass balances.
+- After **Types of Cost**: collection and recycling choices compare fixed and variable costs.
 
-**Energy and Environment**, ring 8. Must be outside Air Pollutants (ring 7).
-- After **Laws of Thermodynamics**: energy sources differ in efficiency.
-- After **Air Pollutants**: burning fuel releases pollutants.
+**Contaminant Transport**, ring 9. Must be outside Groundwater Flow (ring 8).
+- After **Groundwater Flow**: advection and plumes move with groundwater flow toward wells.
+- After **Chemical Partitioning**: retardation and decay depend on sorption and chemical partitioning.
 
-**Groundwater Flow**, ring 9. Must be outside Bernoulli's Equation (ring 8).
-- After **Bernoulli's Equation**: hydraulic head is the same energy idea, height plus pressure.
-- After **Soil Classification**: flow depends on the soil type.
+**Physical Treatment**, ring 9. Must be outside Fluid Properties (ring 5). Ring 6 was allowed; the layout moved it out to make room or shorten links.
+- After **Fluid Properties**: settling velocity and tank overflow rate use density and viscosity.
 
-**Chemical Treatment**, ring 9. Must be outside Water Quality (ring 8).
-- After **Water Quality**: the dose depends on what is in the water.
+**Air Dispersion**, ring 9. Must be outside Fluid Mechanics (ring 8).
+- After **Fluid Mechanics**: wind turbulence and boundary layers carry and mix pollution.
+- After **Statistics**: gaussian plume concentrations use the normal distribution.
 
-**Biological Treatment**, ring 9. Must be outside Water Quality (ring 8).
-- After **Environmental Microbiology**: microbes do the cleaning.
-- After **Water Quality**: the waste is their food.
-- After **Mass Balances**: tank size comes from a balance on waste and microbes.
+**Energy and Environment**, ring 9. Must be outside Work and Energy (ring 5). Ring 6 was allowed; the layout moved it out to make room or shorten links.
+- After **Work and Energy**: compares power, efficiency and energy use across sources.
 
-**Contaminant Transport**, ring 10. Must be outside Groundwater Flow (ring 9).
-- After **Groundwater Flow**: pollution moves with the groundwater.
-- After **Chemical Partitioning**: it also sticks to soil or evaporates.
-- After **Reaction Rates**: pollution also breaks down at a certain rate.
+**Site Remediation**, ring 10. Must be outside Contaminant Transport (ring 9).
+- After **Contaminant Transport**: finding how far pollution spread uses contaminant transport and plumes.
 
-**Physical Treatment**, ring 10. Must be outside Fluid Mechanics (ring 9).
-- After **Water Quality**: you must know which particles to remove.
-- After **Fluid Mechanics**: settling depends on fluid drag.
+**Biological Treatment**, ring 10. Must be outside Physical Treatment (ring 9).
+- After **Environmental Microbiology**: uses microbial growth, oxygen needs and biofilms to treat waste.
+- After **Water Quality**: waste strength and oxygen demand are measured by BOD and solids.
+- After **Mass Balances**: sizing tanks and sludge balances use mass balances.
+- After **Physical Treatment**: secondary clarifiers and sludge settling use physical treatment.
 
-**Emission Controls**, ring 10. Must be outside Fluid Mechanics (ring 9).
-- After **Air Pollutants**: the equipment depends on the pollutant.
-- After **Fluid Mechanics**: exhaust must flow through it.
+**Air Quality Engineering** (core), ring 10. Must be outside Air Dispersion (ring 9).
+- After **Air Dispersion**: outdoor air quality uses dispersion to estimate pollutant concentrations.
+- After **Emission Controls**: emission controls reduce the pollutants that air quality rules limit.
+- After **Mass Balances**: air mass balance and the indoor box model use mass balances.
 
-**Landfill Design**, ring 10. Must be outside Groundwater Flow (ring 9).
-- After **Solid Waste**: a landfill holds solid waste.
-- After **Groundwater Flow**: leaks travel in groundwater.
+**Health Risk Assessment** (core), ring 10. Must be outside Contaminant Transport (ring 9).
+- After **Toxicology**: toxicity values and dose-response set safe doses for people.
+- After **Contaminant Transport**: exposure pathways follow pollution from its source to people.
 
-**Site Remediation**, ring 11. Must be outside Contaminant Transport (ring 10).
-- After **Contaminant Transport**: a cleanup depends on where the pollution went.
-- After **Health Risk Assessment**: cleanup levels are set from the risk to people.
+**Water and Wastewater Treatment** (core), ring 11. Must be outside Biological Treatment (ring 10).
+- After **Chemical Treatment**: adds chemical treatment steps such as disinfection and softening.
+- After **Biological Treatment**: adds biological secondary treatment and sludge handling.
 
-**Water and Wastewater Treatment** (core), ring 11. Must be outside Physical Treatment (ring 10).
-- After **Physical Treatment**: solids are removed first.
-- After **Chemical Treatment**: dissolved substances and germs need chemicals.
-- After **Biological Treatment**: organic waste needs microbes.
-
-**Air Quality Engineering** (core), ring 11. Must be outside Emission Controls (ring 10).
-- After **Air Dispersion**: it predicts where pollution goes.
-- After **Emission Controls**: it reduces pollution at the source.
-- After **Mass Balances**: a simple air model balances what enters and leaves.
-
-**Waste Management** (core), ring 11. Must be outside Landfill Design (ring 10).
-- After **Landfill Design**: most waste ends in disposal.
-- After **Hazardous Waste**: dangerous waste needs its own route.
-- After **Population and Demand Projections**: the amount of future waste depends on population.
-- After **Types of Cost**: a waste plan compares the costs of trucks, plants and closing.
-
-**Sludge Treatment**, ring 12. Must be outside Water and Wastewater Treatment (ring 11).
-- After **Water and Wastewater Treatment**: sludge is left over from treatment.
+**Sludge Treatment**, ring 11. Must be outside Biological Treatment (ring 10).
+- After **Biological Treatment**: sludge comes from settling and biological wastewater treatment.
 
 **Water Reuse**, ring 12. Must be outside Water and Wastewater Treatment (ring 11).
-- After **Water and Wastewater Treatment**: water must be treated before reuse.
+- After **Water and Wastewater Treatment**: reclaimed water comes from a complete treatment train.
+
+**Landfill Design**, ring 12. Must be outside Geotechnical Engineering (ring 11).
+- After **Solid Waste**: landfill design handles the waste left after reduction and recycling.
+- After **Groundwater Flow**: liners, leachate and monitoring wells protect groundwater.
+- After **Geotechnical Engineering**: site exploration, permeability and settlement guide liner and slope design.
+
+**Waste Management** (core), ring 13. Must be outside Landfill Design (ring 12).
+- After **Landfill Design**: burying is one option in an integrated waste plan.
+- After **Hazardous Waste**: waste laws cover both normal and hazardous waste.
+- After **Population and Demand Projections**: future waste amounts use population and per-person generation forecasts.
 
 
 ## Chemical
 
-**Analytical Chemistry**, ring 5. Must be outside Regression (ring 4).
-- After **General Chemistry**: most methods use solutions, reactions and electrochemistry.
-- After **Regression**: a line fitted to known samples turns a signal into an amount.
+**Organic Chemistry**, ring 4. Must be outside General Chemistry (ring 3).
+- After **General Chemistry**: functional groups, acids and bases build on general chemistry.
 
-**Diffusion**, ring 5. Must be outside Differential Equations (ring 3). Ring 4 was allowed; the layout moved it out to make room or shorten links.
-- After **Differential Equations**: the spread follows a differential equation.
-- After **General Chemistry**: molecules move because concentration differs.
+**Biochemistry**, ring 5. Must be outside Organic Chemistry (ring 4).
+- After **Basic Biology**: starts from cell molecules, respiration and photosynthesis.
+- After **Organic Chemistry**: functional groups and reactions explain biomolecule structure and behavior.
 
 **Process Diagrams**, ring 5. Starting point, needs nothing first. Ring 4 was allowed; the layout moved it out to make room or shorten links.
 
-**Organic Chemistry**, ring 6. Must be outside General Chemistry (ring 3). Ring 4 was allowed; the layout moved it out to make room or shorten links.
-- After **General Chemistry**: it applies bonding and reactions to carbon compounds.
+**Mass Balances**, ring 6. Ring 4 is the first ring for major topics. Ring 4 was allowed; the layout moved it out to make room or shorten links.
+- After **Chemical Reactions**: stoichiometry, limiting reactant and yield set up balances.
 
 **Reaction Rates**, ring 6. Must be outside General Chemistry (ring 3). Ring 4 was allowed; the layout moved it out to make room or shorten links.
-- After **General Chemistry**: rates depend on concentration.
-- After **Differential Equations**: a rate is a derivative.
+- After **General Chemistry**: reaction rates, concentration and stoichiometry come from chemistry.
+- After **Calculus**: integrated rate laws and half-life use derivatives and integrals.
 
-**Hazard Analysis**, ring 6. Must be outside Process Diagrams (ring 5).
-- After **Process Diagrams**: the review goes through the diagram line by line.
-- After **Public Safety**: the goal is preventing harm.
+**Phase Equilibrium**, ring 7. Must be outside General Chemistry (ring 3). Ring 4 was allowed; the layout moved it out to make room or shorten links.
+- After **General Chemistry**: solution equilibrium and solubility support phase equilibrium calculations.
+- After **Temperature and Gases**: vapor pressure and phase changes are gas-liquid basics.
 
-**Mass Balances**, ring 7. Ring 4 is the first ring for major topics. Ring 4 was allowed; the layout moved it out to make room or shorten links.
-- After **Chemical Reactions**: reactions decide what is used and made.
+**Analytical Chemistry**, ring 7. Must be outside Measurement Uncertainty (ring 4). Ring 5 was allowed; the layout moved it out to make room or shorten links.
+- After **General Chemistry**: titrations, redox and equilibrium are the basis of analysis.
+- After **Measurement Uncertainty**: experimental errors, accuracy and uncertainty affect measured results.
+- After **Regression**: calibration curves and unknown amounts use least-squares fitting.
 
-**Catalysis**, ring 7. Must be outside Reaction Rates (ring 6).
-- After **Reaction Rates**: a catalyst changes the reaction rate.
-- After **Diffusion**: pore diffusion and catalyst effectiveness follow Fick's law.
+**Diffusion**, ring 7. Must be outside Mass Balances (ring 6).
+- After **Mass Balances**: species conservation is a mass balance for one substance.
+- After **Calculus**: fick's law and unsteady diffusion use derivatives and integrals.
 
-**Recycle Streams**, ring 8. Must be outside Mass Balances (ring 7).
-- After **Mass Balances**: a recycle loop is a mass balance with a return stream.
-
-**Energy Balances**, ring 8. Must be outside Mass Balances (ring 7).
-- After **Mass Balances**: energy travels with the mass flows.
-- After **Laws of Thermodynamics**: it is the first law applied to a process.
+**Recycle Streams**, ring 8. Must be outside Mass Balances (ring 6). Ring 7 was allowed; the layout moved it out to make room or shorten links.
+- After **Mass Balances**: multiunit, recycle and purge balances extend mass balances.
 
 **Chemical Thermodynamics** (core), ring 8. Must be outside Thermodynamics (ring 7).
-- After **Thermodynamics**: it extends energy and entropy to mixtures.
+- After **Thermodynamics**: equations of state and real-fluid properties extend thermodynamics.
+- After **Phase Equilibrium**: activity models and excess properties extend phase equilibrium.
 
-**Biochemistry**, ring 8. Must be outside Organic Chemistry (ring 6). Ring 7 was allowed; the layout moved it out to make room or shorten links.
-- After **Organic Chemistry**: proteins and sugars are organic molecules.
-- After **Basic Biology**: these reactions happen inside cells.
+**Reactor Types**, ring 8. Must be outside Mass Balances (ring 6). Ring 7 was allowed; the layout moved it out to make room or shorten links.
+- After **Mass Balances**: reactor sizing uses material balances on batch and flow reactors.
+- After **Reaction Rates**: conversion and reactor volume depend on reaction rate.
 
-**Reactor Types**, ring 8. Must be outside Mass Balances (ring 7).
-- After **Reaction Rates**: size depends on reaction speed.
-- After **Mass Balances**: the design equation is a mass balance.
+**Hazard Analysis**, ring 8. Must be outside Process Diagrams (ring 5). Ring 6 was allowed; the layout moved it out to make room or shorten links.
+- After **Process Diagrams**: hazard and operability studies examine piping and instrument diagrams node by node.
+- After **Public Safety**: hazard identification and protective safeguards use safety principles.
+
+**Energy Balances**, ring 9. Must be outside Mass Balances (ring 6). Ring 7 was allowed; the layout moved it out to make room or shorten links.
+- After **Mass Balances**: energy balances are written per stream amount using mass balances.
+- After **Laws of Thermodynamics**: closed and open energy balances use the first law.
 
 **Reaction Equilibrium**, ring 9. Must be outside Chemical Thermodynamics (ring 8).
-- After **General Chemistry**: you need to know the reaction.
-- After **Chemical Thermodynamics**: free energy sets how far a reaction goes.
+- After **Chemical Thermodynamics**: gibbs energy of reaction and temperature effects require chemical thermodynamics beyond phase equilibrium.
 
-**Process Safety** (core), ring 9. Must be outside Bernoulli's Equation (ring 8).
-- After **Hazard Analysis**: protection is designed for the hazards found.
-- After **Reaction Rates**: runaway reactions are a rate problem.
-- After **Bernoulli's Equation**: the flow from a leak is found with an energy balance.
+**Bioprocessing**, ring 9. Must be outside Reactor Types (ring 8).
+- After **Environmental Microbiology**: microbial growth curves and oxygen needs drive bioprocesses.
+- After **Reactor Types**: fermenter operation uses batch, continuous and stirred tank reactors.
 
-**Material and Energy Balances** (core), ring 10. Must be outside Recycle Streams (ring 8). Ring 9 was allowed; the layout moved it out to make room or shorten links.
-- After **Recycle Streams**: real plants reuse material.
-- After **Energy Balances**: real plants also need heat accounted for.
+**Particles and Solids**, ring 9. Must be outside Fluid Mechanics (ring 8).
+- After **Fluid Mechanics**: flow through packed and fluidized beds uses fluid mechanics.
+- After **Statistics**: particle size distribution uses distributions and histograms.
 
-**Phase Equilibrium**, ring 10. Must be outside Chemical Thermodynamics (ring 8). Ring 9 was allowed; the layout moved it out to make room or shorten links.
-- After **General Chemistry**: mixtures depend on how molecules interact.
-- After **Chemical Thermodynamics**: two phases are in balance when fugacities are equal.
+**Catalysis**, ring 10. Must be outside Reaction Equilibrium (ring 9).
+- After **Reaction Rates**: rate laws, elementary steps and rate-limiting steps describe catalysis.
+- After **Reaction Equilibrium**: catalysts speed reactions without changing the final equilibrium.
+- After **Diffusion**: pore diffusion and effectiveness factor use diffusion inside pellets.
 
-**Reaction Engineering** (core), ring 10. Must be outside Reaction Equilibrium (ring 9).
-- After **Reactor Types**: you choose and size a reactor type.
-- After **Energy Balances**: an energy balance shows how hot the reactor gets.
-- After **Reaction Equilibrium**: equilibrium limits the possible yield.
+**Reaction Engineering** (core), ring 10. Must be outside Energy Balances (ring 9).
+- After **Reactor Types**: reactor types and sizing set conversion and residence time.
+- After **Energy Balances**: energy balances on reactors find temperature and heat exchange.
 
-**Mass Transfer**, ring 11. Must be outside Convection (ring 10).
-- After **Diffusion**: molecules diffuse across the final thin layer.
-- After **Convection**: moving fluid carries substance the same way it carries heat.
+**Mass Transfer**, ring 10. Must be outside Convection (ring 9).
+- After **Diffusion**: fick's law and diffusion coefficients underlie mass transfer.
+- After **Convection**: film theory and dimensionless correlations mirror convective heat transfer.
 
-**Distillation**, ring 11. Must be outside Phase Equilibrium (ring 10).
-- After **Phase Equilibrium**: separation relies on vapor and liquid differing.
-- After **Material and Energy Balances**: each stage is balanced.
+**Distillation**, ring 10. Must be outside Energy Balances (ring 9).
+- After **Phase Equilibrium**: vapor-liquid equilibrium and boiling diagrams set the separation.
+- After **Energy Balances**: reboiler and condenser duties come from energy balances.
 
-**Particles and Solids**, ring 11. Must be outside Fluid Mechanics (ring 9). Ring 10 was allowed; the layout moved it out to make room or shorten links.
-- After **Fluid Mechanics**: powders are often moved by air or liquid.
-- After **Material Properties**: behavior depends on size and hardness.
+**Fluid Mixing**, ring 10. Must be outside Fluid Mechanics (ring 8). Ring 9 was allowed; the layout moved it out to make room or shorten links.
+- After **Fluid Mechanics**: impeller flow, power number and turbulence use fluid mechanics.
 
-**Bioprocessing**, ring 12. Must be outside Mass Transfer (ring 11).
-- After **Biochemistry**: cells and enzymes do the work.
-- After **Reactor Types**: they grow inside a reactor.
-- After **Environmental Microbiology**: you need to know how microbes grow and what they need.
-- After **Mass Transfer**: cells need oxygen to pass from bubbles into the liquid.
+**Process Control**, ring 10. Must be outside PID Control (ring 9).
+- After **PID Control**: proportional, integral and derivative loops and tuning are the basis of process control.
+- After **Sensors and Instrumentation**: process sensors supply temperature, pressure, level and flow measurements.
 
-**Absorption and Extraction**, ring 12. Must be outside Mass Transfer (ring 11).
-- After **Mass Transfer**: the substance must cross between fluids.
-- After **Phase Equilibrium**: equilibrium limits how much can move.
-- After **Mass Balances**: the operating line is a mass balance.
+**Process Safety** (core), ring 10. Must be outside Air Dispersion (ring 9).
+- After **Hazard Analysis**: hazard and operability studies identify hazards and safeguards to design against.
+- After **Air Dispersion**: gas cloud dispersion predicts where a leak travels.
+- After **Energy Balances**: runaway heating and relief loads come from energy balances.
+- After **Reaction Rates**: runaway reactions depend on how reaction rate rises with temperature.
 
-**Drying and Evaporation**, ring 12. Must be outside Heat Transfer (ring 11).
-- After **Heat Transfer**: heat is needed to evaporate liquid.
-- After **Mass Transfer**: vapor must be carried away.
-- After **Material and Energy Balances**: the water removed is found with a balance.
+**Material and Energy Balances** (core), ring 11. Must be outside Energy Balances (ring 9). Ring 10 was allowed; the layout moved it out to make room or shorten links.
+- After **Energy Balances**: combined mass and energy balances extend energy balances.
 
-**Fluid Mixing**, ring 12. Must be outside Fluid Mechanics (ring 9). Ring 10 was allowed; the layout moved it out to make room or shorten links.
-- After **Fluid Mechanics**: stirring power and flow patterns depend on the Reynolds number.
+**Absorption and Extraction**, ring 11. Must be outside Mass Transfer (ring 10).
+- After **Phase Equilibrium**: gas solubility and liquid-liquid equilibrium set solvent capacity.
+- After **Mass Transfer**: packed column height and transfer units use mass transfer.
 
-**Process Control**, ring 12. Must be outside PID Control (ring 10). Ring 11 was allowed; the layout moved it out to make room or shorten links.
-- After **PID Control**: PID is the usual controller in plants.
-- After **Material and Energy Balances**: balances predict how the process responds.
+**Drying and Evaporation**, ring 11. Must be outside Mass Transfer (ring 10).
+- After **Energy Balances**: latent heat and heat balances set drying energy needs.
+- After **Mass Transfer**: humidification and drying rates depend on mass transfer.
 
-**Separation Processes** (core), ring 13. Must be outside Absorption and Extraction (ring 12).
-- After **Distillation**: it is the most common method.
-- After **Absorption and Extraction**: it covers cases where boiling does not work well.
+**Plant Operation and Maintenance**, ring 11. Must be outside Process Safety (ring 10).
+- After **Process Safety**: safe limits, emergency procedures and management of change use process safety.
 
-**Process Design** (core), ring 14. Must be outside Separation Processes (ring 13).
-- After **Process Diagrams**: the diagram is the plan.
-- After **Reaction Engineering**: the reactor makes the product.
-- After **Separation Processes**: the product must be purified.
-- After **Heat Exchangers**: heat must be added and recovered.
-- After **Pumps**: fluids must be moved.
-- After **Engineering Economics**: the plant must be worth building.
+**Separation Processes** (core), ring 12. Must be outside Absorption and Extraction (ring 11).
+- After **Distillation**: distillation provides a key boiling-based separation method.
+- After **Absorption and Extraction**: absorption and extraction provide key fluid separation methods.
 
-**Plant Operation and Maintenance**, ring 15. Must be outside Process Design (ring 14).
-- After **Process Design**: you must know why the plant was built this way.
-- After **Process Control**: operators work through the control system.
-- After **Process Safety**: procedures and repairs must keep the protections working.
+**Process Design** (core), ring 13. Must be outside Separation Processes (ring 12).
+- After **Material and Energy Balances**: combined material and energy balances underpin process design.
+- After **Separation Processes**: choosing separation steps and sizing equipment uses separation processes.
+- After **Reactor Types**: choosing reaction steps and sizing reactors uses reactor design.
+- After **Engineering Economics**: capital cost, profitability and replacement choices use engineering economics.
 
 
 ## Industrial and Systems
 
-**Facility Layout**, ring 4. Starting point, needs nothing first.
+**Queues and Waiting Lines**, ring 4. Must be outside Statistics (ring 3).
+- After **Statistics**: exponential arrivals and service times need continuous distributions taught in statistics.
+
+**Lean Improvement**, ring 4. Starting point, needs nothing first.
 
 **Project Scheduling**, ring 4. Must be outside Statistics (ring 3).
-- After **Statistics**: uncertain task times are described with a mean and variance.
+- After **Discrete Mathematics**: network diagrams and critical paths use graph concepts.
+- After **Statistics**: pert deadline probability needs normal distribution and standard deviation from statistics.
 
-**Accounting**, ring 4. Ring 4 is the first ring for major topics.
-- After **Types of Cost**: accounting sorts and records these costs.
+**Reliability**, ring 4. Must be outside Statistics (ring 3).
+- After **Statistics**: failure rates, life testing and distributions use statistics.
+
+**Failure Analysis**, ring 4. Ring 4 is the first ring for major topics.
+- After **Probability**: risk ranking and fault-tree chances use probability.
+- After **Public Safety**: accident prevention and hazard controls use safety principles.
+
+**Facility Layout**, ring 5. Starting point, needs nothing first. Ring 4 was allowed; the layout moved it out to make room or shorten links.
 
 **Methods Analysis**, ring 5. Starting point, needs nothing first. Ring 4 was allowed; the layout moved it out to make room or shorten links.
 
-**Human Factors** (core), ring 5. Starting point, needs nothing first. Ring 4 was allowed; the layout moved it out to make room or shorten links.
+**Ergonomics**, ring 5. Must be outside Force Systems (ring 4).
+- After **Basic Biology**: muscles, joints and body systems respond to work demands.
+- After **Force Systems**: moments and forces model loads on the back and joints.
+- After **Statistics**: anthropometric design uses population measurements and percentiles.
 
 **Control Charts**, ring 5. Must be outside Statistics (ring 3). Ring 4 was allowed; the layout moved it out to make room or shorten links.
-- After **Statistics**: the limits come from normal variation.
-
-**Project Management** (core), ring 5. Must be outside Project Scheduling (ring 4).
-- After **Project Scheduling**: time is managed with the schedule.
-- After **Types of Cost**: the budget must be tracked.
+- After **Statistics**: control limits and process variation use sampling and standard deviation.
 
 **Organizational Behavior**, ring 5. Starting point, needs nothing first. Ring 4 was allowed; the layout moved it out to make room or shorten links.
 
-**Quality Engineering** (core), ring 6. Must be outside Control Charts (ring 5).
-- After **Control Charts**: it detects when a process changes.
-- After **Tolerances and Fits**: tolerances define what is acceptable.
+**Accounting**, ring 5. Ring 4 is the first ring for major topics. Ring 4 was allowed; the layout moved it out to make room or shorten links.
+- After **Types of Cost**: overhead, direct and indirect costs, and contribution margin use cost concepts.
 
-**Depreciation and Taxes**, ring 6. Must be outside Engineering Economics (ring 4). Ring 5 was allowed; the layout moved it out to make room or shorten links.
-- After **Engineering Economics**: it adjusts the cash flows used to compare options.
+**Design of Experiments**, ring 6. Must be outside Statistics (ring 3). Ring 4 was allowed; the layout moved it out to make room or shorten links.
+- After **Statistics**: randomization, blocking and variance reduction use statistics.
 
-**Decision Analysis**, ring 6. Ring 4 is the first ring for major topics. Ring 4 was allowed; the layout moved it out to make room or shorten links.
-- After **Probability**: outcomes are weighted by their chances.
+**Manufacturing Processes**, ring 6. Must be outside Materials Science (ring 4). Ring 5 was allowed; the layout moved it out to make room or shorten links.
+- After **Materials Science**: casting, forming, machining and molding are chosen from material behavior.
 
-**Reliability**, ring 6. Must be outside Statistics (ring 3). Ring 4 was allowed; the layout moved it out to make room or shorten links.
-- After **Statistics**: failure times follow distributions.
+**Production Systems** (core), ring 6. Must be outside Facility Layout (ring 5).
+- After **Facility Layout**: line balancing and work cells arrange machines and workstations.
 
-**Systems Engineering** (core), ring 6. Must be outside Requirements (ring 5).
-- After **Requirements**: the system is built to meet them.
+**Work Measurement**, ring 6. Must be outside Statistics (ring 3). Ring 4 was allowed; the layout moved it out to make room or shorten links.
+- After **Statistics**: work sampling, sample size and average times use statistics.
 
-**Design of Experiments**, ring 7. Must be outside Hypothesis Testing (ring 6).
-- After **Hypothesis Testing**: results are judged with hypothesis tests.
+**Human Factors** (core), ring 6. Must be outside Usability (ring 5).
+- After **Usability**: usability testing and user-centered design evaluate human interaction.
+- After **Public Safety**: accident causes and prevention use safety principles.
 
-**Linear Programming**, ring 7. Must be outside Linear Algebra (ring 4). Ring 5 was allowed; the layout moved it out to make room or shorten links.
-- After **Linear Algebra**: the simplex method solves systems of linear equations with matrices.
+**Linear Programming**, ring 7. Must be outside Linear Algebra (ring 3). Ring 4 was allowed; the layout moved it out to make room or shorten links.
+- After **Linear Algebra**: simplex method and duality use matrix algebra.
 
-**Queues and Waiting Lines**, ring 7. Must be outside Statistics (ring 3). Ring 4 was allowed; the layout moved it out to make room or shorten links.
-- After **Statistics**: arrivals and service times are random.
+**Forecasting**, ring 7. Must be outside Statistics (ring 3). Ring 4 was allowed; the layout moved it out to make room or shorten links.
+- After **Statistics**: moving averages, trend and seasonal decomposition use statistics.
 
-**Manufacturing Processes**, ring 7. Must be outside Materials Science (ring 3). Ring 4 was allowed; the layout moved it out to make room or shorten links.
-- After **Materials Science**: heating and shaping change the structure of the metal.
+**Inventory Control**, ring 7. Must be outside Statistics (ring 3). Ring 4 was allowed; the layout moved it out to make room or shorten links.
+- After **Types of Cost**: holding, ordering and setup costs are cost concepts.
+- After **Statistics**: safety stock and service level calculations need normal distribution from statistics.
 
-**Work Measurement**, ring 7. Must be outside Methods Analysis (ring 5). Ring 6 was allowed; the layout moved it out to make room or shorten links.
-- After **Methods Analysis**: the method must be fixed before timing it.
-- After **Statistics**: many timings are averaged.
+**Depreciation and Taxes**, ring 7. Must be outside Engineering Economics (ring 6).
+- After **Engineering Economics**: replacement and payback decisions after tax use engineering economics.
 
-**Failure Analysis**, ring 7. Must be outside Reliability (ring 6).
-- After **Reliability**: failures are ranked partly by how often they occur.
-- After **Public Safety**: they are also ranked by the harm they cause.
+**Decision Analysis**, ring 7. Ring 4 is the first ring for major topics. Ring 4 was allowed; the layout moved it out to make room or shorten links.
+- After **Probability**: expected values, decision trees and risk use probability.
+
+**Systems Engineering** (core), ring 7. Must be outside Requirements (ring 4). Ring 5 was allowed; the layout moved it out to make room or shorten links.
+- After **Requirements**: requirements specification, validation and traceability drive systems engineering.
+- After **Engineering Design**: conceptual design, alternatives and trade studies use engineering design.
 
 **Operations Research** (core), ring 8. Must be outside Linear Programming (ring 7).
-- After **Linear Programming**: it finds the best plan under fixed limits.
-- After **Queues and Waiting Lines**: it handles randomness and waiting.
+- After **Linear Programming**: linear programming underpins transportation, assignment and integer models.
+- After **Discrete Mathematics**: network, integer and dynamic programming use discrete structures.
+- After **Probability**: markov chains and decision processes use probability.
 
-**Process Simulation**, ring 8. Must be outside Queues and Waiting Lines (ring 7).
-- After **Queues and Waiting Lines**: most models are networks of queues.
-- After **Functions and Control Flow**: the model is a program.
+**Process Simulation**, ring 8. Must be outside Functions and Control Flow (ring 5). Ring 6 was allowed; the layout moved it out to make room or shorten links.
+- After **Statistics**: input distributions, variance reduction and output analysis use statistics.
+- After **Functions and Control Flow**: simulation programs need loops, conditions and functions absent from programming basics.
 
-**Forecasting**, ring 8. Must be outside Regression (ring 4). Ring 5 was allowed; the layout moved it out to make room or shorten links.
-- After **Regression**: a trend is a line fitted to past data.
+**Production Planning**, ring 8. Must be outside Forecasting (ring 7).
+- After **Forecasting**: plans start from demand forecasts and sales estimates.
+- After **Inventory Control**: lot sizing and material ordering use inventory control.
 
-**Lean Improvement**, ring 8. Must be outside Methods Analysis (ring 5). Ring 6 was allowed; the layout moved it out to make room or shorten links.
-- After **Methods Analysis**: waste is found by studying the work.
+**Work Design** (core), ring 8. Must be outside Work Measurement (ring 6). Ring 7 was allowed; the layout moved it out to make room or shorten links.
+- After **Ergonomics**: body sizes, posture and fatigue set safe work design.
+- After **Work Measurement**: staffing and work standards use measured task times.
 
-**Six Sigma**, ring 8. Must be outside Design of Experiments (ring 7).
-- After **Quality Engineering**: it improves an existing quality system.
-- After **Design of Experiments**: experiments find the cause.
+**Quality Engineering** (core), ring 8. Must be outside Design of Experiments (ring 6). Ring 7 was allowed; the layout moved it out to make room or shorten links.
+- After **Design of Experiments**: robust design and process improvement use designed experiments.
 
-**Inventory Control**, ring 9. Must be outside Forecasting (ring 8).
-- After **Forecasting**: orders depend on expected demand.
-- After **Types of Cost**: holding and shortage costs are compared.
+**Project Management** (core), ring 8. Must be outside Project Scheduling (ring 4). Ring 5 was allowed; the layout moved it out to make room or shorten links.
+- After **Project Scheduling**: task networks, critical path and float support project schedules.
+- After **Types of Cost**: budgets and earned value use cost concepts.
 
-**Ergonomics**, ring 9. Must be outside Force Systems (ring 5). Ring 6 was allowed; the layout moved it out to make room or shorten links.
-- After **Force Systems**: loads on the back and joints are found with moments.
+**Supply Chain** (core), ring 9. Must be outside Operations Research (ring 8).
+- After **Inventory Control**: risk pooling, safety stock and stock placement use inventory control.
+- After **Forecasting**: demand information and the bullwhip effect use forecasting.
+- After **Operations Research**: network design and vehicle routing use operations research.
 
-**Production Planning**, ring 10. Must be outside Inventory Control (ring 9).
-- After **Inventory Control**: plans use current stock and orders.
-- After **Linear Programming**: the best product mix is a linear program.
-
-**Supply Chain** (core), ring 10. Must be outside Inventory Control (ring 9).
-- After **Inventory Control**: stock is held at each point in the chain.
-- After **Operations Research**: locations and routes are optimized.
-
-**Work Design** (core), ring 10. Must be outside Ergonomics (ring 9).
-- After **Work Measurement**: a fair pace needs measured times.
-- After **Ergonomics**: the work must suit the body.
-- After **Organizational Behavior**: larger jobs, teams and pay incentives build on motivation.
-
-**Production Systems** (core), ring 11. Must be outside Production Planning (ring 10).
-- After **Production Planning**: it decides what flows through the system.
-- After **Facility Layout**: it decides how the work flows.
+**Six Sigma**, ring 9. Must be outside Quality Engineering (ring 8).
+- After **Quality Engineering**: define, measure, analyze, improve and control projects apply quality tools.
+- After **Hypothesis Testing**: showing a change worked uses significance tests.
 
 
 ## Software specializations
@@ -964,1246 +939,1225 @@ A topic with no link inside its small tree can be on any row, so its row has no 
 
 ### AI and Machine Learning
 
-**Regularized Linear Models**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: Probabilistic Machine Learning: An Introduction (Murphy), chapters 10 to 11; Artificial Intelligence: A Modern Approach (Russell and Norvig), section 19.6; Stanford CS229 Machine Learning, lectures 2 to 3; An Introduction to Statistical Learning (James, Witten, Hastie and Tibshirani), chapters 4, 6; Dive into Deep Learning, chapters 2 to 3; Introduction to Machine Learning (IIT Madras), weeks 2 to 3; Machine Learning course (EPFL); Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), AI-ML items 10, 18 to 19.
-- After ***Machine Learning***: the main topic introduces classification and gradient descent.
+**Model Selection and Tuning**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: Artificial Intelligence: A Modern Approach (Russell and Norvig), section 19.4; Stanford CS229 Machine Learning, lecture 8; An Introduction to Statistical Learning (James, Witten, Hastie and Tibshirani), chapters 5 to 6; Introduction to Machine Learning (IIT Madras), week 7; Machine Learning course (EPFL); Deep Learning (Goodfellow, Bengio and Courville), chapters 5, 11; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), AI-ML items 13, 20.
+- After ***Machine Learning***: validation, bias and variance extend the train-test split and overfitting ideas.
 
-**Dimensionality Reduction**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: Probabilistic Machine Learning: An Introduction (Murphy), chapter 20; Stanford CS229 Machine Learning, lectures 14 to 15; An Introduction to Statistical Learning (James, Witten, Hastie and Tibshirani), chapter 12; Deep Learning (IIT Madras), weeks 5 to 6; Machine Learning course (EPFL); Deep Learning (Goodfellow, Bengio and Courville), chapter 14; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), AI-ML item 22.
-- After ***Machine Learning***: it is unsupervised learning, which the main topic introduces.
+**Learning Theory**, row 1. It needs only the main tree. Source: Artificial Intelligence: A Modern Approach (Russell and Norvig), section 19.5; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), AI-ML item 29; Introduction to Machine Learning (IIT Madras), week 12.
+- After ***Machine Learning***: generalization bounds explain why models trained on samples work on new data.
 
-**Local and Monte Carlo Tree Search**, row 1. It needs only the main tree. Source: Artificial Intelligence: A Modern Approach (Russell and Norvig), chapter 4, sections 3.5, 5.4; Reinforcement Learning: An Introduction, 2nd edition (Sutton and Barto), section 8.11; Stanford CS234 Reinforcement Learning, lecture 13; Artificial Intelligence (IIT Kharagpur); Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), AI-Search items 11, 17.
-- After ***Artificial Intelligence***: the main topic introduces search, heuristics and game trees.
+**Mixture Models and Expectation Maximization**, row 1. It needs only the main tree. Source: Probabilistic Machine Learning: An Introduction (Murphy), chapter 21; Stanford CS229 Machine Learning, lecture 13; Artificial Intelligence: A Modern Approach (Russell and Norvig), section 20.3; Introduction to Machine Learning (IIT Madras), weeks 10 to 11; Machine Learning course (EPFL); Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), AI-ML item 24.
+- After ***Machine Learning***: clustering and nearest-neighbor grouping are core unsupervised learning ideas.
+
+**Multilayer Networks and Backpropagation**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: Probabilistic Machine Learning: An Introduction (Murphy), chapter 13; Deep Learning (Goodfellow, Bengio and Courville), chapter 6; Dive into Deep Learning, chapter 4; Stanford CS229 Machine Learning, lecture 10; Stanford CS231n Deep Learning for Computer Vision, lecture 4; Deep Learning (IIT Madras), weeks 2 to 3; Introduction to Machine Learning (IIT Madras), week 5; Artificial Intelligence: A Modern Approach (Russell and Norvig), sections 21.1 to 21.2; Machine Learning course (EPFL).
+- After ***Machine Learning***: multilayer networks extend neural network training and gradient descent.
+- After ***Multivariable Calculus***: backpropagation applies the chain rule and gradients to many variables.
 
 **Planning Languages and Algorithms**, row 1. It needs only the main tree. Source: Artificial Intelligence: A Modern Approach (Russell and Norvig), chapter 11; Artificial Intelligence (IIT Kharagpur); Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), AI-Planning items 2 to 7, 10.
-- After ***Artificial Intelligence***: the main topic introduces logic, search and heuristics, which planners combine.
+- After ***Artificial Intelligence***: planning algorithms extend search, heuristics and knowledge representation.
 
-**Bayesian Networks**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: Artificial Intelligence: A Modern Approach (Russell and Norvig), chapter 13; Berkeley CS 188 Introduction to Artificial Intelligence, lectures 13 to 16; Probabilistic Machine Learning: An Introduction (Murphy), section 3.6; Deep Learning (Goodfellow, Bengio and Courville), chapter 16; Introduction to Machine Learning (IIT Madras), weeks 8 to 9; Artificial Intelligence (IIT Kharagpur); Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), AI-Probability item 2.
-- After ***Artificial Intelligence***: the main topic introduces probabilistic reasoning.
+**Bandits and Exploration**, row 1. It needs only the main tree. Source: Reinforcement Learning: An Introduction, 2nd edition (Sutton and Barto), chapter 2; Artificial Intelligence: A Modern Approach (Russell and Norvig), section 17.3; Reinforcement Learning (IIT Madras), weeks 2 to 3; Dive into Deep Learning, section 14.4; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), AI-Agents item 3.
+- After ***Probability***: expected rewards and action values are expectations over random outcomes.
 
-**Training Data and Feature Engineering**, row 2. It needs only the main tree, but must come before the topics that build on it. Source: Stanford CS329S Machine Learning Systems Design, lecture on training data, lecture on feature engineering; Full Stack Deep Learning course, 2022, lecture 4; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), AI-ML items 5, 20; Artificial Intelligence: A Modern Approach (Russell and Norvig), section 19.9.
-- After ***Machine Learning***: the main topic introduces preparing data and splitting it.
+**Deploying Machine Learning Models**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: Stanford CS329S Machine Learning Systems Design, lecture on model deployment; Machine Learning in Production course (Carnegie Mellon University); Full Stack Deep Learning course, 2022, lecture 5; Artificial Intelligence: A Modern Approach (Russell and Norvig), section 19.9.
+- After ***Machine Learning***: deployment serves trained models and preserves their measured performance.
+- After ***Deployment and Operations***: release, monitoring and rollback practices carry over to ml services.
+- After ***Computer Networks***: serving a model as a service relies on network protocols and addresses.
 
-**Model Selection and Tuning**, row 2. Must be outside Regularized Linear Models (row 1). Source: Artificial Intelligence: A Modern Approach (Russell and Norvig), section 19.4; Stanford CS229 Machine Learning, lecture 8; An Introduction to Statistical Learning (James, Witten, Hastie and Tibshirani), chapters 5 to 6; Introduction to Machine Learning (IIT Madras), week 7; Machine Learning course (EPFL); Deep Learning (Goodfellow, Bengio and Courville), chapters 5, 11; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), AI-ML items 13, 20.
-- After **Regularized Linear Models**: penalty strength is the first setting to tune.
+**Training Data and Feature Engineering**, row 2. It needs only the main tree. Source: Stanford CS329S Machine Learning Systems Design, lecture on training data, lecture on feature engineering; Full Stack Deep Learning course, 2022, lecture 4; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), AI-ML items 5, 20; Artificial Intelligence: A Modern Approach (Russell and Norvig), section 19.9.
+- After ***Machine Learning***: data cleaning and feature preparation are core machine learning steps.
 
-**Support Vector Machines and Kernels**, row 2. Must be outside Regularized Linear Models (row 1). Source: Probabilistic Machine Learning: An Introduction (Murphy), chapter 17; Artificial Intelligence: A Modern Approach (Russell and Norvig), section 19.7; Stanford CS229 Machine Learning, lectures 6 to 7; An Introduction to Statistical Learning (James, Witten, Hastie and Tibshirani), chapter 9; Introduction to Machine Learning (IIT Madras), week 4; Machine Learning course (EPFL); Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), AI-ML item 18.
-- After **Regularized Linear Models**: it starts from a linear boundary.
+**Information Theory for Machine Learning**, row 2. It needs only the main tree, but must come before the topics that build on it. Source: Probabilistic Machine Learning: An Introduction (Murphy), chapter 6; Dive into Deep Learning, chapter 25; Deep Learning (Goodfellow, Bengio and Courville), chapter 3.
+- After ***Probability***: entropy, expected information and divergence are built from probability distributions.
 
-**Recommender Systems**, row 2. Must be outside Dimensionality Reduction (row 1). Source: Probabilistic Machine Learning: An Introduction (Murphy), chapter 22; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), AI-ML item 32.
-- After **Dimensionality Reduction**: the classic method factors the ratings table into a few hidden features.
+**Training Deep Networks**, row 2. Must be outside Multilayer Networks and Backpropagation (row 1). Source: Deep Learning (Goodfellow, Bengio and Courville), chapters 7 to 8; Dive into Deep Learning, chapter 9, sections 4.4 to 4.6; Stanford CS231n Deep Learning for Computer Vision, lectures 3, 6; Stanford CS229 Machine Learning, lecture 11; Deep Learning (IIT Madras), weeks 4, 7 to 8; Artificial Intelligence: A Modern Approach (Russell and Norvig), sections 21.4 to 21.5; Probabilistic Machine Learning: An Introduction (Murphy), sections 13.4 to 13.5.
+- After **Multilayer Networks and Backpropagation**: training deep networks optimizes the gradients computed by backpropagation.
+- After **Model Selection and Tuning**: early stopping and overfitting checks rely on validation and bias-variance ideas.
 
-**Multilayer Networks and Backpropagation**, row 2. Must be outside Regularized Linear Models (row 1). Source: Probabilistic Machine Learning: An Introduction (Murphy), chapter 13; Deep Learning (Goodfellow, Bengio and Courville), chapter 6; Dive into Deep Learning, chapter 4; Stanford CS229 Machine Learning, lecture 10; Stanford CS231n Deep Learning for Computer Vision, lecture 4; Deep Learning (IIT Madras), weeks 2 to 3; Introduction to Machine Learning (IIT Madras), week 5; Artificial Intelligence: A Modern Approach (Russell and Norvig), sections 21.1 to 21.2; Machine Learning course (EPFL).
-- After **Regularized Linear Models**: each unit is a linear model followed by a bend.
+**Bayesian Networks**, row 2. It needs only the main tree, but must come before the topics that build on it. Source: Artificial Intelligence: A Modern Approach (Russell and Norvig), chapter 13; Berkeley CS 188 Introduction to Artificial Intelligence, lectures 13 to 16; Probabilistic Machine Learning: An Introduction (Murphy), section 3.6; Deep Learning (Goodfellow, Bengio and Courville), chapter 16; Introduction to Machine Learning (IIT Madras), weeks 8 to 9; Artificial Intelligence (IIT Kharagpur); Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), AI-Probability item 2.
+- After ***Artificial Intelligence***: bayesian networks extend probabilistic reasoning and knowledge representation.
 
-**Constraint and Satisfiability Solving**, row 2. It needs only the main tree. Source: Artificial Intelligence: A Modern Approach (Russell and Norvig), sections 6.2 to 6.5, 7.6; Berkeley CS 188 Introduction to Artificial Intelligence, lecture 5; Artificial Intelligence (IIT Kharagpur); Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), AI-Search item 9.
-- After ***Artificial Intelligence***: the main topic introduces constraint problems and logic.
+**Robot Motion Planning and Control**, row 2. It needs only the main tree. Source: Artificial Intelligence: A Modern Approach (Russell and Norvig), sections 26.5 to 26.6, 26.8; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), AI-Robotics items 4, 8 to 9; Dive into Deep Learning, section 14.6.
+- After ***Artificial Intelligence***: motion planning searches configuration space and uses planning heuristics.
+- After ***Control Systems***: tracking and optimal control keep a robot on its planned path.
 
-**Automated Logical Inference**, row 2. It needs only the main tree, but must come before the topics that build on it. Source: Artificial Intelligence: A Modern Approach (Russell and Norvig), chapters 8 to 9; Artificial Intelligence (IIT Kharagpur); Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), AI-LRR items 2, 9.
-- After ***Artificial Intelligence***: the main topic introduces logical reasoning.
+**Interpretable Machine Learning**, row 2. It needs only the main tree. Source: Interpretable Machine Learning, 3rd edition (Molnar), chapters 6 to 31; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), AI-ML item 31; Probabilistic Machine Learning: An Introduction (Murphy), section 18.6; Stanford CS231n Deep Learning for Computer Vision, lecture 9; Artificial Intelligence: A Modern Approach (Russell and Norvig), section 19.9; Full Stack Deep Learning course, 2021, lecture 10.
+- After ***Machine Learning***: explanation methods require a trained supervised model and its predictions.
 
-**Causal Models**, row 2. Must be outside Bayesian Networks (row 1). Source: Artificial Intelligence: A Modern Approach (Russell and Norvig), section 13.5; Fairness and Machine Learning (Barocas, Hardt and Narayanan), chapter 5.
-- After **Bayesian Networks**: the arrows of the network now mean cause and effect.
+**Fairness in Automated Decisions**, row 2. Must be outside Model Selection and Tuning (row 1). Source: Fairness and Machine Learning (Barocas, Hardt and Narayanan), chapters 2 to 4, 6 to 7; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), AI-ML item 16; Artificial Intelligence: A Modern Approach (Russell and Norvig), section 27.3; AI Risk Management Framework (NIST), trustworthy characteristics; Machine Learning in Production course (Carnegie Mellon University).
+- After **Model Selection and Tuning**: fairness criteria compare error rates using confusion matrices and precision recall.
 
-**Utility and Decision Networks**, row 2. Must be outside Bayesian Networks (row 1). Source: Artificial Intelligence: A Modern Approach (Russell and Norvig), chapter 16; Berkeley CS 188 Introduction to Artificial Intelligence, lectures 7, 17; Probabilistic Machine Learning: An Introduction (Murphy), chapter 5; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), AI-Probability item 3.
-- After **Bayesian Networks**: a decision network adds choices and utilities to a Bayesian network.
+**Model Monitoring and Continual Learning**, row 2. Must be outside Deploying Machine Learning Models (row 1). Source: Stanford CS329S Machine Learning Systems Design, lecture on data distribution shifts, lecture on continual learning; Full Stack Deep Learning course, 2022, lecture 6; Dive into Deep Learning, section 3.6; Artificial Intelligence: A Modern Approach (Russell and Norvig), section 19.9; Machine Learning in Production course (Carnegie Mellon University).
+- After **Deploying Machine Learning Models**: monitoring and retraining watch deployed models and their safe fallbacks.
+- After **Model Selection and Tuning**: checking a retrained model uses validation, bias-variance and error analysis.
 
-**Tree Ensembles and Boosting**, row 3. Must be outside Model Selection and Tuning (row 2). Source: Probabilistic Machine Learning: An Introduction (Murphy), chapter 18; Artificial Intelligence: A Modern Approach (Russell and Norvig), section 19.8; Stanford CS229 Machine Learning, lecture 9; An Introduction to Statistical Learning (James, Witten, Hastie and Tibshirani), chapter 8; Introduction to Machine Learning (IIT Madras), weeks 7 to 8; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), AI-ML item 28.
-- After **Model Selection and Tuning**: bagging lowers variance and boosting lowers bias.
+**Dimensionality Reduction**, row 3. It needs only the main tree. Source: Probabilistic Machine Learning: An Introduction (Murphy), chapter 20; Stanford CS229 Machine Learning, lectures 14 to 15; An Introduction to Statistical Learning (James, Witten, Hastie and Tibshirani), chapter 12; Deep Learning (IIT Madras), weeks 5 to 6; Machine Learning course (EPFL); Deep Learning (Goodfellow, Bengio and Courville), chapter 14; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), AI-ML item 22.
+- After ***Machine Learning***: pca and tsne do not build on clustering; evidence should cite unsupervised learning variance.
 
-**Training Deep Networks**, row 3. Must be outside Multilayer Networks and Backpropagation (row 2). Source: Deep Learning (Goodfellow, Bengio and Courville), chapters 7 to 8; Dive into Deep Learning, chapter 9, sections 4.4 to 4.6; Stanford CS231n Deep Learning for Computer Vision, lectures 3, 6; Stanford CS229 Machine Learning, lecture 11; Deep Learning (IIT Madras), weeks 4, 7 to 8; Artificial Intelligence: A Modern Approach (Russell and Norvig), sections 21.4 to 21.5; Probabilistic Machine Learning: An Introduction (Murphy), sections 13.4 to 13.5.
-- After **Multilayer Networks and Backpropagation**: every optimizer uses these gradients.
-- After **Model Selection and Tuning**: dropout and early stopping fight overfitting, judged on validation data.
+**Large-Scale Model Training**, row 3. Must be outside Training Deep Networks (row 2). Source: Stanford CS231n Deep Learning for Computer Vision, lecture 11; Dive into Deep Learning, chapter 13, section 5.7.
+- After **Training Deep Networks**: large-scale training scales batch sizes, optimizers and memory of deep training.
 
-**Text Classification and Word Embeddings**, row 3. Must be outside Regularized Linear Models (row 1). Source: Speech and Language Processing, 3rd edition draft (Jurafsky and Martin), chapters 2, 4 to 5; Probabilistic Machine Learning: An Introduction (Murphy), section 20.5; Dive into Deep Learning, chapter 18; Artificial Intelligence: A Modern Approach (Russell and Norvig), sections 24.1, 23.1; Natural Language Processing (IIT Kharagpur), weeks 7, 11; Deep Learning (IIT Madras), week 9; Machine Learning course (EPFL); Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), AI-NLP item 11.
-- After **Regularized Linear Models**: logistic regression both classifies text and trains word vectors.
+**Convolutional Neural Networks**, row 3. Must be outside Training Deep Networks (row 2). Source: Deep Learning (Goodfellow, Bengio and Courville), chapter 9; Dive into Deep Learning, chapters 6 to 7; Probabilistic Machine Learning: An Introduction (Murphy), chapter 14; Stanford CS231n Deep Learning for Computer Vision, lectures 5 to 6; Deep Learning (IIT Madras), week 10; Artificial Intelligence: A Modern Approach (Russell and Norvig), section 21.3; MIT 6.S191 Introduction to Deep Learning, lecture 3; Full Stack Deep Learning course, 2021, lecture 2A; Machine Learning course (EPFL); Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), AI-ML item 22.
+- After **Training Deep Networks**: training image networks uses the deep network optimizers and regularization.
 
-**Ontologies and Nonmonotonic Reasoning**, row 3. Must be outside Automated Logical Inference (row 2). Source: Artificial Intelligence: A Modern Approach (Russell and Norvig), chapter 10; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), AI-LRR items 3 to 5, 11.
-- After **Automated Logical Inference**: categories and exceptions are written as logic.
+**Recurrent Networks and Sequence Models**, row 3. Must be outside Training Deep Networks (row 2). Source: Deep Learning (Goodfellow, Bengio and Courville), chapter 10; Dive into Deep Learning, chapters 8, 12; Probabilistic Machine Learning: An Introduction (Murphy), section 15.2; Stanford CS231n Deep Learning for Computer Vision, lecture 7; Speech and Language Processing, 3rd edition draft (Jurafsky and Martin), chapter 14; Deep Learning (IIT Madras), week 11; Artificial Intelligence: A Modern Approach (Russell and Norvig), sections 21.6, 24.2; MIT 6.S191 Introduction to Deep Learning, lecture 2; Full Stack Deep Learning course, 2021, lecture 3.
+- After **Training Deep Networks**: recurrent network training uses backpropagation and gradient stabilization.
 
-**Hidden Markov Models and Filtering**, row 3. Must be outside Bayesian Networks (row 1). Source: Artificial Intelligence: A Modern Approach (Russell and Norvig), chapter 14; Berkeley CS 188 Introduction to Artificial Intelligence, lectures 18 to 19; Speech and Language Processing, 3rd edition draft (Jurafsky and Martin), appendix A; Introduction to Machine Learning (IIT Madras), week 9; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), AI-Probability item 2.
-- After **Bayesian Networks**: the model is a Bayesian network repeated for each time step.
+**Deep Generative Models**, row 3. Must be outside Training Deep Networks (row 2). Source: Deep Learning (Goodfellow, Bengio and Courville), chapter 20; Dive into Deep Learning, chapters 16 to 17; Stanford CS231n Deep Learning for Computer Vision, lectures 13 to 14; MIT 6.S191 Introduction to Deep Learning, lecture 4; Deep Learning for Computer Vision (IIT Hyderabad), weeks 10 to 11; Machine Learning course (EPFL); Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), AI-ML item 22, AI-SEP item 5.
+- After **Training Deep Networks**: training generative networks uses deep network optimizers and regularization.
+- After **Information Theory for Machine Learning**: variational objectives and likelihood training use entropy and kl divergence.
 
-**Multi-Agent Systems**, row 3. Must be outside Utility and Decision Networks (row 2). Source: Artificial Intelligence: A Modern Approach (Russell and Norvig), chapter 18; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), AI-Agents item 7, AI-Planning item 8.
-- After **Utility and Decision Networks**: each agent tries to raise its own expected utility.
+**Causal Models**, row 3. Must be outside Bayesian Networks (row 2). Source: Artificial Intelligence: A Modern Approach (Russell and Norvig), section 13.5; Fairness and Machine Learning (Barocas, Hardt and Narayanan), chapter 5.
+- After **Bayesian Networks**: causal networks and the back-door criterion extend bayesian network structure.
 
-**Bandits and Exploration**, row 3. It needs only the main tree, but must come before the topics that build on it. Source: Reinforcement Learning: An Introduction, 2nd edition (Sutton and Barto), chapter 2; Artificial Intelligence: A Modern Approach (Russell and Norvig), section 17.3; Reinforcement Learning (IIT Madras), weeks 2 to 3; Dive into Deep Learning, section 14.4; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), AI-Agents item 3.
-- After ***Artificial Intelligence***: the main topic introduces learning from rewards.
+**Utility and Decision Networks**, row 3. Must be outside Bayesian Networks (row 2). Source: Artificial Intelligence: A Modern Approach (Russell and Norvig), chapter 16; Berkeley CS 188 Introduction to Artificial Intelligence, lectures 7, 17; Probabilistic Machine Learning: An Introduction (Murphy), chapter 5; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), AI-Probability item 3.
+- After **Bayesian Networks**: decision networks combine chance nodes from bayesian networks with choices.
+- After ***Decision Analysis***: expected utility and value of perfect information extend decision analysis.
 
-**Deploying Machine Learning Models**, row 3. Must be outside Model Selection and Tuning (row 2). Source: Stanford CS329S Machine Learning Systems Design, lecture on model deployment; Machine Learning in Production course (Carnegie Mellon University); Full Stack Deep Learning course, 2022, lecture 5; Artificial Intelligence: A Modern Approach (Russell and Norvig), section 19.9.
-- After **Model Selection and Tuning**: the model must be chosen and tested first.
-- After **Training Data and Feature Engineering**: the live system must prepare inputs the same way.
-- After ***Deployment and Operations***: the main topic teaches releases and servers.
+**Adversarial Examples and Robustness**, row 3. Must be outside Training Deep Networks (row 2). Source: Interpretable Machine Learning, 3rd edition (Molnar), chapter 30; Stanford CS231n Deep Learning for Computer Vision, lecture 9; Deep Learning (IIT Madras), week 10; Machine Learning course (EPFL); AI Risk Management Framework (NIST), trustworthy characteristics.
+- After **Training Deep Networks**: gradient attacks rely on backprop gradients, not the cited vanishing and exploding gradients.
 
-**Learning Theory**, row 4. Must be outside Model Selection and Tuning (row 2). Source: Artificial Intelligence: A Modern Approach (Russell and Norvig), section 19.5; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), AI-ML item 29; Introduction to Machine Learning (IIT Madras), week 12.
-- After **Model Selection and Tuning**: it proves limits for the gap between training and test error.
+**Generative Classifiers and Parameter Estimation**, row 4. It needs only the main tree. Source: Probabilistic Machine Learning: An Introduction (Murphy), chapters 4, 9; Stanford CS229 Machine Learning, lecture 5; Artificial Intelligence: A Modern Approach (Russell and Norvig), sections 20.2, 12.6; Berkeley CS 188 Introduction to Artificial Intelligence, lecture 20; Introduction to Machine Learning (IIT Madras), weeks 3, 5, 8; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), AI-ML items 17, 21.
+- After ***Machine Learning***: generative classifiers are supervised classification methods built on probability models.
 
-**Large-Scale Model Training**, row 4. Must be outside Training Deep Networks (row 3). Source: Stanford CS231n Deep Learning for Computer Vision, lecture 11; Dive into Deep Learning, chapter 13, section 5.7.
-- After **Training Deep Networks**: it speeds up the same training loop.
-- After ***Concurrency***: processors must share work and wait for each other.
+**Attention and Transformers**, row 4. Must be outside Recurrent Networks and Sequence Models (row 3). Source: Probabilistic Machine Learning: An Introduction (Murphy), sections 15.4 to 15.5; Dive into Deep Learning, chapters 10 to 11; Stanford CS231n Deep Learning for Computer Vision, lecture 8; Speech and Language Processing, 3rd edition draft (Jurafsky and Martin), chapter 7; Deep Learning (IIT Madras), week 12; Deep Learning for Computer Vision (IIT Hyderabad), week 9; Artificial Intelligence: A Modern Approach (Russell and Norvig), section 24.4; Full Stack Deep Learning course, 2021, lecture 4; Machine Learning course (EPFL); Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), AI-NLP item 12.
+- After **Recurrent Networks and Sequence Models**: attention extends encoder-decoder sequence models and language modeling.
 
-**Sequence Labeling and Parsing**, row 4. It needs only the main tree. Source: Speech and Language Processing, 3rd edition draft (Jurafsky and Martin), chapters 18 to 21; Natural Language Processing (IIT Kharagpur), weeks 3 to 6, 10; Artificial Intelligence: A Modern Approach (Russell and Norvig), sections 23.2 to 23.4; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), AI-NLP items 1 to 2, 7, 9.
-- After ***Theory of Computation***: parsers use context-free grammars.
-- After ***Algorithms***: parsing uses dynamic programming and graph algorithms such as CYK.
+**Transfer and Self-Supervised Learning**, row 4. Must be outside Training Deep Networks (row 2). Source: Probabilistic Machine Learning: An Introduction (Murphy), chapter 19; Stanford CS231n Deep Learning for Computer Vision, lectures 6, 12; Dive into Deep Learning, section 20.2; Deep Learning (Goodfellow, Bengio and Courville), chapter 15; Artificial Intelligence: A Modern Approach (Russell and Norvig), section 21.7; Deep Learning for Computer Vision (IIT Hyderabad), week 12; Machine Learning course (EPFL); Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), AI-ML items 22, 26.
+- After **Training Deep Networks**: freezing layers and adapters reuse network training, not the cited dropout and weight decay.
 
-**Markov Decision Processes and Q-Learning**, row 4. Must be outside Bandits and Exploration (row 3). Source: Reinforcement Learning: An Introduction, 2nd edition (Sutton and Barto), chapters 3 to 6; Artificial Intelligence: A Modern Approach (Russell and Norvig), sections 17.1 to 17.2, 22.2 to 22.3; Berkeley CS 188 Introduction to Artificial Intelligence, lectures 8 to 11; Stanford CS234 Reinforcement Learning, lectures 2 to 4; Stanford CS229 Machine Learning, lectures 16 to 18; Dive into Deep Learning, sections 14.1 to 14.3; Reinforcement Learning (IIT Madras), weeks 4 to 6; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), AI-ML item 30.
-- After **Bandits and Exploration**: a bandit is the case with only one situation.
+**Object Detection and Segmentation**, row 4. Must be outside Convolutional Neural Networks (row 3). Source: Stanford CS231n Deep Learning for Computer Vision, lecture 9; Dive into Deep Learning, sections 20.3 to 20.11; Probabilistic Machine Learning: An Introduction (Murphy), section 14.5; Artificial Intelligence: A Modern Approach (Russell and Norvig), section 25.5; Deep Learning for Computer Vision (IIT Hyderabad), week 9; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), AI-Vision item 1.
+- After **Convolutional Neural Networks**: detectors and segmentation networks extend convolutional feature extractors.
 
-**Robot Localization and Mapping**, row 4. Must be outside Hidden Markov Models and Filtering (row 3). Source: Artificial Intelligence: A Modern Approach (Russell and Norvig), section 26.4; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), AI-Robotics items 5 to 6.
-- After **Hidden Markov Models and Filtering**: the position is hidden and tracked with Kalman or particle filters.
+**3D Vision and Video**, row 4. Must be outside Convolutional Neural Networks (row 3). Source: Stanford CS231n Deep Learning for Computer Vision, lectures 10, 15; Artificial Intelligence: A Modern Approach (Russell and Norvig), sections 25.2, 25.3.3, 25.6; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), AI-Vision item 1.
+- After **Convolutional Neural Networks**: neural implicit shapes use fully connected networks, not convolutional layers or residual connections.
 
-**Interpretable Machine Learning**, row 4. Must be outside Tree Ensembles and Boosting (row 3). Source: Interpretable Machine Learning, 3rd edition (Molnar), chapters 6 to 31; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), AI-ML item 31; Probabilistic Machine Learning: An Introduction (Murphy), section 18.6; Stanford CS231n Deep Learning for Computer Vision, lecture 9; Artificial Intelligence: A Modern Approach (Russell and Norvig), section 19.9; Full Stack Deep Learning course, 2021, lecture 10.
-- After **Tree Ensembles and Boosting**: tree ensembles are too complex to read directly.
-- After **Multilayer Networks and Backpropagation**: saliency maps use the gradients of a network.
+**Constraint and Satisfiability Solving**, row 4. It needs only the main tree. Source: Artificial Intelligence: A Modern Approach (Russell and Norvig), sections 6.2 to 6.5, 7.6; Berkeley CS 188 Introduction to Artificial Intelligence, lecture 5; Artificial Intelligence (IIT Kharagpur); Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), AI-Search item 9.
+- After ***Artificial Intelligence***: constraint satisfaction and sat solving extend search and logical reasoning.
 
-**Adversarial Examples and Robustness**, row 4. Must be outside Training Deep Networks (row 3). Source: Interpretable Machine Learning, 3rd edition (Molnar), chapter 30; Stanford CS231n Deep Learning for Computer Vision, lecture 9; Deep Learning (IIT Madras), week 10; Machine Learning course (EPFL); AI Risk Management Framework (NIST), trustworthy characteristics.
-- After **Training Deep Networks**: the attack follows the gradient used in training.
+**Hidden Markov Models and Filtering**, row 4. Must be outside Bayesian Networks (row 2). Source: Artificial Intelligence: A Modern Approach (Russell and Norvig), chapter 14; Berkeley CS 188 Introduction to Artificial Intelligence, lectures 18 to 19; Speech and Language Processing, 3rd edition draft (Jurafsky and Martin), appendix A; Introduction to Machine Learning (IIT Madras), week 9; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), AI-Probability item 2.
+- After **Bayesian Networks**: dynamic bayesian networks and filtering extend bayesian network inference.
 
-**Fairness in Automated Decisions**, row 4. Must be outside Model Selection and Tuning (row 2). Source: Fairness and Machine Learning (Barocas, Hardt and Narayanan), chapters 2 to 4, 6 to 7; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), AI-ML item 16; Artificial Intelligence: A Modern Approach (Russell and Norvig), section 27.3; AI Risk Management Framework (NIST), trustworthy characteristics; Machine Learning in Production course (Carnegie Mellon University).
-- After **Model Selection and Tuning**: the fairness measures compare error rates between groups.
+**Markov Decision Processes and Q-Learning**, row 4. It needs only the main tree, but must come before the topics that build on it. Source: Reinforcement Learning: An Introduction, 2nd edition (Sutton and Barto), chapters 3 to 6; Artificial Intelligence: A Modern Approach (Russell and Norvig), sections 17.1 to 17.2, 22.2 to 22.3; Berkeley CS 188 Introduction to Artificial Intelligence, lectures 8 to 11; Stanford CS234 Reinforcement Learning, lectures 2 to 4; Stanford CS229 Machine Learning, lectures 16 to 18; Dive into Deep Learning, sections 14.1 to 14.3; Reinforcement Learning (IIT Madras), weeks 4 to 6; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), AI-ML item 30.
+- After ***Artificial Intelligence***: reinforcement learning frames sequential decisions through states, actions and rewards.
 
-**Model Monitoring and Continual Learning**, row 4. Must be outside Deploying Machine Learning Models (row 3). Source: Stanford CS329S Machine Learning Systems Design, lecture on data distribution shifts, lecture on continual learning; Full Stack Deep Learning course, 2022, lecture 6; Dive into Deep Learning, section 3.6; Artificial Intelligence: A Modern Approach (Russell and Norvig), section 19.9; Machine Learning in Production course (Carnegie Mellon University).
-- After **Deploying Machine Learning Models**: it watches a model that is already in use.
+**Vision-Language Models**, row 5. Must be outside Attention and Transformers (row 4). Source: Stanford CS231n Deep Learning for Computer Vision, lecture 16; Deep Learning for Computer Vision (IIT Hyderabad), week 12; Artificial Intelligence: A Modern Approach (Russell and Norvig), section 25.7; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), AI-NLP item 12.
+- After **Attention and Transformers**: vision-language models connect attention over images with transformer language models.
 
-**Recurrent Networks and Sequence Models**, row 5. Must be outside Training Deep Networks (row 3). Source: Deep Learning (Goodfellow, Bengio and Courville), chapter 10; Dive into Deep Learning, chapters 8, 12; Probabilistic Machine Learning: An Introduction (Murphy), section 15.2; Stanford CS231n Deep Learning for Computer Vision, lecture 7; Speech and Language Processing, 3rd edition draft (Jurafsky and Martin), chapter 14; Deep Learning (IIT Madras), week 11; Artificial Intelligence: A Modern Approach (Russell and Norvig), sections 21.6, 24.2; MIT 6.S191 Introduction to Deep Learning, lecture 2; Full Stack Deep Learning course, 2021, lecture 3.
-- After **Training Deep Networks**: the repeated steps make gradients vanish or explode, so training methods matter.
+**Machine Translation**, row 5. Must be outside Attention and Transformers (row 4). Source: Speech and Language Processing, 3rd edition draft (Jurafsky and Martin), chapter 13; Dive into Deep Learning, section 12.2; Artificial Intelligence: A Modern Approach (Russell and Norvig), section 24.3; Deep Learning (IIT Madras), week 12; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), AI-NLP item 10.
+- After **Attention and Transformers**: encoder-decoder attention and masking are the core of neural translation models.
 
-**Attention and Transformers**, row 5. Must be outside Training Deep Networks (row 3). Source: Probabilistic Machine Learning: An Introduction (Murphy), sections 15.4 to 15.5; Dive into Deep Learning, chapters 10 to 11; Stanford CS231n Deep Learning for Computer Vision, lecture 8; Speech and Language Processing, 3rd edition draft (Jurafsky and Martin), chapter 7; Deep Learning (IIT Madras), week 12; Deep Learning for Computer Vision (IIT Hyderabad), week 9; Artificial Intelligence: A Modern Approach (Russell and Norvig), section 24.4; Full Stack Deep Learning course, 2021, lecture 4; Machine Learning course (EPFL); Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), AI-NLP item 12.
-- After **Training Deep Networks**: they are very deep networks.
-- After **Text Classification and Word Embeddings**: their input is a list of token vectors.
+**Speech Recognition**, row 5. Must be outside Attention and Transformers (row 4). Source: Speech and Language Processing, 3rd edition draft (Jurafsky and Martin), chapters 15 to 16; Deep Learning (Goodfellow, Bengio and Courville), chapter 12; Artificial Intelligence: A Modern Approach (Russell and Norvig), section 23.6; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), AI-Vision item 2.
+- After **Attention and Transformers**: attention between sound and text uses encoder-decoder attention mechanisms.
+- After ***Fourier Analysis***: spectrograms come from short-time fourier analysis of the audio signal.
+
+**Local and Monte Carlo Tree Search**, row 5. It needs only the main tree. Source: Artificial Intelligence: A Modern Approach (Russell and Norvig), chapter 4, sections 3.5, 5.4; Reinforcement Learning: An Introduction, 2nd edition (Sutton and Barto), section 8.11; Stanford CS234 Reinforcement Learning, lecture 13; Artificial Intelligence (IIT Kharagpur); Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), AI-Search items 11, 17.
+- After ***Artificial Intelligence***: local search and game tree search extend classical search and game playing.
+
+**Automated Logical Inference**, row 5. It needs only the main tree. Source: Artificial Intelligence: A Modern Approach (Russell and Norvig), chapters 8 to 9; Artificial Intelligence (IIT Kharagpur); Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), AI-LRR items 2, 9.
+- After ***Artificial Intelligence***: logical inference and rule systems extend knowledge representation and reasoning.
 
 **Policy Gradients and Deep Reinforcement Learning**, row 5. Must be outside Markov Decision Processes and Q-Learning (row 4). Source: Reinforcement Learning: An Introduction, 2nd edition (Sutton and Barto), chapters 9, 13; Dive into Deep Learning, chapter 15, sections 14.7 to 14.9; Stanford CS234 Reinforcement Learning, lectures 5 to 7; Stanford CS229 Machine Learning, lecture 19; Reinforcement Learning (IIT Madras), weeks 8, 10; MIT 6.S191 Introduction to Deep Learning, lecture 5; Artificial Intelligence: A Modern Approach (Russell and Norvig), sections 22.4 to 22.5; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), AI-ML item 30.
-- After **Markov Decision Processes and Q-Learning**: the networks estimate the same values.
-- After **Training Deep Networks**: the training is less stable than ordinary deep learning.
+- After **Markov Decision Processes and Q-Learning**: deep reinforcement learning replaces tables with function approximators for values and policies.
+- After **Training Deep Networks**: training q-networks and policy networks uses deep network optimizers.
 
 **Planning with Partial Information**, row 5. Must be outside Markov Decision Processes and Q-Learning (row 4). Source: Artificial Intelligence: A Modern Approach (Russell and Norvig), sections 17.4 to 17.5; Stanford CS229 Machine Learning, lecture 19; Reinforcement Learning (IIT Madras), week 12.
-- After **Hidden Markov Models and Filtering**: the belief is updated by filtering.
-- After **Markov Decision Processes and Q-Learning**: the best policy is found over beliefs.
+- After **Markov Decision Processes and Q-Learning**: pomdp planning extends markov decision processes with hidden state and beliefs.
+- After **Hidden Markov Models and Filtering**: belief updates from actions and observations reuse probabilistic filtering.
 
-**Robot Motion Planning and Control**, row 5. It needs only the main tree. Source: Artificial Intelligence: A Modern Approach (Russell and Norvig), sections 26.5 to 26.6, 26.8; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), AI-Robotics items 4, 8 to 9; Dive into Deep Learning, section 14.6.
-- After ***Artificial Intelligence***: the main topic introduces search with heuristics, here used on robot positions.
-- After ***Control Systems***: tracking and optimal control rely on feedback, stability and state-space models.
+**Robot Localization and Mapping**, row 5. Must be outside Hidden Markov Models and Filtering (row 4). Source: Artificial Intelligence: A Modern Approach (Russell and Norvig), section 26.4; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), AI-Robotics items 5 to 6.
+- After **Hidden Markov Models and Filtering**: monte carlo localization and slam apply particle filtering to robot poses.
 
-**AI Risk Management**, row 5. Must be outside Fairness in Automated Decisions (row 4). Source: AI Risk Management Framework (NIST), core functions; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), AI-SEP item 6; Artificial Intelligence: A Modern Approach (Russell and Norvig), section 27.3; Full Stack Deep Learning course, 2022, lecture 9; Machine Learning in Production course (Carnegie Mellon University).
-- After **Fairness in Automated Decisions**: unfair results are a main harm to measure.
-- After **Interpretable Machine Learning**: people must be able to question a decision.
+**Text Classification and Word Embeddings**, row 6. It needs only the main tree, but must come before the topics that build on it. Source: Speech and Language Processing, 3rd edition draft (Jurafsky and Martin), chapters 2, 4 to 5; Probabilistic Machine Learning: An Introduction (Murphy), section 20.5; Dive into Deep Learning, chapter 18; Artificial Intelligence: A Modern Approach (Russell and Norvig), sections 24.1, 23.1; Natural Language Processing (IIT Kharagpur), weeks 7, 11; Deep Learning (IIT Madras), week 9; Machine Learning course (EPFL); Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), AI-NLP item 11.
+- After ***Machine Learning***: text classification applies supervised learning and nearest-neighbor similarity.
 
-**Information Theory for Machine Learning**, row 6. It needs only the main tree, but must come before the topics that build on it. Source: Probabilistic Machine Learning: An Introduction (Murphy), chapter 6; Dive into Deep Learning, chapter 25; Deep Learning (Goodfellow, Bengio and Courville), chapter 3.
-- After ***Probability***: every measure is an average over chances.
+**Pretraining Large Language Models**, row 6. Must be outside Attention and Transformers (row 4). Source: Speech and Language Processing, 3rd edition draft (Jurafsky and Martin), chapters 7, 9; Dive into Deep Learning, sections 11.2, 11.6, 18.8; Probabilistic Machine Learning: An Introduction (Murphy), section 15.7; Artificial Intelligence: A Modern Approach (Russell and Norvig), section 24.5; Full Stack Deep Learning course, 2022, lecture 7; Machine Learning course (EPFL); Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), AI-SEP item 5, AI-NLP item 12.
+- After **Attention and Transformers**: pretraining language models builds on transformer blocks, masking and attention.
 
-**Generative Classifiers and Parameter Estimation**, row 6. It needs only the main tree, but must come before the topics that build on it. Source: Probabilistic Machine Learning: An Introduction (Murphy), chapters 4, 9; Stanford CS229 Machine Learning, lecture 5; Artificial Intelligence: A Modern Approach (Russell and Norvig), sections 20.2, 12.6; Berkeley CS 188 Introduction to Artificial Intelligence, lecture 20; Introduction to Machine Learning (IIT Madras), weeks 3, 5, 8; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), AI-ML items 17, 21.
-- After ***Machine Learning***: it is a second way to do the classification taught there.
-
-**Convolutional Neural Networks**, row 6. Must be outside Training Deep Networks (row 3). Source: Deep Learning (Goodfellow, Bengio and Courville), chapter 9; Dive into Deep Learning, chapters 6 to 7; Probabilistic Machine Learning: An Introduction (Murphy), chapter 14; Stanford CS231n Deep Learning for Computer Vision, lectures 5 to 6; Deep Learning (IIT Madras), week 10; Artificial Intelligence: A Modern Approach (Russell and Norvig), section 21.3; MIT 6.S191 Introduction to Deep Learning, lecture 3; Full Stack Deep Learning course, 2021, lecture 2A; Machine Learning course (EPFL); Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), AI-ML item 22.
-- After **Training Deep Networks**: they are deep networks trained with the same methods.
-
-**Pretraining Large Language Models**, row 6. Must be outside Attention and Transformers (row 5). Source: Speech and Language Processing, 3rd edition draft (Jurafsky and Martin), chapters 7, 9; Dive into Deep Learning, sections 11.2, 11.6, 18.8; Probabilistic Machine Learning: An Introduction (Murphy), section 15.7; Artificial Intelligence: A Modern Approach (Russell and Norvig), section 24.5; Full Stack Deep Learning course, 2022, lecture 7; Machine Learning course (EPFL); Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), AI-SEP item 5, AI-NLP item 12.
-- After **Attention and Transformers**: modern language models are transformers.
-
-**Machine Translation**, row 6. Must be outside Attention and Transformers (row 5). Source: Speech and Language Processing, 3rd edition draft (Jurafsky and Martin), chapter 13; Dive into Deep Learning, section 12.2; Artificial Intelligence: A Modern Approach (Russell and Norvig), section 24.3; Deep Learning (IIT Madras), week 12; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), AI-NLP item 10.
-- After **Attention and Transformers**: an encoder reads the source text and a decoder writes the new one.
-
-**Speech Recognition**, row 6. Must be outside Recurrent Networks and Sequence Models (row 5). Source: Speech and Language Processing, 3rd edition draft (Jurafsky and Martin), chapters 15 to 16; Deep Learning (Goodfellow, Bengio and Courville), chapter 12; Artificial Intelligence: A Modern Approach (Russell and Norvig), section 23.6; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), AI-Vision item 2.
-- After **Recurrent Networks and Sequence Models**: sound arrives as a long sequence of short frames.
-- After **Attention and Transformers**: current systems use attention between sound and text.
+**Ontologies and Nonmonotonic Reasoning**, row 6. It needs only the main tree. Source: Artificial Intelligence: A Modern Approach (Russell and Norvig), chapter 10; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), AI-LRR items 3 to 5, 11.
+- After ***Artificial Intelligence***: ontologies extend knowledge representation with categories, events and beliefs.
 
 **Learning from Demonstrations and Feedback**, row 6. Must be outside Policy Gradients and Deep Reinforcement Learning (row 5). Source: Stanford CS234 Reinforcement Learning, lectures 7 to 8; Dive into Deep Learning, sections 14.5, 15.8; Artificial Intelligence: A Modern Approach (Russell and Norvig), section 22.6; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), AI-ML item 30.
-- After **Policy Gradients and Deep Reinforcement Learning**: a learned reward is then used to train a policy.
+- After **Policy Gradients and Deep Reinforcement Learning**: imitation and feedback methods use policies, rewards and policy gradients.
 
-**Mixture Models and Expectation Maximization**, row 7. Must be outside Generative Classifiers and Parameter Estimation (row 6). Source: Probabilistic Machine Learning: An Introduction (Murphy), chapter 21; Stanford CS229 Machine Learning, lecture 13; Artificial Intelligence: A Modern Approach (Russell and Norvig), section 20.3; Introduction to Machine Learning (IIT Madras), weeks 10 to 11; Machine Learning course (EPFL); Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), AI-ML item 24.
-- After **Generative Classifiers and Parameter Estimation**: each group is a probability model fitted by maximum likelihood.
+**AI Risk Management**, row 6. It needs only the main tree. Source: AI Risk Management Framework (NIST), core functions; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), AI-SEP item 6; Artificial Intelligence: A Modern Approach (Russell and Norvig), section 27.3; Full Stack Deep Learning course, 2022, lecture 9; Machine Learning in Production course (Carnegie Mellon University).
+- After ***Professional Practice***: professional practice covers computer ethics, research honesty and ai in practice.
 
-**Transfer and Self-Supervised Learning**, row 7. Must be outside Convolutional Neural Networks (row 6). Source: Probabilistic Machine Learning: An Introduction (Murphy), chapter 19; Stanford CS231n Deep Learning for Computer Vision, lectures 6, 12; Dive into Deep Learning, section 20.2; Deep Learning (Goodfellow, Bengio and Courville), chapter 15; Artificial Intelligence: A Modern Approach (Russell and Norvig), section 21.7; Deep Learning for Computer Vision (IIT Hyderabad), week 12; Machine Learning course (EPFL); Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), AI-ML items 22, 26.
-- After **Convolutional Neural Networks**: a network trained on many images is the standard starting point.
+**Support Vector Machines and Kernels**, row 7. It needs only the main tree. Source: Probabilistic Machine Learning: An Introduction (Murphy), chapter 17; Artificial Intelligence: A Modern Approach (Russell and Norvig), section 19.7; Stanford CS229 Machine Learning, lectures 6 to 7; An Introduction to Statistical Learning (James, Witten, Hastie and Tibshirani), chapter 9; Introduction to Machine Learning (IIT Madras), week 4; Machine Learning course (EPFL); Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), AI-ML item 18.
+- After ***Machine Learning***: support vector machines extend supervised classification and linear decision boundaries.
+- After ***Multivariable Calculus***: svm dual and soft-margin derivation need lagrange multipliers and gradients from multivariable calculus.
 
-**Object Detection and Segmentation**, row 7. Must be outside Convolutional Neural Networks (row 6). Source: Stanford CS231n Deep Learning for Computer Vision, lecture 9; Dive into Deep Learning, sections 20.3 to 20.11; Probabilistic Machine Learning: An Introduction (Murphy), section 14.5; Artificial Intelligence: A Modern Approach (Russell and Norvig), section 25.5; Deep Learning for Computer Vision (IIT Hyderabad), week 9; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), AI-Vision item 1.
-- After **Convolutional Neural Networks**: detectors are built on convolution layers.
+**Recommender Systems**, row 7. It needs only the main tree. Source: Probabilistic Machine Learning: An Introduction (Murphy), chapter 22; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), AI-ML item 32.
+- After ***Machine Learning***: recommenders apply supervised prediction, nearest neighbors and matrix factorization.
 
-**3D Vision and Video**, row 7. Must be outside Convolutional Neural Networks (row 6). Source: Stanford CS231n Deep Learning for Computer Vision, lectures 10, 15; Artificial Intelligence: A Modern Approach (Russell and Norvig), sections 25.2, 25.3.3, 25.6; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), AI-Vision item 1.
-- After **Convolutional Neural Networks**: networks for video and 3D shapes extend convolution.
-
-**Deep Generative Models**, row 7. Must be outside Convolutional Neural Networks (row 6). Source: Deep Learning (Goodfellow, Bengio and Courville), chapter 20; Dive into Deep Learning, chapters 16 to 17; Stanford CS231n Deep Learning for Computer Vision, lectures 13 to 14; MIT 6.S191 Introduction to Deep Learning, lecture 4; Deep Learning for Computer Vision (IIT Hyderabad), weeks 10 to 11; Machine Learning course (EPFL); Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), AI-ML item 22, AI-SEP item 5.
-- After **Convolutional Neural Networks**: common image generators use convolution layers.
-- After **Generative Classifiers and Parameter Estimation**: they learn the probability of the data, as generative classifiers do.
-- After **Information Theory for Machine Learning**: their training compares two probability distributions.
-
-**Information Retrieval and Augmented Generation**, row 7. Must be outside Pretraining Large Language Models (row 6). Source: Speech and Language Processing, 3rd edition draft (Jurafsky and Martin), chapter 11; Artificial Intelligence: A Modern Approach (Russell and Norvig), section 23.6; LLM Bootcamp (Full Stack Deep Learning), talk on augmented language models; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), AI-NLP item 8.
-- After **Pretraining Large Language Models**: the model writes the final answer from the documents found.
+**Information Retrieval and Augmented Generation**, row 7. Must be outside Text Classification and Word Embeddings (row 6). Source: Speech and Language Processing, 3rd edition draft (Jurafsky and Martin), chapter 11; Artificial Intelligence: A Modern Approach (Russell and Norvig), section 23.6; LLM Bootcamp (Full Stack Deep Learning), talk on augmented language models; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), AI-NLP item 8.
+- After **Text Classification and Word Embeddings**: vector space models and dense retrieval build on word and document embeddings.
+- After **Pretraining Large Language Models**: retrieval-augmented generation feeds found pages to a pretrained language model.
 
 **Prompting, Tool Use and Language Agents**, row 7. Must be outside Pretraining Large Language Models (row 6). Source: Stanford CS224N Natural Language Processing with Deep Learning, week 5; LLM Bootcamp (Full Stack Deep Learning), talk on prompt engineering, talk on agents; Machine Learning in Production course (Carnegie Mellon University).
-- After **Pretraining Large Language Models**: instructions and tool calls steer a model that already predicts text.
+- After **Pretraining Large Language Models**: prompting and tool use act through pretrained language model generation.
 
 **Fine-Tuning and Aligning Language Models**, row 7. Must be outside Pretraining Large Language Models (row 6). Source: Speech and Language Processing, 3rd edition draft (Jurafsky and Martin), chapter 8; Dive into Deep Learning, sections 19.6, 15.8; MIT 6.S191 Introduction to Deep Learning, lab 3; Stanford CS224N Natural Language Processing with Deep Learning, weeks 4 to 5.
-- After **Pretraining Large Language Models**: it starts from the pretrained model.
-- After **Learning from Demonstrations and Feedback**: human preferences become the reward.
+- After **Pretraining Large Language Models**: fine-tuning and alignment start from a pretrained language model.
+- After **Learning from Demonstrations and Feedback**: learning from human feedback and reward models come from preference learning.
+- After **Transfer and Self-Supervised Learning**: adapters and freezing layers explain parameter-efficient fine-tuning of pretrained models.
 
-**Vision-Language Models**, row 8. Must be outside Transfer and Self-Supervised Learning (row 7). Source: Stanford CS231n Deep Learning for Computer Vision, lecture 16; Deep Learning for Computer Vision (IIT Hyderabad), week 12; Artificial Intelligence: A Modern Approach (Russell and Norvig), section 25.7; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), AI-NLP item 12.
-- After **Transfer and Self-Supervised Learning**: image and text pairs are matched by contrastive learning.
-- After **Attention and Transformers**: a transformer reads the words.
+**Regularized Linear Models**, row 8. It needs only the main tree. Source: Probabilistic Machine Learning: An Introduction (Murphy), chapters 10 to 11; Artificial Intelligence: A Modern Approach (Russell and Norvig), section 19.6; Stanford CS229 Machine Learning, lectures 2 to 3; An Introduction to Statistical Learning (James, Witten, Hastie and Tibshirani), chapters 4, 6; Dive into Deep Learning, chapters 2 to 3; Introduction to Machine Learning (IIT Madras), weeks 2 to 3; Machine Learning course (EPFL); Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), AI-ML items 10, 18 to 19.
+- After ***Machine Learning***: regularized linear models extend supervised learning and overfitting control from machine learning.
+- After ***Regression***: ridge and lasso penalties extend least-squares regression and robust fits address outliers.
+
+**Tree Ensembles and Boosting**, row 8. It needs only the main tree. Source: Probabilistic Machine Learning: An Introduction (Murphy), chapter 18; Artificial Intelligence: A Modern Approach (Russell and Norvig), section 19.8; Stanford CS229 Machine Learning, lecture 9; An Introduction to Statistical Learning (James, Witten, Hastie and Tibshirani), chapter 8; Introduction to Machine Learning (IIT Madras), weeks 7 to 8; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), AI-ML item 28.
+- After ***Machine Learning***: tree ensembles combine decision trees to reduce overfitting.
+
+**Sequence Labeling and Parsing**, row 8. It needs only the main tree. Source: Speech and Language Processing, 3rd edition draft (Jurafsky and Martin), chapters 18 to 21; Natural Language Processing (IIT Kharagpur), weeks 3 to 6, 10; Artificial Intelligence: A Modern Approach (Russell and Norvig), sections 23.2 to 23.4; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), AI-NLP items 1 to 2, 7, 9.
+- After ***Artificial Intelligence***: language parsing and information extraction extend knowledge representation and nlp.
+
+**Multi-Agent Systems**, row 8. It needs only the main tree. Source: Artificial Intelligence: A Modern Approach (Russell and Norvig), chapter 18; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), AI-Agents item 7, AI-Planning item 8.
+- After ***Artificial Intelligence***: multi-agent systems extend intelligent agents, game playing and planning.
 
 
 ### Cybersecurity
 
-**Access Control Models and Security Principles**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SEC-Foundations items 5, 8; Cybersecurity Curricula 2017 (ACM and others), section 4.1; CISSP exam outline (ISC2), items 3.1 to 3.2, 5.4; Cyber Security Body of Knowledge (CyBOK), Authentication, Authorisation & Accountability; Security Engineering, 3rd edition (Anderson), chapters 6, 9; Computer Security and the Internet, 2nd edition (van Oorschot), chapters 1, 5; Berkeley CS 161 Computer Security textbook, chapter 1; Computer Security: Principles and Practice, 5th edition (Stallings and Brown), chapter 4; Secure Systems Engineering (IIT Madras), week 4.
-- After ***Software Security***: the main topic introduces access control.
-
 **Number Theory for Cryptography**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SEC-Crypto items 2, 8; Cryptography course (University of Cambridge); Cryptography and Network Security, 8th edition (Stallings), chapters 2, 5; Cryptography and Network Security (IIT Kharagpur), weeks 3 to 4.
-- After ***Discrete Mathematics***: it continues the study of integers, sets and proofs.
+- After ***Discrete Mathematics***: modular arithmetic, groups, number theory, and proofs underpin cryptographic number theory.
 
-**Block and Stream Ciphers**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SEC-Crypto item 9; Cyber Security Body of Knowledge (CyBOK), Cryptography; Berkeley CS 161 Computer Security textbook, chapters 6, 9; A Graduate Course in Applied Cryptography (Boneh and Shoup), chapters 2 to 5; Cryptography course (University of Cambridge); Computer Security and the Internet, 2nd edition (van Oorschot), chapter 2; Cryptography and Network Security, 8th edition (Stallings), chapters 3 to 4, 6 to 8; Cryptography and Network Security (IIT Kharagpur), weeks 1 to 3, 5.
-- After ***Network Security***: the main topic introduces encryption.
-- After ***Probability***: a cipher is secure when guessing gives almost no advantage.
+**Fuzzing and Program Analysis**, row 1. It needs only the main tree. Source: Stanford CS155 Computer and Network Security, lecture 4; MIT 6.566 Computer Systems Security, lecture 11; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SEC-Coding items 15 to 16; CSSLP exam outline (ISC2), item 5.2; Cyber Security Body of Knowledge (CyBOK), Software Security; CS 6747 Advanced Malware Analysis (Georgia Tech).
+- After ***Software Security***: security testing, vulnerability management, and secure coding frame vulnerability discovery.
+- After ***Software Testing***: test planning, bug reports, and structure-based tests underpin program analysis findings.
 
-**Memory Corruption Attacks**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SEC-Coding item 6; Berkeley CS 161 Computer Security textbook, chapters 2 to 3; Computer Security and the Internet, 2nd edition (van Oorschot), chapter 6; Stanford CS155 Computer and Network Security, lecture 2; Computer Security: Principles and Practice, 5th edition (Stallings and Brown), chapter 10; Secure Systems Engineering (IIT Madras), weeks 1, 3; Cyber Security Body of Knowledge (CyBOK), Software Security.
-- After ***Software Security***: the main topic introduces common software weaknesses.
-- After ***Operating Systems***: you need to know how a process gets and uses memory.
+**Web Attacks and Browser Security**, row 1. It needs only the main tree. Source: Computer Security and the Internet, 2nd edition (van Oorschot), chapter 9; Berkeley CS 161 Computer Security textbook, chapters 17 to 23; Stanford CS155 Computer and Network Security, lectures 8 to 10; MIT 6.566 Computer Systems Security, lecture 9; CS 6262 Network Security (Georgia Tech); Cyber Security Body of Knowledge (CyBOK), Web & Mobile Security; Ethical Hacking (IIT Kharagpur), week 11; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SEC-Coding item 3.
+- After ***Software Security***: injection, access control, and security requirements frame web application security.
+- After ***Databases***: sql queries, tables, and data integrity explain database injection attacks.
 
-**Cybersecurity Risk Management**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: CISSP exam outline (ISC2), item 1.9; Cybersecurity Framework 2.0 (NIST), categories GV.RM, ID.RA; Cyber Security Body of Knowledge (CyBOK), Risk Management & Governance; Cybersecurity Curricula 2017 (ACM and others), section 4.7; Computer Security: Principles and Practice, 5th edition (Stallings and Brown), chapter 14; CS 6035 Introduction to Information Security (Georgia Tech); Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SEC-Governance item 5.
-- After ***Software Security***: threats and weaknesses from the main topic are what you rate.
+**Denial-of-Service Attacks**, row 1. It needs only the main tree. Source: Berkeley CS 161 Computer Security textbook, chapter 34; Stanford CS155 Computer and Network Security, lecture 16; Computer Security: Principles and Practice, 5th edition (Stallings and Brown), chapter 7; Computer Security and the Internet, 2nd edition (van Oorschot), chapter 11; CS 6262 Network Security (Georgia Tech); Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SEC-Foundations item 4; Ethical Hacking (IIT Kharagpur), week 9.
+- After ***Network Security***: flooding, amplification, and rate-limit defenses build on network security.
 
-**Social Engineering and Usable Security**, row 1. It needs only the main tree. Source: Cybersecurity Curricula 2017 (ACM and others), section 4.6; Security Engineering, 3rd edition (Anderson), chapter 3; Cyber Security Body of Knowledge (CyBOK), Human Factors; CISSP exam outline (ISC2), item 1.12; CS 6262 Network Security (Georgia Tech); Ethical Hacking (IIT Kharagpur), week 9; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SEC-Foundations item 13.
-- After ***Software Security***: a tricked person hands over the logins and access that the main topic protects.
-- After ***Usability***: security screens need the same tests as other screens.
+**Attacker Behavior and Tactics**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: ATT&CK enterprise tactics (MITRE); Cyber Security Body of Knowledge (CyBOK), Adversarial Behaviours; Security Engineering, 3rd edition (Anderson), chapter 2; MIT 6.566 Computer Systems Security, lecture 22; CS 6262 Network Security (Georgia Tech).
+- After ***Network Security***: attack tactics and defenses build on network security and security testing foundations.
+
+**Privacy Engineering**, row 1. It needs only the main tree. Source: Cyber Security Body of Knowledge (CyBOK), Privacy & Online Rights; MIT 6.566 Computer Systems Security, lecture 23; Cybersecurity Curricula 2017 (ACM and others), section 4.1; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SEC-SEP item 6; Security Engineering, 3rd edition (Anderson), chapter 11; CSSLP exam outline (ISC2), item 3.4; CCSP exam outline (ISC2), item 2.3; CS 6035 Introduction to Information Security (Georgia Tech).
+- After ***Software Security***: privacy requirements and access control frame privacy engineering.
+- After ***Databases***: joining tables and masking fields are core to reidentification and privacy.
+- After ***Probability***: differential privacy and reidentification risk rely on probability and randomness.
 
 **Security of AI Systems**, row 1. It needs only the main tree. Source: Stanford CS155 Computer and Network Security, lecture 18; CS 6262 Network Security (Georgia Tech); Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SEC-Foundations items 14 to 15, SEC-SEP item 7; CCSP exam outline (ISC2), item 2.9.
-- After ***Software Security***: it applies threat modeling to a new kind of software.
-- After ***Machine Learning***: attacks target the data, the training and the model.
+- After ***Artificial Intelligence***: language models, vision models, and AI limits frame attacks on AI systems.
+- After ***Software Security***: injection, privacy, and security testing frame defenses for AI systems.
 
-**Hash Functions and Message Authentication**, row 2. Must be outside Block and Stream Ciphers (row 1). Source: Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SEC-Crypto item 11; Berkeley CS 161 Computer Security textbook, chapters 7 to 8; A Graduate Course in Applied Cryptography (Boneh and Shoup), chapters 6 to 9; Cryptography course (University of Cambridge); Computer Security and the Internet, 2nd edition (van Oorschot), chapter 2; Cryptography and Network Security, 8th edition (Stallings), chapters 11 to 12; Cryptography and Network Security (IIT Kharagpur), weeks 8 to 9; Ethical Hacking (IIT Kharagpur), week 7; Cyber Security Body of Knowledge (CyBOK), Cryptography.
-- After **Block and Stream Ciphers**: several tags are built from block ciphers, and encryption needs a tag to be safe.
+**Block and Stream Ciphers**, row 2. It needs only the main tree, but must come before the topics that build on it. Source: Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SEC-Crypto item 9; Cyber Security Body of Knowledge (CyBOK), Cryptography; Berkeley CS 161 Computer Security textbook, chapters 6, 9; A Graduate Course in Applied Cryptography (Boneh and Shoup), chapters 2 to 5; Cryptography course (University of Cambridge); Computer Security and the Internet, 2nd edition (van Oorschot), chapter 2; Cryptography and Network Security, 8th edition (Stallings), chapters 3 to 4, 6 to 8; Cryptography and Network Security (IIT Kharagpur), weeks 1 to 3, 5.
+- After ***Network Security***: shared-key encryption and secure communication build on network security foundations.
+
+**Hash Functions and Message Authentication**, row 2. It needs only the main tree, but must come before the topics that build on it. Source: Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SEC-Crypto item 11; Berkeley CS 161 Computer Security textbook, chapters 7 to 8; A Graduate Course in Applied Cryptography (Boneh and Shoup), chapters 6 to 9; Cryptography course (University of Cambridge); Computer Security and the Internet, 2nd edition (van Oorschot), chapter 2; Cryptography and Network Security, 8th edition (Stallings), chapters 11 to 12; Cryptography and Network Security (IIT Kharagpur), weeks 8 to 9; Ethical Hacking (IIT Kharagpur), week 7; Cyber Security Body of Knowledge (CyBOK), Cryptography.
+- After ***Network Security***: hash functions, message authentication, and signatures build on network security.
+- After ***Probability***: birthday collisions and hash length choices use probability calculations.
 
 **Public-Key Encryption and Key Exchange**, row 2. Must be outside Number Theory for Cryptography (row 1). Source: Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SEC-Crypto item 10; Berkeley CS 161 Computer Security textbook, chapters 10 to 11; A Graduate Course in Applied Cryptography (Boneh and Shoup), chapters 10 to 12, 15; Cryptography course (University of Cambridge); Computer Security and the Internet, 2nd edition (van Oorschot), chapter 2; Cryptography and Network Security, 8th edition (Stallings), chapters 9 to 10; Cryptography and Network Security (IIT Kharagpur), weeks 5 to 7; Cyber Security Body of Knowledge (CyBOK), Cryptography.
-- After **Number Theory for Cryptography**: security rests on factoring and discrete logarithms.
-- After **Block and Stream Ciphers**: the agreed key is then used in a fast cipher.
+- After ***Network Security***: public-key encryption and key exchange build on network security encryption concepts.
+- After **Number Theory for Cryptography**: modular powers, discrete logarithms, and elliptic curves underpin Diffie-Hellman, RSA, and ECC.
 
-**Memory Safety Defenses**, row 2. Must be outside Memory Corruption Attacks (row 1). Source: Berkeley CS 161 Computer Security textbook, chapter 4; Stanford CS155 Computer and Network Security, lecture 3; MIT 6.566 Computer Systems Security, lecture 10; Secure Systems Engineering (IIT Madras), week 2; CSSLP exam outline (ISC2), item 7.11; Cyber Security Body of Knowledge (CyBOK), Software Security; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SEC-Coding item 5.
-- After **Memory Corruption Attacks**: each defense blocks one step of an attack.
+**Isolation and Sandboxing**, row 2. It needs only the main tree, but must come before the topics that build on it. Source: Stanford CS155 Computer and Network Security, lectures 5 to 6; MIT 6.566 Computer Systems Security, lectures 2 to 3, 6; Computer Security and the Internet, 2nd edition (van Oorschot), chapter 5; Computer Security: Principles and Practice, 5th edition (Stallings and Brown), chapter 12; Secure Systems Engineering (IIT Madras), week 5; Cyber Security Body of Knowledge (CyBOK), Operating Systems & Virtualisation Security.
+- After ***Operating Systems***: virtual machines, containers, and privilege separation build on operating system protection.
 
-**Isolation and Sandboxing**, row 2. Must be outside Access Control Models and Security Principles (row 1). Source: Stanford CS155 Computer and Network Security, lectures 5 to 6; MIT 6.566 Computer Systems Security, lectures 2 to 3, 6; Computer Security and the Internet, 2nd edition (van Oorschot), chapter 5; Computer Security: Principles and Practice, 5th edition (Stallings and Brown), chapter 12; Secure Systems Engineering (IIT Madras), week 5; Cyber Security Body of Knowledge (CyBOK), Operating Systems & Virtualisation Security.
-- After **Access Control Models and Security Principles**: each part gets only the rights it needs.
-- After ***Operating Systems***: processes and virtual memory make the walls.
+**Security Economics**, row 2. Must be outside Attacker Behavior and Tactics (row 1). Source: Security Engineering, 3rd edition (Anderson), chapter 8; MIT 6.566 Computer Systems Security, lecture 22; Cybersecurity Curricula 2017 (ACM and others), section 4.8.
+- After ***Engineering Economics***: investment limits, cost-benefit analysis, and risk frame security economics.
+- After **Attacker Behavior and Tactics**: criminal business models and underground markets explain attacker incentives.
 
-**Reverse Engineering**, row 2. Must be outside Memory Corruption Attacks (row 1). Source: Practical Malware Analysis (Sikorski and Honig), chapters 4 to 9; Cybersecurity Curricula 2017 (ACM and others), section 4.3; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SEC-Coding item 14; CS 6747 Advanced Malware Analysis (Georgia Tech).
-- After **Memory Corruption Attacks**: you must already read assembly code and the stack.
+**Security Governance and Audits**, row 2. It needs only the main tree. Source: CISSP exam outline (ISC2), items 1.3, 1.6, 6.5; Cybersecurity Framework 2.0 (NIST), categories GV.PO, GV.OV; Cyber Security Body of Knowledge (CyBOK), Risk Management & Governance; Cybersecurity Curricula 2017 (ACM and others), section 4.7; Computer Security: Principles and Practice, 5th edition (Stallings and Brown), chapters 15, 18; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SEC-Governance items 2 to 4.
+- After ***Software Security***: security policies, controls, privacy, and logging build on software security.
 
-**Web Attacks and Browser Security**, row 2. It needs only the main tree, but must come before the topics that build on it. Source: Computer Security and the Internet, 2nd edition (van Oorschot), chapter 9; Berkeley CS 161 Computer Security textbook, chapters 17 to 23; Stanford CS155 Computer and Network Security, lectures 8 to 10; MIT 6.566 Computer Systems Security, lecture 9; CS 6262 Network Security (Georgia Tech); Cyber Security Body of Knowledge (CyBOK), Web & Mobile Security; Ethical Hacking (IIT Kharagpur), week 11; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SEC-Coding item 3.
-- After ***Software Security***: the main topic introduces injection and login weaknesses.
+**Cyber-Physical and IoT Security**, row 2. It needs only the main tree. Source: Cyber Security Body of Knowledge (CyBOK), Cyber Physical Systems; Computer Security: Principles and Practice, 5th edition (Stallings and Brown), chapter 13; Cryptography and Network Security, 8th edition (Stallings), chapter 23; CISSP exam outline (ISC2), item 3.5; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SEC-Foundations item 12; Cybersecurity Curricula 2017 (ACM and others), section 4.7.
+- After ***Embedded Systems***: small devices, limited memory, sensors, and secure updates build on embedded systems.
+- After ***Network Security***: networked control systems and lightweight cryptography build on network security.
+- After ***Public Safety***: safety before secrecy and physical consequences of attacks build on public safety.
 
-**Security Governance and Audits**, row 2. Must be outside Cybersecurity Risk Management (row 1). Source: CISSP exam outline (ISC2), items 1.3, 1.6, 6.5; Cybersecurity Framework 2.0 (NIST), categories GV.PO, GV.OV; Cyber Security Body of Knowledge (CyBOK), Risk Management & Governance; Cybersecurity Curricula 2017 (ACM and others), section 4.7; Computer Security: Principles and Practice, 5th edition (Stallings and Brown), chapters 15, 18; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SEC-Governance items 2 to 4.
-- After **Cybersecurity Risk Management**: policies and controls are chosen from the risk decisions.
+**Digital Signatures**, row 3. Must be outside Public-Key Encryption and Key Exchange (row 2). Source: Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SEC-Crypto item 11; Berkeley CS 161 Computer Security textbook, chapter 12; A Graduate Course in Applied Cryptography (Boneh and Shoup), chapters 13 to 14; Cryptography course (University of Cambridge); Cryptography and Network Security, 8th edition (Stallings), chapter 13; Cryptography and Network Security (IIT Kharagpur), weeks 8 to 9; Ethical Hacking (IIT Kharagpur), week 7.
+- After **Public-Key Encryption and Key Exchange**: rsa and elliptic curve signatures build on public-key cryptosystems.
+- After **Hash Functions and Message Authentication**: signing the hash and signature forgery depend on cryptographic hash functions.
 
-**Business Continuity and Disaster Recovery**, row 2. Must be outside Cybersecurity Risk Management (row 1). Source: CISSP exam outline (ISC2), items 1.7, 7.10 to 7.13; Cybersecurity Curricula 2017 (ACM and others), section 4.7; CCSP exam outline (ISC2), item 3.5; Cybersecurity Framework 2.0 (NIST), category RC.RP.
-- After **Cybersecurity Risk Management**: the impact on the business sets what to restore first.
+**Post-Quantum Cryptography**, row 3. Must be outside Public-Key Encryption and Key Exchange (row 2). Source: A Graduate Course in Applied Cryptography (Boneh and Shoup), chapter 17; Cryptography and Network Security, 8th edition (Stallings), chapter 14; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SEC-Crypto item 14.
+- After **Public-Key Encryption and Key Exchange**: post-quantum key exchange and signatures replace current public-key methods.
+- After **Block and Stream Ciphers**: symmetric ciphers survive quantum attacks but need longer keys.
 
-**Physical Security**, row 2. Must be outside Access Control Models and Security Principles (row 1). Source: CISSP exam outline (ISC2), items 3.8 to 3.9, 7.14; Security Engineering, 3rd edition (Anderson), chapter 13; Computer Security: Principles and Practice, 5th edition (Stallings and Brown), chapter 16; CCSP exam outline (ISC2), item 3.4.
-- After **Access Control Models and Security Principles**: doors and zones need the same rules about who may enter.
+**Zero-Knowledge and Multiparty Protocols**, row 3. Must be outside Public-Key Encryption and Key Exchange (row 2). Source: A Graduate Course in Applied Cryptography (Boneh and Shoup), chapters 19 to 20, 22 to 23; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SEC-Crypto item 12; Cryptography and Network Security (IIT Kharagpur), week 11; CS 6262 Network Security (Georgia Tech); Cyber Security Body of Knowledge (CyBOK), Cryptography.
+- After **Public-Key Encryption and Key Exchange**: zero-knowledge proofs, sigma protocols, and threshold cryptography use public-key groups.
+- After **Hash Functions and Message Authentication**: commitments and challenge-response proofs use cryptographic hashes and tags.
 
-**Database Security**, row 2. Must be outside Access Control Models and Security Principles (row 1). Source: Computer Security: Principles and Practice, 5th edition (Stallings and Brown), chapter 5; CS 6035 Introduction to Information Security (Georgia Tech); Cybersecurity Curricula 2017 (ACM and others), section 4.1; Security Engineering, 3rd edition (Anderson), chapter 11; CCSP exam outline (ISC2), item 2.3.
-- After **Access Control Models and Security Principles**: views and roles apply access rules inside a database.
-
-**Cryptanalysis**, row 3. Must be outside Public-Key Encryption and Key Exchange (row 2). Source: Cybersecurity Curricula 2017 (ACM and others), section 4.1; CISSP exam outline (ISC2), item 3.7; A Graduate Course in Applied Cryptography (Boneh and Shoup), chapter 16; Cryptography and Network Security (IIT Kharagpur), weeks 10 to 11; Cryptography course (University of Cambridge); Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SEC-Crypto items 9, 13.
-- After **Public-Key Encryption and Key Exchange**: attacks on factoring set safe key sizes.
-- After **Hash Functions and Message Authentication**: birthday attacks set safe hash lengths.
-
-**User Authentication**, row 3. Must be outside Hash Functions and Message Authentication (row 2). Source: Computer Security and the Internet, 2nd edition (van Oorschot), chapter 3; Berkeley CS 161 Computer Security textbook, chapter 14; MIT 6.566 Computer Systems Security, lecture 17; Computer Security: Principles and Practice, 5th edition (Stallings and Brown), chapter 3; Cryptography and Network Security, 8th edition (Stallings), chapter 16; Security Engineering, 3rd edition (Anderson), chapter 17; A Graduate Course in Applied Cryptography (Boneh and Shoup), chapter 18; CISSP exam outline (ISC2), items 5.2, 5.6; Cyber Security Body of Knowledge (CyBOK), Authentication, Authorisation & Accountability; Ethical Hacking (IIT Kharagpur), week 8.
-- After **Hash Functions and Message Authentication**: passwords are stored as salted hashes, and login codes use message tags.
-
-**Fuzzing and Program Analysis**, row 3. It needs only the main tree, but must come before the topics that build on it. Source: Stanford CS155 Computer and Network Security, lecture 4; MIT 6.566 Computer Systems Security, lecture 11; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SEC-Coding items 15 to 16; CSSLP exam outline (ISC2), item 5.2; Cyber Security Body of Knowledge (CyBOK), Software Security; CS 6747 Advanced Malware Analysis (Georgia Tech).
-- After ***Software Testing***: it extends ordinary software tests.
-
-**Malware Analysis**, row 3. Must be outside Reverse Engineering (row 2). Source: Practical Malware Analysis (Sikorski and Honig), chapters 1 to 3, 11 to 18; Computer Security and the Internet, 2nd edition (van Oorschot), chapter 7; Berkeley CS 161 Computer Security textbook, chapter 38; Computer Security: Principles and Practice, 5th edition (Stallings and Brown), chapter 6; Cyber Security Body of Knowledge (CyBOK), Malware & Attack Technologies; CS 6262 Network Security (Georgia Tech); Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SEC-Coding items 12, 14; Ethical Hacking (IIT Kharagpur), week 5.
-- After **Reverse Engineering**: hostile programs come without source code and hide what they do.
+**Hardware Security and Side Channels**, row 3. Must be outside Block and Stream Ciphers (row 2). Source: Security Engineering, 3rd edition (Anderson), chapters 18 to 19; MIT 6.566 Computer Systems Security, lectures 4 to 5; Stanford CS155 Computer and Network Security, lecture 7; Secure Systems Engineering (IIT Madras), weeks 6 to 8; Ethical Hacking (IIT Kharagpur), week 10; Cyber Security Body of Knowledge (CyBOK), Hardware Security; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SEC-Engineering item 11.
+- After ***Computer Architecture***: cache, pipelining, and speculative execution create side-channel attack surfaces.
+- After **Block and Stream Ciphers**: side-channel timing, power, and cache items target cipher implementations covered in block ciphers.
 
 **Mobile Device Security**, row 3. Must be outside Isolation and Sandboxing (row 2). Source: MIT 6.566 Computer Systems Security, lecture 8; Security Engineering, 3rd edition (Anderson), chapter 22; CS 6035 Introduction to Information Security (Georgia Tech); Cyber Security Body of Knowledge (CyBOK), Web & Mobile Security; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SEC-Foundations item 11.
-- After **Isolation and Sandboxing**: each app runs in its own sandbox.
+- After **Isolation and Sandboxing**: app sandboxes, separate views, and trusted execution build on isolation principles.
+- After ***Network Security***: encrypted storage and weak phone networks build on encryption and secure connection basics.
 
-**Network Protocol Attacks**, row 3. It needs only the main tree, but must come before the topics that build on it. Source: Berkeley CS 161 Computer Security textbook, chapters 26 to 27, 29 to 30, 32 to 33; Stanford CS155 Computer and Network Security, lectures 14 to 15; Computer Security and the Internet, 2nd edition (van Oorschot), chapter 11; MIT 6.566 Computer Systems Security, lecture 14; Security Engineering, 3rd edition (Anderson), chapter 21; CS 6262 Network Security (Georgia Tech); Ethical Hacking (IIT Kharagpur), weeks 5, 8.
-- After ***Network Security***: the main topic introduces secure connections and port scanning.
+**Cyber Law and Computer Crime**, row 3. It needs only the main tree. Source: Cyber Security Body of Knowledge (CyBOK), Law & Regulation; Cybersecurity Curricula 2017 (ACM and others), section 4.8; CISSP exam outline (ISC2), item 1.4; Computer Security: Principles and Practice, 5th edition (Stallings and Brown), chapter 19; MIT 6.566 Computer Systems Security, lecture 21; CS 6035 Introduction to Information Security (Georgia Tech); Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SEC-SEP item 3.
+- After ***Public Safety***: regulations, standards, and harm prevention frame legal duties around technology.
+- After ***Contracts and Intellectual Property***: contracts, liability, and confidentiality underpin digital contracts and data duties.
 
-**Security Economics**, row 3. Must be outside Cybersecurity Risk Management (row 1). Source: Security Engineering, 3rd edition (Anderson), chapter 8; MIT 6.566 Computer Systems Security, lecture 22; Cybersecurity Curricula 2017 (ACM and others), section 4.8.
-- After **Cybersecurity Risk Management**: it asks who pays for the risks you have listed.
+**Secure Development Lifecycle and Assurance**, row 3. It needs only the main tree. Source: Cyber Security Body of Knowledge (CyBOK), Secure Software Lifecycle; CSSLP exam outline (ISC2), items 2.1 to 2.7; CISSP exam outline (ISC2), items 8.1 to 8.3; Security Engineering, 3rd edition (Anderson), chapters 27 to 28; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SEC-Engineering item 5.
+- After ***Development Processes***: security gates and secure lifecycle models build on development process stages.
+- After ***Software Security***: security requirements, secure design, and security testing build assurance activities.
 
-**Digital Signatures**, row 4. Must be outside Public-Key Encryption and Key Exchange (row 2). Source: Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SEC-Crypto item 11; Berkeley CS 161 Computer Security textbook, chapter 12; A Graduate Course in Applied Cryptography (Boneh and Shoup), chapters 13 to 14; Cryptography course (University of Cambridge); Cryptography and Network Security, 8th edition (Stallings), chapter 13; Cryptography and Network Security (IIT Kharagpur), weeks 8 to 9; Ethical Hacking (IIT Kharagpur), week 7.
-- After **Public-Key Encryption and Key Exchange**: the maker uses a private key and others check with the public key.
-- After **Hash Functions and Message Authentication**: the hash of the message is what gets signed.
+**Cloud Security**, row 3. Must be outside Isolation and Sandboxing (row 2). Source: CCSP exam outline (ISC2), items 1.3 to 1.4, 3.3; Computer Security: Principles and Practice, 5th edition (Stallings and Brown), chapter 13; Cryptography and Network Security, 8th edition (Stallings), chapter 22; MIT 6.566 Computer Systems Security, lecture 7; CS 6262 Network Security (Georgia Tech); Cybersecurity Curricula 2017 (ACM and others), section 4.7.
+- After ***Software Security***: access control, security configuration, privacy, and logging frame cloud security.
+- After **Isolation and Sandboxing**: multi-tenant separation and virtual service isolation build on isolation topics.
 
-**Identity Federation and Access Management**, row 4. Must be outside User Authentication (row 3). Source: CISSP exam outline (ISC2), items 5.3, 5.5; Cyber Security Body of Knowledge (CyBOK), Authentication, Authorisation & Accountability; Cybersecurity Curricula 2017 (ACM and others), section 4.6; Computer Security: Principles and Practice, 5th edition (Stallings and Brown), chapter 23; CCSP exam outline (ISC2), item 4.7; Cybersecurity Framework 2.0 (NIST), category PR.AA.
-- After **User Authentication**: a trusted service checks the person once.
-- After **Access Control Models and Security Principles**: roles decide what each account may do.
+**Certificates and Key Management**, row 4. Must be outside Digital Signatures (row 3). Source: Berkeley CS 161 Computer Security textbook, chapter 13; Computer Security and the Internet, 2nd edition (van Oorschot), chapter 8; MIT 6.566 Computer Systems Security, lecture 16; CISSP exam outline (ISC2), item 3.6; Cryptography and Network Security, 8th edition (Stallings), chapter 15; Cryptography course (University of Cambridge); Cryptography and Network Security (IIT Kharagpur), week 8; Cybersecurity Curricula 2017 (ACM and others), section 4.1.
+- After **Digital Signatures**: certificates, chains of trust, and revocation build on digital signatures.
 
-**Formal Verification for Security**, row 4. Must be outside Fuzzing and Program Analysis (row 3). Source: MIT 6.566 Computer Systems Security, lecture 12; Cyber Security Body of Knowledge (CyBOK), Formal Methods for Security; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SEC-Coding item 15.
-- After **Fuzzing and Program Analysis**: symbolic execution already treats program paths as formulas.
-- After ***Theory of Computation***: what a checker can decide has limits.
+**Cryptanalysis**, row 4. Must be outside Block and Stream Ciphers (row 2). Source: Cybersecurity Curricula 2017 (ACM and others), section 4.1; CISSP exam outline (ISC2), item 3.7; A Graduate Course in Applied Cryptography (Boneh and Shoup), chapter 16; Cryptography and Network Security (IIT Kharagpur), weeks 10 to 11; Cryptography course (University of Cambridge); Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SEC-Crypto items 9, 13.
+- After **Block and Stream Ciphers**: frequency, differential, and linear attacks analyze classical and block ciphers.
+- After **Public-Key Encryption and Key Exchange**: factoring and discrete-log attacks target RSA, Diffie-Hellman, and elliptic curve schemes.
 
-**Hardware Security and Side Channels**, row 4. Must be outside Cryptanalysis (row 3). Source: Security Engineering, 3rd edition (Anderson), chapters 18 to 19; MIT 6.566 Computer Systems Security, lectures 4 to 5; Stanford CS155 Computer and Network Security, lecture 7; Secure Systems Engineering (IIT Madras), weeks 6 to 8; Ethical Hacking (IIT Kharagpur), week 10; Cyber Security Body of Knowledge (CyBOK), Hardware Security; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SEC-Engineering item 11.
-- After **Cryptanalysis**: a side channel is another way to find a key.
-- After ***Computer Architecture***: Spectre and similar attacks use caches and guessed instructions.
+**Blockchains and Cryptocurrencies**, row 4. Must be outside Digital Signatures (row 3). Source: Computer Security and the Internet, 2nd edition (van Oorschot), chapter 13; Berkeley CS 161 Computer Security textbook, chapter 16; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SEC-Crypto item 15; Cryptography and Network Security (IIT Kharagpur), week 12; CS 6262 Network Security (Georgia Tech); Cryptography course (University of Cambridge).
+- After **Digital Signatures**: signed transactions, wallets, and block hashes build on digital signatures.
+- After ***Databases***: deciding against a normal database needs tables, transactions, and integrity concepts.
 
-**Denial-of-Service Attacks**, row 4. Must be outside Network Protocol Attacks (row 3). Source: Berkeley CS 161 Computer Security textbook, chapter 34; Stanford CS155 Computer and Network Security, lecture 16; Computer Security: Principles and Practice, 5th edition (Stallings and Brown), chapter 7; Computer Security and the Internet, 2nd edition (van Oorschot), chapter 11; CS 6262 Network Security (Georgia Tech); Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SEC-Foundations item 4; Ethical Hacking (IIT Kharagpur), week 9.
-- After **Network Protocol Attacks**: many floods use faked addresses.
+**Formal Verification for Security**, row 4. It needs only the main tree. Source: MIT 6.566 Computer Systems Security, lecture 12; Cyber Security Body of Knowledge (CyBOK), Formal Methods for Security; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SEC-Coding item 15.
+- After ***Discrete Mathematics***: logic, proofs, and induction underpin precise security properties and verification.
+- After ***Software Security***: information flow and security requirements frame formal security goals.
 
-**Wireless Network Security**, row 4. Must be outside Network Protocol Attacks (row 3). Source: Computer Security and the Internet, 2nd edition (van Oorschot), chapter 12; Berkeley CS 161 Computer Security textbook, chapter 28; Computer Security: Principles and Practice, 5th edition (Stallings and Brown), chapter 24; Cryptography and Network Security, 8th edition (Stallings), chapter 18; Cyber Security Body of Knowledge (CyBOK), Network Security.
-- After **Network Protocol Attacks**: nearby attackers can fake packets and access points.
-- After **Hash Functions and Message Authentication**: the joining handshake proves the key with message tags.
+**Security Monitoring and Threat Intelligence**, row 4. It needs only the main tree. Source: CISSP exam outline (ISC2), item 7.2; CCSP exam outline (ISC2), item 5.6; Cyber Security Body of Knowledge (CyBOK), Security Operations & Incident Management; Computer Security and the Internet, 2nd edition (van Oorschot), chapter 11; Berkeley CS 161 Computer Security textbook, chapters 36 to 37; Cybersecurity Framework 2.0 (NIST), categories DE.CM, DE.AE; Information Security IV (IIT Madras), week 7.
+- After ***Network Security***: log collection, intrusion detection, and monitoring build on network security.
+- After ***Probability***: base-rate calculations for rare attacks use conditional probability.
 
-**Ethical Hacking Methods**, row 4. Must be outside Network Protocol Attacks (row 3). Source: Ethical Hacking (IIT Kharagpur), weeks 4 to 5, 11 to 12; Information Security IV (IIT Madras), weeks 3 to 5; CS 6262 Network Security (Georgia Tech); CISSP exam outline (ISC2), item 6.2; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SEC-Coding items 10, 15; ATT&CK enterprise tactics (MITRE).
-- After **Web Attacks and Browser Security**: websites are a common way in.
-- After **Memory Corruption Attacks**: programs with memory bugs can be taken over.
-- After **Network Protocol Attacks**: the network must be mapped and entered.
+**Physical Security**, row 4. It needs only the main tree. Source: CISSP exam outline (ISC2), items 3.8 to 3.9, 7.14; Security Engineering, 3rd edition (Anderson), chapter 13; Computer Security: Principles and Practice, 5th edition (Stallings and Brown), chapter 16; CCSP exam outline (ISC2), item 3.4.
+- After ***Public Safety***: fire protection, power safety, and keeping people safe build on public safety.
 
-**Certificates and Key Management**, row 5. Must be outside Digital Signatures (row 4). Source: Berkeley CS 161 Computer Security textbook, chapter 13; Computer Security and the Internet, 2nd edition (van Oorschot), chapter 8; MIT 6.566 Computer Systems Security, lecture 16; CISSP exam outline (ISC2), item 3.6; Cryptography and Network Security, 8th edition (Stallings), chapter 15; Cryptography course (University of Cambridge); Cryptography and Network Security (IIT Kharagpur), week 8; Cybersecurity Curricula 2017 (ACM and others), section 4.1.
-- After **Digital Signatures**: a certificate is a signed statement about a key.
+**Access Control Models and Security Principles**, row 5. It needs only the main tree, but must come before the topics that build on it. Source: Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SEC-Foundations items 5, 8; Cybersecurity Curricula 2017 (ACM and others), section 4.1; CISSP exam outline (ISC2), items 3.1 to 3.2, 5.4; Cyber Security Body of Knowledge (CyBOK), Authentication, Authorisation & Accountability; Security Engineering, 3rd edition (Anderson), chapters 6, 9; Computer Security and the Internet, 2nd edition (van Oorschot), chapters 1, 5; Berkeley CS 161 Computer Security textbook, chapter 1; Computer Security: Principles and Practice, 5th edition (Stallings and Brown), chapter 4; Secure Systems Engineering (IIT Madras), week 4.
+- After ***Software Security***: access control models and security principles deepen software security foundations.
 
-**Post-Quantum Cryptography**, row 5. Must be outside Digital Signatures (row 4). Source: A Graduate Course in Applied Cryptography (Boneh and Shoup), chapter 17; Cryptography and Network Security, 8th edition (Stallings), chapter 14; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SEC-Crypto item 14.
-- After **Digital Signatures**: it replaces today's key exchange and signatures.
-- After ***Linear Algebra***: many new schemes use grids of points called lattices.
+**Secure Communication Protocols**, row 5. Must be outside Certificates and Key Management (row 4). Source: Cybersecurity Curricula 2017 (ACM and others), section 4.1; Berkeley CS 161 Computer Security textbook, chapter 31; Stanford CS155 Computer and Network Security, lecture 12; A Graduate Course in Applied Cryptography (Boneh and Shoup), chapter 21; MIT 6.566 Computer Systems Security, lectures 15, 18; Computer Security and the Internet, 2nd edition (van Oorschot), chapters 4, 10; Cryptography and Network Security, 8th edition (Stallings), chapters 17, 19 to 20; Cryptography and Network Security (IIT Kharagpur), week 12; CISSP exam outline (ISC2), item 4.3.
+- After **Certificates and Key Management**: certificates and chains of trust establish identities in secure channel handshakes.
+- After **Block and Stream Ciphers**: session encryption and authenticated modes protect traffic after key agreement.
 
-**Blockchains and Cryptocurrencies**, row 5. Must be outside Digital Signatures (row 4). Source: Computer Security and the Internet, 2nd edition (van Oorschot), chapter 13; Berkeley CS 161 Computer Security textbook, chapter 16; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SEC-Crypto item 15; Cryptography and Network Security (IIT Kharagpur), week 12; CS 6262 Network Security (Georgia Tech); Cryptography course (University of Cambridge).
-- After **Digital Signatures**: each payment is signed and each block holds the hash of the one before.
+**User Authentication**, row 5. Must be outside Hash Functions and Message Authentication (row 2). Source: Computer Security and the Internet, 2nd edition (van Oorschot), chapter 3; Berkeley CS 161 Computer Security textbook, chapter 14; MIT 6.566 Computer Systems Security, lecture 17; Computer Security: Principles and Practice, 5th edition (Stallings and Brown), chapter 3; Cryptography and Network Security, 8th edition (Stallings), chapter 16; Security Engineering, 3rd edition (Anderson), chapter 17; A Graduate Course in Applied Cryptography (Boneh and Shoup), chapter 18; CISSP exam outline (ISC2), items 5.2, 5.6; Cyber Security Body of Knowledge (CyBOK), Authentication, Authorisation & Accountability; Ethical Hacking (IIT Kharagpur), week 8.
+- After ***Software Security***: authentication, access control, and security requirements frame user authentication.
+- After **Hash Functions and Message Authentication**: salt and slow hashing protect stored passwords using hash functions.
+- After **Public-Key Encryption and Key Exchange**: passkeys and biometric-backed device keys use public and private key pairs.
 
-**Secure Network Design**, row 5. Must be outside Network Protocol Attacks (row 3). Source: CISSP exam outline (ISC2), items 4.1 to 4.2, 7.7; Computer Security and the Internet, 2nd edition (van Oorschot), chapter 10; Berkeley CS 161 Computer Security textbook, chapter 35; Computer Security: Principles and Practice, 5th edition (Stallings and Brown), chapter 9; Cryptography and Network Security, 8th edition (Stallings), chapter 21; Cybersecurity Curricula 2017 (ACM and others), section 4.4; Cyber Security Body of Knowledge (CyBOK), Network Security; Security Engineering, 3rd edition (Anderson), chapter 21.
-- After **Network Protocol Attacks**: each layer is placed to stop a known attack.
+**Network Protocol Attacks**, row 5. It needs only the main tree, but must come before the topics that build on it. Source: Berkeley CS 161 Computer Security textbook, chapters 26 to 27, 29 to 30, 32 to 33; Stanford CS155 Computer and Network Security, lectures 14 to 15; Computer Security and the Internet, 2nd edition (van Oorschot), chapter 11; MIT 6.566 Computer Systems Security, lecture 14; Security Engineering, 3rd edition (Anderson), chapter 21; CS 6262 Network Security (Georgia Tech); Ethical Hacking (IIT Kharagpur), weeks 5, 8.
+- After ***Network Security***: protocol attacks and defenses build on network security and attack testing foundations.
 
-**Attacker Behavior and Tactics**, row 5. It needs only the main tree, but must come before the topics that build on it. Source: ATT&CK enterprise tactics (MITRE); Cyber Security Body of Knowledge (CyBOK), Adversarial Behaviours; Security Engineering, 3rd edition (Anderson), chapter 2; MIT 6.566 Computer Systems Security, lecture 22; CS 6262 Network Security (Georgia Tech).
-- After ***Software Security***: threat modeling in the main topic asks who might attack.
+**Digital Forensics**, row 5. It needs only the main tree. Source: Forensics guide, SP 800-86 (NIST); Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SEC-Forensics items 1 to 7; Cyber Security Body of Knowledge (CyBOK), Forensics; Cybersecurity Curricula 2017 (ACM and others), section 4.1; CISSP exam outline (ISC2), item 7.1; CCSP exam outline (ISC2), item 5.4; Information Security IV (IIT Madras), weeks 6 to 8.
+- After ***Operating Systems***: disk images, deleted files, and system traces depend on file systems and memory.
+- After ***Network Security***: hash integrity checks and network evidence build on network security.
 
-**Cyber Law and Computer Crime**, row 5. It needs only the main tree, but must come before the topics that build on it. Source: Cyber Security Body of Knowledge (CyBOK), Law & Regulation; Cybersecurity Curricula 2017 (ACM and others), section 4.8; CISSP exam outline (ISC2), item 1.4; Computer Security: Principles and Practice, 5th edition (Stallings and Brown), chapter 19; MIT 6.566 Computer Systems Security, lecture 21; CS 6035 Introduction to Information Security (Georgia Tech); Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SEC-SEP item 3.
-- After ***Contracts and Intellectual Property***: the main topic introduces contracts, liability and legal duties.
+**Cybersecurity Risk Management**, row 5. It needs only the main tree. Source: CISSP exam outline (ISC2), item 1.9; Cybersecurity Framework 2.0 (NIST), categories GV.RM, ID.RA; Cyber Security Body of Knowledge (CyBOK), Risk Management & Governance; Cybersecurity Curricula 2017 (ACM and others), section 4.7; Computer Security: Principles and Practice, 5th edition (Stallings and Brown), chapter 14; CS 6035 Introduction to Information Security (Georgia Tech); Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SEC-Governance item 5.
+- After ***Network Security***: threats, weaknesses, and security controls build on network security foundations.
+- After ***Failure Analysis***: risk ranking, accident prevention, and risk monitoring underpin security risk management.
 
-**Software Supply Chain Security**, row 5. Must be outside Digital Signatures (row 4). Source: Stanford CS155 Computer and Network Security, lecture 13; MIT 6.566 Computer Systems Security, lecture 13; CSSLP exam outline (ISC2), items 8.1 to 8.4; CISSP exam outline (ISC2), item 1.11; Cybersecurity Framework 2.0 (NIST), category GV.SC; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SEC-Coding item 13.
-- After **Digital Signatures**: packages and builds are signed.
-- After ***Continuous Integration***: the automatic build is a main target.
+**Business Continuity and Disaster Recovery**, row 5. It needs only the main tree. Source: CISSP exam outline (ISC2), items 1.7, 7.10 to 7.13; Cybersecurity Curricula 2017 (ACM and others), section 4.7; CCSP exam outline (ISC2), item 3.5; Cybersecurity Framework 2.0 (NIST), category RC.RP.
+- After ***Deployment and Operations***: disaster recovery, rollback, and incident response build on deployment and operations.
 
-**Cloud Security**, row 5. Must be outside Identity Federation and Access Management (row 4). Source: CCSP exam outline (ISC2), items 1.3 to 1.4, 3.3; Computer Security: Principles and Practice, 5th edition (Stallings and Brown), chapter 13; Cryptography and Network Security, 8th edition (Stallings), chapter 22; MIT 6.566 Computer Systems Security, lecture 7; CS 6262 Network Security (Georgia Tech); Cybersecurity Curricula 2017 (ACM and others), section 4.7.
-- After **Identity Federation and Access Management**: most cloud access is decided by accounts and roles.
-- After **Isolation and Sandboxing**: customers share machines that must stay separate.
+**Identity Federation and Access Management**, row 6. Must be outside Access Control Models and Security Principles (row 5). Source: CISSP exam outline (ISC2), items 5.3, 5.5; Cyber Security Body of Knowledge (CyBOK), Authentication, Authorisation & Accountability; Cybersecurity Curricula 2017 (ACM and others), section 4.6; Computer Security: Principles and Practice, 5th edition (Stallings and Brown), chapter 23; CCSP exam outline (ISC2), item 4.7; Cybersecurity Framework 2.0 (NIST), category PR.AA.
+- After **Access Control Models and Security Principles**: role rights, least privilege, and separation of duties underpin account access.
+- After **User Authentication**: single sign-on and identity proofing build on authentication methods and sessions.
 
-**Secure Communication Protocols**, row 6. Must be outside Certificates and Key Management (row 5). Source: Cybersecurity Curricula 2017 (ACM and others), section 4.1; Berkeley CS 161 Computer Security textbook, chapter 31; Stanford CS155 Computer and Network Security, lecture 12; A Graduate Course in Applied Cryptography (Boneh and Shoup), chapter 21; MIT 6.566 Computer Systems Security, lectures 15, 18; Computer Security and the Internet, 2nd edition (van Oorschot), chapters 4, 10; Cryptography and Network Security, 8th edition (Stallings), chapters 17, 19 to 20; Cryptography and Network Security (IIT Kharagpur), week 12; CISSP exam outline (ISC2), item 4.3.
-- After **Certificates and Key Management**: the two sides check certificates before they trust the keys.
+**Memory Corruption Attacks**, row 6. It needs only the main tree, but must come before the topics that build on it. Source: Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SEC-Coding item 6; Berkeley CS 161 Computer Security textbook, chapters 2 to 3; Computer Security and the Internet, 2nd edition (van Oorschot), chapter 6; Stanford CS155 Computer and Network Security, lecture 2; Computer Security: Principles and Practice, 5th edition (Stallings and Brown), chapter 10; Secure Systems Engineering (IIT Madras), weeks 1, 3; Cyber Security Body of Knowledge (CyBOK), Software Security.
+- After ***Computer Architecture***: call stack layout, return addresses, and machine code underpin memory corruption.
+- After ***Data Structures***: arrays, pointers, and heap storage explain overflow and use-after-free bugs.
 
-**Zero-Knowledge and Multiparty Protocols**, row 6. Must be outside Digital Signatures (row 4). Source: A Graduate Course in Applied Cryptography (Boneh and Shoup), chapters 19 to 20, 22 to 23; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SEC-Crypto item 12; Cryptography and Network Security (IIT Kharagpur), week 11; CS 6262 Network Security (Georgia Tech); Cyber Security Body of Knowledge (CyBOK), Cryptography.
-- After **Digital Signatures**: proofs of knowledge are closely related to signature schemes.
+**Reverse Engineering**, row 6. It needs only the main tree, but must come before the topics that build on it. Source: Practical Malware Analysis (Sikorski and Honig), chapters 4 to 9; Cybersecurity Curricula 2017 (ACM and others), section 4.3; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SEC-Coding item 14; CS 6747 Advanced Malware Analysis (Georgia Tech).
+- After ***Computer Architecture***: disassembly and code shapes depend on instruction sets, registers, and calling conventions.
+- After ***Functions and Control Flow***: recognizing loops, branches, and functions in assembly builds on program control flow.
 
-**Security Monitoring and Threat Intelligence**, row 6. Must be outside Attacker Behavior and Tactics (row 5). Source: CISSP exam outline (ISC2), item 7.2; CCSP exam outline (ISC2), item 5.6; Cyber Security Body of Knowledge (CyBOK), Security Operations & Incident Management; Computer Security and the Internet, 2nd edition (van Oorschot), chapter 11; Berkeley CS 161 Computer Security textbook, chapters 36 to 37; Cybersecurity Framework 2.0 (NIST), categories DE.CM, DE.AE; Information Security IV (IIT Madras), week 7.
-- After **Network Protocol Attacks**: traffic alarms look for known network attacks.
-- After **Attacker Behavior and Tactics**: alerts are matched to known tactics.
-- After ***Probability***: false-alarm counts when attacks are rare follow conditional probability.
+**Wireless Network Security**, row 6. Must be outside Secure Communication Protocols (row 5). Source: Computer Security and the Internet, 2nd edition (van Oorschot), chapter 12; Berkeley CS 161 Computer Security textbook, chapter 28; Computer Security: Principles and Practice, 5th edition (Stallings and Brown), chapter 24; Cryptography and Network Security, 8th edition (Stallings), chapter 18; Cyber Security Body of Knowledge (CyBOK), Network Security.
+- After **Secure Communication Protocols**: wi-fi handshakes, encryption, and password protection build on secure protocols.
 
-**Digital Forensics**, row 6. Must be outside Cyber Law and Computer Crime (row 5). Source: Forensics guide, SP 800-86 (NIST); Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SEC-Forensics items 1 to 7; Cyber Security Body of Knowledge (CyBOK), Forensics; Cybersecurity Curricula 2017 (ACM and others), section 4.1; CISSP exam outline (ISC2), item 7.1; CCSP exam outline (ISC2), item 5.4; Information Security IV (IIT Madras), weeks 6 to 8.
-- After ***Operating Systems***: files and memory are read as the system stored them.
-- After **Cyber Law and Computer Crime**: evidence must follow legal rules.
+**Secure Network Design**, row 6. Must be outside Network Protocol Attacks (row 5). Source: CISSP exam outline (ISC2), items 4.1 to 4.2, 7.7; Computer Security and the Internet, 2nd edition (van Oorschot), chapter 10; Berkeley CS 161 Computer Security textbook, chapter 35; Computer Security: Principles and Practice, 5th edition (Stallings and Brown), chapter 9; Cryptography and Network Security, 8th edition (Stallings), chapter 21; Cybersecurity Curricula 2017 (ACM and others), section 4.4; Cyber Security Body of Knowledge (CyBOK), Network Security; Security Engineering, 3rd edition (Anderson), chapter 21.
+- After **Network Protocol Attacks**: segmentation, DMZ design, and honeypots respond to network protocol attacks.
+- After **Access Control Models and Security Principles**: least privilege, separation of duties, and fail-safe defaults guide zero trust and firewall rules.
 
-**Privacy Engineering**, row 6. Must be outside Cyber Law and Computer Crime (row 5). Source: Cyber Security Body of Knowledge (CyBOK), Privacy & Online Rights; MIT 6.566 Computer Systems Security, lecture 23; Cybersecurity Curricula 2017 (ACM and others), section 4.1; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SEC-SEP item 6; Security Engineering, 3rd edition (Anderson), chapter 11; CSSLP exam outline (ISC2), item 3.4; CCSP exam outline (ISC2), item 2.3; CS 6035 Introduction to Information Security (Georgia Tech).
-- After **Cyber Law and Computer Crime**: privacy laws set the requirements.
-- After ***Statistics***: differential privacy adds measured random noise to results.
+**Ethical Hacking Methods**, row 6. It needs only the main tree. Source: Ethical Hacking (IIT Kharagpur), weeks 4 to 5, 11 to 12; Information Security IV (IIT Madras), weeks 3 to 5; CS 6262 Network Security (Georgia Tech); CISSP exam outline (ISC2), item 6.2; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SEC-Coding items 10, 15; ATT&CK enterprise tactics (MITRE).
+- After ***Network Security***: scanning, exploitation, and penetration testing build on network security foundations.
 
-**Secure Development Lifecycle and Assurance**, row 6. It needs only the main tree. Source: Cyber Security Body of Knowledge (CyBOK), Secure Software Lifecycle; CSSLP exam outline (ISC2), items 2.1 to 2.7; CISSP exam outline (ISC2), items 8.1 to 8.3; Security Engineering, 3rd edition (Anderson), chapters 27 to 28; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SEC-Engineering item 5.
-- After ***Software Security***: the main topic introduces the separate practices.
-- After ***Development Processes***: they are placed in the stages of a development process.
+**Anonymous Communication**, row 6. Must be outside Secure Communication Protocols (row 5). Source: Berkeley CS 161 Computer Security textbook, chapter 39; Stanford CS155 Computer and Network Security, lecture 17; MIT 6.566 Computer Systems Security, lecture 20; Cyber Security Body of Knowledge (CyBOK), Privacy & Online Rights.
+- After **Secure Communication Protocols**: onion routing and mix networks build on secure channel encryption and key exchange.
 
-**Cyber-Physical and IoT Security**, row 6. Must be outside Secure Network Design (row 5). Source: Cyber Security Body of Knowledge (CyBOK), Cyber Physical Systems; Computer Security: Principles and Practice, 5th edition (Stallings and Brown), chapter 13; Cryptography and Network Security, 8th edition (Stallings), chapter 23; CISSP exam outline (ISC2), item 3.5; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SEC-Foundations item 12; Cybersecurity Curricula 2017 (ACM and others), section 4.7.
-- After **Secure Network Design**: many devices cannot be updated, so the network around them must protect them.
+**Database Security**, row 6. Must be outside Access Control Models and Security Principles (row 5). Source: Computer Security: Principles and Practice, 5th edition (Stallings and Brown), chapter 5; CS 6035 Introduction to Information Security (Georgia Tech); Cybersecurity Curricula 2017 (ACM and others), section 4.1; Security Engineering, 3rd edition (Anderson), chapter 11; CCSP exam outline (ISC2), item 2.3.
+- After ***Databases***: table permissions, views, queries, and encryption build on database systems.
+- After **Access Control Models and Security Principles**: database roles, least privilege, and access control lists guide permissions and views.
 
-**Incident Management**, row 7. Must be outside Security Monitoring and Threat Intelligence (row 6). Source: Incident response guide, SP 800-61 (NIST); CISSP exam outline (ISC2), item 7.6; Cyber Security Body of Knowledge (CyBOK), Security Operations & Incident Management; Cybersecurity Curricula 2017 (ACM and others), section 4.7; Cybersecurity Framework 2.0 (NIST), categories RS.MA, RS.AN; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SEC-Forensics item 5.
-- After **Security Monitoring and Threat Intelligence**: it starts when monitoring raises an alarm.
-- After **Digital Forensics**: the cause is found from the evidence.
+**Memory Safety Defenses**, row 7. Must be outside Memory Corruption Attacks (row 6). Source: Berkeley CS 161 Computer Security textbook, chapter 4; Stanford CS155 Computer and Network Security, lecture 3; MIT 6.566 Computer Systems Security, lecture 10; Secure Systems Engineering (IIT Madras), week 2; CSSLP exam outline (ISC2), item 7.11; Cyber Security Body of Knowledge (CyBOK), Software Security; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SEC-Coding item 5.
+- After **Memory Corruption Attacks**: stack canaries, bounds checks, and CFI defend against memory corruption attacks.
 
-**Anonymous Communication**, row 7. Must be outside Secure Communication Protocols (row 6). Source: Berkeley CS 161 Computer Security textbook, chapter 39; Stanford CS155 Computer and Network Security, lecture 17; MIT 6.566 Computer Systems Security, lecture 20; Cyber Security Body of Knowledge (CyBOK), Privacy & Online Rights.
-- After **Secure Communication Protocols**: messages pass through several relays, each with its own encrypted channel.
+**Malware Analysis**, row 7. Must be outside Reverse Engineering (row 6). Source: Practical Malware Analysis (Sikorski and Honig), chapters 1 to 3, 11 to 18; Computer Security and the Internet, 2nd edition (van Oorschot), chapter 7; Berkeley CS 161 Computer Security textbook, chapter 38; Computer Security: Principles and Practice, 5th edition (Stallings and Brown), chapter 6; Cyber Security Body of Knowledge (CyBOK), Malware & Attack Technologies; CS 6262 Network Security (Georgia Tech); Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SEC-Coding items 12, 14; Ethical Hacking (IIT Kharagpur), week 5.
+- After **Reverse Engineering**: static checks, unpacking, and behavior analysis build on reverse engineering skills.
+- After ***Operating Systems***: safe labs, persistence, and file or registry changes build on operating system behavior.
+
+**Incident Management**, row 7. It needs only the main tree. Source: Incident response guide, SP 800-61 (NIST); CISSP exam outline (ISC2), item 7.6; Cyber Security Body of Knowledge (CyBOK), Security Operations & Incident Management; Cybersecurity Curricula 2017 (ACM and others), section 4.7; Cybersecurity Framework 2.0 (NIST), categories RS.MA, RS.AN; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SEC-Forensics item 5.
+- After ***Network Security***: triage, containment, and security reporting build on network security response.
+- After ***Operating Systems***: cleaning infected systems and restoring service build on processes and file systems.
+
+**Social Engineering and Usable Security**, row 7. It needs only the main tree. Source: Cybersecurity Curricula 2017 (ACM and others), section 4.6; Security Engineering, 3rd edition (Anderson), chapter 3; Cyber Security Body of Knowledge (CyBOK), Human Factors; CISSP exam outline (ISC2), item 1.12; CS 6262 Network Security (Georgia Tech); Ethical Hacking (IIT Kharagpur), week 9; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SEC-Foundations item 13.
+- After ***Human Factors***: phishing susceptibility, warning fatigue, and usable security build on human factors.
+
+**Software Supply Chain Security**, row 7. It needs only the main tree. Source: Stanford CS155 Computer and Network Security, lecture 13; MIT 6.566 Computer Systems Security, lecture 13; CSSLP exam outline (ISC2), items 8.1 to 8.4; CISSP exam outline (ISC2), item 1.11; Cybersecurity Framework 2.0 (NIST), category GV.SC; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SEC-Coding item 13.
+- After ***Software Security***: supply chain risk, security requirements, and vulnerability management frame supply chain threats.
+- After ***Continuous Integration***: dependency management and automated builds frame protected builds and composition analysis.
 
 
 ### Data Engineering
 
-**Functional Dependencies and Normal Forms**, row 1. It needs only the main tree. Source: Database System Concepts, 7th edition (Silberschatz, Korth and Sudarshan), chapters 7, 28; MIT 6.5830 Database Systems, lecture 9; Berkeley Data 101 Data Engineering, lectures 14 to 15; Data Base Management System (IIT Kharagpur), week 4; Fundamentals of Database Systems (IIT Kanpur); Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), DM-Relational items 5 to 8.
-- After ***Databases***: the main topic introduces normalization.
-
 **Disk Storage and Buffer Management**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: Database System Concepts, 7th edition (Silberschatz, Korth and Sudarshan), chapters 12 to 13; Berkeley CS 186 Database Systems, lectures 3, 8; MIT 6.5830 Database Systems, lecture 4; Data Base Management System (IIT Kharagpur), week 5; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), DM-Processing items 1, 3; DM-Internals item 1.
-- After ***Databases***: it shows what lies under a table.
-- After ***Operating Systems***: it uses files, memory and caching.
+- After ***Operating Systems***: pages, buffer pool and replacement build on paging and memory management.
+- After ***Databases***: heap files and sorted files store rows and keys from tables.
 
-**Graph Databases**, row 1. It needs only the main tree. Source: The Big Data Textbook, 3rd edition (Fourny, ETH Zurich), chapter 13; Designing Data-Intensive Applications (Kleppmann), chapter 2; Berkeley Data 101 Data Engineering, lecture 25; Fundamentals of Database Systems (IIT Kanpur); Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), DM-NoSQL item 5; DM-Modeling item 8.
-- After ***Databases***: it is one kind of nonrelational database.
+**Database Concurrency Control**, row 1. It needs only the main tree. Source: Database System Concepts, 7th edition (Silberschatz, Korth and Sudarshan), chapters 17 to 18; Berkeley CS 186 Database Systems, lectures 14 to 15; MIT 6.5830 Database Systems, lectures 11 to 12; Data Base Management System (IIT Kharagpur), weeks 7 to 8; Fundamentals of Database Systems (IIT Kanpur); Stanford CS245 Principles of Data-Intensive Systems, lectures on concurrency; Designing Data-Intensive Applications (Kleppmann), chapter 7; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), DM-Internals items 2 to 3, 5.
+- After ***Databases***: transactions, schedules and isolation extend database transaction basics.
+- After ***Concurrency***: locks, deadlocks and conflicting operations come from concurrent programming.
+
+**Distributed Transactions and Consensus**, row 1. It needs only the main tree. Source: Database System Concepts, 7th edition (Silberschatz, Korth and Sudarshan), chapter 23; Berkeley CS 186 Database Systems, lectures 19 to 21; MIT 6.5830 Database Systems, lectures 15 to 16; Designing Data-Intensive Applications (Kleppmann), chapter 9; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), DM-Internals item 2; DM-Distributed item 1.
+- After ***Databases***: distributed transactions extend atomic transactions across multiple databases.
+- After ***Computer Networks***: nodes exchange prepare, commit and consensus messages over unreliable networks.
+
+**Key-Value, Document and Wide-Column Stores**, row 1. It needs only the main tree. Source: The Big Data Textbook, 3rd edition (Fourny, ETH Zurich), chapters 6, 11; Database System Concepts, 7th edition (Silberschatz, Korth and Sudarshan), chapter 10; Designing Data-Intensive Applications (Kleppmann), chapter 2; Berkeley CS 186 Database Systems, lectures 22 to 23; Berkeley Data 101 Data Engineering, lectures 17 to 18; Big Data Computing (IIT Patna), week 4; Fundamentals of Database Systems (IIT Kanpur); Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), DM-NoSQL items 1 to 3.
+- After ***Databases***: key-value, document and wide-column stores trade away relational database features.
+
+**Cluster Resources and Capacity**, row 1. It needs only the main tree. Source: The Big Data Textbook, 3rd edition (Fourny, ETH Zurich), chapter 9; Professional Data Engineer exam guide (Google), sections 5.1, 5.3; Data Engineer Associate exam guide (Databricks), chapter 3; AWS Data Engineer Associate exam guide (Amazon), item 3.2.5; Computing Competencies for Data Science, 2021 (ACM), software support for big data.
+- After ***Operating Systems***: scheduling processes, containers and memory limits build on operating systems.
 
 **Sampling and Data Sketches**, row 1. It needs only the main tree. Source: Mining of Massive Datasets, 3rd edition (Leskovec, Rajaraman and Ullman), chapter 4; MIT 6.5830 Database Systems, lecture 21; Berkeley Data 101 Data Engineering, lecture 19; AWS Data Engineer Associate exam guide (Amazon), item 3.4.4; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), DM-Modeling item 8; Computing Competencies for Data Science, 2021 (ACM), big data techniques, data reduction and compression.
-- After ***Probability***: the error of each answer is a probability.
-- After ***Data Structures***: sketches build on hashing.
+- After ***Statistics***: sampling and error estimates rely on probability and statistics.
+- After ***Data Structures***: bloom filters and sketches use hash tables and compact arrays.
 
-**Data Architecture and Life Cycle**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: Fundamentals of Data Engineering (Reis and Housley), chapters 2 to 4; Data Management Body of Knowledge, 2nd edition (DAMA), data architecture; Berkeley Data 101 Data Engineering, lecture 1; Professional Data Engineer exam guide (Google), sections 1.3, 3.1, 3.4; AWS Data Engineer Associate exam guide (Amazon), item 2.1; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), DM-Data item 1.
-- After ***Software Architecture***: it applies architecture trade-offs to a data platform.
+**Event Logs and Message Brokers**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: Designing Data-Intensive Applications (Kleppmann), chapter 11; Big Data Computing (IIT Patna), week 5; AWS Data Engineer Associate exam guide (Amazon), items 1.1.1, 1.1.10 to 1.1.11; Professional Data Engineer exam guide (Google), section 2.2.
+- After ***Computer Networks***: brokers deliver messages between distributed producers and consumers over networks.
 
-**Relational Algebra and Advanced SQL**, row 2. It needs only the main tree, but must come before the topics that build on it. Source: Database System Concepts, 7th edition (Silberschatz, Korth and Sudarshan), chapters 2, 5, 27; Berkeley Data 101 Data Engineering, lectures 3 to 5; Data Base Management System (IIT Kharagpur), week 3; Fundamentals of Database Systems (IIT Kanpur); Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), DM-Querying items 2 to 3.
-- After ***Databases***: the main topic introduces tables, queries and joins.
+**Protecting Personal Data in Platforms**, row 1. It needs only the main tree. Source: Professional Data Engineer exam guide (Google), section 1.1; AWS Data Engineer Associate exam guide (Amazon), items 4.2 to 4.5; Fabric Data Engineer study guide, DP-700 (Microsoft), security and governance; Data Management Body of Knowledge, 2nd edition (DAMA), data security; Fundamentals of Data Engineering (Reis and Housley), chapter 10; Stanford CS245 Principles of Data-Intensive Systems, lecture on privacy; Computing Competencies for Data Science, 2021 (ACM), data privacy and security; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), DM-Security items 1 to 5.
+- After ***Software Security***: privacy, access control, encryption and inference attacks come from security basics.
+- After ***Databases***: row and column limits and pseudonymized tables operate on database records.
 
 **Index Structures and Log-Structured Storage**, row 2. Must be outside Disk Storage and Buffer Management (row 1). Source: Database System Concepts, 7th edition (Silberschatz, Korth and Sudarshan), chapters 14, 24; Berkeley CS 186 Database Systems, lectures 4 to 6; MIT 6.5830 Database Systems, lecture 5; Designing Data-Intensive Applications (Kleppmann), chapter 3; Fundamentals of Database Systems (IIT Kanpur); Data Base Management System (IIT Kharagpur), week 6; Stanford CS245 Principles of Data-Intensive Systems, lectures on storage; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), DM-Processing item 2.
-- After **Disk Storage and Buffer Management**: index entries are stored in pages and point to rows in pages.
+- After **Disk Storage and Buffer Management**: b+ tree pages, splits and lookups build on page layout and i/o counting.
 
-**Database Concurrency Control**, row 2. It needs only the main tree, but must come before the topics that build on it. Source: Database System Concepts, 7th edition (Silberschatz, Korth and Sudarshan), chapters 17 to 18; Berkeley CS 186 Database Systems, lectures 14 to 15; MIT 6.5830 Database Systems, lectures 11 to 12; Data Base Management System (IIT Kharagpur), weeks 7 to 8; Fundamentals of Database Systems (IIT Kanpur); Stanford CS245 Principles of Data-Intensive Systems, lectures on concurrency; Designing Data-Intensive Applications (Kleppmann), chapter 7; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), DM-Internals items 2 to 3, 5.
-- After ***Databases***: the main topic introduces transactions.
-- After ***Concurrency***: locks and deadlock work as they do between threads.
+**Columnar Storage and File Formats**, row 2. Must be outside Disk Storage and Buffer Management (row 1). Source: Stanford CS245 Principles of Data-Intensive Systems, lectures on storage; MIT 6.5830 Database Systems, lecture 10; Designing Data-Intensive Applications (Kleppmann), chapter 3; Fundamentals of Data Engineering (Reis and Housley), chapter 6; AWS Data Engineer Associate exam guide (Amazon), items 1.2.6, 2.4.5.
+- After **Disk Storage and Buffer Management**: row groups, column blocks and read cost build on pages and i/o counting.
 
 **Logging and Crash Recovery**, row 2. Must be outside Disk Storage and Buffer Management (row 1). Source: Database System Concepts, 7th edition (Silberschatz, Korth and Sudarshan), chapter 19; Berkeley CS 186 Database Systems, lectures 16 to 17; MIT 6.5830 Database Systems, lectures 13 to 14; Data Base Management System (IIT Kharagpur), week 8; Fundamentals of Database Systems (IIT Kanpur); Stanford CS245 Principles of Data-Intensive Systems, lectures on recovery; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), DM-Internals items 4, 6.
-- After **Disk Storage and Buffer Management**: a crash loses changed pages that were only in memory.
+- After **Disk Storage and Buffer Management**: write-ahead logging protects dirty pages flushed from the buffer pool.
 
-**Data Replication and Consistency Models**, row 2. It needs only the main tree, but must come before the topics that build on it. Source: Designing Data-Intensive Applications (Kleppmann), chapter 5; MIT 6.5830 Database Systems, lecture 18; Fundamentals of Database Systems (IIT Kanpur); Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), DM-NoSQL items 4, 6; DM-Distributed item 2; Database System Concepts, 7th edition (Silberschatz, Korth and Sudarshan), chapter 21; Professional Data Engineer exam guide (Google), section 5.5.
-- After ***Software Architecture***: the main topic introduces systems spread over many machines.
+**Distributed File Systems and Object Storage**, row 2. It needs only the main tree, but must come before the topics that build on it. Source: The Big Data Textbook, 3rd edition (Fourny, ETH Zurich), chapters 3 to 4; Mining of Massive Datasets, 3rd edition (Leskovec, Rajaraman and Ullman), chapter 2; Big Data Computing (IIT Patna), week 4; Fundamentals of Data Engineering (Reis and Housley), chapter 6; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), DM-NoSQL item 8; Database System Concepts, 7th edition (Silberschatz, Korth and Sudarshan), chapter 21.
+- After ***Operating Systems***: file systems, blocks and storage devices build on operating system file systems.
+- After ***Computer Networks***: chunks and replicas move between machines across a network.
 
-**Data Ingestion**, row 2. Must be outside Data Architecture and Life Cycle (row 1). Source: Fundamentals of Data Engineering (Reis and Housley), chapters 5, 7; AWS Data Engineer Associate exam guide (Amazon), item 1.1; Professional Data Engineer exam guide (Google), sections 2.1 to 2.2; Fabric Data Engineer study guide, DP-700 (Microsoft), loading patterns; Data Engineer Associate exam guide (Databricks), chapter 2; Computing Competencies for Data Science, 2021 (ACM), data acquisition and governance; Data Management Body of Knowledge, 2nd edition (DAMA), data integration.
-- After **Data Architecture and Life Cycle**: the design names the sources and the place the data must reach.
+**Dimensional Modeling**, row 2. It needs only the main tree, but must come before the topics that build on it. Source: Dimensional modeling techniques (Kimball Group), fundamental concepts, fact tables, dimension tables, conformed dimensions, slowly changing dimensions; Database System Concepts, 7th edition (Silberschatz, Korth and Sudarshan), chapter 11; Fundamentals of Data Engineering (Reis and Housley), chapter 8; Fabric Data Engineer study guide, DP-700 (Microsoft), loading patterns; Professional Data Engineer exam guide (Google), section 3.2; Data Management Body of Knowledge, 2nd edition (DAMA), data warehousing.
+- After ***Databases***: fact and dimension tables, keys and schemas build on relational tables.
 
-**Protecting Personal Data in Platforms**, row 2. Must be outside Data Architecture and Life Cycle (row 1). Source: Professional Data Engineer exam guide (Google), section 1.1; AWS Data Engineer Associate exam guide (Amazon), items 4.2 to 4.5; Fabric Data Engineer study guide, DP-700 (Microsoft), security and governance; Data Management Body of Knowledge, 2nd edition (DAMA), data security; Fundamentals of Data Engineering (Reis and Housley), chapter 10; Stanford CS245 Principles of Data-Intensive Systems, lecture on privacy; Computing Competencies for Data Science, 2021 (ACM), data privacy and security; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), DM-Security items 1 to 5.
-- After **Data Architecture and Life Cycle**: every place that holds data needs protection.
-- After ***Software Security***: the main topic introduces security practices.
+**Data Quality Management**, row 2. It needs only the main tree. Source: Data Management Body of Knowledge, 2nd edition (DAMA), data quality; AWS Data Engineer Associate exam guide (Amazon), item 3.4; Professional Data Engineer exam guide (Google), section 1.2; Computing Competencies for Data Science, 2021 (ACM), data cleaning.
+- After ***Databases***: quality rules and tests between tables use keys and joins.
 
-**Data Retention and Storage Tiers**, row 2. Must be outside Data Architecture and Life Cycle (row 1). Source: AWS Data Engineer Associate exam guide (Amazon), item 2.3; Professional Data Engineer exam guide (Google), section 3.1; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), DM-Data item 1.
-- After **Data Architecture and Life Cycle**: the life cycle sets how long each kind of data is needed.
+**Stream Processing**, row 2. Must be outside Event Logs and Message Brokers (row 1). Source: Designing Data-Intensive Applications (Kleppmann), chapter 11; Big Data Computing (IIT Patna), week 5; Database System Concepts, 7th edition (Silberschatz, Korth and Sudarshan), chapter 10; Stanford CS245 Principles of Data-Intensive Systems, lecture on streaming; Professional Data Engineer exam guide (Google), section 2.2; Fabric Data Engineer study guide, DP-700 (Microsoft), streaming data.
+- After **Event Logs and Message Brokers**: streams, partitions, offsets and delivery promises come from event logs.
 
-**Query Execution and Join Algorithms**, row 3. Must be outside Index Structures and Log-Structured Storage (row 2). Source: Database System Concepts, 7th edition (Silberschatz, Korth and Sudarshan), chapter 15; Berkeley CS 186 Database Systems, lectures 9 to 11; MIT 6.5830 Database Systems, lectures 6 to 7; Fundamentals of Database Systems (IIT Kanpur); Data Base Management System (IIT Kharagpur), week 6; Stanford CS245 Principles of Data-Intensive Systems, lectures on query execution; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), DM-Processing item 4.
-- After **Index Structures and Log-Structured Storage**: many steps read through an index.
-- After **Relational Algebra and Advanced SQL**: a query is run as a tree of relational operations.
+**Serving and Sharing Data**, row 2. It needs only the main tree. Source: Fundamentals of Data Engineering (Reis and Housley), chapter 9; Professional Data Engineer exam guide (Google), sections 4.1, 4.3; AWS Data Engineer Associate exam guide (Amazon), items 1.2.8, 4.5.1; Data Engineer Associate exam guide (Databricks), chapter 5; Berkeley Data 101 Data Engineering, lecture 23.
+- After ***Databases***: published data sets, views and sharing use database tables and access.
+
+**Relational Algebra and Advanced SQL**, row 3. It needs only the main tree, but must come before the topics that build on it. Source: Database System Concepts, 7th edition (Silberschatz, Korth and Sudarshan), chapters 2, 5, 27; Berkeley Data 101 Data Engineering, lectures 3 to 5; Data Base Management System (IIT Kharagpur), week 3; Fundamentals of Database Systems (IIT Kanpur); Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), DM-Querying items 2 to 3.
+- After ***Databases***: advanced sql builds on tables, joins and basic sql queries.
+
+**Query Execution and Join Algorithms**, row 3. Must be outside Disk Storage and Buffer Management (row 1). Source: Database System Concepts, 7th edition (Silberschatz, Korth and Sudarshan), chapter 15; Berkeley CS 186 Database Systems, lectures 9 to 11; MIT 6.5830 Database Systems, lectures 6 to 7; Fundamentals of Database Systems (IIT Kanpur); Data Base Management System (IIT Kharagpur), week 6; Stanford CS245 Principles of Data-Intensive Systems, lectures on query execution; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), DM-Processing item 4.
+- After **Disk Storage and Buffer Management**: sorting, hashing and join costs rely on pages, buffer pool and i/o counting.
 
 **Partitioning and Sharding**, row 3. It needs only the main tree, but must come before the topics that build on it. Source: Designing Data-Intensive Applications (Kleppmann), chapter 6; Database System Concepts, 7th edition (Silberschatz, Korth and Sudarshan), chapter 21; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), DM-NoSQL item 4; DM-Distributed item 1; AWS Data Engineer Associate exam guide (Amazon), items 2.4.5, 3.4.5.
-- After ***Software Architecture***: the main topic introduces systems spread over many machines.
+- After ***Databases***: partitioning splits tables, rows and secondary indexes across machines.
 
-**Distributed Transactions and Consensus**, row 3. Must be outside Data Replication and Consistency Models (row 2). Source: Database System Concepts, 7th edition (Silberschatz, Korth and Sudarshan), chapter 23; Berkeley CS 186 Database Systems, lectures 19 to 21; MIT 6.5830 Database Systems, lectures 15 to 16; Designing Data-Intensive Applications (Kleppmann), chapter 9; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), DM-Internals item 2; DM-Distributed item 1.
-- After **Data Replication and Consistency Models**: copies stay equal only if machines agree on the order of changes.
-- After **Database Concurrency Control**: it extends transactions to many machines.
+**Graph Databases**, row 3. It needs only the main tree. Source: The Big Data Textbook, 3rd edition (Fourny, ETH Zurich), chapter 13; Designing Data-Intensive Applications (Kleppmann), chapter 2; Berkeley Data 101 Data Engineering, lecture 25; Fundamentals of Database Systems (IIT Kanpur); Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), DM-NoSQL item 5; DM-Modeling item 8.
+- After ***Databases***: graph models store nodes and links beside relational tables and queries.
 
-**Text and Vector Search**, row 3. Must be outside Index Structures and Log-Structured Storage (row 2). Source: MIT 6.5830 Database Systems, lecture 17; Berkeley CS 186 Database Systems, lecture 7; AWS Data Engineer Associate exam guide (Amazon), items 2.1.3, 2.1.8, 2.4.6; Professional Data Engineer exam guide (Google), section 4.2; Mining of Massive Datasets, 3rd edition (Leskovec, Rajaraman and Ullman), chapter 3; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), DM-Unstructured items 1 to 2.
-- After **Index Structures and Log-Structured Storage**: both need special indexes.
-- After ***Linear Algebra***: similarity is a distance or angle between vectors.
+**MapReduce**, row 3. Must be outside Distributed File Systems and Object Storage (row 2). Source: The Big Data Textbook, 3rd edition (Fourny, ETH Zurich), chapter 8; Mining of Massive Datasets, 3rd edition (Leskovec, Rajaraman and Ullman), chapter 2; Database System Concepts, 7th edition (Silberschatz, Korth and Sudarshan), chapter 10; Berkeley Data 101 Data Engineering, lectures 19 to 20; Berkeley CS 186 Database Systems, lecture 24; Designing Data-Intensive Applications (Kleppmann), chapter 10; Big Data Computing (IIT Patna); Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), DM-NoSQL item 7; Computing Competencies for Data Science, 2021 (ACM), big data programming models.
+- After **Distributed File Systems and Object Storage**: input splits, data movement and task placement run on distributed storage.
 
-**Dimensional Modeling**, row 3. It needs only the main tree, but must come before the topics that build on it. Source: Dimensional modeling techniques (Kimball Group), fundamental concepts, fact tables, dimension tables, conformed dimensions, slowly changing dimensions; Database System Concepts, 7th edition (Silberschatz, Korth and Sudarshan), chapter 11; Fundamentals of Data Engineering (Reis and Housley), chapter 8; Fabric Data Engineer study guide, DP-700 (Microsoft), loading patterns; Professional Data Engineer exam guide (Google), section 3.2; Data Management Body of Knowledge, 2nd edition (DAMA), data warehousing.
-- After ***Databases***: the main topic introduces data warehouses and table design.
+**Data Cubes and Analytical Queries**, row 3. Must be outside Dimensional Modeling (row 2). Source: The Big Data Textbook, 3rd edition (Fourny, ETH Zurich), chapter 14; Database System Concepts, 7th edition (Silberschatz, Korth and Sudarshan), chapter 11; Berkeley Data 101 Data Engineering, lecture 23; MIT 6.5830 Database Systems, lecture 10; Dimensional modeling techniques (Kimball Group), fundamental concepts.
+- After **Dimensional Modeling**: cube measures, dimensions and drilling across build on dimensional models.
 
-**Data Migration**, row 3. Must be outside Data Ingestion (row 2). Source: Professional Data Engineer exam guide (Google), section 1.4; AWS Data Engineer Associate exam guide (Amazon), items 2.1.4 to 2.1.5, 2.4.3.
-- After **Data Ingestion**: the move is one large load, followed by loads of the changes.
+**Data Lakes and Lakehouses**, row 3. Must be outside Columnar Storage and File Formats (row 2). Source: Professional Data Engineer exam guide (Google), section 3.3; AWS Data Engineer Associate exam guide (Amazon), item 2.1.7; Fabric Data Engineer study guide, DP-700 (Microsoft), optimizing performance; Data Engineer Associate exam guide (Databricks), chapter 3; Data Engineering Zoomcamp (DataTalks.Club), module 3; Fundamentals of Data Engineering (Reis and Housley), chapter 3; Stanford CS245 Principles of Data-Intensive Systems, guest lecture on lakehouses.
+- After **Columnar Storage and File Formats**: parquet files, column layout and pruning support lakehouse table formats.
+- After **Distributed File Systems and Object Storage**: object storage and large raw files host lakehouse data files.
 
-**Columnar Storage and File Formats**, row 4. Must be outside Disk Storage and Buffer Management (row 1). Source: Stanford CS245 Principles of Data-Intensive Systems, lectures on storage; MIT 6.5830 Database Systems, lecture 10; Designing Data-Intensive Applications (Kleppmann), chapter 3; Fundamentals of Data Engineering (Reis and Housley), chapter 6; AWS Data Engineer Associate exam guide (Amazon), items 1.2.6, 2.4.5.
-- After **Disk Storage and Buffer Management**: it is a different way to lay out the same pages.
+**Data Integration and Entity Resolution**, row 3. It needs only the main tree. Source: Berkeley Data 101 Data Engineering, lecture 14; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), DM-Analytics item 8; Computing Competencies for Data Science, 2021 (ACM), data integration, data cleaning; AWS Data Engineer Associate exam guide (Amazon), item 1.2.3; Data Management Body of Knowledge, 2nd edition (DAMA), data integration.
+- After ***Databases***: matching records and building a unified view uses schemas, keys and joins.
 
-**Query Optimization and Tuning**, row 4. Must be outside Query Execution and Join Algorithms (row 3). Source: Database System Concepts, 7th edition (Silberschatz, Korth and Sudarshan), chapter 16; Berkeley CS 186 Database Systems, lectures 12 to 13; Berkeley Data 101 Data Engineering, lectures 6 to 8; MIT 6.5830 Database Systems, lectures 8, 21; Stanford CS245 Principles of Data-Intensive Systems, lectures on query optimization; Data Base Management System (IIT Kharagpur), week 7; Fundamentals of Database Systems (IIT Kanpur); Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), DM-Processing items 5 to 6, 8; Fabric Data Engineer study guide, DP-700 (Microsoft), optimizing performance; Professional Data Engineer exam guide (Google), section 4.1.
-- After **Query Execution and Join Algorithms**: the optimizer chooses among these algorithms.
-- After ***Algorithms***: join ordering uses dynamic programming over join trees.
+**Data Retention and Storage Tiers**, row 3. Must be outside Distributed File Systems and Object Storage (row 2). Source: AWS Data Engineer Associate exam guide (Amazon), item 2.3; Professional Data Engineer exam guide (Google), section 3.1; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), DM-Data item 1.
+- After **Distributed File Systems and Object Storage**: storage classes, versions and lifecycle rules apply to stored objects and files.
 
-**Key-Value, Document and Wide-Column Stores**, row 4. Must be outside Partitioning and Sharding (row 3). Source: The Big Data Textbook, 3rd edition (Fourny, ETH Zurich), chapters 6, 11; Database System Concepts, 7th edition (Silberschatz, Korth and Sudarshan), chapter 10; Designing Data-Intensive Applications (Kleppmann), chapter 2; Berkeley CS 186 Database Systems, lectures 22 to 23; Berkeley Data 101 Data Engineering, lectures 17 to 18; Big Data Computing (IIT Patna), week 4; Fundamentals of Database Systems (IIT Kanpur); Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), DM-NoSQL items 1 to 3.
-- After **Partitioning and Sharding**: these stores spread records over machines by key.
+**Query Optimization and Tuning**, row 4. Must be outside Relational Algebra and Advanced SQL (row 3). Source: Database System Concepts, 7th edition (Silberschatz, Korth and Sudarshan), chapter 16; Berkeley CS 186 Database Systems, lectures 12 to 13; Berkeley Data 101 Data Engineering, lectures 6 to 8; MIT 6.5830 Database Systems, lectures 8, 21; Stanford CS245 Principles of Data-Intensive Systems, lectures on query optimization; Data Base Management System (IIT Kharagpur), week 7; Fundamentals of Database Systems (IIT Kanpur); Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), DM-Processing items 5 to 6, 8; Fabric Data Engineer study guide, DP-700 (Microsoft), optimizing performance; Professional Data Engineer exam guide (Google), section 4.1.
+- After **Relational Algebra and Advanced SQL**: rewriting plans uses relational equivalence rules and sql query structure.
+- After **Query Execution and Join Algorithms**: costing plans requires join algorithms and operator evaluation models.
 
-**Distributed File Systems and Object Storage**, row 4. Must be outside Partitioning and Sharding (row 3). Source: The Big Data Textbook, 3rd edition (Fourny, ETH Zurich), chapters 3 to 4; Mining of Massive Datasets, 3rd edition (Leskovec, Rajaraman and Ullman), chapter 2; Big Data Computing (IIT Patna), week 4; Fundamentals of Data Engineering (Reis and Housley), chapter 6; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), DM-NoSQL item 8; Database System Concepts, 7th edition (Silberschatz, Korth and Sudarshan), chapter 21.
-- After **Data Replication and Consistency Models**: each block is copied to survive failures.
-- After **Partitioning and Sharding**: files are split across machines.
+**Semi-Structured Data and Validation**, row 4. It needs only the main tree, but must come before the topics that build on it. Source: The Big Data Textbook, 3rd edition (Fourny, ETH Zurich), chapters 5, 7; Database System Concepts, 7th edition (Silberschatz, Korth and Sudarshan), chapter 8; Berkeley Data 101 Data Engineering, lectures 16 to 17; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), DM-Modeling item 4; DM-Unstructured item 2.
+- After ***Databases***: nested records are converted to and from relational tables and keys.
 
-**Data Cubes and Analytical Queries**, row 4. Must be outside Dimensional Modeling (row 3). Source: The Big Data Textbook, 3rd edition (Fourny, ETH Zurich), chapter 14; Database System Concepts, 7th edition (Silberschatz, Korth and Sudarshan), chapter 11; Berkeley Data 101 Data Engineering, lecture 23; MIT 6.5830 Database Systems, lecture 10; Dimensional modeling techniques (Kimball Group), fundamental concepts.
-- After **Dimensional Modeling**: a cube is built from facts and dimensions.
-- After **Relational Algebra and Advanced SQL**: its totals use grouping operations in SQL.
+**Dataflow Processing**, row 4. Must be outside MapReduce (row 3). Source: The Big Data Textbook, 3rd edition (Fourny, ETH Zurich), chapter 10; Mining of Massive Datasets, 3rd edition (Leskovec, Rajaraman and Ullman), chapter 2; Database System Concepts, 7th edition (Silberschatz, Korth and Sudarshan), chapter 10; MIT 6.5830 Database Systems, lecture 19; Berkeley CS 186 Database Systems, lecture 24; Big Data Computing (IIT Patna), week 7; Fabric Data Engineer study guide, DP-700 (Microsoft), batch data, optimizing performance; Data Engineer Associate exam guide (Databricks), chapter 3.
+- After **MapReduce**: distributed datasets, shuffles and fault recovery extend mapreduce execution.
+- After ***Databases***: data frames, filters, joins and aggregations use relational table operations.
 
-**Data Cleaning and Outliers**, row 4. It needs only the main tree, but must come before the topics that build on it. Source: Berkeley Data 101 Data Engineering, lectures 11 to 13; Computing Competencies for Data Science, 2021 (ACM), data cleaning; Professional Data Engineer exam guide (Google), sections 1.2, 2.2; AWS Data Engineer Associate exam guide (Amazon), item 3.2.2; Fabric Data Engineer study guide, DP-700 (Microsoft), batch data.
-- After ***Databases***: it checks and changes values in tables.
-- After ***Statistics***: outliers are judged against the spread of the data.
+**Parallel Query Processing**, row 4. Must be outside Query Execution and Join Algorithms (row 3). Source: Database System Concepts, 7th edition (Silberschatz, Korth and Sudarshan), chapter 22; Berkeley CS 186 Database Systems, lecture 18; MIT 6.5830 Database Systems, lecture 15; Stanford CS245 Principles of Data-Intensive Systems, lectures on distributed systems; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), DM-Processing item 7; DM-Distributed items 1 to 2.
+- After **Query Execution and Join Algorithms**: partitioned joins, sorting and aggregation extend single-machine query execution.
+- After **Partitioning and Sharding**: parallel plans split tables by keys across machines like sharding.
 
-**Data Transformation Pipelines**, row 4. Must be outside Data Ingestion (row 2). Source: Fundamentals of Data Engineering (Reis and Housley), chapter 8; AWS Data Engineer Associate exam guide (Amazon), item 1.2; Professional Data Engineer exam guide (Google), section 2.2; Fabric Data Engineer study guide, DP-700 (Microsoft), batch data; Data Engineer Associate exam guide (Databricks), chapter 3; Berkeley Data 101 Data Engineering, lecture 10; Data Engineering Zoomcamp (DataTalks.Club), module 4; Computing Competencies for Data Science, 2021 (ACM), data transformation.
-- After **Data Ingestion**: it works on the data that was brought in.
-- After **Relational Algebra and Advanced SQL**: many steps are written in SQL.
+**Cloud Data Warehouses**, row 4. Must be outside Columnar Storage and File Formats (row 2). Source: MIT 6.5830 Database Systems, lecture 20; Stanford CS245 Principles of Data-Intensive Systems, lecture on cloud systems; Professional Data Engineer exam guide (Google), section 3.2; Data Engineering Zoomcamp (DataTalks.Club), module 3; Fabric Data Engineer study guide, DP-700 (Microsoft), optimizing performance; AWS Data Engineer Associate exam guide (Amazon), item 2.1.1.
+- After **Columnar Storage and File Formats**: micro-partitions and query skipping use columnar storage and file layout.
 
-**Event Logs and Message Brokers**, row 4. Must be outside Partitioning and Sharding (row 3). Source: Designing Data-Intensive Applications (Kleppmann), chapter 11; Big Data Computing (IIT Patna), week 5; AWS Data Engineer Associate exam guide (Amazon), items 1.1.1, 1.1.10 to 1.1.11; Professional Data Engineer exam guide (Google), section 2.2.
-- After **Data Replication and Consistency Models**: the log is copied so that events are not lost.
-- After **Partitioning and Sharding**: it is split so that many readers can share the work.
+**Data Architecture and Life Cycle**, row 4. It needs only the main tree. Source: Fundamentals of Data Engineering (Reis and Housley), chapters 2 to 4; Data Management Body of Knowledge, 2nd edition (DAMA), data architecture; Berkeley Data 101 Data Engineering, lecture 1; Professional Data Engineer exam guide (Google), sections 1.3, 3.1, 3.4; AWS Data Engineer Associate exam guide (Amazon), item 2.1; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), DM-Data item 1.
+- After ***Databases***: choosing data stores and mapping designs uses database data models.
 
-**Spatial Data and Indexes**, row 5. Must be outside Index Structures and Log-Structured Storage (row 2). Source: Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), DM-Modeling item 8; DM-Unstructured item 2; Berkeley CS 186 Database Systems, lecture 7; Database System Concepts, 7th edition (Silberschatz, Korth and Sudarshan), chapter 24.
-- After **Index Structures and Log-Structured Storage**: spatial indexes extend the tree index to two or more dimensions.
+**Data Transformation Pipelines**, row 4. It needs only the main tree, but must come before the topics that build on it. Source: Fundamentals of Data Engineering (Reis and Housley), chapter 8; AWS Data Engineer Associate exam guide (Amazon), item 1.2; Professional Data Engineer exam guide (Google), section 2.2; Fabric Data Engineer study guide, DP-700 (Microsoft), batch data; Data Engineer Associate exam guide (Databricks), chapter 3; Berkeley Data 101 Data Engineering, lecture 10; Data Engineering Zoomcamp (DataTalks.Club), module 4; Computing Competencies for Data Science, 2021 (ACM), data transformation.
+- After ***Databases***: elt steps, models and marts use sql queries, joins and tables.
 
-**MapReduce**, row 5. Must be outside Distributed File Systems and Object Storage (row 4). Source: The Big Data Textbook, 3rd edition (Fourny, ETH Zurich), chapter 8; Mining of Massive Datasets, 3rd edition (Leskovec, Rajaraman and Ullman), chapter 2; Database System Concepts, 7th edition (Silberschatz, Korth and Sudarshan), chapter 10; Berkeley Data 101 Data Engineering, lectures 19 to 20; Berkeley CS 186 Database Systems, lecture 24; Designing Data-Intensive Applications (Kleppmann), chapter 10; Big Data Computing (IIT Patna); Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), DM-NoSQL item 7; Computing Competencies for Data Science, 2021 (ACM), big data programming models.
-- After **Distributed File Systems and Object Storage**: it reads blocks from the machines that store them.
+**Data Governance and Master Data**, row 4. It needs only the main tree. Source: Data Management Body of Knowledge, 2nd edition (DAMA), data governance, data ethics, reference and master data; Professional Data Engineer exam guide (Google), sections 1.1, 3.4; AWS Data Engineer Associate exam guide (Amazon), item 4.5.7; Data Engineer Associate exam guide (Databricks), chapter 5; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), DM-Analytics item 4.
+- After ***Databases***: governing data sets, master data and reference data needs relational tables.
 
-**Parallel Query Processing**, row 5. Must be outside Query Optimization and Tuning (row 4). Source: Database System Concepts, 7th edition (Silberschatz, Korth and Sudarshan), chapter 22; Berkeley CS 186 Database Systems, lecture 18; MIT 6.5830 Database Systems, lecture 15; Stanford CS245 Principles of Data-Intensive Systems, lectures on distributed systems; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), DM-Processing item 7; DM-Distributed items 1 to 2.
-- After **Query Optimization and Tuning**: the plan must now count the cost of moving data.
-- After **Partitioning and Sharding**: each machine works on its own part of the data.
+**Data Encoding and Schema Evolution**, row 5. Must be outside Semi-Structured Data and Validation (row 4). Source: Designing Data-Intensive Applications (Kleppmann), chapter 4; AWS Data Engineer Associate exam guide (Amazon), item 2.4.2.
+- After **Semi-Structured Data and Validation**: schemas, nested records and data formats start from semi-structured data models.
 
-**Data Lakes and Lakehouses**, row 5. Must be outside Columnar Storage and File Formats (row 4). Source: Professional Data Engineer exam guide (Google), section 3.3; AWS Data Engineer Associate exam guide (Amazon), item 2.1.7; Fabric Data Engineer study guide, DP-700 (Microsoft), optimizing performance; Data Engineer Associate exam guide (Databricks), chapter 3; Data Engineering Zoomcamp (DataTalks.Club), module 3; Fundamentals of Data Engineering (Reis and Housley), chapter 3; Stanford CS245 Principles of Data-Intensive Systems, guest lecture on lakehouses.
-- After **Columnar Storage and File Formats**: tables are sets of columnar files.
-- After **Distributed File Systems and Object Storage**: the files sit in object storage.
+**Large-Scale Graph Processing**, row 5. It needs only the main tree. Source: Big Data Computing (IIT Patna), week 8; Mining of Massive Datasets, 3rd edition (Leskovec, Rajaraman and Ullman), chapters 5, 10.
+- After ***Linear Algebra***: pagerank and power iteration use matrices, eigenvectors and sparse matrix arithmetic.
+- After ***Algorithms***: shortest paths, iterative rounds and graph traversal build on graph algorithms.
 
-**Data Integration and Entity Resolution**, row 5. Must be outside Data Cleaning and Outliers (row 4). Source: Berkeley Data 101 Data Engineering, lecture 14; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), DM-Analytics item 8; Computing Competencies for Data Science, 2021 (ACM), data integration, data cleaning; AWS Data Engineer Associate exam guide (Amazon), item 1.2.3; Data Management Body of Knowledge, 2nd edition (DAMA), data integration.
-- After **Data Cleaning and Outliers**: names and addresses must be in one form before they are compared.
+**Data Ingestion**, row 5. It needs only the main tree, but must come before the topics that build on it. Source: Fundamentals of Data Engineering (Reis and Housley), chapters 5, 7; AWS Data Engineer Associate exam guide (Amazon), item 1.1; Professional Data Engineer exam guide (Google), sections 2.1 to 2.2; Fabric Data Engineer study guide, DP-700 (Microsoft), loading patterns; Data Engineer Associate exam guide (Databricks), chapter 2; Computing Competencies for Data Science, 2021 (ACM), data acquisition and governance; Data Management Body of Knowledge, 2nd edition (DAMA), data integration.
+- After ***Databases***: incremental loads read tables, keys and change logs from databases.
 
-**Data Quality Management**, row 5. Must be outside Data Transformation Pipelines (row 4). Source: Data Management Body of Knowledge, 2nd edition (DAMA), data quality; AWS Data Engineer Associate exam guide (Amazon), item 3.4; Professional Data Engineer exam guide (Google), section 1.2; Computing Competencies for Data Science, 2021 (ACM), data cleaning.
-- After **Data Transformation Pipelines**: checks run between pipeline steps.
-- After **Data Cleaning and Outliers**: it turns single fixes into standing rules.
+**Data Cleaning and Outliers**, row 5. It needs only the main tree. Source: Berkeley Data 101 Data Engineering, lectures 11 to 13; Computing Competencies for Data Science, 2021 (ACM), data cleaning; Professional Data Engineer exam guide (Google), sections 1.2, 2.2; AWS Data Engineer Associate exam guide (Amazon), item 3.2.2; Fabric Data Engineer study guide, DP-700 (Microsoft), batch data.
+- After ***Statistics***: outlier limits, trimming and imputation use descriptive statistics and robustness.
 
-**Serving and Sharing Data**, row 5. Must be outside Data Transformation Pipelines (row 4). Source: Fundamentals of Data Engineering (Reis and Housley), chapter 9; Professional Data Engineer exam guide (Google), sections 4.1, 4.3; AWS Data Engineer Associate exam guide (Amazon), items 1.2.8, 4.5.1; Data Engineer Associate exam guide (Databricks), chapter 5; Berkeley Data 101 Data Engineering, lecture 23.
-- After **Dimensional Modeling**: reports read fact and dimension tables.
-- After **Data Transformation Pipelines**: finished tables come from the pipelines.
+**Workflow Orchestration**, row 5. Must be outside Data Transformation Pipelines (row 4). Source: AWS Data Engineer Associate exam guide (Amazon), items 1.3, 3.1.1; Professional Data Engineer exam guide (Google), sections 2.3, 5.2; Fabric Data Engineer study guide, DP-700 (Microsoft), orchestration; Data Engineer Associate exam guide (Databricks), chapter 4; Data Engineering Zoomcamp (DataTalks.Club), module 2; Berkeley Data 101 Data Engineering, lecture 21; Fundamentals of Data Engineering (Reis and Housley), chapter 2.
+- After **Data Transformation Pipelines**: orchestration schedules transformation steps and their dependencies.
+
+**Pipeline Testing and Deployment**, row 5. Must be outside Data Transformation Pipelines (row 4). Source: AWS Data Engineer Associate exam guide (Amazon), item 1.4; Professional Data Engineer exam guide (Google), section 2.3; Fabric Data Engineer study guide, DP-700 (Microsoft), lifecycle management; Data Engineer Associate exam guide (Databricks), chapter 4; Data Engineering Zoomcamp (DataTalks.Club), module 6; Berkeley Data 101 Data Engineering, lecture 21.
+- After **Data Transformation Pipelines**: tests check transformation logic, sql models and data outputs.
+- After ***Continuous Integration***: automated checks, deployment pipelines and versioning follow continuous integration practice.
 
 **Data Pipelines for Machine Learning**, row 5. Must be outside Data Transformation Pipelines (row 4). Source: Professional Data Engineer exam guide (Google), section 4.2; Fundamentals of Data Engineering (Reis and Housley), chapter 9; AWS Data Engineer Associate exam guide (Amazon), item 2.4.6.
-- After **Data Transformation Pipelines**: features are made by transformation steps.
-- After ***Machine Learning***: the main topic introduces training data and models.
+- After **Data Transformation Pipelines**: feature pipelines, enrichment and point-in-time joins extend transformation pipelines.
+- After ***Machine Learning***: training and serving data must match the machine learning lifecycle.
 
-**Semi-Structured Data and Validation**, row 6. It needs only the main tree, but must come before the topics that build on it. Source: The Big Data Textbook, 3rd edition (Fourny, ETH Zurich), chapters 5, 7; Database System Concepts, 7th edition (Silberschatz, Korth and Sudarshan), chapter 8; Berkeley Data 101 Data Engineering, lectures 16 to 17; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), DM-Modeling item 4; DM-Unstructured item 2.
-- After ***Databases***: it relaxes the fixed rows and columns taught there.
+**Functional Dependencies and Normal Forms**, row 6. It needs only the main tree. Source: Database System Concepts, 7th edition (Silberschatz, Korth and Sudarshan), chapters 7, 28; MIT 6.5830 Database Systems, lecture 9; Berkeley Data 101 Data Engineering, lectures 14 to 15; Data Base Management System (IIT Kharagpur), week 4; Fundamentals of Database Systems (IIT Kanpur); Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), DM-Relational items 5 to 8.
+- After ***Databases***: normal forms use relational schemas, keys and normalization concepts.
 
-**Dataflow Processing**, row 6. Must be outside MapReduce (row 5). Source: The Big Data Textbook, 3rd edition (Fourny, ETH Zurich), chapter 10; Mining of Massive Datasets, 3rd edition (Leskovec, Rajaraman and Ullman), chapter 2; Database System Concepts, 7th edition (Silberschatz, Korth and Sudarshan), chapter 10; MIT 6.5830 Database Systems, lecture 19; Berkeley CS 186 Database Systems, lecture 24; Big Data Computing (IIT Patna), week 7; Fabric Data Engineer study guide, DP-700 (Microsoft), batch data, optimizing performance; Data Engineer Associate exam guide (Databricks), chapter 3.
-- After **MapReduce**: it generalizes the map and reduce steps.
+**Data Replication and Consistency Models**, row 6. It needs only the main tree. Source: Designing Data-Intensive Applications (Kleppmann), chapter 5; MIT 6.5830 Database Systems, lecture 18; Fundamentals of Database Systems (IIT Kanpur); Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), DM-NoSQL items 4, 6; DM-Distributed item 2; Database System Concepts, 7th edition (Silberschatz, Korth and Sudarshan), chapter 21; Professional Data Engineer exam guide (Google), section 5.5.
+- After ***Databases***: replicating tables and logs starts from database data and transactions.
+- After ***Computer Networks***: copies talk over unreliable networks and must handle partitions.
 
-**Cluster Resources and Capacity**, row 6. Must be outside MapReduce (row 5). Source: The Big Data Textbook, 3rd edition (Fourny, ETH Zurich), chapter 9; Professional Data Engineer exam guide (Google), sections 5.1, 5.3; Data Engineer Associate exam guide (Databricks), chapter 3; AWS Data Engineer Associate exam guide (Amazon), item 3.2.5; Computing Competencies for Data Science, 2021 (ACM), software support for big data.
-- After **MapReduce**: the jobs that share a cluster are split into map and reduce tasks.
-- After ***Deployment and Operations***: it applies capacity planning to data jobs.
+**Spatial Data and Indexes**, row 6. It needs only the main tree. Source: Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), DM-Modeling item 8; DM-Unstructured item 2; Berkeley CS 186 Database Systems, lecture 7; Database System Concepts, 7th edition (Silberschatz, Korth and Sudarshan), chapter 24.
+- After ***Databases***: spatial tables and indexes extend relational tables and index structures.
 
-**Cloud Data Warehouses**, row 6. Must be outside Parallel Query Processing (row 5). Source: MIT 6.5830 Database Systems, lecture 20; Stanford CS245 Principles of Data-Intensive Systems, lecture on cloud systems; Professional Data Engineer exam guide (Google), section 3.2; Data Engineering Zoomcamp (DataTalks.Club), module 3; Fabric Data Engineer study guide, DP-700 (Microsoft), optimizing performance; AWS Data Engineer Associate exam guide (Amazon), item 2.1.1.
-- After **Parallel Query Processing**: each query runs on many rented machines.
-- After **Columnar Storage and File Formats**: the data is stored by column.
-- After **Distributed File Systems and Object Storage**: shared object storage holds the tables.
+**Text and Vector Search**, row 6. It needs only the main tree. Source: MIT 6.5830 Database Systems, lecture 17; Berkeley CS 186 Database Systems, lecture 7; AWS Data Engineer Associate exam guide (Amazon), items 2.1.3, 2.1.8, 2.4.6; Professional Data Engineer exam guide (Google), section 4.2; Mining of Massive Datasets, 3rd edition (Leskovec, Rajaraman and Ullman), chapter 3; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), DM-Unstructured items 1 to 2.
+- After ***Databases***: inverted indexes and vector stores store and look up documents.
+- After ***Probability***: minhashing and lsh need collision probability, not statistics topics like sampling methods and standard deviation.
 
-**Workflow Orchestration**, row 6. Must be outside Data Transformation Pipelines (row 4). Source: AWS Data Engineer Associate exam guide (Amazon), items 1.3, 3.1.1; Professional Data Engineer exam guide (Google), sections 2.3, 5.2; Fabric Data Engineer study guide, DP-700 (Microsoft), orchestration; Data Engineer Associate exam guide (Databricks), chapter 4; Data Engineering Zoomcamp (DataTalks.Club), module 2; Berkeley Data 101 Data Engineering, lecture 21; Fundamentals of Data Engineering (Reis and Housley), chapter 2.
-- After **Data Transformation Pipelines**: it schedules the loading and transformation steps.
+**Data Migration**, row 6. Must be outside Data Ingestion (row 5). Source: Professional Data Engineer exam guide (Google), section 1.4; AWS Data Engineer Associate exam guide (Amazon), items 2.1.4 to 2.1.5, 2.4.3.
+- After **Data Ingestion**: full loads, ongoing changes and replay use ingestion patterns.
 
-**Metadata, Catalogs and Lineage**, row 6. Must be outside Data Transformation Pipelines (row 4). Source: Data Management Body of Knowledge, 2nd edition (DAMA), metadata; AWS Data Engineer Associate exam guide (Amazon), items 2.2, 2.4.4; Professional Data Engineer exam guide (Google), sections 1.3, 3.4; Data Engineer Associate exam guide (Databricks), chapter 5; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), DM-SEP item 7.
-- After **Data Transformation Pipelines**: lineage traces a table back through its transformation steps.
+**Pipeline Monitoring and Recovery**, row 6. Must be outside Workflow Orchestration (row 5). Source: AWS Data Engineer Associate exam guide (Amazon), item 3.3; Professional Data Engineer exam guide (Google), sections 5.4 to 5.5; Fabric Data Engineer study guide, DP-700 (Microsoft), monitoring, errors; Data Engineer Associate exam guide (Databricks), chapter 4; Data Engineering Zoomcamp (DataTalks.Club), module 6.
+- After **Workflow Orchestration**: run history, alerts, repair and reruns follow orchestrated workflow tasks.
+- After ***Deployment and Operations***: monitoring, logging and incident response follow operations practices.
 
-**Data Encoding and Schema Evolution**, row 7. Must be outside Semi-Structured Data and Validation (row 6). Source: Designing Data-Intensive Applications (Kleppmann), chapter 4; AWS Data Engineer Associate exam guide (Amazon), item 2.4.2.
-- After **Semi-Structured Data and Validation**: formats such as JSON are the starting point for encoding.
-
-**Large-Scale Graph Processing**, row 7. Must be outside Dataflow Processing (row 6). Source: Big Data Computing (IIT Patna), week 8; Mining of Massive Datasets, 3rd edition (Leskovec, Rajaraman and Ullman), chapters 5, 10.
-- After **Dataflow Processing**: graph steps run as repeated dataflow jobs.
-- After ***Linear Algebra***: page scores are found by repeating a matrix multiplication.
-
-**Pipeline Testing and Deployment**, row 7. Must be outside Workflow Orchestration (row 6). Source: AWS Data Engineer Associate exam guide (Amazon), item 1.4; Professional Data Engineer exam guide (Google), section 2.3; Fabric Data Engineer study guide, DP-700 (Microsoft), lifecycle management; Data Engineer Associate exam guide (Databricks), chapter 4; Data Engineering Zoomcamp (DataTalks.Club), module 6; Berkeley Data 101 Data Engineering, lecture 21.
-- After **Workflow Orchestration**: the whole scheduled pipeline is tested and released.
-- After ***Deployment and Operations***: it uses releases, environments and infrastructure as code.
-
-**Pipeline Monitoring and Recovery**, row 7. Must be outside Workflow Orchestration (row 6). Source: AWS Data Engineer Associate exam guide (Amazon), item 3.3; Professional Data Engineer exam guide (Google), sections 5.4 to 5.5; Fabric Data Engineer study guide, DP-700 (Microsoft), monitoring, errors; Data Engineer Associate exam guide (Databricks), chapter 4; Data Engineering Zoomcamp (DataTalks.Club), module 6.
-- After **Workflow Orchestration**: it watches each scheduled run.
-- After ***Deployment and Operations***: it uses monitoring, alerts and incident response.
-
-**Stream Processing**, row 7. Must be outside Dataflow Processing (row 6). Source: Designing Data-Intensive Applications (Kleppmann), chapter 11; Big Data Computing (IIT Patna), week 5; Database System Concepts, 7th edition (Silberschatz, Korth and Sudarshan), chapter 10; Stanford CS245 Principles of Data-Intensive Systems, lecture on streaming; Professional Data Engineer exam guide (Google), section 2.2; Fabric Data Engineer study guide, DP-700 (Microsoft), streaming data.
-- After **Event Logs and Message Brokers**: events are read from a log.
-- After **Dataflow Processing**: it runs dataflow steps on data without an end.
-
-**Data Governance and Master Data**, row 7. Must be outside Metadata, Catalogs and Lineage (row 6). Source: Data Management Body of Knowledge, 2nd edition (DAMA), data governance, data ethics, reference and master data; Professional Data Engineer exam guide (Google), sections 1.1, 3.4; AWS Data Engineer Associate exam guide (Amazon), item 4.5.7; Data Engineer Associate exam guide (Databricks), chapter 5; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), DM-Analytics item 4.
-- After **Metadata, Catalogs and Lineage**: owners and rules are recorded for each data set in the catalog.
+**Metadata, Catalogs and Lineage**, row 6. It needs only the main tree. Source: Data Management Body of Knowledge, 2nd edition (DAMA), metadata; AWS Data Engineer Associate exam guide (Amazon), items 2.2, 2.4.4; Professional Data Engineer exam guide (Google), sections 1.3, 3.4; Data Engineer Associate exam guide (Databricks), chapter 5; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), DM-SEP item 7.
+- After ***Databases***: cataloging schemas, tables and columns starts from relational data models.
 
 
 ### Games and Computer Graphics
 
 **3D Transformations and Quaternions**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: Fundamentals of Computer Graphics, 5th edition (Marschner and Shirley), chapter 7; Real-Time Rendering, 4th edition (Akenine-Möller, Haines, Hoffman and others), chapter 4; Game Engine Architecture, 4th edition (Gregory), sections 5.2 to 5.5; Berkeley CS 184 Computer Graphics and Imaging, lecture 4; Stanford CS248A Computer Graphics, lecture 3; MIT 6.837 Computer Graphics, lecture 4; Computer Graphics (IIT Madras), chapters 2 to 3; Introduction to Computer Graphics (IIT Delhi), unit 3; Computer Graphics (IIT Guwahati), week 3; Virtual Reality (LaValle), chapter 3; Physically Based Rendering, 4th edition (Pharr, Jakob and Humphreys), chapter 3; Cornell CS4620 Introduction to Computer Graphics; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), GIT-Rendering item 1.
-- After ***Linear Algebra***: each move is a matrix multiplied by a vector.
+- After ***Linear Algebra***: translation, rotation and scaling are matrices using inverse and transpose.
 
-**Game Mechanics and Player Experience**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: Game Design Workshop, 5th edition (Fullerton), chapters 1 to 5; The Art of Game Design, 3rd edition (Schell), chapters 2 to 5, 9 to 12; MIT CMS.608 Game Design, sessions 1 to 4, 7; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SPD-Game item 5.
-- After ***Usability***: designing for the user becomes designing for the player.
+**Curves and Curved Surfaces**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: Berkeley CS 184 Computer Graphics and Imaging, lecture 7; MIT 6.837 Computer Graphics, lectures 2 to 3; Fundamentals of Computer Graphics, 5th edition (Marschner and Shirley), chapter 15; Real-Time Rendering, 4th edition (Akenine-Möller, Haines, Hoffman and others), chapter 17; Computer Graphics (IIT Madras), chapter 9; Introduction to Computer Graphics (IIT Delhi), unit 4; Computer Graphics (IIT Guwahati), week 2; Physically Based Rendering, 4th edition (Pharr, Jakob and Humphreys), section 6.7; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), GIT-Modeling item 2.
+- After ***Calculus***: tangents, curvature, parametric curves and continuity use derivatives.
+- After ***Vectors***: control points, surface normals and sweeps use vectors in space.
+
+**Mesh Structures and Processing**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: Berkeley CS 184 Computer Graphics and Imaging, lecture 8; Stanford CS248A Computer Graphics, lectures 6 to 7; Fundamentals of Computer Graphics, 5th edition (Marschner and Shirley), chapter 12; Real-Time Rendering, 4th edition (Akenine-Möller, Haines, Hoffman and others), chapter 16; Physically Based Rendering, 4th edition (Pharr, Jakob and Humphreys), section 6.5; Cornell CS5625 Interactive Computer Graphics; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), GIT-Modeling item 2.
+- After ***Data Structures***: half-edge adjacency and neighbor traversal need linked structures and graphs.
+- After ***Vectors***: vertex positions, normals and smoothing displacements use 3D vectors.
+
+**Asset Pipelines and World Streaming**, row 1. It needs only the main tree. Source: Game Engine Architecture, 4th edition (Gregory), chapter 7, sections 1.6, 17.3 to 17.4; Learn OpenGL (de Vries), Model Loading.
+- After ***Operating Systems***: background loading, streaming and saving rely on file systems and memory management.
+
+**Scripting and World Editors**, row 1. It needs only the main tree. Source: Game Engine Architecture, 4th edition (Gregory), sections 16.3 to 16.4, 17.9; Game Programming Patterns (Nystrom), Bytecode; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SPD-Game item 3.
+- After ***Programming Languages***: embedded scripting languages, bytecode and virtual machines implement game scripts.
+
+**Data Visualization Design**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: Visualization Analysis and Design (Munzner), chapters 1 to 10; Fundamentals of Computer Graphics, 5th edition (Marschner and Shirley), chapter 23; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), GIT-Visualization items 1 to 3, 6 to 7.
+- After ***Statistics***: charts, data kinds and honest summaries depend on basic statistical displays.
 
 **Cameras and Projection**, row 2. Must be outside 3D Transformations and Quaternions (row 1). Source: Fundamentals of Computer Graphics, 5th edition (Marschner and Shirley), chapter 8; Stanford CS248A Computer Graphics, lecture 3; Computer Graphics (IIT Madras), chapters 3 to 4; Computer Graphics (IIT Guwahati), week 5; Physically Based Rendering, 4th edition (Pharr, Jakob and Humphreys), chapter 5; Berkeley CS 184 Computer Graphics and Imaging, lecture 15; Cornell CS4620 Introduction to Computer Graphics; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), GIT-Rendering item 2.
-- After **3D Transformations and Quaternions**: viewing and perspective are matrices applied after the object's own moves.
+- After **3D Transformations and Quaternions**: view transformations and coordinate frames use affine matrices and homogeneous points.
 
-**Curves and Curved Surfaces**, row 2. It needs only the main tree, but must come before the topics that build on it. Source: Berkeley CS 184 Computer Graphics and Imaging, lecture 7; MIT 6.837 Computer Graphics, lectures 2 to 3; Fundamentals of Computer Graphics, 5th edition (Marschner and Shirley), chapter 15; Real-Time Rendering, 4th edition (Akenine-Möller, Haines, Hoffman and others), chapter 17; Computer Graphics (IIT Madras), chapter 9; Introduction to Computer Graphics (IIT Delhi), unit 4; Computer Graphics (IIT Guwahati), week 2; Physically Based Rendering, 4th edition (Pharr, Jakob and Humphreys), section 6.7; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), GIT-Modeling item 2.
-- After ***Calculus***: pieces join smoothly when their slopes match.
+**Scene Graphs**, row 2. Must be outside 3D Transformations and Quaternions (row 1). Source: MIT 6.837 Computer Graphics, lecture 5; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), GIT-Rendering item 1; Fundamentals of Computer Graphics, 5th edition (Marschner and Shirley), chapter 12; Cornell CS4620 Introduction to Computer Graphics; Computer Animation, 3rd edition (Parent), section 5.1; Introduction to Computer Graphics (IIT Delhi), unit 3.
+- After **3D Transformations and Quaternions**: local and world node transforms come from composing affine matrices.
+- After ***Data Structures***: tree nodes, traversal and the transformation stack are core data structures.
 
-**Mesh Structures and Processing**, row 2. It needs only the main tree, but must come before the topics that build on it. Source: Berkeley CS 184 Computer Graphics and Imaging, lecture 8; Stanford CS248A Computer Graphics, lectures 6 to 7; Fundamentals of Computer Graphics, 5th edition (Marschner and Shirley), chapter 12; Real-Time Rendering, 4th edition (Akenine-Möller, Haines, Hoffman and others), chapter 16; Physically Based Rendering, 4th edition (Pharr, Jakob and Humphreys), section 6.5; Cornell CS5625 Interactive Computer Graphics; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), GIT-Modeling item 2.
-- After ***Data Structures***: corners, edges and faces are linked records.
-- After ***Vectors***: mesh corners are points and vectors in 3D space.
+**Subdivision Surfaces**, row 2. Must be outside Curves and Curved Surfaces (row 1). Source: Real-Time Rendering, 4th edition (Akenine-Möller, Haines, Hoffman and others), chapter 17; Stanford CS148 Introduction to Computer Graphics and Imaging.
+- After **Curves and Curved Surfaces**: corner cutting, limit surfaces and smoothness follow curve and surface theory.
+- After **Mesh Structures and Processing**: subdivision refines mesh connectivity and averages neighboring vertices.
 
-**Game Loop and Time Steps**, row 2. It needs only the main tree, but must come before the topics that build on it. Source: Game Engine Architecture, 4th edition (Gregory), chapter 8; Game Programming Patterns (Nystrom), Game Loop, Update Method; Gaffer On Games articles (Fiedler), Fix Your Timestep; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SPD-Game item 2.
-- After ***Software Design***: it is the design choice that the rest of a game is built around.
+**Keyframe Animation**, row 2. Must be outside 3D Transformations and Quaternions (row 1). Source: Computer Animation, 3rd edition (Parent), chapters 3 to 4; Fundamentals of Computer Graphics, 5th edition (Marschner and Shirley), chapter 16; Berkeley CS 184 Computer Graphics and Imaging, lecture 18; Introduction to Computer Graphics (IIT Delhi), unit 8; Cornell CS4620 Introduction to Computer Graphics; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), GIT-Animation items 1 to 3.
+- After **3D Transformations and Quaternions**: pose transforms and smooth orientation interpolation rely on quaternions and matrices.
+- After **Curves and Curved Surfaces**: easing, motion along paths and interpolation use curves and tangents.
 
-**Game Prototyping and Playtesting**, row 2. Must be outside Game Mechanics and Player Experience (row 1). Source: Game Design Workshop, 5th edition (Fullerton), chapters 6 to 9; The Art of Game Design, 3rd edition (Schell), chapters 7 to 8, 28; MIT CMS.608 Game Design, session 3; MIT CMS.611J Creating Video Games, sessions 2, 7; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SPD-Game item 4.
-- After **Game Mechanics and Player Experience**: a prototype tests one idea about the rules.
+**Game Interfaces and Feedback**, row 2. It needs only the main tree. Source: The Art of Game Design, 3rd edition (Schell), chapter 15; Game Engine Architecture, 4th edition (Gregory), section 12.8; Game Design Workshop, 5th edition (Fullerton), chapter 11; MIT CMS.608 Game Design, session 6; MIT CMS.611J Creating Video Games, session 10.
+- After ***Usability***: on-screen information, feedback, readable text and accessibility follow usability principles.
 
-**Game Balance and Chance**, row 2. Must be outside Game Mechanics and Player Experience (row 1). Source: Game Design Workshop, 5th edition (Fullerton), chapter 10; The Art of Game Design, 3rd edition (Schell), chapter 13; MIT CMS.608 Game Design, sessions 5, 9.
-- After **Game Mechanics and Player Experience**: balance is changed by adjusting the rules.
-- After ***Probability***: dice and cards follow known odds.
-
-**Stories, Worlds and Levels**, row 2. Must be outside Game Mechanics and Player Experience (row 1). Source: Game Design Workshop, 5th edition (Fullerton), chapter 4; The Art of Game Design, 3rd edition (Schell), chapters 17 to 21; MIT CMS.611J Creating Video Games, sessions 18, 20.
-- After **Game Mechanics and Player Experience**: the story must fit the player's choices.
-
-**Game Interfaces and Feedback**, row 2. Must be outside Game Mechanics and Player Experience (row 1). Source: The Art of Game Design, 3rd edition (Schell), chapter 15; Game Engine Architecture, 4th edition (Gregory), section 12.8; Game Design Workshop, 5th edition (Fullerton), chapter 11; MIT CMS.608 Game Design, session 6; MIT CMS.611J Creating Video Games, session 10.
-- After **Game Mechanics and Player Experience**: the interface shows the state of the game.
-
-**Scene Graphs**, row 3. Must be outside 3D Transformations and Quaternions (row 1). Source: MIT 6.837 Computer Graphics, lecture 5; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), GIT-Rendering item 1; Fundamentals of Computer Graphics, 5th edition (Marschner and Shirley), chapter 12; Cornell CS4620 Introduction to Computer Graphics; Computer Animation, 3rd edition (Parent), section 5.1; Introduction to Computer Graphics (IIT Delhi), unit 3.
-- After **3D Transformations and Quaternions**: each part's position is a chain of matrices.
-- After ***Data Structures***: the scene is stored as a tree or graph.
+**Interactive and Scientific Visualization**, row 2. Must be outside Data Visualization Design (row 1). Source: Visualization Analysis and Design (Munzner), chapters 8, 11 to 14; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), GIT-Visualization items 2 to 5.
+- After **Data Visualization Design**: interactive views extend visual encoding, chart choice and color scale design.
+- After ***Data Structures***: filtering, aggregation and linked selections need arrays, maps and indexed data.
 
 **Rasterization and Hidden Surfaces**, row 3. Must be outside Cameras and Projection (row 2). Source: Berkeley CS 184 Computer Graphics and Imaging, lectures 2, 6; Stanford CS248A Computer Graphics, lectures 2, 5; MIT 6.837 Computer Graphics, lectures 22 to 23; Fundamentals of Computer Graphics, 5th edition (Marschner and Shirley), chapter 9; Computer Graphics (IIT Madras), chapters 5, 7; Introduction to Computer Graphics (IIT Delhi), units 2, 5; Computer Graphics (IIT Guwahati), weeks 6 to 7; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), GIT-Rendering item 4.
-- After **Cameras and Projection**: triangles must first be projected onto the screen.
+- After **Cameras and Projection**: screen positions, clipping and perspective divide come from camera projection.
 
-**Subdivision Surfaces**, row 3. Must be outside Curves and Curved Surfaces (row 2). Source: Real-Time Rendering, 4th edition (Akenine-Möller, Haines, Hoffman and others), chapter 17; Stanford CS148 Introduction to Computer Graphics and Imaging.
-- After **Curves and Curved Surfaces**: the limit is often a smooth spline surface.
-- After **Mesh Structures and Processing**: each step splits the faces of a mesh.
+**Implicit Surfaces and Solid Modeling**, row 3. It needs only the main tree. Source: Fundamentals of Computer Graphics, 5th edition (Marschner and Shirley), chapter 21; Stanford CS248A Computer Graphics, lecture 6; Stanford CS148 Introduction to Computer Graphics and Imaging; Computer Graphics (IIT Madras), chapter 6; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), GIT-Modeling item 3.
+- After ***Multivariable Calculus***: implicit surfaces and signed distance gradients come from multivariable calculus.
 
-**Procedural Modeling**, row 3. Must be outside Mesh Structures and Processing (row 2). Source: Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), GIT-Modeling item 4; GIT-Simulation items 2, 5 to 6; SPD-Game item 2; Introduction to Computer Graphics (IIT Delhi), unit 4.
-- After **Mesh Structures and Processing**: the rules produce meshes.
-- After ***Probability***: random values give variety with chosen odds.
+**Procedural Modeling**, row 3. It needs only the main tree. Source: Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), GIT-Modeling item 4; GIT-Simulation items 2, 5 to 6; SPD-Game item 2; Introduction to Computer Graphics (IIT Delhi), unit 4.
+- After ***Data Structures***: space partitioning, dungeon graphs and level checks use trees and traversal.
+- After ***Discrete Mathematics***: rewriting rules and mission grammars are formal grammars and graph problems.
 
-**Keyframe Animation**, row 3. Must be outside Curves and Curved Surfaces (row 2). Source: Computer Animation, 3rd edition (Parent), chapters 3 to 4; Fundamentals of Computer Graphics, 5th edition (Marschner and Shirley), chapter 16; Berkeley CS 184 Computer Graphics and Imaging, lecture 18; Introduction to Computer Graphics (IIT Delhi), unit 8; Cornell CS4620 Introduction to Computer Graphics; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), GIT-Animation items 1 to 3.
-- After **Curves and Curved Surfaces**: values follow smooth curves between keys.
-- After **3D Transformations and Quaternions**: objects are moved and turned at each key.
+**Character Skeletons and Skinning**, row 3. Must be outside Scene Graphs (row 2). Source: Game Engine Architecture, 4th edition (Gregory), sections 13.2 to 13.6; MIT 6.837 Computer Graphics, lecture 7; Computer Animation, 3rd edition (Parent), sections 5.1 to 5.2; Cornell CS5625 Interactive Computer Graphics; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), GIT-Animation items 4 to 5.
+- After **Scene Graphs**: skeleton bones form a transform hierarchy with parent child joints.
+- After **Keyframe Animation**: animation clips, blending and keyframe poses provide the motion being skinned.
 
-**Particle and Mass-Spring Systems**, row 3. It needs only the main tree, but must come before the topics that build on it. Source: MIT 6.837 Computer Graphics, lectures 8 to 10; Berkeley CS 184 Computer Graphics and Imaging, lecture 17, homework 4; Computer Animation, 3rd edition (Parent), sections 7.2 to 7.3; Game Physics Engine Development, 2nd edition (Millington), parts 1 to 2; Cornell CS5625 Interactive Computer Graphics; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), GIT-Simulation item 3.
-- After ***Numerical Methods***: small time steps solve the equations of motion.
-- After ***Newton's Laws***: force and mass give each acceleration.
+**Multiplayer Game Networking**, row 3. It needs only the main tree, but must come before the topics that build on it. Source: Multiplayer Game Programming (Glazer and Madhav), chapters 2 to 6, 9 to 10; Gaffer On Games articles (Fiedler), Reading and Writing Packets, Client Server Connection, Reliable Ordered Messages; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SPD-Game item 4.
+- After ***Computer Networks***: packets, TCP, UDP, addressing and routing underpin multiplayer networking.
 
-**Collision Detection**, row 3. It needs only the main tree, but must come before the topics that build on it. Source: Real-Time Collision Detection (Ericson), chapters 4 to 9; Game Engine Architecture, 4th edition (Gregory), section 14.3; Game Physics Engine Development, 2nd edition (Millington), part 4; Real-Time Rendering, 4th edition (Akenine-Möller, Haines, Hoffman and others), chapter 22; MIT 6.837 Computer Graphics, lectures 10 to 11; Berkeley CS 184 Computer Graphics and Imaging, homework 4; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), GIT-Simulation item 1; SPD-Game item 2.
-- After ***Vectors***: boxes, separating axes and closest points are vector geometry.
-
-**Game Audio**, row 3. Must be outside Game Loop and Time Steps (row 2). Source: Game Engine Architecture, 4th edition (Gregory), chapter 15; Virtual Reality (LaValle), chapter 11; MIT CMS.611J Creating Video Games, session 19; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SPD-Game item 2.
-- After **Game Loop and Time Steps**: sounds are started and moved as the world updates.
-
-**Multiplayer Game Networking**, row 3. Must be outside Game Loop and Time Steps (row 2). Source: Multiplayer Game Programming (Glazer and Madhav), chapters 2 to 6, 9 to 10; Gaffer On Games articles (Fiedler), Reading and Writing Packets, Client Server Connection, Reliable Ordered Messages; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SPD-Game item 4.
-- After **Game Loop and Time Steps**: each machine runs its own loop.
-- After ***Computer Networks***: it sends messages with the main internet protocols.
-
-**Serious Games and Responsible Design**, row 3. Must be outside Game Mechanics and Player Experience (row 1). Source: The Art of Game Design, 3rd edition (Schell), chapters 33 to 34; MIT CMS.611J Creating Video Games, session 13; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SPD-Game item 5.
-- After **Game Mechanics and Player Experience**: a purpose outside the game must be reached through its rules.
+**Head and Hand Tracking**, row 3. Must be outside Cameras and Projection (row 2). Source: Virtual Reality (LaValle), chapter 9; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), GIT-Immersion item 5.
+- After **Cameras and Projection**: camera tracking and pose estimation use camera projection and known image points.
+- After ***Kinematics***: accelerometer and gyroscope integration produce velocity, displacement and drift.
 
 **Sampling and Antialiasing**, row 4. Must be outside Rasterization and Hidden Surfaces (row 3). Source: Berkeley CS 184 Computer Graphics and Imaging, lecture 3; Stanford CS248A Computer Graphics, lecture 2; MIT 6.837 Computer Graphics, lecture 18; Fundamentals of Computer Graphics, 5th edition (Marschner and Shirley), chapters 10, 13; Physically Based Rendering, 4th edition (Pharr, Jakob and Humphreys), chapter 8; Computer Graphics (IIT Madras), chapter 11; Computer Graphics (IIT Guwahati), week 7; Cornell CS5625 Interactive Computer Graphics; Learn OpenGL (de Vries), Advanced OpenGL; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), GIT-Rendering item 4.
-- After **Rasterization and Hidden Surfaces**: one sample per pixel is what makes jagged edges.
+- After **Rasterization and Hidden Surfaces**: pixel sampling artifacts and supersampling build on rasterized pixel coverage.
+- After ***Fourier Analysis***: frequency limits and low-pass filtering explain sampling and reconstruction.
+
+**Texture Mapping**, row 4. Must be outside Rasterization and Hidden Surfaces (row 3). Source: Berkeley CS 184 Computer Graphics and Imaging, lecture 5; Stanford CS248A Computer Graphics, lecture 4; Real-Time Rendering, 4th edition (Akenine-Möller, Haines, Hoffman and others), chapter 6; Fundamentals of Computer Graphics, 5th edition (Marschner and Shirley), chapter 11; MIT 6.837 Computer Graphics, lecture 17; Physically Based Rendering, 4th edition (Pharr, Jakob and Humphreys), chapter 10; Learn OpenGL (de Vries), Getting started; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), GIT-Rendering item 4.
+- After **Rasterization and Hidden Surfaces**: perspective-correct UV interpolation across triangles needs rasterization weights.
 
 **Lighting and Shading Models**, row 4. Must be outside Rasterization and Hidden Surfaces (row 3). Source: Fundamentals of Computer Graphics, 5th edition (Marschner and Shirley), chapter 5; Real-Time Rendering, 4th edition (Akenine-Möller, Haines, Hoffman and others), chapter 5; MIT 6.837 Computer Graphics, lecture 16; Computer Graphics (IIT Madras), chapter 8; Introduction to Computer Graphics (IIT Delhi), unit 6; Computer Graphics (IIT Guwahati), week 4; Learn OpenGL (de Vries), Lighting; Cornell CS4620 Introduction to Computer Graphics.
-- After **Rasterization and Hidden Surfaces**: a color is computed for each visible point.
+- After **Rasterization and Hidden Surfaces**: interpolated normals, colors and pixel shading build on rasterized triangles.
 
-**Implicit Surfaces and Solid Modeling**, row 4. Must be outside Mesh Structures and Processing (row 2). Source: Fundamentals of Computer Graphics, 5th edition (Marschner and Shirley), chapter 21; Stanford CS248A Computer Graphics, lecture 6; Stanford CS148 Introduction to Computer Graphics and Imaging; Computer Graphics (IIT Madras), chapter 6; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), GIT-Modeling item 3.
-- After **Mesh Structures and Processing**: these shapes are often turned into a mesh to draw them.
+**Real-Time Shadows**, row 4. Must be outside Rasterization and Hidden Surfaces (row 3). Source: Real-Time Rendering, 4th edition (Akenine-Möller, Haines, Hoffman and others), chapter 7; MIT 6.837 Computer Graphics, lecture 24; Stanford CS248A Computer Graphics, lecture 14; Learn OpenGL (de Vries), Shadows; Cornell CS5625 Interactive Computer Graphics; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), GIT-Shading item 3.
+- After **Rasterization and Hidden Surfaces**: two-pass shadow maps render depth and compare pixels through rasterization.
 
-**Character Skeletons and Skinning**, row 4. Must be outside Keyframe Animation (row 3). Source: Game Engine Architecture, 4th edition (Gregory), sections 13.2 to 13.6; MIT 6.837 Computer Graphics, lecture 7; Computer Animation, 3rd edition (Parent), sections 5.1 to 5.2; Cornell CS5625 Interactive Computer Graphics; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), GIT-Animation items 4 to 5.
-- After **Keyframe Animation**: each joint is animated with keys.
-- After **Scene Graphs**: the joints form a tree.
+**Inverse Kinematics**, row 4. Must be outside Character Skeletons and Skinning (row 3). Source: Computer Animation, 3rd edition (Parent), section 5.3; Virtual Reality (LaValle), chapter 9; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), GIT-Animation item 4.
+- After **Character Skeletons and Skinning**: inverse kinematics solves joint angles for skeletons using forward kinematics and joints.
 
-**Rigid Body Simulation**, row 4. Must be outside Collision Detection (row 3). Source: Game Physics Engine Development, 2nd edition (Millington), parts 3, 5; Game Engine Architecture, 4th edition (Gregory), section 14.4; Computer Animation, 3rd edition (Parent), section 7.4; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), GIT-Simulation item 3.
-- After **Collision Detection**: contact points tell where to push bodies apart.
-- After **Particle and Mass-Spring Systems**: motion is updated in the same small steps.
-- After ***Rigid Body Motion***: spin depends on mass moment of inertia.
-- After ***Impulse and Momentum***: bouncy contacts use impulse and restitution to find speeds after a hit.
+**Memory and Data Layout for Games**, row 4. It needs only the main tree. Source: Game Engine Architecture, 4th edition (Gregory), sections 3.3 to 3.5, 6.2; Real-Time Collision Detection (Ericson), chapter 13; Game Programming Patterns (Nystrom), Data Locality, Object Pool.
+- After ***Data Structures***: allocators, free lists and object pools use pointers, arrays and linked storage.
+- After ***Computer Architecture***: cache locality, alignment and vector instructions depend on memory hardware.
 
-**Cloth and Fluid Simulation**, row 4. Must be outside Collision Detection (row 3). Source: Computer Animation, 3rd edition (Parent), chapter 8, section 7.5; Berkeley CS 184 Computer Graphics and Imaging, homework 4; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), GIT-Simulation items 3 to 5.
-- After **Collision Detection**: cloth must not pass through the body.
-- After **Particle and Mass-Spring Systems**: cloth is a net of masses and springs.
-- After ***Multivariable Calculus***: pressure projection uses partial derivatives and divergence of a flow field.
-
-**Game Engine Architecture**, row 4. Must be outside Game Loop and Time Steps (row 2). Source: Game Engine Architecture, 4th edition (Gregory), chapters 1, 6, 10; MIT CMS.611J Creating Video Games, session 1; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SPD-Game item 4.
-- After **Game Loop and Time Steps**: the engine runs its parts from the loop.
-
-**Player Input**, row 4. Must be outside Game Loop and Time Steps (row 2). Source: Game Engine Architecture, 4th edition (Gregory), chapter 9; Game Programming Patterns (Nystrom), Command; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SPD-Game item 1; GIT-Interaction items 1, 4.
-- After **Game Loop and Time Steps**: input is read once in each pass of the loop.
+**Game Artificial Intelligence**, row 4. It needs only the main tree. Source: AI for Games, 3rd edition (Millington), chapters 3 to 6; Game Programming Patterns (Nystrom), State; Computer Animation, 3rd edition (Parent), part on flocking and crowds; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SPD-Game item 2; GIT-Simulation item 3.
+- After ***Algorithms***: pathfinding and navigation meshes use graph search and shortest paths.
+- After ***Vectors***: steering and group movement use vector directions and forces.
 
 **Latency Hiding and State Synchronization**, row 4. Must be outside Multiplayer Game Networking (row 3). Source: Multiplayer Game Programming (Glazer and Madhav), chapters 7 to 8; Gaffer On Games articles (Fiedler), Snapshot Interpolation, Deterministic Lockstep, State Synchronization.
-- After **Multiplayer Game Networking**: it hides delays in the messages between machines.
-
-**Game Production and Teams**, row 4. Must be outside Game Mechanics and Player Experience (row 1). Source: Game Design Workshop, 5th edition (Fullerton), chapters 12 to 14; The Art of Game Design, 3rd edition (Schell), chapters 26 to 27; MIT CMS.611J Creating Video Games, sessions 3 to 6, 16 to 17, 22; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SPD-Game items 4 to 5.
-- After **Game Mechanics and Player Experience**: the plan starts from a design.
-- After ***Development Processes***: it uses iterative development.
+- After **Multiplayer Game Networking**: prediction, interpolation and buffers build on snapshots and state updates.
 
 **GPUs and Shader Programming**, row 5. Must be outside Rasterization and Hidden Surfaces (row 3). Source: Real-Time Rendering, 4th edition (Akenine-Möller, Haines, Hoffman and others), chapters 3, 23; Game Engine Architecture, 4th edition (Gregory), section 11.4; Fundamentals of Computer Graphics, 5th edition (Marschner and Shirley), chapter 17; Stanford CS248A Computer Graphics, lecture 5; MIT 6.837 Computer Graphics, lecture 25; Computer Graphics (IIT Guwahati), week 8; Learn OpenGL (de Vries), Getting started; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), GIT-Rendering item 4; GIT-Shading item 12.
-- After **Rasterization and Hidden Surfaces**: shaders run inside the steps that draw triangles.
-- After ***Computer Architecture***: a GPU is a parallel processor with its own memory.
+- After **Rasterization and Hidden Surfaces**: pipeline stages run triangles to pixels through rasterization and framebuffers.
+- After ***Programming Basics***: shader code needs variables, expressions and basic program syntax.
+- After ***Computer Architecture***: parallel graphics hardware and draw-call processor cost follow computer architecture.
 
-**Texture Mapping**, row 5. Must be outside Sampling and Antialiasing (row 4). Source: Berkeley CS 184 Computer Graphics and Imaging, lecture 5; Stanford CS248A Computer Graphics, lecture 4; Real-Time Rendering, 4th edition (Akenine-Möller, Haines, Hoffman and others), chapter 6; Fundamentals of Computer Graphics, 5th edition (Marschner and Shirley), chapter 11; MIT 6.837 Computer Graphics, lecture 17; Physically Based Rendering, 4th edition (Pharr, Jakob and Humphreys), chapter 10; Learn OpenGL (de Vries), Getting started; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), GIT-Rendering item 4.
-- After **Sampling and Antialiasing**: distant textures shimmer unless they are filtered.
-- After **Lighting and Shading Models**: normal maps change the surface normals that lighting uses.
+**Image Processing and Compression**, row 5. It needs only the main tree, but must come before the topics that build on it. Source: Stanford CS248A Computer Graphics, lecture 18; Computer Graphics (IIT Madras), chapter 12; Berkeley CS 184 Computer Graphics and Imaging, lecture 26; Cornell CS4620 Introduction to Computer Graphics; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), GIT-Image items 2 to 3, 5.
+- After ***Fourier Analysis***: convolution and frequency filtering of images come from Fourier analysis.
 
-**Color and Tone Mapping**, row 5. It needs only the main tree, but must come before the topics that build on it. Source: Berkeley CS 184 Computer Graphics and Imaging, lectures 20 to 21; Stanford CS248A Computer Graphics, lecture 17; MIT 6.837 Computer Graphics, lecture 6; Fundamentals of Computer Graphics, 5th edition (Marschner and Shirley), chapters 18, 20; Real-Time Rendering, 4th edition (Akenine-Möller, Haines, Hoffman and others), chapter 8; Physically Based Rendering, 4th edition (Pharr, Jakob and Humphreys), section 4.6; Stanford CS148 Introduction to Computer Graphics and Imaging; Cornell CS4620 Introduction to Computer Graphics; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), GIT-Fundamentals items 3, 6.
-- After ***Linear Algebra***: changing between linear color spaces is a matrix multiplication.
+**Motion Capture**, row 5. Must be outside Inverse Kinematics (row 4). Source: Computer Animation, 3rd edition (Parent), chapter 6; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), GIT-Animation item 6.
+- After **Cameras and Projection**: multi-camera marker reconstruction needs camera projection and calibration geometry.
+- After **Inverse Kinematics**: fitting marker points to joint angles is an inverse kinematics solve.
 
-**Ray Tracing**, row 5. Must be outside Lighting and Shading Models (row 4). Source: Berkeley CS 184 Computer Graphics and Imaging, lecture 9; Stanford CS248A Computer Graphics, lecture 8; MIT 6.837 Computer Graphics, lectures 12 to 14; Fundamentals of Computer Graphics, 5th edition (Marschner and Shirley), chapter 4; Introduction to Computer Graphics (IIT Delhi), unit 7; Physically Based Rendering, 4th edition (Pharr, Jakob and Humphreys), section 1.2; Stanford CS148 Introduction to Computer Graphics and Imaging; Cornell CS4620 Introduction to Computer Graphics; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), GIT-Rendering item 4.
-- After **Lighting and Shading Models**: each hit point is shaded.
+**Game Objects and Components**, row 5. It needs only the main tree. Source: Game Engine Architecture, 4th edition (Gregory), chapters 16 to 17; Game Programming Patterns (Nystrom), Component, Type Object, Event Queue.
+- After ***Design Principles and Patterns***: components, type objects and events apply composition and behavioral design patterns.
+- After ***Data Structures***: entity component arrays and object lookups use arrays, hash tables and pointers.
 
-**Inverse Kinematics**, row 5. Must be outside Character Skeletons and Skinning (row 4). Source: Computer Animation, 3rd edition (Parent), section 5.3; Virtual Reality (LaValle), chapter 9; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), GIT-Animation item 4.
-- After **Character Skeletons and Skinning**: it works backward from the position of the last joint.
+**Color and Tone Mapping**, row 6. Must be outside Lighting and Shading Models (row 4). Source: Berkeley CS 184 Computer Graphics and Imaging, lectures 20 to 21; Stanford CS248A Computer Graphics, lecture 17; MIT 6.837 Computer Graphics, lecture 6; Fundamentals of Computer Graphics, 5th edition (Marschner and Shirley), chapters 18, 20; Real-Time Rendering, 4th edition (Akenine-Möller, Haines, Hoffman and others), chapter 8; Physically Based Rendering, 4th edition (Pharr, Jakob and Humphreys), section 4.6; Stanford CS148 Introduction to Computer Graphics and Imaging; Cornell CS4620 Introduction to Computer Graphics; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), GIT-Fundamentals items 3, 6.
+- After **Lighting and Shading Models**: linear-light shading adds light contributions before gamma encoding to screen.
 
-**Motion Capture**, row 5. Must be outside Character Skeletons and Skinning (row 4). Source: Computer Animation, 3rd edition (Parent), chapter 6; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), GIT-Animation item 6.
-- After **Character Skeletons and Skinning**: recorded points are fitted to a skeleton.
-- After **Cameras and Projection**: each camera view must be turned back into positions in space.
+**Physically Based Materials**, row 6. Must be outside Lighting and Shading Models (row 4). Source: Berkeley CS 184 Computer Graphics and Imaging, lectures 11, 14; Stanford CS248A Computer Graphics, lectures 10 to 11; Real-Time Rendering, 4th edition (Akenine-Möller, Haines, Hoffman and others), chapter 9; Fundamentals of Computer Graphics, 5th edition (Marschner and Shirley), chapter 14; Physically Based Rendering, 4th edition (Pharr, Jakob and Humphreys), chapters 4, 9; Cornell CS5625 Interactive Computer Graphics; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), GIT-Rendering item 3; GIT-Shading item 5.
+- After **Lighting and Shading Models**: reflectance models and microfacet theory generalize diffuse and specular shading.
 
-**Memory and Data Layout for Games**, row 5. Must be outside Game Engine Architecture (row 4). Source: Game Engine Architecture, 4th edition (Gregory), sections 3.3 to 3.5, 6.2; Real-Time Collision Detection (Ericson), chapter 13; Game Programming Patterns (Nystrom), Data Locality, Object Pool.
-- After **Game Engine Architecture**: the engine gives memory to all other parts.
-- After ***Computer Architecture***: speed depends on the cache.
-- After ***Data Structures***: pools and free lists are built from pointers, arrays and linked lists.
-
-**Asset Pipelines and World Streaming**, row 5. Must be outside Game Engine Architecture (row 4). Source: Game Engine Architecture, 4th edition (Gregory), chapter 7, sections 1.6, 17.3 to 17.4; Learn OpenGL (de Vries), Model Loading.
-- After **Game Engine Architecture**: the engine's resource manager loads and frees them.
-
-**Head and Hand Tracking**, row 5. Must be outside Cameras and Projection (row 2). Source: Virtual Reality (LaValle), chapter 9; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), GIT-Immersion item 5.
-- After **Cameras and Projection**: a camera model turns points seen in an image into a position.
-
-**Image Processing and Compression**, row 6. Must be outside Color and Tone Mapping (row 5). Source: Stanford CS248A Computer Graphics, lecture 18; Computer Graphics (IIT Madras), chapter 12; Berkeley CS 184 Computer Graphics and Imaging, lecture 26; Cornell CS4620 Introduction to Computer Graphics; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), GIT-Image items 2 to 3, 5.
-- After **Color and Tone Mapping**: compression keeps brightness more carefully than color.
-
-**Spatial Acceleration Structures**, row 6. Must be outside Ray Tracing (row 5). Source: Berkeley CS 184 Computer Graphics and Imaging, lecture 10; Stanford CS248A Computer Graphics, lecture 9; MIT 6.837 Computer Graphics, lecture 15; Physically Based Rendering, 4th edition (Pharr, Jakob and Humphreys), chapter 7; Real-Time Rendering, 4th edition (Akenine-Möller, Haines, Hoffman and others), chapter 19; Real-Time Collision Detection (Ericson), chapters 6 to 8; Stanford CS148 Introduction to Computer Graphics and Imaging; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), GIT-Rendering item 4.
-- After **Ray Tracing**: testing every ray against every triangle is too slow.
-- After ***Algorithms***: the boxes form a search tree.
-
-**Real-Time Shadows**, row 6. Must be outside GPUs and Shader Programming (row 5). Source: Real-Time Rendering, 4th edition (Akenine-Möller, Haines, Hoffman and others), chapter 7; MIT 6.837 Computer Graphics, lecture 24; Stanford CS248A Computer Graphics, lecture 14; Learn OpenGL (de Vries), Shadows; Cornell CS5625 Interactive Computer Graphics; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), GIT-Shading item 3.
-- After **GPUs and Shader Programming**: the scene is drawn once from the light on the GPU.
-- After **Texture Mapping**: the distances are stored in a texture.
-
-**Image-Space Effects**, row 6. Must be outside GPUs and Shader Programming (row 5). Source: Real-Time Rendering, 4th edition (Akenine-Möller, Haines, Hoffman and others), chapter 12; Game Engine Architecture, 4th edition (Gregory), section 12.7; Learn OpenGL (de Vries), Bloom, Framebuffers; Cornell CS5625 Interactive Computer Graphics; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), GIT-Shading item 2.
-- After **GPUs and Shader Programming**: each effect is a shader over the screen.
-- After **Texture Mapping**: the picture is read as a texture.
-- After **Color and Tone Mapping**: glow comes from very bright values.
+**Ray Tracing**, row 6. Must be outside Lighting and Shading Models (row 4). Source: Berkeley CS 184 Computer Graphics and Imaging, lecture 9; Stanford CS248A Computer Graphics, lecture 8; MIT 6.837 Computer Graphics, lectures 12 to 14; Fundamentals of Computer Graphics, 5th edition (Marschner and Shirley), chapter 4; Introduction to Computer Graphics (IIT Delhi), unit 7; Physically Based Rendering, 4th edition (Pharr, Jakob and Humphreys), section 1.2; Stanford CS148 Introduction to Computer Graphics and Imaging; Cornell CS4620 Introduction to Computer Graphics; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), GIT-Rendering item 4.
+- After **Lighting and Shading Models**: shadow rays and reflected hits need surface normals, lights and shading models.
 
 **Deferred and Efficient Shading**, row 6. Must be outside GPUs and Shader Programming (row 5). Source: Real-Time Rendering, 4th edition (Akenine-Möller, Haines, Hoffman and others), chapter 20; Cornell CS5625 Interactive Computer Graphics; Learn OpenGL (de Vries), Deferred Shading.
-- After **GPUs and Shader Programming**: it splits drawing into two shader passes.
-- After **Texture Mapping**: surface data is saved in textures.
+- After **GPUs and Shader Programming**: deferred shading stores surface buffers and lights pixels with shaders.
+- After **Lighting and Shading Models**: stored normals and material data are lit with shading models.
+
+**Culling and Level of Detail**, row 6. Must be outside GPUs and Shader Programming (row 5). Source: Real-Time Rendering, 4th edition (Akenine-Möller, Haines, Hoffman and others), chapters 18 to 19; Game Engine Architecture, 4th edition (Gregory), section 11.5; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), GIT-Shading item 4; GIT-Modeling item 5; SPD-Game item 2.
+- After **GPUs and Shader Programming**: culling, batching and bottleneck analysis target the graphics pipeline and draw calls.
 
 **Stylized Rendering**, row 6. Must be outside GPUs and Shader Programming (row 5). Source: Real-Time Rendering, 4th edition (Akenine-Möller, Haines, Hoffman and others), chapter 15; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), GIT-Shading item 10.
-- After **GPUs and Shader Programming**: shaders draw the outlines and flat color bands.
-- After **Lighting and Shading Models**: flat tones replace the smooth shading taught there.
+- After **Lighting and Shading Models**: toon shading quantizes diffuse light into a few flat tones.
+- After **GPUs and Shader Programming**: outline and stylized effects are written in vertex and pixel shaders.
+- After **Image Processing and Compression**: image-space edges, hatching and brush strokes filter the rendered image.
 
-**Game Objects and Components**, row 6. Must be outside Game Engine Architecture (row 4). Source: Game Engine Architecture, 4th edition (Gregory), chapters 16 to 17; Game Programming Patterns (Nystrom), Component, Type Object, Event Queue.
-- After **Game Engine Architecture**: the engine creates and updates these objects.
+**Game Engine Architecture**, row 6. It needs only the main tree. Source: Game Engine Architecture, 4th edition (Gregory), chapters 1, 6, 10; MIT CMS.611J Creating Video Games, session 1; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SPD-Game item 4.
+- After ***Software Design***: engine layers, subsystems and settings are software architecture and design choices.
 
-**Physically Based Materials**, row 7. Must be outside Lighting and Shading Models (row 4). Source: Berkeley CS 184 Computer Graphics and Imaging, lectures 11, 14; Stanford CS248A Computer Graphics, lectures 10 to 11; Real-Time Rendering, 4th edition (Akenine-Möller, Haines, Hoffman and others), chapter 9; Fundamentals of Computer Graphics, 5th edition (Marschner and Shirley), chapter 14; Physically Based Rendering, 4th edition (Pharr, Jakob and Humphreys), chapters 4, 9; Cornell CS5625 Interactive Computer Graphics; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), GIT-Rendering item 3; GIT-Shading item 5.
-- After **Lighting and Shading Models**: it replaces simple shading formulas with measured physics.
-- After ***Multivariable Calculus***: light is added up over all directions.
+**Spatial Acceleration Structures**, row 7. Must be outside Ray Tracing (row 6). Source: Berkeley CS 184 Computer Graphics and Imaging, lecture 10; Stanford CS248A Computer Graphics, lecture 9; MIT 6.837 Computer Graphics, lecture 15; Physically Based Rendering, 4th edition (Pharr, Jakob and Humphreys), chapter 7; Real-Time Rendering, 4th edition (Akenine-Möller, Haines, Hoffman and others), chapter 19; Real-Time Collision Detection (Ericson), chapters 6 to 8; Stanford CS148 Introduction to Computer Graphics and Imaging; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), GIT-Rendering item 4.
+- After **Ray Tracing**: ray-box traversal and early termination accelerate ray scene intersection queries.
+- After ***Data Structures***: bounded volume hierarchies and k-d trees are tree data structures.
 
-**Culling and Level of Detail**, row 7. Must be outside Spatial Acceleration Structures (row 6). Source: Real-Time Rendering, 4th edition (Akenine-Möller, Haines, Hoffman and others), chapters 18 to 19; Game Engine Architecture, 4th edition (Gregory), section 11.5; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), GIT-Shading item 4; GIT-Modeling item 5; SPD-Game item 2.
-- After **GPUs and Shader Programming**: the aim is to send less work to the GPU.
-- After **Spatial Acceleration Structures**: hidden groups are skipped with a tree.
-- After **Mesh Structures and Processing**: simpler models come from reducing meshes.
+**Global Illumination and Path Tracing**, row 7. Must be outside Ray Tracing (row 6). Source: Berkeley CS 184 Computer Graphics and Imaging, lectures 12 to 13; Stanford CS248A Computer Graphics, lectures 12 to 13; MIT 6.837 Computer Graphics, lecture 19; Physically Based Rendering, 4th edition (Pharr, Jakob and Humphreys), chapters 2, 13; Real-Time Rendering, 4th edition (Akenine-Möller, Haines, Hoffman and others), chapter 11; Stanford CS148 Introduction to Computer Graphics and Imaging; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), GIT-Shading item 1.
+- After **Ray Tracing**: path tracing follows recursive rays for reflection, transmission and shadow visibility.
+- After **Physically Based Materials**: the rendering equation and importance sampling use surface BRDFs.
+- After ***Probability***: averaging random samples for light uses variance and expected value.
+- After ***Calculus***: path tracing integrates light and samples densities, requiring calculus integrals.
 
-**Scripting and World Editors**, row 7. Must be outside Game Objects and Components (row 6). Source: Game Engine Architecture, 4th edition (Gregory), sections 16.3 to 16.4, 17.9; Game Programming Patterns (Nystrom), Bytecode; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SPD-Game item 3.
-- After **Game Objects and Components**: scripts and editors control the objects in the game world.
-- After ***Programming Languages***: scripts run as bytecode on a small interpreter.
+**Volume Rendering and Scattering**, row 7. Must be outside Ray Tracing (row 6). Source: Physically Based Rendering, 4th edition (Pharr, Jakob and Humphreys), chapters 11, 14; Stanford CS248A Computer Graphics, lecture 15; Real-Time Rendering, 4th edition (Akenine-Möller, Haines, Hoffman and others), chapter 14; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), GIT-Shading item 6; GIT-Visualization item 2.
+- After **Ray Tracing**: ray marching and volume scattering extend traced rays through participating media.
+- After ***Calculus***: transmittance and ray-marched light integrals use exponential and integral methods.
 
-**Game Artificial Intelligence**, row 7. Must be outside Game Objects and Components (row 6). Source: AI for Games, 3rd edition (Millington), chapters 3 to 6; Game Programming Patterns (Nystrom), State; Computer Animation, 3rd edition (Parent), part on flocking and crowds; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SPD-Game item 2; GIT-Simulation item 3.
-- After **Game Objects and Components**: each character is a game object that is updated over time.
-- After ***Artificial Intelligence***: the main topic introduces search and decisions.
+**Image-Space Effects**, row 7. Must be outside Color and Tone Mapping (row 6). Source: Real-Time Rendering, 4th edition (Akenine-Möller, Haines, Hoffman and others), chapter 12; Game Engine Architecture, 4th edition (Gregory), section 12.7; Learn OpenGL (de Vries), Bloom, Framebuffers; Cornell CS5625 Interactive Computer Graphics; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), GIT-Shading item 2.
+- After **GPUs and Shader Programming**: full-screen effects draw into textures using shaders and framebuffers.
+- After **Color and Tone Mapping**: grading, bloom and auto exposure work in linear high dynamic range color.
+- After **Image Processing and Compression**: bloom, blur and lens effects apply image convolutions to rendered pixels.
+
+**Player Input**, row 7. It needs only the main tree. Source: Game Engine Architecture, 4th edition (Gregory), chapter 9; Game Programming Patterns (Nystrom), Command; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SPD-Game item 1; GIT-Interaction items 1, 4.
+- After ***Programming Languages***: polling, event handlers and edge detection use event driven programming.
+- After ***Usability***: remapping, accessibility and feedback follow usability and accessibility principles.
+
+**Game Audio**, row 7. It needs only the main tree. Source: Game Engine Architecture, 4th edition (Gregory), chapter 15; Virtual Reality (LaValle), chapter 11; MIT CMS.611J Creating Video Games, session 19; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SPD-Game item 2.
+- After ***Waves and Quantum Basics***: sound waves, interference and speed propagation explain audio behavior.
+- After ***Vectors***: three-dimensional sound direction and distance use vector math.
+
+**Game Mechanics and Player Experience**, row 7. It needs only the main tree, but must come before the topics that build on it. Source: Game Design Workshop, 5th edition (Fullerton), chapters 1 to 5; The Art of Game Design, 3rd edition (Schell), chapters 2 to 5, 9 to 12; MIT CMS.608 Game Design, sessions 1 to 4, 7; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SPD-Game item 5.
+- After ***Usability***: player experience, feedback, paper prototypes and testing follow user-centered design.
 
 **Virtual and Augmented Reality Rendering**, row 7. Must be outside GPUs and Shader Programming (row 5). Source: Virtual Reality (LaValle), chapters 4, 7; Stanford CS248A Computer Graphics, lecture 19; Berkeley CS 184 Computer Graphics and Imaging, lectures 22 to 23; Real-Time Rendering, 4th edition (Akenine-Möller, Haines, Hoffman and others), chapter 21; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), GIT-Immersion items 1 to 6.
-- After **GPUs and Shader Programming**: the GPU must draw two views in a very short time.
+- After **GPUs and Shader Programming**: stereo rendering, frame timing and time warp depend on the real-time graphics pipeline.
 
-**Global Illumination and Path Tracing**, row 8. Must be outside Physically Based Materials (row 7). Source: Berkeley CS 184 Computer Graphics and Imaging, lectures 12 to 13; Stanford CS248A Computer Graphics, lectures 12 to 13; MIT 6.837 Computer Graphics, lecture 19; Physically Based Rendering, 4th edition (Pharr, Jakob and Humphreys), chapters 2, 13; Real-Time Rendering, 4th edition (Akenine-Möller, Haines, Hoffman and others), chapter 11; Stanford CS148 Introduction to Computer Graphics and Imaging; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), GIT-Shading item 1.
-- After **Ray Tracing**: each path is a chain of traced rays.
-- After **Physically Based Materials**: each bounce uses the material's reflection function.
-- After ***Probability***: the average of random samples estimates the light.
+**Neural Rendering and Radiance Fields**, row 8. Must be outside Volume Rendering and Scattering (row 7). Source: Stanford CS248A Computer Graphics, lectures 15 to 16; Berkeley CS 184 Computer Graphics and Imaging, lecture 19.
+- After **Volume Rendering and Scattering**: neural radiance fields render density and color along marched camera rays.
+- After ***Machine Learning***: fitting networks to photos uses training, gradients and neural network models.
 
-**Real-Time Global Illumination**, row 8. Must be outside Physically Based Materials (row 7). Source: Real-Time Rendering, 4th edition (Akenine-Möller, Haines, Hoffman and others), chapters 10 to 11; Stanford CS248A Computer Graphics, lecture 14; MIT 6.837 Computer Graphics, lecture 20; Game Engine Architecture, 4th edition (Gregory), section 12.6; Learn OpenGL (de Vries), PBR, SSAO; Cornell CS5625 Interactive Computer Graphics; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), GIT-Shading item 9.
-- After **Physically Based Materials**: stored light is matched to the material.
-- After **Ray Tracing**: games trace a few rays with the same method.
+**Real-Time Global Illumination**, row 8. Must be outside Global Illumination and Path Tracing (row 7). Source: Real-Time Rendering, 4th edition (Akenine-Möller, Haines, Hoffman and others), chapters 10 to 11; Stanford CS248A Computer Graphics, lecture 14; MIT 6.837 Computer Graphics, lecture 20; Game Engine Architecture, 4th edition (Gregory), section 12.6; Learn OpenGL (de Vries), PBR, SSAO; Cornell CS5625 Interactive Computer Graphics; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), GIT-Shading item 9.
+- After **Global Illumination and Path Tracing**: global illumination, light transport and sampling ground baked and live lighting.
+
+**Particle and Mass-Spring Systems**, row 8. It needs only the main tree, but must come before the topics that build on it. Source: MIT 6.837 Computer Graphics, lectures 8 to 10; Berkeley CS 184 Computer Graphics and Imaging, lecture 17, homework 4; Computer Animation, 3rd edition (Parent), sections 7.2 to 7.3; Game Physics Engine Development, 2nd edition (Millington), parts 1 to 2; Cornell CS5625 Interactive Computer Graphics; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), GIT-Simulation item 3.
+- After ***Newton's Laws***: particle forces such as gravity, drag and collision response follow Newton's laws.
+- After ***Differential Equations***: particle motion stepping with Euler and midpoint methods comes from differential equations.
+
+**Game Prototyping and Playtesting**, row 8. Must be outside Game Mechanics and Player Experience (row 7). Source: Game Design Workshop, 5th edition (Fullerton), chapters 6 to 9; The Art of Game Design, 3rd edition (Schell), chapters 7 to 8, 28; MIT CMS.608 Game Design, session 3; MIT CMS.611J Creating Video Games, sessions 2, 7; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SPD-Game item 4.
+- After **Game Mechanics and Player Experience**: playtesting evaluates rules, mechanics and prototypes created during game design.
+
+**Stories, Worlds and Levels**, row 8. Must be outside Game Mechanics and Player Experience (row 7). Source: Game Design Workshop, 5th edition (Fullerton), chapter 4; The Art of Game Design, 3rd edition (Schell), chapters 17 to 21; MIT CMS.611J Creating Video Games, sessions 18, 20.
+- After ***Communication and Teamwork***: drama, dialogue and characters rely on clear audience-focused writing.
+- After **Game Mechanics and Player Experience**: branching and emergent stories depend on game rules, choices and player experience.
+
+**Serious Games and Responsible Design**, row 8. Must be outside Game Mechanics and Player Experience (row 7). Source: The Art of Game Design, 3rd edition (Schell), chapters 33 to 34; MIT CMS.611J Creating Video Games, session 13; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SPD-Game item 5.
+- After **Game Mechanics and Player Experience**: learning goals, gamification and transformational games build on game mechanics design.
+- After ***Hypothesis Testing***: measuring change before and after play needs hypothesis tests and paired samples.
 
 **Interaction and Comfort in Virtual Reality**, row 8. Must be outside Virtual and Augmented Reality Rendering (row 7). Source: Virtual Reality (LaValle), chapters 8, 10, 12; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), GIT-Immersion items 8 to 11.
-- After **Virtual and Augmented Reality Rendering**: delay and mismatched motion in the display can make people sick.
-- After **Head and Hand Tracking**: tracked hands point and grab.
-- After ***Usability***: it tests a design with users.
+- After **Virtual and Augmented Reality Rendering**: vection, sickness and visual comfort stem from VR display latency and stereo cues.
+- After ***Usability***: testing with people, safety and accessible interaction choices follow usability practice.
 
-**Data Visualization Design**, row 8. It needs only the main tree, but must come before the topics that build on it. Source: Visualization Analysis and Design (Munzner), chapters 1 to 10; Fundamentals of Computer Graphics, 5th edition (Marschner and Shirley), chapter 23; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), GIT-Visualization items 1 to 3, 6 to 7.
-- After ***Statistics***: charts show distributions and relations.
-- After ***Usability***: the chart must suit its reader and task.
+**Collision Detection**, row 9. It needs only the main tree, but must come before the topics that build on it. Source: Real-Time Collision Detection (Ericson), chapters 4 to 9; Game Engine Architecture, 4th edition (Gregory), section 14.3; Game Physics Engine Development, 2nd edition (Millington), part 4; Real-Time Rendering, 4th edition (Akenine-Möller, Haines, Hoffman and others), chapter 22; MIT 6.837 Computer Graphics, lectures 10 to 11; Berkeley CS 184 Computer Graphics and Imaging, homework 4; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), GIT-Simulation item 1; SPD-Game item 2.
+- After ***Data Structures***: broad-phase sorting, grids and trees organize pairs for collision tests.
+- After ***Vectors***: boxes, separating axes and closest points use vector dot and cross products.
 
-**Volume Rendering and Scattering**, row 9. Must be outside Global Illumination and Path Tracing (row 8). Source: Physically Based Rendering, 4th edition (Pharr, Jakob and Humphreys), chapters 11, 14; Stanford CS248A Computer Graphics, lecture 15; Real-Time Rendering, 4th edition (Akenine-Möller, Haines, Hoffman and others), chapter 14; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), GIT-Shading item 6; GIT-Visualization item 2.
-- After **Global Illumination and Path Tracing**: light paths now also bounce inside a volume.
+**Cloth and Fluid Simulation**, row 9. Must be outside Particle and Mass-Spring Systems (row 8). Source: Computer Animation, 3rd edition (Parent), chapter 8, section 7.5; Berkeley CS 184 Computer Graphics and Imaging, homework 4; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), GIT-Simulation items 3 to 5.
+- After **Particle and Mass-Spring Systems**: mass-spring cloth and particle collision extend particle and spring simulation.
+- After ***Fluid Mechanics***: grid fluids, advection and pressure projection follow fluid conservation laws.
 
-**Interactive and Scientific Visualization**, row 9. Must be outside Data Visualization Design (row 8). Source: Visualization Analysis and Design (Munzner), chapters 8, 11 to 14; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), GIT-Visualization items 2 to 5.
-- After **Data Visualization Design**: it adds movement and several views to one well-made chart.
+**Game Loop and Time Steps**, row 9. Must be outside Particle and Mass-Spring Systems (row 8). Source: Game Engine Architecture, 4th edition (Gregory), chapter 8; Game Programming Patterns (Nystrom), Game Loop, Update Method; Gaffer On Games articles (Fiedler), Fix Your Timestep; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SPD-Game item 2.
+- After ***Functions and Control Flow***: input update render loops use conditions, loops and functions.
+- After **Particle and Mass-Spring Systems**: fixed and variable time steps change numerical integration stability.
 
-**Neural Rendering and Radiance Fields**, row 10. Must be outside Volume Rendering and Scattering (row 9). Source: Stanford CS248A Computer Graphics, lectures 15 to 16; Berkeley CS 184 Computer Graphics and Imaging, lecture 19.
-- After **Volume Rendering and Scattering**: the scene is drawn as a volume.
-- After ***Machine Learning***: the scene's values are learned with gradient descent.
+**Game Balance and Chance**, row 9. It needs only the main tree. Source: Game Design Workshop, 5th edition (Fullerton), chapter 10; The Art of Game Design, 3rd edition (Schell), chapter 13; MIT CMS.608 Game Design, sessions 5, 9.
+- After ***Probability***: expected value, dice, card probabilities and chance reasoning drive balance.
+
+**Rigid Body Simulation**, row 10. Must be outside Collision Detection (row 9). Source: Game Physics Engine Development, 2nd edition (Millington), parts 3, 5; Game Engine Architecture, 4th edition (Gregory), section 14.4; Computer Animation, 3rd edition (Parent), section 7.4; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), GIT-Simulation item 3.
+- After ***Dynamics***: torque, angular momentum, impulses and friction follow rigid body dynamics.
+- After **Collision Detection**: contact generation and penetration resolution need collision detection queries.
+- After **Particle and Mass-Spring Systems**: time stepping and constraint stabilization build on particle integration methods.
+
+**Game Production and Teams**, row 10. It needs only the main tree. Source: Game Design Workshop, 5th edition (Fullerton), chapters 12 to 14; The Art of Game Design, 3rd edition (Schell), chapters 26 to 27; MIT CMS.611J Creating Video Games, sessions 3 to 6, 16 to 17, 22; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SPD-Game items 4 to 5.
+- After ***Development Processes***: development stages, iterative builds, scrum and effort estimation plan production.
+- After ***Requirements***: vision statements, product backlogs and feature priorities are requirements work.
+- After ***Communication and Teamwork***: team roles, design documents and pitches need clear collaborative communication.
 
 
 ### Cloud and Distributed Systems
 
-**Remote Procedure Calls**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: Distributed Systems, 3rd edition (van Steen and Tanenbaum), section 4.2; Cambridge Distributed Systems lecture notes (Kleppmann), section 1.3; MIT 6.5840 Distributed Systems, lecture 2; Illinois CS 425 Distributed Systems, lectures 19 to 20; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), PDC-Communication item 2.
-- After ***Computer Networks***: the call travels as network messages that can be lost or delayed.
+**System Models and Failures**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: Cambridge Distributed Systems lecture notes (Kleppmann), section 2; Distributed Systems, 3rd edition (van Steen and Tanenbaum), section 8.1; Washington CSE 452 Distributed Systems, introduction and fault model; KTH ID2203 Distributed Systems, Advanced Course, models of distributed systems; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SF-Reliability items 1 to 3.
+- After ***Computer Networks***: models describe how links lose, delay or partition messages.
 
-**Cloud Service and Deployment Models**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: The NIST Definition of Cloud Computing (SP 800-145); Cloud Computing Reference Architecture, SP 500-292 (NIST), sections 2, 3.1; Illinois CS 425 Distributed Systems, lectures 2 to 3; Cloud Computing and Distributed Systems (IIT Patna), week 1; Cloud Computing (IIT Kharagpur), weeks 1 to 3; Carnegie Mellon 15-619 Cloud Computing, service models; National University of Singapore CS5224 Cloud Computing, cloud computing environments; AWS Solutions Architect Associate exam guide (Amazon), task 1.1.
-- After ***Computer Networks***: rented computers are reached over a network.
+**Logical Clocks and Causality**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: Cambridge Distributed Systems lecture notes (Kleppmann), sections 3.3, 4.1; Distributed Systems, 3rd edition (van Steen and Tanenbaum), section 6.2; Illinois CS 425 Distributed Systems, lecture 12; Washington CSE 452 Distributed Systems, clocks; Cloud Computing and Distributed Systems (IIT Patna), week 4; Distributed Systems (IIT Patna), week 1; Patterns of Distributed Systems (Joshi), lamport clock.
+- After ***Computer Networks***: events are ordered across nodes that exchange messages.
 
-**Virtual Machines and Hypervisors**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: Cloud Computing and Distributed Systems (IIT Patna), week 1; Distributed Systems, 3rd edition (van Steen and Tanenbaum), sections 3.2, 3.5; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), OS-Virtualization; Carnegie Mellon 15-619 Cloud Computing, virtualization; National University of Singapore CS5224 Cloud Computing, virtualization.
-- After ***Operating Systems***: a hypervisor shares hardware among whole operating systems, much as a system shares it among programs.
+**Peer-to-Peer Systems and Distributed Hash Tables**, row 1. It needs only the main tree. Source: Illinois CS 425 Distributed Systems, lectures 7 to 8; Distributed Systems, 3rd edition (van Steen and Tanenbaum), sections 2.3, 5.2; Cloud Computing and Distributed Systems (IIT Patna), week 7; Distributed Systems (IIT Patna), week 6; ETH Zurich Distributed Systems, distributed hash tables.
+- After ***Computer Networks***: peers form an overlay network and route lookup messages.
+- After ***Data Structures***: hash tables map keys to peers and finger tables are lookup tables.
 
-**Automating Operations Work**, row 1. It needs only the main tree. Source: Site Reliability Engineering (Google), chapters 5, 7; The Site Reliability Workbook (Google), chapter 6; AWS DevOps Engineer Professional exam guide (Amazon), task 2.3.
-- After ***Deployment and Operations***: the main topic introduces releases, monitoring and other work that is repeated.
+**Distributed Shared Memory**, row 1. It needs only the main tree. Source: Illinois CS 425 Distributed Systems, lecture 25; Distributed Systems (IIT Patna), week 4; KTH ID2203 Distributed Systems, Advanced Course, shared memory; EPFL CS-451 Distributed algorithms, shared memory; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), PDC-Communication item 5.
+- After ***Operating Systems***: shared pages rely on virtual memory, paging and page faults.
+- After ***Computer Networks***: a page fault fetches the page from another machine over the network.
 
-**System Models and Failures**, row 2. Must be outside Remote Procedure Calls (row 1). Source: Cambridge Distributed Systems lecture notes (Kleppmann), section 2; Distributed Systems, 3rd edition (van Steen and Tanenbaum), section 8.1; Washington CSE 452 Distributed Systems, introduction and fault model; KTH ID2203 Distributed Systems, Advanced Course, models of distributed systems; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SF-Reliability items 1 to 3.
-- After **Remote Procedure Calls**: a call without an answer shows that a slow computer and a failed one look the same.
+**Virtual Machines and Hypervisors**, row 1. It needs only the main tree. Source: Cloud Computing and Distributed Systems (IIT Patna), week 1; Distributed Systems, 3rd edition (van Steen and Tanenbaum), sections 3.2, 3.5; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), OS-Virtualization; Carnegie Mellon 15-619 Cloud Computing, virtualization; National University of Singapore CS5224 Cloud Computing, virtualization.
+- After ***Operating Systems***: a hypervisor shares processes, memory protection and privileged instructions.
 
-**Clock Synchronization**, row 2. It needs only the main tree, but must come before the topics that build on it. Source: Cambridge Distributed Systems lecture notes (Kleppmann), sections 3.1 to 3.2; Distributed Systems, 3rd edition (van Steen and Tanenbaum), section 6.1; Cloud Computing and Distributed Systems (IIT Patna), week 4; Illinois CS 425 Distributed Systems, lecture 12; ETH Zurich Distributed Systems, clock synchronization.
-- After ***Computer Networks***: clocks are compared by messages whose travel time is uncertain.
+**Cloud Network Design**, row 1. It needs only the main tree. Source: AWS Solutions Architect Associate exam guide (Amazon), tasks 3.4, 1.2; Azure Administrator study guide, AZ-104 (Microsoft), networking; Azure Solutions Architect study guide, AZ-305 (Microsoft), network solutions; Professional Cloud Architect exam guide (Google), sections 1.3, 2.1.
+- After ***Computer Networks***: vpcs use addresses, subnets, routes, nat and vpn tunnels.
 
-**Naming and Service Discovery**, row 2. Must be outside Remote Procedure Calls (row 1). Source: Distributed Systems, 3rd edition (van Steen and Tanenbaum), sections 5.1, 5.3; Microservice patterns (Richardson), service registry, server-side discovery; Kubernetes Administrator curriculum, CKA (Cloud Native Computing Foundation), services and networking; Azure Administrator study guide, AZ-104 (Microsoft), networking.
-- After **Remote Procedure Calls**: a caller must know where to send each call.
+**Cloud Accounts, Access and Governance**, row 1. It needs only the main tree. Source: AWS Solutions Architect Associate exam guide (Amazon), task 1.1; AWS DevOps Engineer Professional exam guide (Amazon), task 2.2; Azure Solutions Architect study guide, AZ-305 (Microsoft), identity, governance and monitoring; Azure Administrator study guide, AZ-104 (Microsoft), identities and governance; Professional Cloud Architect exam guide (Google), section 3.1; Professional Cloud DevOps Engineer exam guide (Google), section 1.1; Cloud Computing Reference Architecture, SP 500-292 (NIST), section 3.4.
+- After ***Software Security***: iam policies, roles and mfa are access control and authentication.
 
-**Data Center Design**, row 2. It needs only the main tree. Source: Carnegie Mellon 15-619 Cloud Computing, data centers; National University of Singapore CS5224 Cloud Computing, data centers; Cloud Computing and Distributed Systems (IIT Patna), week 2; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), NC-Emerging item 2.
-- After ***Computer Architecture***: servers are built from processors, memory and storage.
+**Observability and Distributed Tracing**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: Building Microservices, 2nd edition (Newman), chapter 10; OpenTelemetry documentation, observability primer; Professional Cloud DevOps Engineer exam guide (Google), section 4; AWS DevOps Engineer Professional exam guide (Amazon), tasks 4.1 to 4.3; AWS Solutions Architect Associate exam guide (Amazon), task 2.2; Azure Solutions Architect study guide, AZ-305 (Microsoft), identity, governance and monitoring; Azure Administrator study guide, AZ-104 (Microsoft), monitoring and maintenance; Microservice patterns (Richardson), distributed tracing.
+- After ***Deployment and Operations***: monitoring and root cause analysis motivate telemetry.
 
-**Container Internals and Images**, row 2. Must be outside Virtual Machines and Hypervisors (row 1). Source: Cloud Computing and Distributed Systems (IIT Patna), week 2; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), OS-Virtualization item 4; Kubernetes Application Developer curriculum, CKAD (Cloud Native Computing Foundation), design and build; Carnegie Mellon 15-619 Cloud Computing, Docker; AWS Solutions Architect Associate exam guide (Amazon), task 2.1.
-- After **Virtual Machines and Hypervisors**: containers are compared with virtual machines.
-- After ***Deployment and Operations***: the main topic introduces containers as a way to release software.
+**Remote Procedure Calls**, row 2. It needs only the main tree, but must come before the topics that build on it. Source: Distributed Systems, 3rd edition (van Steen and Tanenbaum), section 4.2; Cambridge Distributed Systems lecture notes (Kleppmann), section 1.3; MIT 6.5840 Distributed Systems, lecture 2; Illinois CS 425 Distributed Systems, lectures 19 to 20; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), PDC-Communication item 2.
+- After ***Computer Networks***: remote calls travel as messages between computers over unreliable links.
+- After ***Functions and Control Flow***: stubs present remote functions like local functions with parameters.
 
-**Cloud Accounts, Access and Governance**, row 2. Must be outside Cloud Service and Deployment Models (row 1). Source: AWS Solutions Architect Associate exam guide (Amazon), task 1.1; AWS DevOps Engineer Professional exam guide (Amazon), task 2.2; Azure Solutions Architect study guide, AZ-305 (Microsoft), identity, governance and monitoring; Azure Administrator study guide, AZ-104 (Microsoft), identities and governance; Professional Cloud Architect exam guide (Google), section 3.1; Professional Cloud DevOps Engineer exam guide (Google), section 1.1; Cloud Computing Reference Architecture, SP 500-292 (NIST), section 3.4.
-- After **Cloud Service and Deployment Models**: the customer must control its own side of the shared duties.
-- After ***Software Security***: it applies least privilege.
+**Global Snapshots**, row 2. Must be outside Logical Clocks and Causality (row 1). Source: Illinois CS 425 Distributed Systems, lecture 13; Cloud Computing and Distributed Systems (IIT Patna), week 4; Distributed Systems (IIT Patna), weeks 2, 4 to 5; Distributed Systems, 3rd edition (van Steen and Tanenbaum), section 8.6.
+- After **Logical Clocks and Causality**: consistent cuts depend on ordering sends and receives across processes.
 
-**Infrastructure as Code in Practice**, row 2. Must be outside Cloud Service and Deployment Models (row 1). Source: Terraform Associate exam objectives (HashiCorp), objectives 1 to 8; AWS DevOps Engineer Professional exam guide (Amazon), task 2.1; Azure Administrator study guide, AZ-104 (Microsoft), compute; Professional Cloud DevOps Engineer exam guide (Google), section 1.2.
-- After **Cloud Service and Deployment Models**: the resources it creates are cloud services.
-- After ***Deployment and Operations***: the main topic introduces infrastructure as code.
+**Failure Detectors and Group Membership**, row 2. Must be outside System Models and Failures (row 1). Source: Illinois CS 425 Distributed Systems, lecture 6; Distributed Systems, 3rd edition (van Steen and Tanenbaum), section 8.2; KTH ID2203 Distributed Systems, Advanced Course, failure detectors; EPFL CS-451 Distributed algorithms, group membership; Patterns of Distributed Systems (Joshi), HeartBeat.
+- After **System Models and Failures**: detectors guess crashes under asynchronous delay and partition models.
+
+**Reliable and Ordered Broadcast**, row 2. Must be outside Logical Clocks and Causality (row 1). Source: Cambridge Distributed Systems lecture notes (Kleppmann), sections 4.2 to 4.3; Distributed Systems, 3rd edition (van Steen and Tanenbaum), section 8.4; Illinois CS 425 Distributed Systems, lecture 16; Distributed Systems (IIT Patna), week 5; KTH ID2203 Distributed Systems, Advanced Course, broadcast; EPFL CS-451 Distributed algorithms, broadcast; ETH Zurich Distributed Systems, broadcast.
+- After **Logical Clocks and Causality**: causal and total delivery orders rely on happened-before knowledge.
+- After **System Models and Failures**: reliable broadcast must agree when the sender crashes midway.
+
+**Cloud Service and Deployment Models**, row 2. It needs only the main tree, but must come before the topics that build on it. Source: The NIST Definition of Cloud Computing (SP 800-145); Cloud Computing Reference Architecture, SP 500-292 (NIST), sections 2, 3.1; Illinois CS 425 Distributed Systems, lectures 2 to 3; Cloud Computing and Distributed Systems (IIT Patna), week 1; Cloud Computing (IIT Kharagpur), weeks 1 to 3; Carnegie Mellon 15-619 Cloud Computing, service models; National University of Singapore CS5224 Cloud Computing, cloud computing environments; AWS Solutions Architect Associate exam guide (Amazon), task 1.1.
+- After ***Software Architecture***: cloud services follow client server and distributed system styles.
 
 **Microservice Boundaries**, row 2. It needs only the main tree, but must come before the topics that build on it. Source: Building Microservices, 2nd edition (Newman), chapters 2 to 3; Microservice patterns (Richardson), decompose by subdomain, decompose by business capability; Cloud design patterns (Microsoft), strangler fig; AWS Solutions Architect Associate exam guide (Amazon), task 2.1; Washington CSE 452 Distributed Systems, microservices.
-- After ***Software Architecture***: the main topic introduces styles of architecture, and this is one of them.
+- After ***Software Architecture***: microservices, coupling and trade-offs define service boundaries.
 
-**Logical Clocks and Causality**, row 3. Must be outside Clock Synchronization (row 2). Source: Cambridge Distributed Systems lecture notes (Kleppmann), sections 3.3, 4.1; Distributed Systems, 3rd edition (van Steen and Tanenbaum), section 6.2; Illinois CS 425 Distributed Systems, lecture 12; Washington CSE 452 Distributed Systems, clocks; Cloud Computing and Distributed Systems (IIT Patna), week 4; Distributed Systems (IIT Patna), week 1; Patterns of Distributed Systems (Joshi), lamport clock.
-- After **Clock Synchronization**: real clocks still differ after synchronization, so they can put events in the wrong order.
+**Cloud Backup and Recovery**, row 2. Must be outside System Models and Failures (row 1). Source: AWS Solutions Architect Associate exam guide (Amazon), task 2.2; AWS DevOps Engineer Professional exam guide (Amazon), task 3.3; Azure Solutions Architect study guide, AZ-305 (Microsoft), business continuity; Azure Administrator study guide, AZ-104 (Microsoft), monitoring and maintenance; Site Reliability Engineering (Google), chapter 26; Professional Cloud Architect exam guide (Google), section 1.2.
+- After ***Databases***: backups keep older versions and restore lost data.
+- After **System Models and Failures**: recovery targets address crashes, deletions and disasters.
 
-**Gossip Protocols**, row 3. Must be outside System Models and Failures (row 2). Source: Illinois CS 425 Distributed Systems, lecture 5; Distributed Systems, 3rd edition (van Steen and Tanenbaum), sections 4.4, 6.7; EPFL CS-451 Distributed algorithms, gossip; Patterns of Distributed Systems (Joshi), gossip.
-- After **System Models and Failures**: it is designed to work while nodes crash and messages are lost.
-- After ***Probability***: its spread is described with probabilities.
+**Service Level Objectives and Alerting**, row 2. Must be outside Observability and Distributed Tracing (row 1). Source: Site Reliability Engineering (Google), chapters 3 to 4, 6; The Site Reliability Workbook (Google), chapters 2, 5; Professional Cloud DevOps Engineer exam guide (Google), sections 3.1, 4.3; Cloud Computing and Distributed Systems (IIT Patna), week 5; Azure Administrator study guide, AZ-104 (Microsoft), monitoring and maintenance.
+- After **Observability and Distributed Tracing**: slis and alerts are computed from metrics, logs and traces.
 
-**Queueing and Tail Latency**, row 3. Must be outside Remote Procedure Calls (row 1). Source: Washington CSE 452 Distributed Systems, performance, queueing, tail latency in practice; Designing Data-Intensive Applications (Kleppmann), chapter 1; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), PDC-Communication item 5; PDC-Evaluation item 3.
-- After **Remote Procedure Calls**: one user request may wait for many remote calls.
-- After ***Statistics***: delays are described by distributions and percentiles.
+**Reliability Testing and Chaos Engineering**, row 2. Must be outside System Models and Failures (row 1). Source: Site Reliability Engineering (Google), chapter 17; Building Microservices, 2nd edition (Newman), chapter 12; AWS Well-Architected Framework (Amazon), reliability group 12.
+- After **System Models and Failures**: experiments inject crashes, partitions and slow links.
+- After **Observability and Distributed Tracing**: steady state and stopping rules rely on measured health signals.
 
-**Software-Defined and Virtualized Networks**, row 3. Must be outside Virtual Machines and Hypervisors (row 1). Source: Cloud Computing and Distributed Systems (IIT Patna), week 2; Georgia Tech CS 6211 System Design for Cloud Computing, software-defined networks, network function virtualization; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), NC-Emerging item 2; Carnegie Mellon 15-619 Cloud Computing, software-defined networks.
-- After **Virtual Machines and Hypervisors**: virtual machines need virtual switches.
+**Leader Election**, row 3. Must be outside System Models and Failures (row 1). Source: Illinois CS 425 Distributed Systems, lecture 17; Distributed Systems, 3rd edition (van Steen and Tanenbaum), section 6.4; Cloud Computing and Distributed Systems (IIT Patna), week 3; Distributed Systems (IIT Patna), week 1; KTH ID2203 Distributed Systems, Advanced Course, leader election; Cloud design patterns (Microsoft), leader election.
+- After **System Models and Failures**: elections replace coordinators after crashes in asynchronous systems.
 
-**Cloud Network Design**, row 3. Must be outside Cloud Service and Deployment Models (row 1). Source: AWS Solutions Architect Associate exam guide (Amazon), tasks 3.4, 1.2; Azure Administrator study guide, AZ-104 (Microsoft), networking; Azure Solutions Architect study guide, AZ-305 (Microsoft), network solutions; Professional Cloud Architect exam guide (Google), sections 1.3, 2.1.
-- After **Cloud Service and Deployment Models**: the network is one of the rented resources.
-- After ***Network Security***: subnets are protected by firewall rules.
+**Distributed Mutual Exclusion**, row 3. Must be outside Logical Clocks and Causality (row 1). Source: Illinois CS 425 Distributed Systems, lecture 18; Distributed Systems, 3rd edition (van Steen and Tanenbaum), section 6.3; Cloud Computing and Distributed Systems (IIT Patna), week 4; Distributed Systems (IIT Patna), weeks 2 to 3.
+- After ***Concurrency***: mutual exclusion protects a critical section shared by processes.
+- After **Logical Clocks and Causality**: request ordering uses timestamps to decide who enters first.
 
-**Choosing Cloud Storage**, row 3. Must be outside Cloud Service and Deployment Models (row 1). Source: AWS Solutions Architect Associate exam guide (Amazon), tasks 3.1, 3.3, 4.1; Azure Solutions Architect study guide, AZ-305 (Microsoft), storage; Azure Administrator study guide, AZ-104 (Microsoft), storage; Professional Cloud Architect exam guide (Google), sections 1.3, 2.2; Carnegie Mellon 15-619 Cloud Computing, storage.
-- After **Cloud Service and Deployment Models**: storage is one of the rented services, with its own limits and prices.
-- After ***Databases***: the main topic introduces databases and queries.
+**Group Communication and View Synchrony**, row 3. Must be outside Reliable and Ordered Broadcast (row 2). Source: KTH ID2203 Distributed Systems, Advanced Course, view synchrony; EPFL CS-451 Distributed algorithms, view synchrony; Distributed Systems, 3rd edition (van Steen and Tanenbaum), section 8.4; Distributed Systems (IIT Patna), week 5.
+- After **Reliable and Ordered Broadcast**: atomic multicast and ordered delivery extend reliable broadcast.
+- After **Failure Detectors and Group Membership**: view changes happen when membership notices joins or failures.
 
-**Container Orchestration**, row 3. Must be outside Container Internals and Images (row 2). Source: Kubernetes Administrator curriculum, CKA (Cloud Native Computing Foundation), cluster architecture, workloads and scheduling; Kubernetes Application Developer curriculum, CKAD (Cloud Native Computing Foundation), deployment; AWS Solutions Architect Associate exam guide (Amazon), task 2.1; AWS DevOps Engineer Professional exam guide (Amazon), task 3.2; Professional Cloud Architect exam guide (Google), section 2.3; Carnegie Mellon 15-619 Cloud Computing, Kubernetes.
-- After **Container Internals and Images**: it manages many containers built from images.
-- After **Naming and Service Discovery**: containers move, so they are found by service name.
+**Replication Protocols**, row 3. Must be outside System Models and Failures (row 1). Source: Cambridge Distributed Systems lecture notes (Kleppmann), section 5; Distributed Systems, 3rd edition (van Steen and Tanenbaum), section 7.5; MIT 6.5840 Distributed Systems, lecture 13; Washington CSE 452 Distributed Systems, primary-backup; Illinois CS 425 Distributed Systems, lecture 21.
+- After **System Models and Failures**: copies hide crashes and partitions that redundancy addresses.
 
-**Global Snapshots**, row 4. Must be outside Logical Clocks and Causality (row 3). Source: Illinois CS 425 Distributed Systems, lecture 13; Cloud Computing and Distributed Systems (IIT Patna), week 4; Distributed Systems (IIT Patna), weeks 2, 4 to 5; Distributed Systems, 3rd edition (van Steen and Tanenbaum), section 8.6.
-- After **Logical Clocks and Causality**: a recorded state is meaningful only if it respects cause and effect.
+**Checkpointing and Rollback Recovery**, row 3. Must be outside Global Snapshots (row 2). Source: Distributed Systems, 3rd edition (van Steen and Tanenbaum), section 8.6; Distributed Systems (IIT Patna), week 3; Cloud Computing and Distributed Systems (IIT Patna), week 5.
+- After **Global Snapshots**: recovery lines are consistent global states of the computation.
+- After **System Models and Failures**: recovery starts from crash and failure assumptions.
 
-**Distributed Graph Algorithms and Self-Stabilization**, row 4. Must be outside System Models and Failures (row 2). Source: Distributed Systems (IIT Patna), weeks 4 to 5; KTH ID2203 Distributed Systems, Advanced Course, stabilization; EPFL CS-451 Distributed algorithms, self stabilization.
-- After **System Models and Failures**: the algorithms are judged by rounds, messages and faults.
-- After ***Algorithms***: the main topic introduces graph algorithms.
+**Queueing and Tail Latency**, row 3. It needs only the main tree, but must come before the topics that build on it. Source: Washington CSE 452 Distributed Systems, performance, queueing, tail latency in practice; Designing Data-Intensive Applications (Kleppmann), chapter 1; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), PDC-Communication item 5; PDC-Evaluation item 3.
+- After ***Statistics***: percentiles, medians and distributions describe slow request tails.
 
-**Distributed Caching**, row 4. Must be outside Remote Procedure Calls (row 1). Source: MIT 6.5840 Distributed Systems, lecture 16; Distributed Systems, 3rd edition (van Steen and Tanenbaum), section 7.6; AWS Solutions Architect Associate exam guide (Amazon), tasks 2.1, 3.3; Azure Solutions Architect study guide, AZ-305 (Microsoft), application architecture; Cloud design patterns (Microsoft), cache-aside.
-- After **Remote Procedure Calls**: a cache saves slower remote calls.
-- After ***Databases***: it holds copies of rows that may change.
+**Choosing Cloud Storage**, row 3. Must be outside Cloud Service and Deployment Models (row 2). Source: AWS Solutions Architect Associate exam guide (Amazon), tasks 3.1, 3.3, 4.1; Azure Solutions Architect study guide, AZ-305 (Microsoft), storage; Azure Administrator study guide, AZ-104 (Microsoft), storage; Professional Cloud Architect exam guide (Google), sections 1.3, 2.2; Carnegie Mellon 15-619 Cloud Computing, storage.
+- After **Cloud Service and Deployment Models**: most items are cloud storage services; databases covers one item and evidence mismatches.
 
-**Load Balancing and Content Delivery**, row 4. Must be outside Cloud Network Design (row 3). Source: Site Reliability Engineering (Google), chapters 19 to 20; The Site Reliability Workbook (Google), chapter 11; AWS Solutions Architect Associate exam guide (Amazon), tasks 2.1, 4.2; Azure Administrator study guide, AZ-104 (Microsoft), networking; Azure Solutions Architect study guide, AZ-305 (Microsoft), network solutions; Carnegie Mellon 15-619 Cloud Computing, load balancing; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), NC-Emerging item 1.
-- After **Cloud Network Design**: the balancer joins public addresses to servers in private subnets.
+**Serverless Computing**, row 3. Must be outside Cloud Service and Deployment Models (row 2). Source: MIT 6.5840 Distributed Systems, lecture 17; Cloud Computing (IIT Kharagpur), week 11; AWS Solutions Architect Associate exam guide (Amazon), task 2.1; AWS DevOps Engineer Professional exam guide (Amazon), task 3.2; Azure Solutions Architect study guide, AZ-305 (Microsoft), compute; Professional Cloud Architect exam guide (Google), section 2.3; Microservice patterns (Richardson), serverless.
+- After **Cloud Service and Deployment Models**: serverless is a cloud service paying only for measured use.
 
-**Configuration and Secret Management**, row 4. Must be outside Cloud Accounts, Access and Governance (row 2). Source: Professional Cloud DevOps Engineer exam guide (Google), section 2.3; The Site Reliability Workbook (Google), chapters 14 to 15; Kubernetes Application Developer curriculum, CKAD (Cloud Native Computing Foundation), environment, configuration and security; Azure Solutions Architect study guide, AZ-305 (Microsoft), application architecture; Cloud design patterns (Microsoft), external configuration store; Microservice patterns (Richardson), externalized configuration.
-- After **Cloud Accounts, Access and Governance**: roles decide who may read a secret.
-- After ***Deployment and Operations***: each environment has its own settings.
+**Edge and Fog Computing**, row 3. Must be outside Cloud Service and Deployment Models (row 2). Source: Cloud Computing (IIT Kharagpur), weeks 8, 10; AWS Solutions Architect Associate exam guide (Amazon), task 4.2.
+- After **Cloud Service and Deployment Models**: edge and fog extend cloud services closer to devices.
 
-**Storage for Containers**, row 4. Must be outside Container Orchestration (row 3). Source: Kubernetes Administrator curriculum, CKA (Cloud Native Computing Foundation), storage; Kubernetes Application Developer curriculum, CKAD (Cloud Native Computing Foundation), design and build; AWS DevOps Engineer Professional exam guide (Amazon), task 1.4.
-- After **Container Orchestration**: the cluster attaches a volume wherever the container runs.
-- After **Choosing Cloud Storage**: volumes use block or file storage.
+**Service Communication and Contracts**, row 3. Must be outside Microservice Boundaries (row 2). Source: Building Microservices, 2nd edition (Newman), chapters 4 to 5; Azure Solutions Architect study guide, AZ-305 (Microsoft), application architecture; Microservice patterns (Richardson), remote procedure invocation, messaging; AWS Solutions Architect Associate exam guide (Amazon), task 2.1.
+- After **Microservice Boundaries**: contracts define calls between separately owned services.
 
-**Service Communication and Contracts**, row 4. Must be outside Microservice Boundaries (row 2). Source: Building Microservices, 2nd edition (Newman), chapters 4 to 5; Azure Solutions Architect study guide, AZ-305 (Microsoft), application architecture; Microservice patterns (Richardson), remote procedure invocation, messaging; AWS Solutions Architect Associate exam guide (Amazon), task 2.1.
-- After **Microservice Boundaries**: it connects the services that were split.
-- After **Remote Procedure Calls**: direct calls are one of the choices.
+**Timeouts, Retries and Circuit Breakers**, row 3. Must be outside Remote Procedure Calls (row 2). Source: Building Microservices, 2nd edition (Newman), chapter 12; Cloud design patterns (Microsoft), retry, circuit breaker, bulkhead; Microservice patterns (Richardson), circuit breaker; Distributed Systems, 3rd edition (van Steen and Tanenbaum), section 8.3; Patterns of Distributed Systems (Joshi), idempotent receiver; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SF-Reliability item 3.
+- After **Remote Procedure Calls**: timeouts, retries and idempotent requests extend rpc calls.
+- After **System Models and Failures**: only transient faults are worth retrying and delays can pile up.
 
-**Moving Systems to the Cloud**, row 4. Must be outside Cloud Network Design (row 3). Source: Azure Solutions Architect study guide, AZ-305 (Microsoft), migrations; Professional Cloud Architect exam guide (Google), section 1.4; AWS Solutions Architect Associate exam guide (Amazon), tasks 2.1, 4.3.
-- After **Cloud Network Design**: old and new sites must be connected.
-- After **Choosing Cloud Storage**: data needs a suitable new store.
+**Cloud Cost Management**, row 3. Must be outside Cloud Service and Deployment Models (row 2). Source: AWS Solutions Architect Associate exam guide (Amazon), tasks 4.1 to 4.4; FinOps Framework (FinOps Foundation), allocation, rate optimization, forecasting, sustainability; Azure Administrator study guide, AZ-104 (Microsoft), identities and governance; Professional Cloud Architect exam guide (Google), section 1.1; National University of Singapore CS5224 Cloud Computing, cloud economics.
+- After **Cloud Service and Deployment Models**: cloud billing follows measured service and on demand use.
+- After ***Types of Cost***: cost allocation separates direct and shared costs.
 
-**Failure Detectors and Group Membership**, row 5. Must be outside Gossip Protocols (row 3). Source: Illinois CS 425 Distributed Systems, lecture 6; Distributed Systems, 3rd edition (van Steen and Tanenbaum), section 8.2; KTH ID2203 Distributed Systems, Advanced Course, failure detectors; EPFL CS-451 Distributed algorithms, group membership; Patterns of Distributed Systems (Joshi), HeartBeat.
-- After **Gossip Protocols**: large groups can spread the list of members by gossip.
+**Clock Synchronization**, row 4. It needs only the main tree, but must come before the topics that build on it. Source: Cambridge Distributed Systems lecture notes (Kleppmann), sections 3.1 to 3.2; Distributed Systems, 3rd edition (van Steen and Tanenbaum), section 6.1; Cloud Computing and Distributed Systems (IIT Patna), week 4; Illinois CS 425 Distributed Systems, lecture 12; ETH Zurich Distributed Systems, clock synchronization.
+- After ***Computer Networks***: clock sync exchanges time messages across networks with delays.
 
-**Distributed Mutual Exclusion**, row 5. Must be outside Logical Clocks and Causality (row 3). Source: Illinois CS 425 Distributed Systems, lecture 18; Distributed Systems, 3rd edition (van Steen and Tanenbaum), section 6.3; Cloud Computing and Distributed Systems (IIT Patna), week 4; Distributed Systems (IIT Patna), weeks 2 to 3.
-- After **Logical Clocks and Causality**: some algorithms order requests by logical timestamps.
-- After ***Concurrency***: the main topic introduces critical sections and locks.
+**Linearizability and Weaker Guarantees**, row 4. Must be outside Replication Protocols (row 3). Source: Cambridge Distributed Systems lecture notes (Kleppmann), sections 7.2 to 7.3; Distributed Systems, 3rd edition (van Steen and Tanenbaum), sections 7.2 to 7.3; MIT 6.5840 Distributed Systems, lecture 8; Washington CSE 452 Distributed Systems, linearizability; KTH ID2203 Distributed Systems, Advanced Course, linearizable; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), PDC-Evaluation item 6; Designing Data-Intensive Applications (Kleppmann), chapter 9.
+- After **Replication Protocols**: multiple copies need a rule for what reads may observe.
 
-**Reliable and Ordered Broadcast**, row 5. Must be outside Logical Clocks and Causality (row 3). Source: Cambridge Distributed Systems lecture notes (Kleppmann), sections 4.2 to 4.3; Distributed Systems, 3rd edition (van Steen and Tanenbaum), section 8.4; Illinois CS 425 Distributed Systems, lecture 16; Distributed Systems (IIT Patna), week 5; KTH ID2203 Distributed Systems, Advanced Course, broadcast; EPFL CS-451 Distributed algorithms, broadcast; ETH Zurich Distributed Systems, broadcast.
-- After **Logical Clocks and Causality**: causal order uses logical clocks.
-- After **System Models and Failures**: the guarantees depend on which failures are allowed.
+**Consensus Algorithms**, row 4. Must be outside Leader Election (row 3). Source: Cambridge Distributed Systems lecture notes (Kleppmann), section 6; Distributed Systems, 3rd edition (van Steen and Tanenbaum), section 8.2; MIT 6.5840 Distributed Systems, lectures 4, 6 to 7; Illinois CS 425 Distributed Systems, lecture 15; Washington CSE 452 Distributed Systems, Paxos; Cloud Computing and Distributed Systems (IIT Patna), week 5; KTH ID2203 Distributed Systems, Advanced Course, consensus; EPFL CS-451 Distributed algorithms, consensus; ETH Zurich Distributed Systems, Paxos; Stanford CS244b Distributed Systems, Raft; Site Reliability Engineering (Google), chapter 23; Patterns of Distributed Systems (Joshi), Paxos.
+- After **Leader Election**: raft and paxos choose a leader and use numbered terms.
+- After **Replication Protocols**: replicated logs and state machines rely on replication primitives.
 
-**Checkpointing and Rollback Recovery**, row 5. Must be outside Global Snapshots (row 4). Source: Distributed Systems, 3rd edition (van Steen and Tanenbaum), section 8.6; Distributed Systems (IIT Patna), week 3; Cloud Computing and Distributed Systems (IIT Patna), week 5.
-- After **Global Snapshots**: a safe restart point is a consistent state of all nodes.
-- After **System Models and Failures**: the method depends on which failures are expected.
+**Conflict-Free Replicated Data Types**, row 4. Must be outside Replication Protocols (row 3). Source: Cambridge Distributed Systems lecture notes (Kleppmann), section 8.1; Designing Data-Intensive Applications (Kleppmann), chapter 5.
+- After **Replication Protocols**: copies accept changes locally and merge them later.
+- After **Logical Clocks and Causality**: strong eventual consistency does not use timestamps; link rests on last writer wins and version clocks.
 
-**Edge and Fog Computing**, row 5. Must be outside Load Balancing and Content Delivery (row 4). Source: Cloud Computing (IIT Kharagpur), weeks 8, 10; AWS Solutions Architect Associate exam guide (Amazon), task 4.2.
-- After **Load Balancing and Content Delivery**: it extends the idea of serving content from nearby places.
+**Commit Protocols and Global Transactions**, row 4. Must be outside System Models and Failures (row 1). Source: MIT 6.5840 Distributed Systems, lectures 11 to 12; Cambridge Distributed Systems lecture notes (Kleppmann), sections 7.1, 8.2; Distributed Systems, 3rd edition (van Steen and Tanenbaum), section 8.5; Washington CSE 452 Distributed Systems, atomic commit; Stanford CS244b Distributed Systems, Spanner; Illinois CS 425 Distributed Systems, lectures 19 to 20; EPFL CS-451 Distributed algorithms, atomic commit.
+- After ***Databases***: global transactions extend local transactions, locking and serializability.
+- After **System Models and Failures**: commit must handle coordinator crashes and message loss.
 
-**Cluster Scheduling**, row 5. Must be outside Container Orchestration (row 3). Source: Illinois CS 425 Distributed Systems, lecture 23; Kubernetes Administrator curriculum, CKA (Cloud Native Computing Foundation), workloads and scheduling; Cloud Computing (IIT Kharagpur), weeks 5, 9; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SF-Resource.
-- After **Container Orchestration**: the scheduler is the part that chooses a machine for each group of containers.
+**Distributed Caching**, row 4. It needs only the main tree. Source: MIT 6.5840 Distributed Systems, lecture 16; Distributed Systems, 3rd edition (van Steen and Tanenbaum), section 7.6; AWS Solutions Architect Associate exam guide (Amazon), tasks 2.1, 3.3; Azure Solutions Architect study guide, AZ-305 (Microsoft), application architecture; Cloud design patterns (Microsoft), cache-aside.
+- After ***Databases***: cache misses read and writes update the underlying database.
 
-**Container Networking and Ingress**, row 5. Must be outside Load Balancing and Content Delivery (row 4). Source: Kubernetes Administrator curriculum, CKA (Cloud Native Computing Foundation), services and networking; Kubernetes Application Developer curriculum, CKAD (Cloud Native Computing Foundation), services and networking; Professional Cloud Architect exam guide (Google), section 1.3.
-- After **Container Orchestration**: each group of containers gets its own address in the cluster.
-- After **Load Balancing and Content Delivery**: outside traffic arrives through a balancer.
+**Testing Microservices**, row 4. Must be outside Service Communication and Contracts (row 3). Source: Building Microservices, 2nd edition (Newman), chapter 9; Microservice patterns (Richardson), consumer-driven contract test, service component test.
+- After ***Software Testing***: microservice tests include integration, system and end to end tests.
+- After ***Unit Testing***: stand-ins and test doubles replace collaborating services.
+- After **Service Communication and Contracts**: consumer driven contracts extend service interface agreements.
 
-**Testing Microservices**, row 5. Must be outside Service Communication and Contracts (row 4). Source: Building Microservices, 2nd edition (Newman), chapter 9; Microservice patterns (Richardson), consumer-driven contract test, service component test.
-- After **Service Communication and Contracts**: a contract test checks the agreed interface.
-- After ***Software Testing***: it extends the levels of testing.
+**API Gateways and Service Meshes**, row 4. Must be outside Service Communication and Contracts (row 3). Source: Building Microservices, 2nd edition (Newman), chapter 5; Cloud design patterns (Microsoft), gateway routing, gateway offloading, sidecar; Microservice patterns (Richardson), API gateway, service mesh; AWS Solutions Architect Associate exam guide (Amazon), task 2.1; Kubernetes Administrator curriculum, CKA (Cloud Native Computing Foundation), services and networking.
+- After **Service Communication and Contracts**: gateways route and combine service api calls for clients.
 
-**API Gateways and Service Meshes**, row 5. Must be outside Service Communication and Contracts (row 4). Source: Building Microservices, 2nd edition (Newman), chapter 5; Cloud design patterns (Microsoft), gateway routing, gateway offloading, sidecar; Microservice patterns (Richardson), API gateway, service mesh; AWS Solutions Architect Associate exam guide (Amazon), task 2.1; Kubernetes Administrator curriculum, CKA (Cloud Native Computing Foundation), services and networking.
-- After **Service Communication and Contracts**: it handles calls between services and from outside.
-- After **Load Balancing and Content Delivery**: it extends a balancer with routing rules.
+**Overload and Cascading Failures**, row 4. Must be outside Timeouts, Retries and Circuit Breakers (row 3). Source: Site Reliability Engineering (Google), chapters 21 to 22; Cloud design patterns (Microsoft), throttling, rate limiting, queue-based load leveling; AWS Solutions Architect Associate exam guide (Amazon), task 2.2.
+- After **Timeouts, Retries and Circuit Breakers**: retries multiply load and circuits break under failure.
+- After **Queueing and Tail Latency**: queueing delay and utilization explain overload and goodput.
 
-**Timeouts, Retries and Circuit Breakers**, row 5. Must be outside Service Communication and Contracts (row 4). Source: Building Microservices, 2nd edition (Newman), chapter 12; Cloud design patterns (Microsoft), retry, circuit breaker, bulkhead; Microservice patterns (Richardson), circuit breaker; Distributed Systems, 3rd edition (van Steen and Tanenbaum), section 8.3; Patterns of Distributed Systems (Joshi), idempotent receiver; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SF-Reliability item 3.
-- After **Service Communication and Contracts**: it protects the calls between services.
-- After **System Models and Failures**: each method answers a certain kind of failure.
+**High Availability Across Zones and Regions**, row 4. Must be outside Cloud Service and Deployment Models (row 2). Source: AWS Solutions Architect Associate exam guide (Amazon), task 2.2; AWS DevOps Engineer Professional exam guide (Amazon), task 3.1; Azure Solutions Architect study guide, AZ-305 (Microsoft), business continuity; Professional Cloud Architect exam guide (Google), section 1.2; Cloud Computing and Distributed Systems (IIT Patna), week 2; Cloud design patterns (Microsoft), geode.
+- After **Cloud Service and Deployment Models**: regions and availability zones are the places copies run.
+- After **System Models and Failures**: zone and region designs rely on failure assumptions and availability.
 
-**High Availability Across Zones and Regions**, row 5. Must be outside Load Balancing and Content Delivery (row 4). Source: AWS Solutions Architect Associate exam guide (Amazon), task 2.2; AWS DevOps Engineer Professional exam guide (Amazon), task 3.1; Azure Solutions Architect study guide, AZ-305 (Microsoft), business continuity; Professional Cloud Architect exam guide (Google), section 1.2; Cloud Computing and Distributed Systems (IIT Patna), week 2; Cloud design patterns (Microsoft), geode.
-- After **Load Balancing and Content Delivery**: traffic must move to a healthy place.
-- After **Choosing Cloud Storage**: data needs copies in each place.
-- After **System Models and Failures**: availability targets and redundancy from failure models are combined across regions.
+**Moving Systems to the Cloud**, row 4. Must be outside Cloud Service and Deployment Models (row 2). Source: Azure Solutions Architect study guide, AZ-305 (Microsoft), migrations; Professional Cloud Architect exam guide (Google), section 1.4; AWS Solutions Architect Associate exam guide (Amazon), tasks 2.1, 4.3.
+- After **Cloud Service and Deployment Models**: migration choices depend on cloud service and deployment models.
+- After ***Deployment and Operations***: cutover, checks and rollback are release and operations tasks.
 
-**Safe Deployment Strategies**, row 5. Must be outside Load Balancing and Content Delivery (row 4). Source: AWS DevOps Engineer Professional exam guide (Amazon), task 1.4; Professional Cloud DevOps Engineer exam guide (Google), section 2.2; The Site Reliability Workbook (Google), chapter 16; Kubernetes Application Developer curriculum, CKAD (Cloud Native Computing Foundation), deployment; Building Microservices, 2nd edition (Newman), chapter 8.
-- After **Load Balancing and Content Delivery**: traffic is shared between the old and new versions.
-- After ***Deployment and Operations***: it uses releases, monitoring and rollback.
-- After ***Databases***: multi-step schema changes assume tables and migrations.
+**Gossip Protocols**, row 5. It needs only the main tree. Source: Illinois CS 425 Distributed Systems, lecture 5; Distributed Systems, 3rd edition (van Steen and Tanenbaum), sections 4.4, 6.7; EPFL CS-451 Distributed algorithms, gossip; Patterns of Distributed Systems (Joshi), gossip.
+- After ***Computer Networks***: gossip spreads news by nodes exchanging messages over links.
 
-**Leader Election**, row 6. Must be outside Failure Detectors and Group Membership (row 5). Source: Illinois CS 425 Distributed Systems, lecture 17; Distributed Systems, 3rd edition (van Steen and Tanenbaum), section 6.4; Cloud Computing and Distributed Systems (IIT Patna), week 3; Distributed Systems (IIT Patna), week 1; KTH ID2203 Distributed Systems, Advanced Course, leader election; Cloud design patterns (Microsoft), leader election.
-- After **Failure Detectors and Group Membership**: an election starts when the old leader is suspected to have failed.
+**Byzantine Fault Tolerance**, row 5. Must be outside Consensus Algorithms (row 4). Source: MIT 6.5840 Distributed Systems, lecture 21; Cambridge Distributed Systems lecture notes (Kleppmann), section 2.2; Distributed Systems, 3rd edition (van Steen and Tanenbaum), section 8.2; Cloud Computing and Distributed Systems (IIT Patna), week 5; EPFL CS-451 Distributed algorithms, Byzantine fault tolerance; ETH Zurich Distributed Systems, Byzantine fault tolerance; Stanford CS244b Distributed Systems, Streamlet.
+- After **Consensus Algorithms**: pbft extends agreement with faulty leaders and multiple rounds.
 
-**Group Communication and View Synchrony**, row 6. Must be outside Reliable and Ordered Broadcast (row 5). Source: KTH ID2203 Distributed Systems, Advanced Course, view synchrony; EPFL CS-451 Distributed algorithms, view synchrony; Distributed Systems, 3rd edition (van Steen and Tanenbaum), section 8.4; Distributed Systems (IIT Patna), week 5.
-- After **Reliable and Ordered Broadcast**: messages are sent to the group by broadcast.
-- After **Failure Detectors and Group Membership**: failure detectors suggest which members to remove.
+**Coordination Services**, row 5. Must be outside Clock Synchronization (row 4). Source: MIT 6.5840 Distributed Systems, lecture 9; Cloud Computing and Distributed Systems (IIT Patna), week 3; Stanford CS244b Distributed Systems, ZooKeeper; Patterns of Distributed Systems (Joshi), consistent core, lease, state watch.
+- After **Clock Synchronization**: leases and session expiry depend on clocks and timeouts.
 
-**Replication Protocols**, row 6. Must be outside Reliable and Ordered Broadcast (row 5). Source: Cambridge Distributed Systems lecture notes (Kleppmann), section 5; Distributed Systems, 3rd edition (van Steen and Tanenbaum), section 7.5; MIT 6.5840 Distributed Systems, lecture 13; Washington CSE 452 Distributed Systems, primary-backup; Illinois CS 425 Distributed Systems, lecture 21.
-- After **Reliable and Ordered Broadcast**: copies that apply the same commands in the same order stay equal.
+**Container Internals and Images**, row 5. It needs only the main tree, but must come before the topics that build on it. Source: Cloud Computing and Distributed Systems (IIT Patna), week 2; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), OS-Virtualization item 4; Kubernetes Application Developer curriculum, CKAD (Cloud Native Computing Foundation), design and build; Carnegie Mellon 15-619 Cloud Computing, Docker; AWS Solutions Architect Associate exam guide (Amazon), task 2.1.
+- After ***Operating Systems***: containers are processes limited by namespaces, cgroups and a shared kernel.
 
-**Peer-to-Peer Systems and Distributed Hash Tables**, row 6. Must be outside Failure Detectors and Group Membership (row 5). Source: Illinois CS 425 Distributed Systems, lectures 7 to 8; Distributed Systems, 3rd edition (van Steen and Tanenbaum), sections 2.3, 5.2; Cloud Computing and Distributed Systems (IIT Patna), week 7; Distributed Systems (IIT Patna), week 6; ETH Zurich Distributed Systems, distributed hash tables.
-- After **Failure Detectors and Group Membership**: nodes join and leave, so neighbors must be checked.
-- After ***Data Structures***: it spreads a hash table over many nodes.
+**Elasticity and Auto-Scaling**, row 5. Must be outside Cloud Service and Deployment Models (row 2). Source: AWS DevOps Engineer Professional exam guide (Amazon), task 3.2; AWS Solutions Architect Associate exam guide (Amazon), tasks 3.2, 2.1; Professional Cloud DevOps Engineer exam guide (Google), section 3.2; Kubernetes Administrator curriculum, CKA (Cloud Native Computing Foundation), workloads and scheduling; Carnegie Mellon 15-619 Cloud Computing, auto scaling; Azure Administrator study guide, AZ-104 (Microsoft), compute.
+- After **Cloud Service and Deployment Models**: cloud elasticity and measured service make autoscaling possible.
 
-**Elasticity and Auto-Scaling**, row 6. Must be outside Load Balancing and Content Delivery (row 4). Source: AWS DevOps Engineer Professional exam guide (Amazon), task 3.2; AWS Solutions Architect Associate exam guide (Amazon), tasks 3.2, 2.1; Professional Cloud DevOps Engineer exam guide (Google), section 3.2; Kubernetes Administrator curriculum, CKA (Cloud Native Computing Foundation), workloads and scheduling; Carnegie Mellon 15-619 Cloud Computing, auto scaling; Azure Administrator study guide, AZ-104 (Microsoft), compute.
-- After **Load Balancing and Content Delivery**: new servers get work through the balancer.
-- After ***Deployment and Operations***: it uses monitoring and capacity planning.
+**Messaging and Event-Driven Services**, row 5. It needs only the main tree, but must come before the topics that build on it. Source: Building Microservices, 2nd edition (Newman), chapters 4 to 5; Distributed Systems, 3rd edition (van Steen and Tanenbaum), section 4.3; Designing Data-Intensive Applications (Kleppmann), chapter 11; AWS Solutions Architect Associate exam guide (Amazon), task 2.1; Azure Solutions Architect study guide, AZ-305 (Microsoft), application architecture; Cloud design patterns (Microsoft), competing consumers, publisher subscriber; Microservice patterns (Richardson), messaging.
+- After ***Software Architecture***: event driven design and microservices shape asynchronous messaging.
+- After ***Databases***: the outbox table stores messages with database changes atomically.
 
-**Overload and Cascading Failures**, row 6. Must be outside Timeouts, Retries and Circuit Breakers (row 5). Source: Site Reliability Engineering (Google), chapters 21 to 22; Cloud design patterns (Microsoft), throttling, rate limiting, queue-based load leveling; AWS Solutions Architect Associate exam guide (Amazon), task 2.2.
-- After **Timeouts, Retries and Circuit Breakers**: careless retries add load.
-- After **Load Balancing and Content Delivery**: traffic from a failed server moves to the others.
-- After **Queueing and Tail Latency**: waiting grows quickly near full use.
+**On-Call Work and Postmortems**, row 5. It needs only the main tree. Source: Site Reliability Engineering (Google), chapters 11 to 15; The Site Reliability Workbook (Google), chapters 8 to 10; AWS Well-Architected Framework (Amazon), operations groups 10 to 11; AWS DevOps Engineer Professional exam guide (Amazon), task 5.3.
+- After ***Deployment and Operations***: incident response, root cause and monitoring inform on call work.
 
-**Linearizability and Weaker Guarantees**, row 7. Must be outside Replication Protocols (row 6). Source: Cambridge Distributed Systems lecture notes (Kleppmann), sections 7.2 to 7.3; Distributed Systems, 3rd edition (van Steen and Tanenbaum), sections 7.2 to 7.3; MIT 6.5840 Distributed Systems, lecture 8; Washington CSE 452 Distributed Systems, linearizability; KTH ID2203 Distributed Systems, Advanced Course, linearizable; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), PDC-Evaluation item 6; Designing Data-Intensive Applications (Kleppmann), chapter 9.
-- After **Replication Protocols**: each way of updating copies gives readers a different promise.
+**Designing and Sizing Large Systems**, row 5. Must be outside High Availability Across Zones and Regions (row 4). Source: The Site Reliability Workbook (Google), chapter 12; Designing Data-Intensive Applications (Kleppmann), chapter 1; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SF-Performance; Azure Solutions Architect study guide, AZ-305 (Microsoft), compute.
+- After **High Availability Across Zones and Regions**: sizing three places to survive one loss uses zone failure math.
+- After **Queueing and Tail Latency**: estimates of traffic, latency and bottlenecks use queueing metrics.
 
-**Consensus Algorithms**, row 7. Must be outside Leader Election (row 6). Source: Cambridge Distributed Systems lecture notes (Kleppmann), section 6; Distributed Systems, 3rd edition (van Steen and Tanenbaum), section 8.2; MIT 6.5840 Distributed Systems, lectures 4, 6 to 7; Illinois CS 425 Distributed Systems, lecture 15; Washington CSE 452 Distributed Systems, Paxos; Cloud Computing and Distributed Systems (IIT Patna), week 5; KTH ID2203 Distributed Systems, Advanced Course, consensus; EPFL CS-451 Distributed algorithms, consensus; ETH Zurich Distributed Systems, Paxos; Stanford CS244b Distributed Systems, Raft; Site Reliability Engineering (Google), chapter 23; Patterns of Distributed Systems (Joshi), Paxos.
-- After **Leader Election**: Raft chooses a leader first.
-- After **Replication Protocols**: agreement on a log keeps the copies equal.
+**Verifying Distributed Systems**, row 6. It needs only the main tree. Source: MIT 6.5840 Distributed Systems, lecture 15; Washington CSE 452 Distributed Systems, formal methods at AWS; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), PDC-Evaluation item 6; KTH ID2203 Distributed Systems, Advanced Course, TLA+.
+- After ***Software Modeling***: a specification is a state model with allowed steps.
+- After ***Discrete Mathematics***: invariants and temporal properties use logic and sets.
 
-**Serverless Computing**, row 7. Must be outside Elasticity and Auto-Scaling (row 6). Source: MIT 6.5840 Distributed Systems, lecture 17; Cloud Computing (IIT Kharagpur), week 11; AWS Solutions Architect Associate exam guide (Amazon), task 2.1; AWS DevOps Engineer Professional exam guide (Amazon), task 3.2; Azure Solutions Architect study guide, AZ-305 (Microsoft), compute; Professional Cloud Architect exam guide (Google), section 2.3; Microservice patterns (Richardson), serverless.
-- After **Container Internals and Images**: functions run in containers or small virtual machines.
-- After **Elasticity and Auto-Scaling**: the platform scales them with demand.
+**Naming and Service Discovery**, row 6. It needs only the main tree, but must come before the topics that build on it. Source: Distributed Systems, 3rd edition (van Steen and Tanenbaum), sections 5.1, 5.3; Microservice patterns (Richardson), service registry, server-side discovery; Kubernetes Administrator curriculum, CKA (Cloud Native Computing Foundation), services and networking; Azure Administrator study guide, AZ-104 (Microsoft), networking.
+- After ***Computer Networks***: names resolve to changing addresses using dns and routing.
 
-**Messaging and Event-Driven Services**, row 7. Must be outside Service Communication and Contracts (row 4). Source: Building Microservices, 2nd edition (Newman), chapters 4 to 5; Distributed Systems, 3rd edition (van Steen and Tanenbaum), section 4.3; Designing Data-Intensive Applications (Kleppmann), chapter 11; AWS Solutions Architect Associate exam guide (Amazon), task 2.1; Azure Solutions Architect study guide, AZ-305 (Microsoft), application architecture; Cloud design patterns (Microsoft), competing consumers, publisher subscriber; Microservice patterns (Richardson), messaging.
-- After **Service Communication and Contracts**: it develops the choice of messages instead of direct calls.
+**Container Orchestration**, row 6. Must be outside Container Internals and Images (row 5). Source: Kubernetes Administrator curriculum, CKA (Cloud Native Computing Foundation), cluster architecture, workloads and scheduling; Kubernetes Application Developer curriculum, CKAD (Cloud Native Computing Foundation), deployment; AWS Solutions Architect Associate exam guide (Amazon), task 2.1; AWS DevOps Engineer Professional exam guide (Amazon), task 3.2; Professional Cloud Architect exam guide (Google), section 2.3; Carnegie Mellon 15-619 Cloud Computing, Kubernetes.
+- After **Container Internals and Images**: orchestrators schedule and restart containers built from images.
 
-**Cloud Backup and Recovery**, row 7. Must be outside High Availability Across Zones and Regions (row 5). Source: AWS Solutions Architect Associate exam guide (Amazon), task 2.2; AWS DevOps Engineer Professional exam guide (Amazon), task 3.3; Azure Solutions Architect study guide, AZ-305 (Microsoft), business continuity; Azure Administrator study guide, AZ-104 (Microsoft), monitoring and maintenance; Site Reliability Engineering (Google), chapter 26; Professional Cloud Architect exam guide (Google), section 1.2.
-- After **High Availability Across Zones and Regions**: pilot light and warm standby build on failover and spare capacity in another region.
+**Sagas and Workflows Across Services**, row 6. Must be outside Messaging and Event-Driven Services (row 5). Source: Building Microservices, 2nd edition (Newman), chapter 6; Microservice patterns (Richardson), saga; Cloud design patterns (Microsoft), saga, compensating transaction; AWS Solutions Architect Associate exam guide (Amazon), task 2.1.
+- After **Commit Protocols and Global Transactions**: sagas replace distributed transactions with local steps and compensation.
+- After **Messaging and Event-Driven Services**: choreography and message driven steps use events and brokers.
 
-**Observability and Distributed Tracing**, row 7. Must be outside Service Communication and Contracts (row 4). Source: Building Microservices, 2nd edition (Newman), chapter 10; OpenTelemetry documentation, observability primer; Professional Cloud DevOps Engineer exam guide (Google), section 4; AWS DevOps Engineer Professional exam guide (Amazon), tasks 4.1 to 4.3; AWS Solutions Architect Associate exam guide (Amazon), task 2.2; Azure Solutions Architect study guide, AZ-305 (Microsoft), identity, governance and monitoring; Azure Administrator study guide, AZ-104 (Microsoft), monitoring and maintenance; Microservice patterns (Richardson), distributed tracing.
-- After **Service Communication and Contracts**: a trace follows one request through service calls.
-- After ***Deployment and Operations***: the main topic introduces monitoring.
+**Event Sourcing and Separate Read Models**, row 6. Must be outside Messaging and Event-Driven Services (row 5). Source: Cloud design patterns (Microsoft), event sourcing, CQRS; Microservice patterns (Richardson), event sourcing, CQRS; Designing Data-Intensive Applications (Kleppmann), chapter 11.
+- After **Messaging and Event-Driven Services**: domain events and message delivery carry state changes between services.
 
-**Cloud Cost Management**, row 7. Must be outside Elasticity and Auto-Scaling (row 6). Source: AWS Solutions Architect Associate exam guide (Amazon), tasks 4.1 to 4.4; FinOps Framework (FinOps Foundation), allocation, rate optimization, forecasting, sustainability; Azure Administrator study guide, AZ-104 (Microsoft), identities and governance; Professional Cloud Architect exam guide (Google), section 1.1; National University of Singapore CS5224 Cloud Computing, cloud economics.
-- After **Elasticity and Auto-Scaling**: unused servers can be removed when demand falls.
-- After **Choosing Cloud Storage**: storage types have different prices.
+**Safe Deployment Strategies**, row 6. It needs only the main tree. Source: AWS DevOps Engineer Professional exam guide (Amazon), task 1.4; Professional Cloud DevOps Engineer exam guide (Google), section 2.2; The Site Reliability Workbook (Google), chapter 16; Kubernetes Application Developer curriculum, CKAD (Cloud Native Computing Foundation), deployment; Building Microservices, 2nd edition (Newman), chapter 8.
+- After ***Deployment and Operations***: release engineering, rollback and environments frame safe releases.
 
-**Designing and Sizing Large Systems**, row 7. Must be outside Overload and Cascading Failures (row 6). Source: The Site Reliability Workbook (Google), chapter 12; Designing Data-Intensive Applications (Kleppmann), chapter 1; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SF-Performance; Azure Solutions Architect study guide, AZ-305 (Microsoft), compute.
-- After **Overload and Cascading Failures**: the design must survive busy times.
-- After **High Availability Across Zones and Regions**: it is spread over several places.
-- After **Distributed Caching**: caches cut the needed database capacity.
+**Load Balancing and Content Delivery**, row 7. Must be outside Naming and Service Discovery (row 6). Source: Site Reliability Engineering (Google), chapters 19 to 20; The Site Reliability Workbook (Google), chapter 11; AWS Solutions Architect Associate exam guide (Amazon), tasks 2.1, 4.2; Azure Administrator study guide, AZ-104 (Microsoft), networking; Azure Solutions Architect study guide, AZ-305 (Microsoft), network solutions; Carnegie Mellon 15-619 Cloud Computing, load balancing; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), NC-Emerging item 1.
+- After ***Software Architecture***: load balancing and client server styles are architecture topics.
+- After **Naming and Service Discovery**: dns name lookup returns different addresses with time to live.
 
-**Byzantine Fault Tolerance**, row 8. Must be outside Consensus Algorithms (row 7). Source: MIT 6.5840 Distributed Systems, lecture 21; Cambridge Distributed Systems lecture notes (Kleppmann), section 2.2; Distributed Systems, 3rd edition (van Steen and Tanenbaum), section 8.2; Cloud Computing and Distributed Systems (IIT Patna), week 5; EPFL CS-451 Distributed algorithms, Byzantine fault tolerance; ETH Zurich Distributed Systems, Byzantine fault tolerance; Stanford CS244b Distributed Systems, Streamlet.
-- After **Consensus Algorithms**: it keeps the goal of agreement and allows worse failures than crashes.
+**Configuration and Secret Management**, row 7. It needs only the main tree. Source: Professional Cloud DevOps Engineer exam guide (Google), section 2.3; The Site Reliability Workbook (Google), chapters 14 to 15; Kubernetes Application Developer curriculum, CKAD (Cloud Native Computing Foundation), environment, configuration and security; Azure Solutions Architect study guide, AZ-305 (Microsoft), application architecture; Cloud design patterns (Microsoft), external configuration store; Microservice patterns (Richardson), externalized configuration.
+- After ***Deployment and Operations***: configuration changes in each environment are part of deployment.
 
-**Conflict-Free Replicated Data Types**, row 8. Must be outside Linearizability and Weaker Guarantees (row 7). Source: Cambridge Distributed Systems lecture notes (Kleppmann), section 8.1; Designing Data-Intensive Applications (Kleppmann), chapter 5.
-- After **Linearizability and Weaker Guarantees**: it accepts temporary differences between copies and guarantees that they meet again.
+**Automating Operations Work**, row 7. It needs only the main tree. Source: Site Reliability Engineering (Google), chapters 5, 7; The Site Reliability Workbook (Google), chapter 6; AWS DevOps Engineer Professional exam guide (Amazon), task 2.3.
+- After ***Deployment and Operations***: operations work includes manual repeated deployment and response tasks.
 
-**Commit Protocols and Global Transactions**, row 8. Must be outside Consensus Algorithms (row 7). Source: MIT 6.5840 Distributed Systems, lectures 11 to 12; Cambridge Distributed Systems lecture notes (Kleppmann), sections 7.1, 8.2; Distributed Systems, 3rd edition (van Steen and Tanenbaum), section 8.5; Washington CSE 452 Distributed Systems, atomic commit; Stanford CS244b Distributed Systems, Spanner; Illinois CS 425 Distributed Systems, lectures 19 to 20; EPFL CS-451 Distributed algorithms, atomic commit.
-- After **Consensus Algorithms**: a group that agrees can replace a coordinator that may crash.
-- After **Linearizability and Weaker Guarantees**: readers need a clear promise about order.
-- After ***Databases***: the main topic introduces transactions.
+**Cluster Scheduling**, row 7. Must be outside Container Orchestration (row 6). Source: Illinois CS 425 Distributed Systems, lecture 23; Kubernetes Administrator curriculum, CKA (Cloud Native Computing Foundation), workloads and scheduling; Cloud Computing (IIT Kharagpur), weeks 5, 9; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SF-Resource.
+- After **Container Orchestration**: the scheduler places pods onto worker nodes in a cluster.
 
-**Coordination Services**, row 8. Must be outside Consensus Algorithms (row 7). Source: MIT 6.5840 Distributed Systems, lecture 9; Cloud Computing and Distributed Systems (IIT Patna), week 3; Stanford CS244b Distributed Systems, ZooKeeper; Patterns of Distributed Systems (Joshi), consistent core, lease, state watch.
-- After **Consensus Algorithms**: it keeps its own data on several nodes by consensus.
-- After **Distributed Mutual Exclusion**: its locks solve the same problem in practice.
+**Container Networking and Ingress**, row 7. Must be outside Container Orchestration (row 6). Source: Kubernetes Administrator curriculum, CKA (Cloud Native Computing Foundation), services and networking; Kubernetes Application Developer curriculum, CKAD (Cloud Native Computing Foundation), services and networking; Professional Cloud Architect exam guide (Google), section 1.3.
+- After **Container Orchestration**: services and pods get stable addresses and endpoints.
+- After ***Computer Networks***: pods use ip addresses, ports, dns and routing rules.
 
-**Distributed Shared Memory**, row 8. Must be outside Linearizability and Weaker Guarantees (row 7). Source: Illinois CS 425 Distributed Systems, lecture 25; Distributed Systems (IIT Patna), week 4; KTH ID2203 Distributed Systems, Advanced Course, shared memory; EPFL CS-451 Distributed algorithms, shared memory; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), PDC-Communication item 5.
-- After **Linearizability and Weaker Guarantees**: the rules for what a read returns are consistency guarantees.
-- After ***Operating Systems***: distributed shared memory extends virtual memory and paging across machines.
+**Storage for Containers**, row 7. Must be outside Container Orchestration (row 6). Source: Kubernetes Administrator curriculum, CKA (Cloud Native Computing Foundation), storage; Kubernetes Application Developer curriculum, CKAD (Cloud Native Computing Foundation), design and build; AWS DevOps Engineer Professional exam guide (Amazon), task 1.4.
+- After **Container Orchestration**: pods, claims and stateful workload types define volume lifecycles.
 
-**Event Sourcing and Separate Read Models**, row 8. Must be outside Messaging and Event-Driven Services (row 7). Source: Cloud design patterns (Microsoft), event sourcing, CQRS; Microservice patterns (Richardson), event sourcing, CQRS; Designing Data-Intensive Applications (Kleppmann), chapter 11.
-- After **Messaging and Event-Driven Services**: the stored changes are the kind of events that services share.
+**Distributed Graph Algorithms and Self-Stabilization**, row 8. It needs only the main tree. Source: Distributed Systems (IIT Patna), weeks 4 to 5; KTH ID2203 Distributed Systems, Advanced Course, stabilization; EPFL CS-451 Distributed algorithms, self stabilization.
+- After ***Algorithms***: graph coloring, bfs trees and spanning trees are graph algorithms.
+- After ***Computer Networks***: nodes know only their neighbors in a network graph.
 
-**Service Level Objectives and Alerting**, row 8. Must be outside Observability and Distributed Tracing (row 7). Source: Site Reliability Engineering (Google), chapters 3 to 4, 6; The Site Reliability Workbook (Google), chapters 2, 5; Professional Cloud DevOps Engineer exam guide (Google), sections 3.1, 4.3; Cloud Computing and Distributed Systems (IIT Patna), week 5; Azure Administrator study guide, AZ-104 (Microsoft), monitoring and maintenance.
-- After **Observability and Distributed Tracing**: targets are checked with collected measurements.
-- After ***Statistics***: they are stated as percentages and percentiles.
+**Data Center Design**, row 8. It needs only the main tree. Source: Carnegie Mellon 15-619 Cloud Computing, data centers; National University of Singapore CS5224 Cloud Computing, data centers; Cloud Computing and Distributed Systems (IIT Patna), week 2; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), NC-Emerging item 2.
+- After ***Computer Networks***: racks and clusters connect through switches and layered networks.
+- After ***Computer Architecture***: servers group processors and memory into racks and clusters.
 
-**Reliability Testing and Chaos Engineering**, row 8. Must be outside Observability and Distributed Tracing (row 7). Source: Site Reliability Engineering (Google), chapter 17; Building Microservices, 2nd edition (Newman), chapter 12; AWS Well-Architected Framework (Amazon), reliability group 12.
-- After **Timeouts, Retries and Circuit Breakers**: it tests whether timeouts, retries and breakers work.
-- After **Observability and Distributed Tracing**: the result is read from metrics and traces.
+**Software-Defined and Virtualized Networks**, row 8. It needs only the main tree. Source: Cloud Computing and Distributed Systems (IIT Patna), week 2; Georgia Tech CS 6211 System Design for Cloud Computing, software-defined networks, network function virtualization; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), NC-Emerging item 2; Carnegie Mellon 15-619 Cloud Computing, software-defined networks.
+- After ***Computer Networks***: sdn controls switching, routing and packet forwarding.
 
-**Verifying Distributed Systems**, row 9. It needs only the main tree. Source: MIT 6.5840 Distributed Systems, lecture 15; Washington CSE 452 Distributed Systems, formal methods at AWS; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), PDC-Evaluation item 6; KTH ID2203 Distributed Systems, Advanced Course, TLA+.
-- After ***Discrete Mathematics***: invariants and temporal logic build on predicate logic, sets and proofs.
-
-**Sagas and Workflows Across Services**, row 9. Must be outside Messaging and Event-Driven Services (row 7). Source: Building Microservices, 2nd edition (Newman), chapter 6; Microservice patterns (Richardson), saga; Cloud design patterns (Microsoft), saga, compensating transaction; AWS Solutions Architect Associate exam guide (Amazon), task 2.1.
-- After **Messaging and Event-Driven Services**: messages can start each next step, and carry the news when a step fails.
-
-**On-Call Work and Postmortems**, row 9. Must be outside Service Level Objectives and Alerting (row 8). Source: Site Reliability Engineering (Google), chapters 11 to 15; The Site Reliability Workbook (Google), chapters 8 to 10; AWS Well-Architected Framework (Amazon), operations groups 10 to 11; AWS DevOps Engineer Professional exam guide (Amazon), task 5.3.
-- After **Service Level Objectives and Alerting**: alerts decide when a person is called.
+**Infrastructure as Code in Practice**, row 8. It needs only the main tree. Source: Terraform Associate exam objectives (HashiCorp), objectives 1 to 8; AWS DevOps Engineer Professional exam guide (Amazon), task 2.1; Azure Administrator study guide, AZ-104 (Microsoft), compute; Professional Cloud DevOps Engineer exam guide (Google), section 1.2.
+- After ***Deployment and Operations***: infrastructure as code is part of deployment and operations.
 
 
 ### Web and Mobile Development
 
 **How the Web Works**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: MDN Curriculum (Mozilla), web standards; MDN Web Docs (Mozilla), web standards; Modern Application Development I (IIT Madras), week 1; Stanford CS142 Web Applications, URLs; High Performance Browser Networking (Grigorik), chapter 9; Harvard CS50 Web Programming, lecture 3; Full Stack Open (University of Helsinki), part 0.
-- After ***Computer Networks***: web pages travel over the internet with an application protocol.
+- After ***Computer Networks***: web requests travel over tcp ip networks and application protocols.
+
+**The JavaScript Language**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: IT Specialist JavaScript exam objectives (Certiport), objectives 1 to 3; Eloquent JavaScript, 4th edition (Haverbeke), chapters 1 to 6; The Modern JavaScript Tutorial (Kantor), language; web.dev courses and articles (Google), JavaScript; MDN Curriculum (Mozilla), JavaScript fundamentals; Stanford CS142 Web Applications, programming in JavaScript; Modern Application Development II (IIT Madras), week 1.
+- After ***Functions and Control Flow***: javascript variables, functions, loops and scope build on basic control flow.
+
+**Swift and Kotlin**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: Stanford CS193p Developing Apps for iOS, lectures 3, 7, 9; App Development with Swift Certified User exam objectives (Certiport), objective 2; App Development with Swift Associate exam objectives (Certiport), objective 3; Android Basics with Compose (Google), units 1 to 3; iOS Developer certificate (Meta), course 3; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SPD-Mobile item 1.
+- After ***Functions and Control Flow***: swift and kotlin functions, loops, conditions and closures build on control flow.
 
 **HTML and Page Structure**, row 2. Must be outside How the Web Works (row 1). Source: IT Specialist HTML and CSS exam objectives (Certiport), objectives 1, 3; web.dev courses and articles (Google), HTML: semantic HTML; MDN Curriculum (Mozilla), semantic HTML; Stanford CS142 Web Applications, HTML; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SPD-Web item 1; Modern Application Development I (IIT Madras), week 2.
-- After **How the Web Works**: a page is the usual answer to a web request.
+- After **How the Web Works**: html pages are served through web addresses and http responses.
 
-**The JavaScript Language**, row 2. It needs only the main tree, but must come before the topics that build on it. Source: IT Specialist JavaScript exam objectives (Certiport), objectives 1 to 3; Eloquent JavaScript, 4th edition (Haverbeke), chapters 1 to 6; The Modern JavaScript Tutorial (Kantor), language; web.dev courses and articles (Google), JavaScript; MDN Curriculum (Mozilla), JavaScript fundamentals; Stanford CS142 Web Applications, programming in JavaScript; Modern Application Development II (IIT Madras), week 1.
-- After ***Functions and Control Flow***: it adds its own rules to the usual conditions and loops.
+**User Research and Wireframes**, row 2. It needs only the main tree. Source: Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), HCI-User item 2; HCI-Design item 1; Front-End Developer certificate (Meta), course 7; Washington CSE 340 Interaction Programming, studying people; MIT 6.1040 Software Design, problem framing.
+- After ***Usability***: interviews, personas and wireframes follow user-centered design and prototype methods.
 
-**HTTP Versions, Connections and Browser Caching**, row 2. Must be outside How the Web Works (row 1). Source: High Performance Browser Networking (Grigorik), chapters 2, 4, 9, 11 to 13; web.dev courses and articles (Google), performance: HTML; Web Almanac 2025 (HTTP Archive), chapter 15.
-- After **How the Web Works**: it looks inside the requests and responses of the web.
+**Asynchronous JavaScript**, row 2. Must be outside The JavaScript Language (row 1). Source: Eloquent JavaScript, 4th edition (Haverbeke), chapter 11; The Modern JavaScript Tutorial (Kantor), promises; Stanford CS193X Web Programming Fundamentals, lectures 18, 21; MDN Web Docs (Mozilla), asynchronous JavaScript; Modern Application Development II (IIT Madras), week 2; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SPD-Mobile item 8.
+- After **The JavaScript Language**: callbacks, arrow functions and closures are the basis of asynchronous javascript.
 
-**Swift and Kotlin**, row 2. It needs only the main tree, but must come before the topics that build on it. Source: Stanford CS193p Developing Apps for iOS, lectures 3, 7, 9; App Development with Swift Certified User exam objectives (Certiport), objective 2; App Development with Swift Associate exam objectives (Certiport), objective 3; Android Basics with Compose (Google), units 1 to 3; iOS Developer certificate (Meta), course 3; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SPD-Mobile item 1.
-- After ***Design Principles and Patterns***: both use classes, interfaces and shared behavior.
+**Storing Data in the Browser**, row 2. Must be outside How the Web Works (row 1). Source: The Modern JavaScript Tutorial (Kantor), storing data; IT Specialist HTML5 Application Development exam objectives (Certiport), objective 5.5; MDN Web Docs (Mozilla), client-side web APIs; Harvard CS50 Web Programming, lecture 5; Full Stack Open (University of Helsinki), part 5; web.dev courses and articles (Google), progressive web apps: offline data.
+- After **How the Web Works**: cookies are sent with requests and storage is kept per origin.
+- After **The JavaScript Language**: handling errors is a controlflow item, not part of the javascript language topic.
 
-**Mobile Platforms and Developer Tools**, row 2. It needs only the main tree, but must come before the topics that build on it. Source: Maryland CMSC 436 Programming Handheld Systems, platform overview; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SPD-Mobile items 1 to 2; SPD-Common item 1; App Development with Swift Certified User exam objectives (Certiport), objective 1; Android Basics with Compose (Google), unit 1.
-- After ***Operating Systems***: a phone system controls app processes, memory and files.
+**TypeScript**, row 2. Must be outside The JavaScript Language (row 1). Source: Full Stack Open (University of Helsinki), part 9; React documentation (Meta), using TypeScript.
+- After **The JavaScript Language**: typescript adds types on top of javascript values, objects and functions.
+
+**Packages, Modules and Build Tools**, row 2. Must be outside The JavaScript Language (row 1). Source: Eloquent JavaScript, 4th edition (Haverbeke), chapter 10; The Modern JavaScript Tutorial (Kantor), modules; Full Stack Open (University of Helsinki), part 7; MDN Web Docs (Mozilla), client-side tools; MDN Curriculum (Mozilla), other tooling; Front-End Developer certificate (Meta), course 2; web.dev courses and articles (Google), testing: static analysis.
+- After **The JavaScript Language**: modules, imports and build steps operate on javascript source files.
+
+**Web Server Programming**, row 2. Must be outside How the Web Works (row 1). Source: Stanford CS142 Web Applications, web servers, Express; Stanford CS193X Web Programming Fundamentals, lectures 19 to 20; Full Stack Open (University of Helsinki), part 3; Harvard CS50 Web Programming, lecture 3; Modern Application Development I (IIT Madras), week 7; Eloquent JavaScript, 4th edition (Haverbeke), chapter 20; MDN Web Docs (Mozilla), server-side.
+- After **How the Web Works**: a server listens for http requests and answers with headers, status codes and bodies.
+- After ***Functions and Control Flow***: server route code uses functions, conditions, loops and error handling.
+
+**Mobile Platforms and Developer Tools**, row 2. Must be outside Swift and Kotlin (row 1). Source: Maryland CMSC 436 Programming Handheld Systems, platform overview; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SPD-Mobile items 1 to 2; SPD-Common item 1; App Development with Swift Certified User exam objectives (Certiport), objective 1; Android Basics with Compose (Google), unit 1.
+- After **Swift and Kotlin**: building and running a phone app requires swift or kotlin code.
+
+**Declarative Mobile Interfaces**, row 2. Must be outside Swift and Kotlin (row 1). Source: Stanford CS193p Developing Apps for iOS, lectures 1 to 2, 5; App Development with Swift Associate exam objectives (Certiport), objective 4; App Development with Swift Certified User exam objectives (Certiport), objective 3; Android Basics with Compose (Google), units 1 to 3; iOS Developer certificate (Meta), course 5; App development tutorials (Apple), using stacks.
+- After **Swift and Kotlin**: declarative mobile screens are written with swiftui or compose language features.
 
 **CSS and the Cascade**, row 3. Must be outside HTML and Page Structure (row 2). Source: IT Specialist HTML and CSS exam objectives (Certiport), objectives 2, 5; web.dev courses and articles (Google), CSS: cascade, box model, text and typography; MDN Curriculum (Mozilla), CSS fundamentals, CSS text styling; Stanford CS142 Web Applications, CSS.
-- After **HTML and Page Structure**: style rules select elements of the page.
+- After **HTML and Page Structure**: css rules select and style html elements in the page tree.
 
-**The Document Tree and Browser Events**, row 3. Must be outside HTML and Page Structure (row 2). Source: IT Specialist JavaScript exam objectives (Certiport), objective 4; IT Specialist HTML5 Application Development exam objectives (Certiport), objective 5.3; Eloquent JavaScript, 4th edition (Haverbeke), chapters 14 to 15; The Modern JavaScript Tutorial (Kantor), document; Stanford CS142 Web Applications, DOM, events; Stanford CS193X Web Programming Fundamentals, lectures 8 to 11; Harvard CS50 Web Programming, lecture 5.
-- After **HTML and Page Structure**: the browser turns the page into a tree of objects.
-- After **The JavaScript Language**: the code that changes it is JavaScript.
+**Calling Web Services from the Browser**, row 3. Must be outside Asynchronous JavaScript (row 2). Source: The Modern JavaScript Tutorial (Kantor), network requests; High Performance Browser Networking (Grigorik), chapter 15; Stanford CS193X Web Programming Fundamentals, lectures 16 to 18; Full Stack Open (University of Helsinki), parts 2, 3; IT Specialist HTML5 Application Development exam objectives (Certiport), objective 5.2; MDN Web Docs (Mozilla), JavaScript.
+- After **How the Web Works**: fetch sends http requests and checks methods, headers and status codes.
+- After **Asynchronous JavaScript**: fetch returns promises and is used with async await and rejection handling.
 
-**Asynchronous JavaScript**, row 3. Must be outside The JavaScript Language (row 2). Source: Eloquent JavaScript, 4th edition (Haverbeke), chapter 11; The Modern JavaScript Tutorial (Kantor), promises; Stanford CS193X Web Programming Fundamentals, lectures 18, 21; MDN Web Docs (Mozilla), asynchronous JavaScript; Modern Application Development II (IIT Madras), week 2; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SPD-Mobile item 8.
-- After **The JavaScript Language**: it builds on functions passed to other functions.
+**Web Forms and Input Validation**, row 3. Must be outside HTML and Page Structure (row 2). Source: IT Specialist HTML5 Application Development exam objectives (Certiport), objective 3; IT Specialist HTML and CSS exam objectives (Certiport), objective 3.4; IT Specialist JavaScript exam objectives (Certiport), objective 5; web.dev courses and articles (Google), forms; MDN Web Docs (Mozilla), web forms; Eloquent JavaScript, 4th edition (Haverbeke), chapter 18; Stanford CS142 Web Applications, input and validation.
+- After **HTML and Page Structure**: form fields, labels and grouping are built from html elements and attributes.
+- After **The JavaScript Language**: conditions and text strings belong to controlflow and programming, not jslang.
 
-**TypeScript**, row 3. Must be outside The JavaScript Language (row 2). Source: Full Stack Open (University of Helsinki), part 9; React documentation (Meta), using TypeScript.
-- After **The JavaScript Language**: it is JavaScript with type descriptions added.
+**Images, Audio and Video on the Web**, row 3. Must be outside HTML and Page Structure (row 2). Source: IT Specialist HTML and CSS exam objectives (Certiport), objective 4; web.dev courses and articles (Google), images; HTML: images, audio and video; responsive design: responsive images; MDN Web Docs (Mozilla), HTML.
+- After **HTML and Page Structure**: images, audio and video are embedded through html elements and attributes.
 
-**Packages, Modules and Build Tools**, row 3. Must be outside The JavaScript Language (row 2). Source: Eloquent JavaScript, 4th edition (Haverbeke), chapter 10; The Modern JavaScript Tutorial (Kantor), modules; Full Stack Open (University of Helsinki), part 7; MDN Web Docs (Mozilla), client-side tools; MDN Curriculum (Mozilla), other tooling; Front-End Developer certificate (Meta), course 2; web.dev courses and articles (Google), testing: static analysis.
-- After **The JavaScript Language**: the tools join, check and shorten JavaScript files.
+**Server Pages, Templates and Controllers**, row 3. Must be outside HTML and Page Structure (row 2). Source: Stanford CS193X Web Programming Fundamentals, lecture 25; Harvard CS50 Web Programming, lecture 3; Modern Application Development I (IIT Madras), weeks 3, 5; MDN Web Docs (Mozilla), server-side.
+- After **HTML and Page Structure**: page templates are html with placeholders, loops and conditions.
+- After **Web Server Programming**: controllers run inside the web server route handling code.
 
-**Search Engine Optimization**, row 3. Must be outside HTML and Page Structure (row 2). Source: Google Search Central documentation; web.dev courses and articles (Google), HTML: metadata; Web Almanac 2025 (HTTP Archive), chapter 5; Front-End Developer certificate (Meta), course 4; IT Specialist HTML and CSS exam objectives (Certiport), objective 1.1.
-- After **HTML and Page Structure**: search engines read links, headings and page descriptions.
+**Web API Design**, row 3. Must be outside Web Server Programming (row 2). Source: Modern Application Development I (IIT Madras), week 6; Modern Application Development II (IIT Madras), weeks 8, 10; Full Stack Open (University of Helsinki), parts 3, 4; Stanford CS193X Web Programming Fundamentals, lecture 17; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SPD-Mobile item 3; SPD-Web item 9.
+- After **Web Server Programming**: api endpoints are routes on a server returning status codes and payloads.
 
-**Declarative Mobile Interfaces**, row 3. Must be outside Swift and Kotlin (row 2). Source: Stanford CS193p Developing Apps for iOS, lectures 1 to 2, 5; App Development with Swift Associate exam objectives (Certiport), objective 4; App Development with Swift Certified User exam objectives (Certiport), objective 3; Android Basics with Compose (Google), units 1 to 3; iOS Developer certificate (Meta), course 5; App development tutorials (Apple), using stacks.
-- After **Swift and Kotlin**: the screen is written in Swift or Kotlin.
-- After **Mobile Platforms and Developer Tools**: it is built and previewed with the platform's tools.
+**Real-Time Web Communication**, row 3. Must be outside Asynchronous JavaScript (row 2). Source: High Performance Browser Networking (Grigorik), chapters 15 to 18; The Modern JavaScript Tutorial (Kantor), network requests; Full Stack Open (University of Helsinki), part 8; Learn GraphQL (GraphQL Foundation), lesson 5; Flutter documentation (Google), networking.
+- After **Asynchronous JavaScript**: polling, long polling and websocket callbacks are asynchronous javascript work.
+- After **Web Server Programming**: live updates require server code that holds connections and broadcasts to rooms.
 
-**Page Layout with Flexbox and Grid**, row 4. Must be outside CSS and the Cascade (row 3). Source: IT Specialist HTML5 Application Development exam objectives (Certiport), objective 4; IT Specialist HTML and CSS exam objectives (Certiport), objective 5.1; web.dev courses and articles (Google), CSS: flexbox, grid; MDN Curriculum (Mozilla), CSS layout; Stanford CS193X Web Programming Fundamentals, lectures 4 to 6.
-- After **CSS and the Cascade**: a layout arranges the boxes that style rules create.
+**HTTP Versions, Connections and Browser Caching**, row 3. Must be outside How the Web Works (row 1). Source: High Performance Browser Networking (Grigorik), chapters 2, 4, 9, 11 to 13; web.dev courses and articles (Google), performance: HTML; Web Almanac 2025 (HTTP Archive), chapter 15.
+- After **How the Web Works**: caching, compression and persistent connections use http headers and statuses.
 
-**Web Forms and Input Validation**, row 4. Must be outside The Document Tree and Browser Events (row 3). Source: IT Specialist HTML5 Application Development exam objectives (Certiport), objective 3; IT Specialist HTML and CSS exam objectives (Certiport), objective 3.4; IT Specialist JavaScript exam objectives (Certiport), objective 5; web.dev courses and articles (Google), forms; MDN Web Docs (Mozilla), web forms; Eloquent JavaScript, 4th edition (Haverbeke), chapter 18; Stanford CS142 Web Applications, input and validation.
-- After **The Document Tree and Browser Events**: checks run on browser events.
-- After **CSS and the Cascade**: fields need clear styles for focus and errors.
+**Mobile Accessibility**, row 3. Must be outside Declarative Mobile Interfaces (row 2). Source: Washington CSE 340 Interaction Programming, Android accessibility; Android Basics with Compose (Google), unit 3; Core app quality guidelines (Google), accessibility; Human Interface Guidelines (Apple), accessibility; React Native documentation (Meta), accessibility; Flutter documentation (Google), accessibility.
+- After **Declarative Mobile Interfaces**: accessible mobile controls are built from composable views, modifiers and state.
 
-**Web Graphics and Animation**, row 4. Must be outside The Document Tree and Browser Events (row 3). Source: IT Specialist HTML5 Application Development exam objectives (Certiport), objective 2; Eloquent JavaScript, 4th edition (Haverbeke), chapter 17; The Modern JavaScript Tutorial (Kantor), animation; web.dev courses and articles (Google), CSS: animations; MDN Curriculum (Mozilla), transform and animate; Stanford CS193X Web Programming Fundamentals, lecture 12.
-- After **The Document Tree and Browser Events**: code draws and starts movement after events.
-- After **CSS and the Cascade**: transitions change style values over time.
+**Testing Mobile Apps**, row 3. Must be outside Mobile Platforms and Developer Tools (row 2). Source: Android Basics with Compose (Google), units 2, 4; Android developer guides (Google), testing; iOS Developer certificate (Meta), course 6; React Native documentation (Meta), testing; Flutter documentation (Google), testing; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SPD-Mobile items 7 to 8; Full Stack Open (University of Helsinki), part 10.
+- After ***Unit Testing***: mobile unit and component tests use assertions, doubles and coverage ideas.
+- After ***Software Testing***: mobiletest has no end-to-end tests item; that item belongs to webtest.
+- After **Mobile Platforms and Developer Tools**: device tests require emulators, real devices, build variants and device versions.
+- After **Declarative Mobile Interfaces**: screen tests find visible items by text or label and simulate user actions.
 
-**Component-Based Web Interfaces**, row 4. Must be outside The Document Tree and Browser Events (row 3). Source: Stanford CS142 Web Applications, React; React documentation (Meta), describing the UI; Front-End Developer certificate (Meta), course 5; Full Stack Open (University of Helsinki), part 1; Modern Application Development II (IIT Madras), week 4; Harvard CS50 Web Programming, lecture 6; MDN Curriculum (Mozilla), JavaScript frameworks.
-- After **The Document Tree and Browser Events**: a component replaces hand-written changes to the page tree.
+**Secure Mobile App Development**, row 3. Must be outside Mobile Platforms and Developer Tools (row 2). Source: Mobile Application Security Verification Standard (OWASP); Mobile Top 10 (OWASP), items 1 to 10; Washington CSE 340 Interaction Programming, secure and private apps; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SPD-Mobile item 2; Core app quality guidelines (Google), privacy and security; React Native documentation (Meta), security.
+- After ***Software Security***: secure mobile apps apply threat modeling, authentication, access control and cryptographic rules.
+- After **Mobile Platforms and Developer Tools**: app sandbox, app components and build variants define the mobile attack surface.
 
-**Lists and Navigation Between Screens**, row 4. Must be outside Declarative Mobile Interfaces (row 3). Source: Stanford CS193p Developing Apps for iOS, lectures 10 to 12; Android Basics with Compose (Google), units 3 to 4; App Development with Swift Certified User exam objectives (Certiport), objectives 3.3, 3.5; App development tutorials (Apple), navigation hierarchy; React Native documentation (Meta), using list views; Harvard CS50 Mobile App Development, navigation; Flutter documentation (Google), navigation.
-- After **Declarative Mobile Interfaces**: each destination is a screen made of views.
+**Releasing Apps Through Stores**, row 3. Must be outside Mobile Platforms and Developer Tools (row 2). Source: App Review Guidelines (Apple), sections 2, 4; Android developer guides (Google), publish; Harvard CS50 Mobile App Development, deploying and testing; Flutter documentation (Google), deployment; Core app quality guidelines (Google), stability.
+- After **Mobile Platforms and Developer Tools**: signing, version codes, app packages and build variants come from the mobile build tools.
 
-**App and Screen Life Cycle**, row 4. Must be outside Declarative Mobile Interfaces (row 3). Source: Maryland CMSC 436 Programming Handheld Systems, application lifecycle; Android Basics with Compose (Google), unit 4; Core app quality guidelines (Google), navigation; App development tutorials (Apple), state and life cycle.
-- After **Declarative Mobile Interfaces**: the system creates and removes the screens.
+**Persuasive and Manipulative Design**, row 4. It needs only the main tree. Source: Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), HCI-Accountability item 5; Washington CSE 340 Interaction Programming, behavior and persuasion; MIT 6.1040 Software Design, value-sensitive design.
+- After ***Codes of Ethics***: judging nudges and deceptive patterns requires ethical reasoning about right action.
 
-**Gestures, Animation and Custom Views**, row 4. Must be outside Declarative Mobile Interfaces (row 3). Source: Washington CSE 340 Interaction Programming, event handling, layout, transformations and animation; Stanford CS193p Developing Apps for iOS, lectures 7 to 8, 16; Human Interface Guidelines (Apple), gestures, motion; Flutter documentation (Google), gestures; Maryland CMSC 436 Programming Handheld Systems, graphics and animation.
-- After **Declarative Mobile Interfaces**: a new control joins the same tree of views.
+**The Document Tree and Browser Events**, row 4. Must be outside CSS and the Cascade (row 3). Source: IT Specialist JavaScript exam objectives (Certiport), objective 4; IT Specialist HTML5 Application Development exam objectives (Certiport), objective 5.3; Eloquent JavaScript, 4th edition (Haverbeke), chapters 14 to 15; The Modern JavaScript Tutorial (Kantor), document; Stanford CS142 Web Applications, DOM, events; Stanford CS193X Web Programming Fundamentals, lectures 8 to 11; Harvard CS50 Web Programming, lecture 5.
+- After **CSS and the Cascade**: finding elements uses css selectors and page presentation rules.
+- After **The JavaScript Language**: dom scripting uses javascript functions, objects and closures for listeners.
 
-**Calling Web Services from the Browser**, row 5. Must be outside The Document Tree and Browser Events (row 3). Source: The Modern JavaScript Tutorial (Kantor), network requests; High Performance Browser Networking (Grigorik), chapter 15; Stanford CS193X Web Programming Fundamentals, lectures 16 to 18; Full Stack Open (University of Helsinki), parts 2, 3; IT Specialist HTML5 Application Development exam objectives (Certiport), objective 5.2; MDN Web Docs (Mozilla), JavaScript.
-- After **The Document Tree and Browser Events**: the answer is shown by changing the page.
-- After **Asynchronous JavaScript**: it arrives later.
+**Database Access in Web Applications**, row 4. Must be outside Web Server Programming (row 2). Source: Harvard CS50 Web Programming, lecture 4; Full Stack Open (University of Helsinki), parts 3, 13; Modern Application Development I (IIT Madras), week 4; Stanford CS142 Web Applications, storage tier; Stanford CS193X Web Programming Fundamentals, lectures 23 to 24; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SPD-Web item 10.
+- After ***Databases***: orm models map to tables, relationships, keys and migrations.
+- After **Web Server Programming**: database access code runs inside server request handlers and settings.
 
-**Storing Data in the Browser**, row 5. Must be outside The Document Tree and Browser Events (row 3). Source: The Modern JavaScript Tutorial (Kantor), storing data; IT Specialist HTML5 Application Development exam objectives (Certiport), objective 5.5; MDN Web Docs (Mozilla), client-side web APIs; Harvard CS50 Web Programming, lecture 5; Full Stack Open (University of Helsinki), part 5; web.dev courses and articles (Google), progressive web apps: offline data.
-- After **The Document Tree and Browser Events**: page code reads and writes the stored values.
+**Search Engine Optimization**, row 4. Must be outside HTML and Page Structure (row 2). Source: Google Search Central documentation; web.dev courses and articles (Google), HTML: metadata; Web Almanac 2025 (HTTP Archive), chapter 5; Front-End Developer certificate (Meta), course 4; IT Specialist HTML and CSS exam objectives (Certiport), objective 1.1.
+- After **HTML and Page Structure**: crawlers read page titles, headings, links, metadata and semantic structure.
 
-**Web Components**, row 5. Must be outside The Document Tree and Browser Events (row 3). Source: The Modern JavaScript Tutorial (Kantor), web components; web.dev courses and articles (Google), HTML: template, slot and shadow; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SPD-Web item 2.
-- After **The Document Tree and Browser Events**: a new element is a class with a page tree inside.
-- After **CSS and the Cascade**: its styles are kept apart from the page.
+**Progressive Web Apps**, row 4. Must be outside HTTP Versions, Connections and Browser Caching (row 3). Source: web.dev courses and articles (Google), progressive web apps; MDN Web Docs (Mozilla), offline and background, installable; Web Almanac 2025 (HTTP Archive), chapter 11; The Modern JavaScript Tutorial (Kantor), storing data.
+- After **HTTP Versions, Connections and Browser Caching**: caching strategies decide between stored copies and network freshness.
+- After **Asynchronous JavaScript**: service workers and background sync run asynchronous event-driven javascript.
+- After **Storing Data in the Browser**: cached files, manifest data and queued actions persist on the device.
 
-**Web Server Programming**, row 5. Must be outside How the Web Works (row 1). Source: Stanford CS142 Web Applications, web servers, Express; Stanford CS193X Web Programming Fundamentals, lectures 19 to 20; Full Stack Open (University of Helsinki), part 3; Harvard CS50 Web Programming, lecture 3; Modern Application Development I (IIT Madras), week 7; Eloquent JavaScript, 4th edition (Haverbeke), chapter 20; MDN Web Docs (Mozilla), server-side.
-- After **How the Web Works**: it is the other side of a web request.
-- After ***Functions and Control Flow***: a handler is ordinary code with conditions.
+**Web Privacy and Consent**, row 4. Must be outside Storing Data in the Browser (row 2). Source: web.dev courses and articles (Google), privacy; Web Almanac 2025 (HTTP Archive), chapters 8, 16, 3; MDN Curriculum (Mozilla), security and privacy; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SPD-Web item 5.
+- After **Storing Data in the Browser**: tracking cookies, local storage and third-party scripts operate through browser storage.
 
-**How Browsers Draw a Page**, row 5. Must be outside The Document Tree and Browser Events (row 3). Source: web.dev courses and articles (Google), performance: critical path; High Performance Browser Networking (Grigorik), chapter 10; MDN Web Docs (Mozilla), web standards; The Modern JavaScript Tutorial (Kantor), resource loading.
-- After **The Document Tree and Browser Events**: scripts and events change the page tree.
-- After **CSS and the Cascade**: styles set the size and place of boxes.
+**AI Features in Applications**, row 4. Must be outside Calling Web Services from the Browser (row 3). Source: MIT 6.1040 Software Design, AI-powered features, architectures for using LLMs; web.dev courses and articles (Google), AI; Human Interface Guidelines (Apple), generative AI; Web Almanac 2025 (HTTP Archive), chapter 4; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), HCI-Accountability item 2.
+- After **Calling Web Services from the Browser**: the page calls model services through fetch and handles json and response errors.
+- After **Web Server Programming**: keeping api keys secret requires a server endpoint that calls the model.
 
-**Mobile App Architecture**, row 5. Must be outside App and Screen Life Cycle (row 4). Source: Stanford CS193p Developing Apps for iOS, lectures 3, 6; Android Basics with Compose (Google), units 4 to 5; Android developer guides (Google), architecture; Flutter documentation (Google), app architecture; App development tutorials (Apple), dissecting architecture; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SPD-Mobile item 4; Washington CSE 340 Interaction Programming, undo.
-- After **App and Screen Life Cycle**: state must survive when a screen is recreated.
-- After **Lists and Navigation Between Screens**: screens share and pass data.
-- After ***Software Design***: the main topic introduces layered design and data persistence.
+**Mobile App Architecture**, row 4. Must be outside Declarative Mobile Interfaces (row 2). Source: Stanford CS193p Developing Apps for iOS, lectures 3, 6; Android Basics with Compose (Google), units 4 to 5; Android developer guides (Google), architecture; Flutter documentation (Google), app architecture; App development tutorials (Apple), dissecting architecture; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SPD-Mobile item 4; Washington CSE 340 Interaction Programming, undo.
+- After **Declarative Mobile Interfaces**: mobile layers organize screens, state, events and redraws from declarative ui.
+- After ***Software Design***: layered, domain-driven design and data persistence guide mobile app structure.
 
-**Adaptive Layouts for Phones, Tablets and Foldables**, row 5. Must be outside Lists and Navigation Between Screens (row 4). Source: Android Basics with Compose (Google), unit 4; Stanford CS193p Developing Apps for iOS, lecture 11; Human Interface Guidelines (Apple), layout; Flutter documentation (Google), adaptive and responsive; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SPD-Mobile item 5; Android developer guides (Google), architecture.
-- After **Lists and Navigation Between Screens**: a large window can show a list and its details together.
-- After **App and Screen Life Cycle**: resizing or turning the device recreates the screen and needs saved state.
+**Gestures, Animation and Custom Views**, row 4. Must be outside Declarative Mobile Interfaces (row 2). Source: Washington CSE 340 Interaction Programming, event handling, layout, transformations and animation; Stanford CS193p Developing Apps for iOS, lectures 7 to 8, 16; Human Interface Guidelines (Apple), gestures, motion; Flutter documentation (Google), gestures; Maryland CMSC 436 Programming Handheld Systems, graphics and animation.
+- After **Declarative Mobile Interfaces**: custom views use composable layout, state, modifiers, drawing and redraw.
 
-**Widgets, Watches and Other Surfaces**, row 5. Must be outside App and Screen Life Cycle (row 4). Source: Human Interface Guidelines (Apple), widgets, Always On; Android developer guides (Google), wearables; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SPD-Mobile item 6.
-- After **App and Screen Life Cycle**: the system decides when it is updated.
+**Widgets, Watches and Other Surfaces**, row 4. Must be outside Declarative Mobile Interfaces (row 2). Source: Human Interface Guidelines (Apple), widgets, Always On; Android developer guides (Google), wearables; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SPD-Mobile item 6.
+- After **Declarative Mobile Interfaces**: widgets and watch screens are small declarative views with state and previews.
+- After **Mobile Platforms and Developer Tools**: widgets and watches are app components constrained by system versions and resources.
 
-**Cross-Platform App Development**, row 5. Must be outside Component-Based Web Interfaces (row 4). Source: Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SPD-Mobile item 4; React Native documentation (Meta); iOS Developer certificate (Meta), course 10; Flutter documentation (Google), platform integration; Harvard CS50 Mobile App Development, React Native; Full Stack Open (University of Helsinki), part 10; Washington CSE 340 Interaction Programming, Flutter.
-- After **Component-Based Web Interfaces**: web-style components are one common base.
-- After **Lists and Navigation Between Screens**: the result must still use each system's screens.
+**App Permissions and User Privacy**, row 4. Must be outside Mobile Platforms and Developer Tools (row 2). Source: Maryland CMSC 436 Programming Handheld Systems, permissions; Android developer guides (Google), permissions; App Review Guidelines (Apple), section 5.1; Human Interface Guidelines (Apple), privacy; Mobile Application Security Verification Standard (OWASP), privacy group; Mobile Top 10 (OWASP), item 6.
+- After **Mobile Platforms and Developer Tools**: app manifest permissions and the app sandbox define runtime permission needs.
 
-**Responsive Web Design**, row 6. Must be outside Page Layout with Flexbox and Grid (row 4). Source: IT Specialist HTML5 Application Development exam objectives (Certiport), objective 4.2; IT Specialist HTML and CSS exam objectives (Certiport), objective 5.4; web.dev courses and articles (Google), responsive design: media queries; MDN Web Docs (Mozilla), CSS layout; Stanford CS142 Web Applications, responsive web design; Front-End Developer certificate (Meta), course 4; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SPD-Mobile item 5.
-- After **Page Layout with Flexbox and Grid**: the layout changes with the space available.
+**Page Layout with Flexbox and Grid**, row 5. Must be outside CSS and the Cascade (row 3). Source: IT Specialist HTML5 Application Development exam objectives (Certiport), objective 4; IT Specialist HTML and CSS exam objectives (Certiport), objective 5.1; web.dev courses and articles (Google), CSS: flexbox, grid; MDN Curriculum (Mozilla), CSS layout; Stanford CS193X Web Programming Fundamentals, lectures 4 to 6.
+- After **CSS and the Cascade**: flexbox and grid layout arrange boxes whose sizes and styles follow css rules.
 
-**Web Accessibility Standards**, row 6. Must be outside Web Forms and Input Validation (row 4). Source: Web Content Accessibility Guidelines 2.2 (W3C); ARIA Authoring Practices Guide (W3C); web.dev courses and articles (Google), accessibility; IT Specialist HTML and CSS exam objectives (Certiport), objective 6.2; MDN Curriculum (Mozilla), accessibility; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SPD-Web item 4; HCI-Accessibility item 2; Web Almanac 2025 (HTTP Archive), chapter 6.
-- After **Web Forms and Input Validation**: fields and controls need names, focus and clear errors.
-- After ***Usability***: the main topic introduces accessibility.
+**Web Graphics and Animation**, row 5. Must be outside The Document Tree and Browser Events (row 4). Source: IT Specialist HTML5 Application Development exam objectives (Certiport), objective 2; Eloquent JavaScript, 4th edition (Haverbeke), chapter 17; The Modern JavaScript Tutorial (Kantor), animation; web.dev courses and articles (Google), CSS: animations; MDN Curriculum (Mozilla), transform and animate; Stanford CS193X Web Programming Fundamentals, lecture 12.
+- After **The Document Tree and Browser Events**: canvas drawing, svg events and animation frames use dom and javascript apis.
 
-**State Management in Web Apps**, row 6. Must be outside Calling Web Services from the Browser (row 5). Source: Full Stack Open (University of Helsinki), part 6; Modern Application Development II (IIT Madras), week 7; Stanford CS142 Web Applications, full stack state management; React documentation (Meta), managing state; Harvard CS50 Mobile App Development, Redux; IT Specialist HTML5 Application Development exam objectives (Certiport), objective 5.5.
-- After **Component-Based Web Interfaces**: several components may need the same data.
-- After **Calling Web Services from the Browser**: part of the data is a copy from the server.
+**Single-Page Applications and Routing**, row 5. Must be outside The Document Tree and Browser Events (row 4). Source: Stanford CS142 Web Applications, single-page applications; Harvard CS50 Web Programming, lecture 6; Full Stack Open (University of Helsinki), part 5; Stanford CS193X Web Programming Fundamentals, lecture 25.
+- After **The Document Tree and Browser Events**: single-page views change the dom and respond to clicks and history events.
+- After **Asynchronous JavaScript**: loading view code on demand is asynchronous work.
 
-**Server Pages, Templates and Controllers**, row 6. Must be outside Web Server Programming (row 5). Source: Stanford CS193X Web Programming Fundamentals, lecture 25; Harvard CS50 Web Programming, lecture 3; Modern Application Development I (IIT Madras), weeks 3, 5; MDN Web Docs (Mozilla), server-side.
-- After **Web Server Programming**: a request handler chooses the page.
-- After **HTML and Page Structure**: a template is HTML with gaps for data.
+**GraphQL**, row 5. Must be outside Database Access in Web Applications (row 4). Source: Learn GraphQL (GraphQL Foundation), lessons 1 to 7; Full Stack Open (University of Helsinki), parts 8, 10.
+- After **Web API Design**: graphql compares with resource-based interfaces and shares paging, versioning and input checks.
+- After **Database Access in Web Applications**: resolvers load linked records and face the repeated query problem.
 
-**Web Privacy and Consent**, row 6. Must be outside Storing Data in the Browser (row 5). Source: web.dev courses and articles (Google), privacy; Web Almanac 2025 (HTTP Archive), chapters 8, 16, 3; MDN Curriculum (Mozilla), security and privacy; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SPD-Web item 5.
-- After **Storing Data in the Browser**: cookies and stored values can identify a visitor.
-- After **Calling Web Services from the Browser**: embedded scripts send data to other sites.
-- After ***Codes of Ethics***: people have a right to fair treatment.
+**Cookies, Sessions and User Accounts**, row 5. Must be outside Database Access in Web Applications (row 4). Source: Stanford CS142 Web Applications, cookies and session; Harvard CS50 Web Programming, lecture 3; Full Stack Open (University of Helsinki), part 4; Modern Application Development II (IIT Madras), week 8; The Modern JavaScript Tutorial (Kantor), storing data; MDN Web Docs (Mozilla), server-side; OWASP Top 10, item 7; Web Almanac 2025 (HTTP Archive), chapter 16.
+- After **Storing Data in the Browser**: session identifiers live in cookies whose lifetime and flags must be set.
+- After **Database Access in Web Applications**: accounts, password hashes and permissions are stored and queried through the data layer.
 
-**Testing Web Applications**, row 6. Must be outside Calling Web Services from the Browser (row 5). Source: Full Stack Open (University of Helsinki), parts 4, 5; web.dev courses and articles (Google), testing; MDN Curriculum (Mozilla), testing; Harvard CS50 Web Programming, lecture 7; Front-End Developer certificate (Meta), course 6; Modern Application Development I (IIT Madras), week 10.
-- After **Component-Based Web Interfaces**: components are tested alone first.
-- After **Calling Web Services from the Browser**: server answers are replaced by fake ones.
-- After **Web Server Programming**: server routes are tested too.
-- After ***Software Testing***: the main topic introduces test levels.
+**How Browsers Draw a Page**, row 5. Must be outside CSS and the Cascade (row 3). Source: web.dev courses and articles (Google), performance: critical path; High Performance Browser Networking (Grigorik), chapter 10; MDN Web Docs (Mozilla), web standards; The Modern JavaScript Tutorial (Kantor), resource loading.
+- After **CSS and the Cascade**: the style tree, render tree and layout use parsed html and css rules.
 
-**Concurrency in Mobile Apps**, row 6. Must be outside Mobile App Architecture (row 5). Source: Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SPD-Mobile item 8; Android Basics with Compose (Google), unit 5; Stanford CS193p Developing Apps for iOS, lecture 15; App development tutorials (Apple), structured concurrency; Maryland CMSC 436 Programming Handheld Systems, threading; iOS Developer certificate (Meta), course 7.
-- After **Mobile App Architecture**: the owner of the data starts and cancels the work.
-- After ***Concurrency***: the main topic introduces threads and race conditions.
+**Internationalization and Localization**, row 5. Must be outside CSS and the Cascade (row 3). Source: Internationalization articles and tips (W3C); web.dev courses and articles (Google), responsive design: internationalization; forms: internationalization; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), HCI-User item 4; Human Interface Guidelines (Apple), right to left.
+- After **CSS and the Cascade**: right-to-left layout, logical properties and text growth use css styling.
+- After **The JavaScript Language**: text strings is a programming basics item, not a jslang item.
 
-**Data Storage on the Device**, row 6. Must be outside Mobile App Architecture (row 5). Source: Stanford CS193p Developing Apps for iOS, lectures 13 to 15; Android Basics with Compose (Google), unit 6; Washington CSE 340 Interaction Programming, storage; Maryland CMSC 436 Programming Handheld Systems, persistence; iOS Developer certificate (Meta), course 7; App development tutorials (Apple), persisting data; Flutter documentation (Google), persistence.
-- After **Mobile App Architecture**: the data part of the app hides how records are saved.
-- After ***Databases***: the main topic introduces tables and queries.
-
-**Visual Design for Interfaces**, row 7. It needs only the main tree, but must come before the topics that build on it. Source: MDN Curriculum (Mozilla), design for developers; Washington CSE 340 Interaction Programming, visual perception; MIT 6.1040 Software Design, visual design; Human Interface Guidelines (Apple), typography, color; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), HCI-Design item 7.
-- After ***Usability***: good looks must also support easy use.
+**Lists and Navigation Between Screens**, row 5. Must be outside Declarative Mobile Interfaces (row 2). Source: Stanford CS193p Developing Apps for iOS, lectures 10 to 12; Android Basics with Compose (Google), units 3 to 4; App Development with Swift Certified User exam objectives (Certiport), objectives 3.3, 3.5; App development tutorials (Apple), navigation hierarchy; React Native documentation (Meta), using list views; Harvard CS50 Mobile App Development, navigation; Flutter documentation (Google), navigation.
+- After **Declarative Mobile Interfaces**: lists, detail screens, tabs and dialogs are built with declarative mobile views and state.
 
-**Images, Audio and Video on the Web**, row 7. Must be outside Responsive Web Design (row 6). Source: IT Specialist HTML and CSS exam objectives (Certiport), objective 4; web.dev courses and articles (Google), images; HTML: images, audio and video; responsive design: responsive images; MDN Web Docs (Mozilla), HTML.
-- After **Responsive Web Design**: the best file depends on the screen and the layout.
+**Concurrency in Mobile Apps**, row 5. Must be outside Mobile Platforms and Developer Tools (row 2). Source: Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SPD-Mobile item 8; Android Basics with Compose (Google), unit 5; Stanford CS193p Developing Apps for iOS, lecture 15; App development tutorials (Apple), structured concurrency; Maryland CMSC 436 Programming Handheld Systems, threading; iOS Developer certificate (Meta), course 7.
+- After **Mobile Platforms and Developer Tools**: main thread rules, process limits and app platform lifecycle motivate mobile concurrency.
 
-**Single-Page Applications and Routing**, row 7. Must be outside State Management in Web Apps (row 6). Source: Stanford CS142 Web Applications, single-page applications; Harvard CS50 Web Programming, lecture 6; Full Stack Open (University of Helsinki), part 5; Stanford CS193X Web Programming Fundamentals, lecture 25.
-- After **State Management in Web Apps**: data must survive when the view changes.
+**Cross-Platform App Development**, row 5. Must be outside Mobile Platforms and Developer Tools (row 2). Source: Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SPD-Mobile item 4; React Native documentation (Meta); iOS Developer certificate (Meta), course 10; Flutter documentation (Google), platform integration; Harvard CS50 Mobile App Development, React Native; Full Stack Open (University of Helsinki), part 10; Washington CSE 340 Interaction Programming, Flutter.
+- After **Mobile Platforms and Developer Tools**: cross-platform apps still use platform components, features and manifests.
+- After **Declarative Mobile Interfaces**: shared screens and native components build on declarative mobile ui concepts.
 
-**Database Access in Web Applications**, row 7. Must be outside Web Server Programming (row 5). Source: Harvard CS50 Web Programming, lecture 4; Full Stack Open (University of Helsinki), parts 3, 13; Modern Application Development I (IIT Madras), week 4; Stanford CS142 Web Applications, storage tier; Stanford CS193X Web Programming Fundamentals, lectures 23 to 24; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SPD-Web item 10.
-- After **Web Server Programming**: request handlers read and save the data.
-- After ***Databases***: the main topic introduces tables, queries and other databases.
-
-**Real-Time Web Communication**, row 7. Must be outside Calling Web Services from the Browser (row 5). Source: High Performance Browser Networking (Grigorik), chapters 15 to 18; The Modern JavaScript Tutorial (Kantor), network requests; Full Stack Open (University of Helsinki), part 8; Learn GraphQL (GraphQL Foundation), lesson 5; Flutter documentation (Google), networking.
-- After **Calling Web Services from the Browser**: it starts from normal requests and their delays.
-- After **Web Server Programming**: the server keeps connections open.
-
-**Internationalization and Localization**, row 7. Must be outside Responsive Web Design (row 6). Source: Internationalization articles and tips (W3C); web.dev courses and articles (Google), responsive design: internationalization; forms: internationalization; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), HCI-User item 4; Human Interface Guidelines (Apple), right to left.
-- After **Web Forms and Input Validation**: names and dates are often typed into fields.
-- After **Responsive Web Design**: translated text needs flexible layouts.
-
-**Progressive Web Apps**, row 7. Must be outside Responsive Web Design (row 6). Source: web.dev courses and articles (Google), progressive web apps; MDN Web Docs (Mozilla), offline and background, installable; Web Almanac 2025 (HTTP Archive), chapter 11; The Modern JavaScript Tutorial (Kantor), storing data.
-- After **Storing Data in the Browser**: files and data are kept on the device.
-- After **Calling Web Services from the Browser**: a service worker answers page requests.
-- After **Responsive Web Design**: the installed app must fit any screen.
-
-**Connecting Mobile Apps to Services**, row 7. Must be outside Concurrency in Mobile Apps (row 6). Source: Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SPD-Mobile item 3; Android Basics with Compose (Google), unit 5; iOS Developer certificate (Meta), course 7; App development tutorials (Apple), network test client; Maryland CMSC 436 Programming Handheld Systems, network services; Full Stack Open (University of Helsinki), part 10; Flutter documentation (Google), networking.
-- After **Concurrency in Mobile Apps**: requests must not stop the screen.
-- After **How the Web Works**: they use the web's request and response messages.
-
-**Background Work on Phones**, row 7. Must be outside Concurrency in Mobile Apps (row 6). Source: Android Basics with Compose (Google), unit 7; Android developer guides (Google), background work; Apple developer documentation, background tasks; App Review Guidelines (Apple), section 2.5.4; Core app quality guidelines (Google), background services.
-- After **Concurrency in Mobile Apps**: the work may continue after the screen that started it is gone.
-
-**App Permissions and User Privacy**, row 7. Must be outside App and Screen Life Cycle (row 4). Source: Maryland CMSC 436 Programming Handheld Systems, permissions; Android developer guides (Google), permissions; App Review Guidelines (Apple), section 5.1; Human Interface Guidelines (Apple), privacy; Mobile Application Security Verification Standard (OWASP), privacy group; Mobile Top 10 (OWASP), item 6.
-- After **App and Screen Life Cycle**: the answer can change while the app is hidden.
-
-**Testing Mobile Apps**, row 7. Must be outside Concurrency in Mobile Apps (row 6). Source: Android Basics with Compose (Google), units 2, 4; Android developer guides (Google), testing; iOS Developer certificate (Meta), course 6; React Native documentation (Meta), testing; Flutter documentation (Google), testing; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SPD-Mobile items 7 to 8; Full Stack Open (University of Helsinki), part 10.
-- After **Concurrency in Mobile Apps**: tests must wait for work that finishes later.
-- After ***Software Testing***: the main topic introduces test levels.
-
-**Design Systems and Style Libraries**, row 8. Must be outside Visual Design for Interfaces (row 7). Source: web.dev courses and articles (Google), accessibility: patterns; Flutter documentation (Google), design systems; Full Stack Open (University of Helsinki), part 5; IT Specialist HTML and CSS exam objectives (Certiport), objective 5.4; Front-End Developer certificate (Meta), course 4; Human Interface Guidelines (Apple), components; MDN Curriculum (Mozilla), CSS tooling.
-- After **Component-Based Web Interfaces**: the shared parts are components.
-- After **Responsive Web Design**: they must fit different screens.
-- After **Visual Design for Interfaces**: colors and type follow visual rules.
-
-**Web API Design**, row 8. Must be outside Database Access in Web Applications (row 7). Source: Modern Application Development I (IIT Madras), week 6; Modern Application Development II (IIT Madras), weeks 8, 10; Full Stack Open (University of Helsinki), parts 3, 4; Stanford CS193X Web Programming Fundamentals, lecture 17; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SPD-Mobile item 3; SPD-Web item 9.
-- After **Database Access in Web Applications**: resources often come from stored records.
-- After ***Software Design***: the main topic introduces API design.
-
-**Cookies, Sessions and User Accounts**, row 8. Must be outside Database Access in Web Applications (row 7). Source: Stanford CS142 Web Applications, cookies and session; Harvard CS50 Web Programming, lecture 3; Full Stack Open (University of Helsinki), part 4; Modern Application Development II (IIT Madras), week 8; The Modern JavaScript Tutorial (Kantor), storing data; MDN Web Docs (Mozilla), server-side; OWASP Top 10, item 7; Web Almanac 2025 (HTTP Archive), chapter 16.
-- After **Database Access in Web Applications**: sessions and accounts are saved as records.
-- After ***Software Security***: the main topic introduces authentication.
-
-**Web Performance**, row 8. Must be outside Images, Audio and Video on the Web (row 7). Source: web.dev courses and articles (Google), performance; High Performance Browser Networking (Grigorik), chapter 10; MDN Web Docs (Mozilla), web performance; MDN Curriculum (Mozilla), performance; Web Almanac 2025 (HTTP Archive), chapters 7, 14; Modern Application Development II (IIT Madras), week 11.
-- After **How Browsers Draw a Page**: late drawing delays the page.
-- After **Images, Audio and Video on the Web**: images are often the largest files.
-- After **Packages, Modules and Build Tools**: scripts can be split.
-- After **HTTP Versions, Connections and Browser Caching**: caching avoids downloads.
-
-**Server Rendering and Static Sites**, row 8. Must be outside Single-Page Applications and Routing (row 7). Source: Stanford CS193X Web Programming Fundamentals, lecture 25; Full Stack Open (University of Helsinki), part 14; React documentation (Meta), creating a React app.
-- After **Single-Page Applications and Routing**: it runs browser components on the server.
-- After **Server Pages, Templates and Controllers**: it returns to sending complete pages.
-
-**Platform Design Guidelines**, row 8. Must be outside Visual Design for Interfaces (row 7). Source: Human Interface Guidelines (Apple), layout, patterns; Android Basics with Compose (Google), unit 3; Flutter documentation (Google), design and theming; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SPD-Mobile item 5; HCI-Design item 4.
-- After **Lists and Navigation Between Screens**: each system has its own way of moving between screens.
-- After **Visual Design for Interfaces**: it sets rules for type, color and spacing.
-
-**Offline-First Apps and Synchronization**, row 8. Must be outside Connecting Mobile Apps to Services (row 7). Source: Android developer guides (Google), offline-first apps; App development tutorials (Apple), caching network data; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), HCI-Design item 4; Android Basics with Compose (Google), unit 6.
-- After **Data Storage on the Device**: the local database is read first.
-- After **Connecting Mobile Apps to Services**: changes are exchanged when the network returns.
-
-**Mobile Notifications**, row 8. Must be outside Background Work on Phones (row 7). Source: Maryland CMSC 436 Programming Handheld Systems, events and notifications; Human Interface Guidelines (Apple), managing notifications; Apple developer documentation, user notifications; Core app quality guidelines (Google), notifications.
-- After **Background Work on Phones**: a notice often comes while the app is hidden.
-- After **Connecting Mobile Apps to Services**: a server sends push messages through the network.
-
-**Sensors, Location and Maps**, row 8. Must be outside App Permissions and User Privacy (row 7). Source: Washington CSE 340 Interaction Programming, sensing, location; Maryland CMSC 436 Programming Handheld Systems, sensors, location; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SPD-Mobile item 6; Android developer guides (Google), sensors; Human Interface Guidelines (Apple), maps.
-- After **App Permissions and User Privacy**: location and health data need the user's permission.
-
-**Camera, Audio and Video in Apps**, row 8. Must be outside App Permissions and User Privacy (row 7). Source: Android developer guides (Google), camera; Core app quality guidelines (Google), audio, video; Human Interface Guidelines (Apple), playing audio, playing video.
-- After **App Permissions and User Privacy**: the camera and microphone need the user's permission.
-
-**User Research and Wireframes**, row 9. It needs only the main tree, but must come before the topics that build on it. Source: Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), HCI-User item 2; HCI-Design item 1; Front-End Developer certificate (Meta), course 7; Washington CSE 340 Interaction Programming, studying people; MIT 6.1040 Software Design, problem framing.
-- After ***Usability***: the main topic introduces user-centered design and usability tests.
-
-**GraphQL**, row 9. Must be outside Web API Design (row 8). Source: Learn GraphQL (GraphQL Foundation), lessons 1 to 7; Full Stack Open (University of Helsinki), parts 8, 10.
-- After **Web API Design**: it is another way to offer an API.
-
-**Passkeys and Sign-In with Other Accounts**, row 9. Must be outside Cookies, Sessions and User Accounts (row 8). Source: Web Authentication, level 3 (W3C); web.dev courses and articles (Google), forms: identity; Human Interface Guidelines (Apple), Sign in with Apple; OWASP Top 10, item 7.
-- After **Cookies, Sessions and User Accounts**: both methods end in a normal session.
-- After **Calling Web Services from the Browser**: the browser exchanges messages with the server.
-
-**Hosting and Deploying Web Applications**, row 9. Must be outside Database Access in Web Applications (row 7). Source: Full Stack Open (University of Helsinki), parts 3, 11 to 12; Modern Application Development I (IIT Madras), week 12; MDN Web Docs (Mozilla), server-side; MIT 6.1040 Software Design, deploy app; Harvard CS50 Web Programming, lecture 7; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SPD-Web item 7.
-- After **Database Access in Web Applications**: the server and database must run somewhere.
-- After ***Deployment and Operations***: the main topic introduces releases and environments.
-
-**Web Application Architecture**, row 9. Must be outside Server Rendering and Static Sites (row 8). Source: Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SPD-Web items 9, 3; Stanford CS142 Web Applications, large scale applications; MIT 6.1040 Software Design, back end design; Modern Application Development I (IIT Madras), week 7; Harvard CS50 Web Programming, lecture 8.
-- After **Server Rendering and Static Sites**: it chooses where pages are built.
-- After **Web API Design**: the parts talk through APIs.
-- After ***Software Architecture***: the main topic introduces architecture styles.
-
-**AI Features in Applications**, row 9. Must be outside Web API Design (row 8). Source: MIT 6.1040 Software Design, AI-powered features, architectures for using LLMs; web.dev courses and articles (Google), AI; Human Interface Guidelines (Apple), generative AI; Web Almanac 2025 (HTTP Archive), chapter 4; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), HCI-Accountability item 2.
-- After **Web API Design**: the server hides the model's key behind its own API.
-- After **Calling Web Services from the Browser**: answers arrive late.
-- After ***Usability***: users need feedback and control.
-
-**Mobile Accessibility**, row 9. Must be outside Platform Design Guidelines (row 8). Source: Washington CSE 340 Interaction Programming, Android accessibility; Android Basics with Compose (Google), unit 3; Core app quality guidelines (Google), accessibility; Human Interface Guidelines (Apple), accessibility; React Native documentation (Meta), accessibility; Flutter documentation (Google), accessibility.
-- After **Platform Design Guidelines**: the platform's standard controls already include much of this support.
-
-**Augmented Reality on Phones**, row 9. Must be outside Sensors, Location and Maps (row 8). Source: Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SPD-Mobile item 6; HCI-Design item 8; Human Interface Guidelines (Apple), augmented reality.
-- After **Sensors, Location and Maps**: motion sensors help track the phone.
-- After **Camera, Audio and Video in Apps**: the camera shows the room.
-- After ***Vectors***: positions and turns are described with vectors.
-
-**Mobile Performance and Battery Use**, row 9. Must be outside Background Work on Phones (row 7). Source: Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SPD-Mobile item 5; Core app quality guidelines (Google), performance; High Performance Browser Networking (Grigorik), chapters 7 to 8; Maryland CMSC 436 Programming Handheld Systems, profiling; React Native documentation (Meta), performance; Apple developer documentation, improving performance; Harvard CS50 Mobile App Development, performance.
-- After **Background Work on Phones**: background jobs use power after the screen closes.
-- After **Connecting Mobile Apps to Services**: radio use is a large cost on phones.
-
-**Secure Mobile App Development**, row 9. Must be outside Connecting Mobile Apps to Services (row 7). Source: Mobile Application Security Verification Standard (OWASP); Mobile Top 10 (OWASP), items 1 to 10; Washington CSE 340 Interaction Programming, secure and private apps; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SPD-Mobile item 2; Core app quality guidelines (Google), privacy and security; React Native documentation (Meta), security.
-- After **Data Storage on the Device**: secrets may be left in local storage.
-- After **Connecting Mobile Apps to Services**: data can be read on the way.
-- After ***Software Security***: the main topic introduces threat modeling and secure design.
-
-**Releasing Apps Through Stores**, row 9. Must be outside Testing Mobile Apps (row 7). Source: App Review Guidelines (Apple), sections 2, 4; Android developer guides (Google), publish; Harvard CS50 Mobile App Development, deploying and testing; Flutter documentation (Google), deployment; Core app quality guidelines (Google), stability.
-- After **Testing Mobile Apps**: a crash can lead to rejection.
-- After **App Permissions and User Privacy**: stores ask which data is collected and why.
-- After ***Continuous Integration***: the main topic introduces automated builds.
-
-**Interaction Speed and User Experiments**, row 10. Must be outside User Research and Wireframes (row 9). Source: Washington CSE 340 Interaction Programming, motor control, evaluating interactions; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), HCI-Evaluation items 3, 5; HCI-User item 3.
-- After **User Research and Wireframes**: an experiment needs a question about real users.
-- After ***Hypothesis Testing***: the paired t test and its null hypothesis come from hypothesis testing.
-
-**Persuasive and Manipulative Design**, row 10. Must be outside User Research and Wireframes (row 9). Source: Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), HCI-Accountability item 5; Washington CSE 340 Interaction Programming, behavior and persuasion; MIT 6.1040 Software Design, value-sensitive design.
-- After **User Research and Wireframes**: the effect on real users must be studied.
-- After ***Codes of Ethics***: judging it needs ethical principles.
-
-**Payments and Subscriptions in Apps**, row 10. Must be outside Releasing Apps Through Stores (row 9). Source: App Review Guidelines (Apple), section 3.1; Human Interface Guidelines (Apple), in-app purchase; Android developer guides (Google), Play Billing.
-- After **Releasing Apps Through Stores**: products are set up in the store with the app.
-- After **Connecting Mobile Apps to Services**: the receipt is sent to a server.
+**Web Accessibility Standards**, row 6. Must be outside The Document Tree and Browser Events (row 4). Source: Web Content Accessibility Guidelines 2.2 (W3C); ARIA Authoring Practices Guide (W3C); web.dev courses and articles (Google), accessibility; IT Specialist HTML and CSS exam objectives (Certiport), objective 6.2; MDN Curriculum (Mozilla), accessibility; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SPD-Web item 4; HCI-Accessibility item 2; Web Almanac 2025 (HTTP Archive), chapter 6.
+- After **The Document Tree and Browser Events**: aria roles, focus management, live regions and keyboard handlers use dom scripting and events.
+
+**Component-Based Web Interfaces**, row 6. Must be outside The Document Tree and Browser Events (row 4). Source: Stanford CS142 Web Applications, React; React documentation (Meta), describing the UI; Front-End Developer certificate (Meta), course 5; Full Stack Open (University of Helsinki), part 1; Modern Application Development II (IIT Madras), week 4; Harvard CS50 Web Programming, lecture 6; MDN Curriculum (Mozilla), JavaScript frameworks.
+- After **The Document Tree and Browser Events**: components render dom nodes, attach event listeners and update on state changes.
+
+**Web Components**, row 6. Must be outside The Document Tree and Browser Events (row 4). Source: The Modern JavaScript Tutorial (Kantor), web components; web.dev courses and articles (Google), HTML: template, slot and shadow; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SPD-Web item 2.
+- After **The Document Tree and Browser Events**: custom elements, shadow dom and slots extend dom nodes and browser events.
+
+**Passkeys and Sign-In with Other Accounts**, row 6. Must be outside Cookies, Sessions and User Accounts (row 5). Source: Web Authentication, level 3 (W3C); web.dev courses and articles (Google), forms: identity; Human Interface Guidelines (Apple), Sign in with Apple; OWASP Top 10, item 7.
+- After ***Network Security***: public-key credentials, challenges and signed identity tokens use key pairs and signatures.
+- After **Cookies, Sessions and User Accounts**: passkeys and delegated sign-in replace or extend account login and sessions.
+
+**Hosting and Deploying Web Applications**, row 6. Must be outside Database Access in Web Applications (row 4). Source: Full Stack Open (University of Helsinki), parts 3, 11 to 12; Modern Application Development I (IIT Madras), week 12; MDN Web Docs (Mozilla), server-side; MIT 6.1040 Software Design, deploy app; Harvard CS50 Web Programming, lecture 7; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SPD-Web item 7.
+- After **Database Access in Web Applications**: deploying a database-backed site involves connection settings and schema migrations.
+- After ***Deployment and Operations***: hosting, monitoring, rollback and release automation are deployment operations.
+
+**Web Application Architecture**, row 6. Must be outside Single-Page Applications and Routing (row 5). Source: Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SPD-Web items 9, 3; Stanford CS142 Web Applications, large scale applications; MIT 6.1040 Software Design, back end design; Modern Application Development I (IIT Madras), week 7; Harvard CS50 Web Programming, lecture 8.
+- After ***Software Architecture***: tiers, monolith versus services and trade-offs are software architecture decisions.
+- After **Single-Page Applications and Routing**: micro-frontends and shared shells divide a single-page frontend into parts.
+- After **Database Access in Web Applications**: multi-tenant shared databases and data isolation rely on data access and queries.
+
+**App and Screen Life Cycle**, row 6. Must be outside Mobile Platforms and Developer Tools (row 2). Source: Maryland CMSC 436 Programming Handheld Systems, application lifecycle; Android Basics with Compose (Google), unit 4; Core app quality guidelines (Google), navigation; App development tutorials (Apple), state and life cycle.
+- After **Mobile Platforms and Developer Tools**: app components, process importance and system process death drive screen lifecycle.
+- After **Declarative Mobile Interfaces**: lifecycle state is saved, restored and observed through declarative ui state.
+
+**Connecting Mobile Apps to Services**, row 6. Must be outside Concurrency in Mobile Apps (row 5). Source: Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SPD-Mobile item 3; Android Basics with Compose (Google), unit 5; iOS Developer certificate (Meta), course 7; App development tutorials (Apple), network test client; Maryland CMSC 436 Programming Handheld Systems, network services; Full Stack Open (University of Helsinki), part 10; Flutter documentation (Google), networking.
+- After **Concurrency in Mobile Apps**: network calls must run off the main thread with async work, retries and cancellation.
+- After **How the Web Works**: mobile http clients need http basics, not browser fetch, cors and preflight rules.
+
+**Sensors, Location and Maps**, row 6. Must be outside Mobile Platforms and Developer Tools (row 2). Source: Washington CSE 340 Interaction Programming, sensing, location; Maryland CMSC 436 Programming Handheld Systems, sensors, location; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SPD-Mobile item 6; Android developer guides (Google), sensors; Human Interface Guidelines (Apple), maps.
+- After **Mobile Platforms and Developer Tools**: sensor apis, sampling limits and device platform versions shape sensor apps.
+
+**Responsive Web Design**, row 7. Must be outside Page Layout with Flexbox and Grid (row 5). Source: IT Specialist HTML5 Application Development exam objectives (Certiport), objective 4.2; IT Specialist HTML and CSS exam objectives (Certiport), objective 5.4; web.dev courses and articles (Google), responsive design: media queries; MDN Web Docs (Mozilla), CSS layout; Stanford CS142 Web Applications, responsive web design; Front-End Developer certificate (Meta), course 4; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SPD-Mobile item 5.
+- After **Page Layout with Flexbox and Grid**: fluid layout and breakpoints adapt flexbox and grid containers to window sizes.
+
+**State Management in Web Apps**, row 7. Must be outside Component-Based Web Interfaces (row 6). Source: Full Stack Open (University of Helsinki), part 6; Modern Application Development II (IIT Madras), week 7; Stanford CS142 Web Applications, full stack state management; React documentation (Meta), managing state; Harvard CS50 Mobile App Development, Redux; IT Specialist HTML5 Application Development exam objectives (Certiport), objective 5.5.
+- After **Component-Based Web Interfaces**: state ownership, props and events are managed inside component trees.
+
+**Web Performance**, row 7. Must be outside How Browsers Draw a Page (row 5). Source: web.dev courses and articles (Google), performance; High Performance Browser Networking (Grigorik), chapter 10; MDN Web Docs (Mozilla), web performance; MDN Curriculum (Mozilla), performance; Web Almanac 2025 (HTTP Archive), chapters 7, 14; Modern Application Development II (IIT Madras), week 11.
+- After **How Browsers Draw a Page**: paint, layout and render-blocking files determine when content appears.
+- After **HTTP Versions, Connections and Browser Caching**: network latency, caching and compressed transfer determine first-byte and file waits.
+- After **Asynchronous JavaScript**: long tasks, event loop blocking and worker offloading are asynchronous javascript concerns.
+
+**Server Rendering and Static Sites**, row 7. Must be outside Component-Based Web Interfaces (row 6). Source: Stanford CS193X Web Programming Fundamentals, lecture 25; Full Stack Open (University of Helsinki), part 14; React documentation (Meta), creating a React app.
+- After **Component-Based Web Interfaces**: hydration attaches events and state to components rendered as html.
+- After **How Browsers Draw a Page**: server html is parsed and painted by the browser during hydration.
+- After **Web Server Programming**: server rendering, static generation and streaming produce pages on a server.
+
+**Adaptive Layouts for Phones, Tablets and Foldables**, row 7. Must be outside App and Screen Life Cycle (row 6). Source: Android Basics with Compose (Google), unit 4; Stanford CS193p Developing Apps for iOS, lecture 11; Human Interface Guidelines (Apple), layout; Flutter documentation (Google), adaptive and responsive; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SPD-Mobile item 5; Android developer guides (Google), architecture.
+- After **Lists and Navigation Between Screens**: list and detail navigation patterns and navigation bars change place across sizes.
+- After **App and Screen Life Cycle**: configuration changes, window resizing and state restoration drive adaptive layouts.
+
+**Background Work on Phones**, row 7. Must be outside App and Screen Life Cycle (row 6). Source: Android Basics with Compose (Google), unit 7; Android developer guides (Google), background work; Apple developer documentation, background tasks; App Review Guidelines (Apple), section 2.5.4; Core app quality guidelines (Google), background services.
+- After **App and Screen Life Cycle**: foreground, background, stopped and destroyed states define when background work runs.
+
+**Camera, Audio and Video in Apps**, row 7. Must be outside App and Screen Life Cycle (row 6). Source: Android developer guides (Google), camera; Core app quality guidelines (Google), audio, video; Human Interface Guidelines (Apple), playing audio, playing video.
+- After **App and Screen Life Cycle**: camera and audio resources open with the screen and release when hidden.
+- After **App Permissions and User Privacy**: camera and microphone access requires runtime permissions and refusal handling.
+
+**Payments and Subscriptions in Apps**, row 7. Must be outside Connecting Mobile Apps to Services (row 6). Source: App Review Guidelines (Apple), section 3.1; Human Interface Guidelines (Apple), in-app purchase; Android developer guides (Google), Play Billing.
+- After **Connecting Mobile Apps to Services**: purchase and restore flows exchange requests and states with app servers and stores.
+
+**Visual Design for Interfaces**, row 8. It needs only the main tree, but must come before the topics that build on it. Source: MDN Curriculum (Mozilla), design for developers; Washington CSE 340 Interaction Programming, visual perception; MIT 6.1040 Software Design, visual design; Human Interface Guidelines (Apple), typography, color; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), HCI-Design item 7.
+- After ***Usability***: visual design choices serve usable, consistent and error-resistant interfaces.
+
+**Interaction Speed and User Experiments**, row 8. It needs only the main tree. Source: Washington CSE 340 Interaction Programming, motor control, evaluating interactions; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), HCI-Evaluation items 3, 5; HCI-User item 3.
+- After ***Hypothesis Testing***: paired t tests, null hypotheses and significance levels come from hypothesis testing.
+- After ***Usability***: user experiments measure the success and ease of use of interfaces.
+
+**Testing Web Applications**, row 8. Must be outside Component-Based Web Interfaces (row 6). Source: Full Stack Open (University of Helsinki), parts 4, 5; web.dev courses and articles (Google), testing; MDN Curriculum (Mozilla), testing; Harvard CS50 Web Programming, lecture 7; Front-End Developer certificate (Meta), course 6; Modern Application Development I (IIT Madras), week 10.
+- After ***Unit Testing***: web unit and component tests use assertions, boundary values and test doubles.
+- After ***Software Testing***: route and end-to-end tests apply integration and system testing levels.
+- After **Component-Based Web Interfaces**: component tests render components and find elements as users do.
+- After **Web Server Programming**: route tests send requests to server handlers and check status and data.
+
+**Data Storage on the Device**, row 8. Must be outside App and Screen Life Cycle (row 6). Source: Stanford CS193p Developing Apps for iOS, lectures 13 to 15; Android Basics with Compose (Google), unit 6; Washington CSE 340 Interaction Programming, storage; Maryland CMSC 436 Programming Handheld Systems, persistence; iOS Developer certificate (Meta), course 7; App development tutorials (Apple), persisting data; Flutter documentation (Google), persistence.
+- After ***Databases***: local mobile databases use tables, keys, queries, relationships and migrations.
+- After **App and Screen Life Cycle**: storage choices follow saved state, persistent storage and process death decisions.
+
+**Mobile Notifications**, row 8. Must be outside Connecting Mobile Apps to Services (row 6). Source: Maryland CMSC 436 Programming Handheld Systems, events and notifications; Human Interface Guidelines (Apple), managing notifications; Apple developer documentation, user notifications; Core app quality guidelines (Google), notifications.
+- After **Connecting Mobile Apps to Services**: device token registration and notification updates use mobile network requests.
+- After **Web Server Programming**: push notifications originate from a server that sends messages to devices.
+
+**Augmented Reality on Phones**, row 8. Must be outside Camera, Audio and Video in Apps (row 7). Source: Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SPD-Mobile item 6; HCI-Design item 8; Human Interface Guidelines (Apple), augmented reality.
+- After **Camera, Audio and Video in Apps**: augmented reality uses camera preview, captured frames and frame analysis.
+- After **Sensors, Location and Maps**: world tracking fuses camera images with motion sensor readings.
+
+**Mobile Performance and Battery Use**, row 8. Must be outside Concurrency in Mobile Apps (row 5). Source: Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SPD-Mobile item 5; Core app quality guidelines (Google), performance; High Performance Browser Networking (Grigorik), chapters 7 to 8; Maryland CMSC 436 Programming Handheld Systems, profiling; React Native documentation (Meta), performance; Apple developer documentation, improving performance; Harvard CS50 Mobile App Development, performance.
+- After **Concurrency in Mobile Apps**: main-thread work, dispatchers and coroutine cancellation determine frame and startup responsiveness.
+- After **Lists and Navigation Between Screens**: scrolling performance depends on lazy lists and stable item keys.
+
+**Design Systems and Style Libraries**, row 9. Must be outside Visual Design for Interfaces (row 8). Source: web.dev courses and articles (Google), accessibility: patterns; Flutter documentation (Google), design systems; Full Stack Open (University of Helsinki), part 5; IT Specialist HTML and CSS exam objectives (Certiport), objective 5.4; Front-End Developer certificate (Meta), course 4; Human Interface Guidelines (Apple), components; MDN Curriculum (Mozilla), CSS tooling.
+- After **Visual Design for Interfaces**: style guides and limited type styles apply visual design principles consistently.
+- After **Component-Based Web Interfaces**: component libraries package reusable interface parts with code and states.
+
+**Platform Design Guidelines**, row 9. Must be outside Visual Design for Interfaces (row 8). Source: Human Interface Guidelines (Apple), layout, patterns; Android Basics with Compose (Google), unit 3; Flutter documentation (Google), design and theming; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), SPD-Mobile item 5; HCI-Design item 4.
+- After **Visual Design for Interfaces**: visual hierarchy, alignment and meaningful color guide platform interface design.
+- After **Declarative Mobile Interfaces**: standard controls, themes and text styles are implemented through declarative views.
+
+**Offline-First Apps and Synchronization**, row 9. Must be outside Data Storage on the Device (row 8). Source: Android developer guides (Google), offline-first apps; App development tutorials (Apple), caching network data; Computer Science Curricula 2023 (ACM, IEEE Computer Society and AAAI), HCI-Design item 4; Android Basics with Compose (Google), unit 6.
+- After **Data Storage on the Device**: local data as the source of truth requires persistent device storage.
+- After **Connecting Mobile Apps to Services**: synchronization sends and receives changes over mobile network requests.
 
 
 ## Electrical and Computer specializations
@@ -2215,172 +2169,175 @@ A topic with no link inside its small tree can be on any row, so its row has no 
 
 ### Computer Engineering
 
-**Number and Character Formats**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: items 1A, 1B.
-- After ***Boolean Logic***: numbers are stored in binary.
-- After ***Programming Basics***: programs choose the data type.
+**Encoding and Error Correction**, row 1. It needs only the main tree. Source: items 1C, 1D.
+- After ***Boolean Logic***: binary codes, parity checks and Hamming distance use Boolean and number-system basics.
 
 **CMOS and Logic Families**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: items 6B, 6D.
-- After ***Diodes and Transistors***: CMOS gates are made from MOSFET switches.
-- After ***Digital Systems***: the gates carry out digital logic.
+- After ***Digital Systems***: combinational and sequential logic explain gates, fan-out and timing paths.
+- After ***Diodes and Transistors***: transistor switches and biasing are the core of CMOS gates.
 
-**Real-Time Operating Systems**, row 1. It needs only the main tree. Source: item 3B.
-- After ***Concurrency***: it schedules tasks and protects shared data.
-- After ***Embedded Systems***: most run on small controllers with deadlines.
+**Memory Devices**, row 1. It needs only the main tree. Source: item 5A.
+- After ***Digital Systems***: digital memory, timing diagrams and sequential logic frame memory-cell behavior.
 
-**Virtual Machines and Containers**, row 1. It needs only the main tree. Source: item 3C.
-- After ***Operating Systems***: it shares one computer between several systems.
+**Memory and Storage Systems**, row 1. It needs only the main tree. Source: item 2D.
+- After ***Operating Systems***: virtual memory, address translation, paging and file systems drive storage design.
 
-**Safety-Critical Systems**, row 1. It needs only the main tree. Source: item 4A.
-- After ***Software Design***: fault tolerance must be designed into the software.
-- After ***Failure Analysis***: you must know what can fail and how serious it is.
-- After ***Software Testing***: tests must prove that each safety requirement is met.
+**Embedded Interfaces**, row 1. It needs only the main tree. Source: items 2B, 6D.
+- After ***Embedded Systems***: microcontroller pins, timing, interrupts and registers drive serial interfaces.
+- After ***DC Circuits***: pull-up resistors and level shifting use voltage, resistance and Ohm's law.
 
-**Network Design and Testing**, row 1. It needs only the main tree. Source: item 7A.
-- After ***Computer Networks***: you must know addresses, switching and routing before you plan a network.
+**Debugging and Trace Tools**, row 1. It needs only the main tree. Source: item 4D.
+- After ***Functions and Control Flow***: breakpoints, stepping and stack traces follow functions, calls and control flow.
+- After ***Computer Architecture***: registers, memory and assembly explain debugger views of machine state.
 
-**Encoding and Error Correction**, row 2. Must be outside Number and Character Formats (row 1). Source: items 1C, 1D.
-- After **Number and Character Formats**: codes add extra bits to stored numbers and text.
+**Processor Design**, row 2. It needs only the main tree. Source: item 2A.
+- After ***Computer Architecture***: datapath, control, pipelining and registers come from computer architecture.
 
-**Data Compression**, row 2. Must be outside Number and Character Formats (row 1). Source: item 1E.
-- After **Number and Character Formats**: you must know how the original data is stored.
-- After ***Algorithms***: methods such as Huffman coding are greedy algorithms.
-- After ***Probability***: common symbols get shorter codes.
-
-**Memory Devices**, row 2. Must be outside CMOS and Logic Families (row 1). Source: item 5A.
-- After **CMOS and Logic Families**: memory cells are made from CMOS transistors.
+**Virtual Machines and Containers**, row 2. It needs only the main tree. Source: item 3C.
+- After ***Operating Systems***: processes, virtual memory, paging and protection underpin hypervisors and containers.
 
 **Digital Timing and Clocks**, row 2. Must be outside CMOS and Logic Families (row 1). Source: items 5E, 6E.
-- After **CMOS and Logic Families**: gate delay decides how fast the clock can run.
+- After **CMOS and Logic Families**: gate delay, loading and logic levels set the timing paths being analysed.
 
-**High-Speed Digital Signals**, row 2. Must be outside CMOS and Logic Families (row 1). Source: items 6B, 6D.
-- After **CMOS and Logic Families**: the driver and receiver circuits set the voltage levels.
-- After ***Transmission Lines***: fast signals reflect on circuit traces.
+**Design for Testability**, row 2. It needs only the main tree. Source: item 5F.
+- After ***Digital Systems***: fault models, scan chains and test patterns act on digital logic and registers.
 
-**Computer Performance**, row 3. It needs only the main tree, but must come before the topics that build on it. Source: item 2E.
-- After ***Computer Architecture***: speed depends on the instructions, pipeline and cache.
+**Hardware Verification**, row 2. It needs only the main tree. Source: item 8C.
+- After ***Programmable Logic***: hardware description and testbench code are written in an HDL flow.
+- After ***Unit Testing***: test cases, assertions and coverage organize self-checking verification.
 
-**Memory and Storage Systems**, row 3. Must be outside Memory Devices (row 2). Source: item 2D.
-- After **Memory Devices**: cache, main memory and disks use different memory devices.
-- After ***Operating Systems***: virtual memory is managed by the operating system.
+**Number and Character Formats**, row 3. It needs only the main tree. Source: items 1A, 1B.
+- After ***Boolean Logic***: number systems and Boolean ideas explain bit patterns, binary codes and overflow.
 
-**Embedded Interfaces**, row 3. It needs only the main tree. Source: items 2B, 6D.
-- After ***Embedded Systems***: they connect a microcontroller to sensors and other chips.
+**Computer Performance**, row 3. It needs only the main tree. Source: item 2E.
+- After ***Computer Architecture***: instructions, cycles, cache and buses are the basis for performance measurement.
 
-**Debugging and Trace Tools**, row 3. It needs only the main tree. Source: item 4D.
-- After ***Computer Architecture***: they show the instructions, registers and memory of a running program.
+**Firmware and Exception Handling**, row 3. It needs only the main tree. Source: items 3D, 3E.
+- After ***Embedded Systems***: boot, interrupts and memory-mapped devices are embedded hardware topics.
+
+**Safety-Critical Systems**, row 3. It needs only the main tree. Source: item 4A.
+- After ***Public Safety***: hazard analysis and safe states start from public safety and risk concepts.
+- After ***Functions and Control Flow***: defensive code, language restrictions and test links require control-flow literacy.
 
 **Chip Design**, row 3. Must be outside Digital Timing and Clocks (row 2). Source: items 5C, 5G.
-- After ***Programmable Logic***: both start from a hardware description language.
-- After **Digital Timing and Clocks**: a chip must meet its timing before it is made.
+- After ***Programmable Logic***: hardware description languages and FPGA trade-offs frame custom chip choices.
+- After **Digital Timing and Clocks**: static timing checks and corners depend on setup/hold, slack and path analysis.
 
-**Processor Design**, row 4. Must be outside Computer Performance (row 3). Source: item 2A.
-- After **Computer Performance**: designs are judged by cycles per instruction and speed-up.
+**Data Compression**, row 4. It needs only the main tree. Source: item 1E.
+- After ***Probability***: entropy and average code length rely on probabilities and expected values.
+- After ***Data Structures***: prefix codes and Huffman coding build and walk binary trees.
+- After ***Fourier Analysis***: transform coding and image formats depend on frequency transforms.
 
-**Parallel, Cloud, and Distributed Systems**, row 4. Must be outside Computer Performance (row 3). Source: item 2C.
-- After **Computer Performance**: speed-up shows what more processors can gain.
-- After ***Concurrency***: tasks running together need locks and messages.
-- After ***Computer Networks***: separate machines work through a network.
+**Parallel, Cloud, and Distributed Systems**, row 4. It needs only the main tree. Source: item 2C.
+- After ***Concurrency***: threads, locks, message passing and load sharing are core parallel work.
+- After ***Computer Networks***: distributed systems and cloud services communicate over packet networks.
 
-**Firmware and Exception Handling**, row 4. It needs only the main tree. Source: items 3D, 3E.
-- After ***Embedded Systems***: it starts and controls the hardware of a device.
-- After ***Operating Systems***: it prepares the computer and loads the operating system.
+**Real-Time Operating Systems**, row 4. It needs only the main tree. Source: item 3B.
+- After ***Concurrency***: task priorities, mutual exclusion and message queues come from concurrency.
 
-**Design for Testability**, row 4. Must be outside Chip Design (row 3). Source: item 5F.
-- After **Chip Design**: test circuits are added while the chip is designed.
+**High-Speed Digital Signals**, row 4. It needs only the main tree. Source: items 6B, 6D.
+- After ***Transmission Lines***: termination, reflections and characteristic impedance explain clean high-speed board links.
 
-**Hardware Verification**, row 4. It needs only the main tree. Source: item 8C.
-- After ***Programmable Logic***: you test a design written in a hardware description language.
-- After ***Unit Testing***: it uses test cases, assertions and coverage.
+**Network Design and Testing**, row 4. It needs only the main tree. Source: item 7A.
+- After ***Computer Networks***: layered models, IP addressing, routing and wireless networks are design building blocks.
 
-**Also on this exam, but covered elsewhere:** *Software Architecture*; *Systems Engineering*; *Deployment and Operations*; *Software Security*; *Code Quality and Review*; *Version Control*; *Machine Learning*; *Artificial Intelligence*; Relays, Ladder Logic, and PLCs (Power); Electromagnetic Compatibility (Electronics, Controls, and Communications); *Amplifiers*; *Electronics*; *Digital Signal Processing*; *Network Security*; *Project Management*; *Development Processes*; *Quality Engineering*.
+**Also on this exam, but covered elsewhere:** *Reliability*; *Software Design*; *Software Architecture*; *Software Modeling*; *Requirements*; *Systems Engineering*; *Deployment and Operations*; *Software Security*; *Software Testing*; *Code Quality and Review*; *Algorithms*; *Version Control*; *Machine Learning*; *Artificial Intelligence*; Relays, Ladder Logic, and PLCs (Power); Electromagnetic Compatibility (Electronics, Controls, and Communications); *Sensors and Instrumentation*; *Amplifiers*; *Electronics*; *Digital Signal Processing*; *Network Security*; *Project Management*; *Development Processes*; *Quality Engineering*.
 
 
 ### Power
 
-**Electrical Demand and Energy Management**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: item 2D.
-- After ***Three-Phase Power***: the bill depends on real power, reactive power and power factor.
+**Wiring in Hazardous Areas**, row 1. It needs only the main tree. Source: item 3B.
+- After ***Public Safety***: classified locations follow safety codes, regulations and hazard controls.
+- After ***DC Circuits***: intrinsic safety limits circuit energy, voltage and current below ignition levels.
 
-**Lighting Design**, row 1. It needs only the main tree. Source: item 2C.
-- After ***DC Circuits***: lamps are compared by light per watt, and the lamps are a load on the circuit.
+**Electrical Grounding (Earthing)**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: items 1C, 2E.
+- After ***Public Safety***: step, touch voltage and equipment grounding protect people from shock.
+- After ***DC Circuits***: grounding needs basic voltage, current and resistance, not three-phase supply, delta-wye or power-factor correction.
+
+**Insulation and Equipment Testing**, row 1. It needs only the main tree. Source: items 1B, 7E.
+- After ***Public Safety***: making equipment safe, lockout and protective equipment come from safety practice.
+- After ***AC Circuits and Phasors***: insulation tests need ac rms values, impedance and power-factor measurements.
 
 **Relays, Ladder Logic, and PLCs**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: item 5B.
-- After ***Boolean Logic***: ladder diagrams show AND, OR and NOT with contacts.
+- After ***Digital Systems***: relay contacts, seal-in paths and interlocks are combinational and sequential logic.
+- After ***Functions and Control Flow***: controller programs and structured languages need conditions, loops and program structure.
 
-**Three-Phase Transformer Connections**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: item 8F.
-- After ***Transformers***: each connection joins several transformer windings.
+**Variable Frequency Drives**, row 1. It needs only the main tree. Source: item 5A.
+- After ***Motors and Generators***: frequency controls induction-motor speed, slip and torque-speed behavior.
+- After ***Power Electronics***: rectifier, DC link and inverter sections of a drive are power electronics.
 
-**Voltage Regulation and Support**, row 1. It needs only the main tree. Source: items 7B, 8B.
-- After ***Power Systems***: the voltage falls along the lines of a power system.
+**Solar and Wind Generation**, row 1. It needs only the main tree. Source: items 5A, 7D.
+- After ***Power Electronics***: solar cells, maximum power tracking and grid inverters are power-electronic systems.
+- After ***Motors and Generators***: wind generators use synchronous, induction and variable-speed generator concepts.
+- After ***Work and Energy***: wind power and yearly output rest on kinetic energy and power scaling.
 
-**Power Quality**, row 1. It needs only the main tree. Source: item 8D.
-- After ***Power Electronics***: converters create harmonics.
-- After ***Power Systems***: the grid's impedance decides how much the voltage is disturbed.
+**Wiring and Conductor Sizing**, row 2. It needs only the main tree, but must come before the topics that build on it. Source: item 3A.
+- After ***DC Circuits***: wire resistance, current and voltage drop rest on Ohm's law and circuit power.
+- After ***Public Safety***: code limits, working space and safe installations come from public safety practice.
 
-**Wiring and Conductor Sizing**, row 2. Must be outside Electrical Demand and Energy Management (row 1). Source: item 3A.
-- After **Electrical Demand and Energy Management**: the expected load sets the wire size.
-- After ***Public Safety***: wiring follows safety codes.
+**Lightning and Surge Protection**, row 2. Must be outside Electrical Grounding (Earthing) (row 1). Source: items 2A, 2B.
+- After ***Transmission Lines***: traveling waves, reflections and characteristic impedance explain surge behavior on lines.
+- After **Electrical Grounding (Earthing)**: lightning rods, down conductors and arresters need a low-resistance earth path.
 
-**Electrical Grounding (Earthing)**, row 2. It needs only the main tree, but must come before the topics that build on it. Source: items 1C, 2E.
-- After ***Three-Phase Power***: the ground usually connects to the neutral point of a three-phase supply.
-- After ***Public Safety***: grounding exists to protect people.
+**Instrument Transformers and Metering**, row 2. It needs only the main tree, but must come before the topics that build on it. Source: item 1A.
+- After ***Transformers***: instrument transformers scale voltage and current using turns ratio and polarity.
 
 **Motor Starting**, row 2. Must be outside Relays, Ladder Logic, and PLCs (row 1). Source: item 6B.
-- After ***Motors and Generators***: starting current and torque come from how a motor works.
-- After **Relays, Ladder Logic, and PLCs**: starter circuits are drawn as ladder diagrams.
+- After ***Motors and Generators***: starting current, torque and slip are induction-motor characteristics.
+- After **Relays, Ladder Logic, and PLCs**: motor contactors, seal-in circuits and overload interlocks follow relay ladder logic.
 
-**Variable Frequency Drives**, row 2. It needs only the main tree. Source: item 5A.
-- After ***Power Electronics***: a drive is a rectifier and an inverter.
-- After ***Motors and Generators***: changing the frequency changes the motor speed.
+**Power Flow**, row 2. It needs only the main tree. Source: item 8G.
+- After ***Power Systems***: per-unit models, line models and load-flow concepts precede numerical power-flow studies.
+- After ***Linear Algebra***: matrix methods in admittance and Newton-Raphson steps require linear algebra, not just helpful background.
 
-**Power Flow**, row 2. It needs only the main tree, but must come before the topics that build on it. Source: item 8G.
-- After ***Power Systems***: it finds voltages and power across the whole system.
-- After ***Numerical Methods***: the equations are solved by repeated steps.
-
-**Power System Fault Analysis**, row 2. Must be outside Three-Phase Transformer Connections (row 1). Source: items 4B, 4C, 8E.
-- After ***Power Systems***: it uses the per-unit system and symmetrical components.
-- After **Three-Phase Transformer Connections**: the connection decides whether ground current can flow.
-
-**Wiring in Hazardous Areas**, row 3. Must be outside Wiring and Conductor Sizing (row 2). Source: item 3B.
-- After **Wiring and Conductor Sizing**: it adds stricter rules to normal wiring methods.
+**Power System Fault Analysis**, row 2. It needs only the main tree, but must come before the topics that build on it. Source: items 4B, 4C, 8E.
+- After ***Power Systems***: per-unit models, symmetrical components and system impedance frame fault calculations.
+- After ***Motors and Generators***: generator reactances and motor contributions require synchronous and induction machine behavior.
 
 **Wiring for Special Places and Systems**, row 3. Must be outside Wiring and Conductor Sizing (row 2). Source: item 3C.
-- After **Wiring and Conductor Sizing**: it changes the normal wiring rules for places such as hospitals and pools.
-- After **Electrical Grounding (Earthing)**: these places need extra grounding.
+- After **Wiring and Conductor Sizing**: special occupancies apply branch-circuit, feeder and equipment rules to unusual spaces.
+- After **Electrical Grounding (Earthing)**: ground-fault protection and equipment grounding underpin wet and patient-care safety.
 
-**Lightning and Surge Protection**, row 3. Must be outside Electrical Grounding (Earthing) (row 2). Source: items 2A, 2B.
-- After **Electrical Grounding (Earthing)**: a surge must have a safe path to ground.
+**Three-Phase Transformer Connections**, row 3. It needs only the main tree. Source: item 8F.
+- After ***Transformers***: turns ratio, mutual induction and three-phase transformer models underpin winding connections.
 
-**Instrument Transformers and Metering**, row 3. It needs only the main tree, but must come before the topics that build on it. Source: item 1A.
-- After ***Transformers***: current and voltage transformers are transformers made for measuring.
+**Voltage Regulation and Support**, row 3. It needs only the main tree. Source: items 7B, 8B.
+- After ***Power Systems***: voltage drop, line models, reactive power and per-unit analysis frame regulation.
 
-**Power System Stability**, row 3. Must be outside Power Flow (row 2). Source: item 8H.
-- After **Power Flow**: it starts from the normal power flow.
-- After **Power System Fault Analysis**: a fault is the usual disturbance to survive.
+**Power System Stability**, row 3. It needs only the main tree. Source: item 8H.
+- After ***Power Systems***: power angle, network models and per-unit analysis are needed for stability studies.
+- After ***Motors and Generators***: synchronous machine rotors, torque and speed set the swing dynamics.
 
 **Overcurrent Protection**, row 3. Must be outside Wiring and Conductor Sizing (row 2). Source: items 9A, 9C.
-- After **Wiring and Conductor Sizing**: a fuse or breaker must protect the wire.
-- After **Power System Fault Analysis**: it must safely stop the largest fault current.
+- After **Wiring and Conductor Sizing**: breaker and fuse ratings must protect wire ampacity and insulation from overheating.
+- After **Power System Fault Analysis**: interrupting ratings and breaker selection need available short-circuit fault current.
 
-**Insulation and Equipment Testing**, row 4. It needs only the main tree. Source: items 1B, 7E.
-- After ***Transformers***: transformer tests check the windings, ratio and insulation.
-- After ***Motors and Generators***: motor tests check the windings and insulation.
+**Protective Relaying**, row 3. Must be outside Power System Fault Analysis (row 2). Source: item 9B.
+- After **Power System Fault Analysis**: fault types, currents and single-line diagrams set relay zones and settings.
+- After **Instrument Transformers and Metering**: current and voltage transformers scale and isolate signals for protective relays.
 
-**Solar and Wind Generation**, row 4. It needs only the main tree. Source: items 5A, 7D.
-- After ***Power Electronics***: solar panels and many wind turbines connect through inverters.
-- After ***Motors and Generators***: a wind turbine turns a generator.
+**Electrical Demand and Energy Management**, row 4. It needs only the main tree. Source: item 2D.
+- After ***DC Circuits***: electrical demand and connected load use power, current and voltage basics.
+- After ***Engineering Economics***: payback and energy-saving comparisons use engineering economics methods.
+
+**Lighting Design**, row 4. It needs only the main tree. Source: item 2C.
+- After ***Work and Energy***: lamp efficacy and yearly energy use compare power to useful light.
 
 **Electrical Energy Storage**, row 4. It needs only the main tree. Source: item 7C.
-- After ***Power Electronics***: a converter charges and discharges the battery.
+- After ***General Chemistry***: batteries, flow cells and hydrogen storage depend on redox and electrolysis.
+- After ***Work and Energy***: power and energy ratings, pumped hydro and compressed air store mechanical energy.
+- After ***Power Electronics***: charging, discharging and grid interface need power-conversion converters.
 
-**Protective Relaying**, row 4. Must be outside Overcurrent Protection (row 3). Source: item 9B.
-- After **Overcurrent Protection**: overcurrent is the simplest type of relay protection.
-- After **Instrument Transformers and Metering**: relays read current and voltage through instrument transformers.
+**Power Quality**, row 4. It needs only the main tree. Source: item 8D.
+- After ***Fourier Analysis***: harmonics, distortion and total harmonic distortion use Fourier series ideas.
+- After ***Three-Phase Power***: voltage unbalance, neutral currents and sags act on three-phase systems.
 
 **Protection Coordination**, row 4. Must be outside Overcurrent Protection (row 3). Source: item 9D.
-- After **Overcurrent Protection**: you compare the time curves of fuses, breakers and relays.
+- After **Overcurrent Protection**: fuse, breaker and recloser behavior is needed for selective overcurrent coordination.
+- After **Protective Relaying**: relay picking, time settings and protection zones establish selective coordination.
 
 **Electric Shock and Arc Flash**, row 4. Must be outside Overcurrent Protection (row 3). Source: item 3D.
-- After **Overcurrent Protection**: the burn energy depends on fault current and how fast the breaker opens.
+- After **Overcurrent Protection**: available fault current, breaker clearing and fuse operation define arc energy.
 
 **Also on this exam, but covered elsewhere:** .
 
@@ -2388,73 +2345,69 @@ A topic with no link inside its small tree can be on any row, so its row has no 
 ### Electronics, Controls, and Communications
 
 **Battery Characteristics and Uses**, row 1. It needs only the main tree. Source: item 1E.
-- After ***DC Circuits***: battery life, current and voltage follow DC circuit laws.
+- After ***DC Circuits***: terminal voltage, internal resistance, capacity and cell packs use basic circuit laws.
+- After ***General Chemistry***: battery cells, charging and redox reactions depend on electrochemistry.
 
 **Component Limits and Circuit Protection**, row 1. It needs only the main tree. Source: items 3A, 8F.
-- After ***Electronics***: you must know the parts and their heat before you protect them.
+- After ***Diodes and Transistors***: maximum ratings, power dissipation and relay spikes concern transistor switches and data sheets.
+- After ***Circuit Analysis***: coil spikes, RC transients and power dissipation are circuit-analysis topics.
 
-**Waveguides and Microwave Circuits**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: item 6D.
-- After ***Transmission Lines***: they extend reflection and matching to higher frequencies.
+**Waveguides and Microwave Circuits**, row 1. It needs only the main tree. Source: item 6D.
+- After ***Transmission Lines***: transmission-line impedance, reflection and matching explain waveguides and Smith charts.
 
 **Antennas and Link Budgets**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: item 6E.
-- After ***Transmission Lines***: the antenna must match the line that feeds it.
+- After ***Electromagnetic Waves***: radiation, polarization, wave power and plane waves set antenna fundamentals.
 
-**Digital Modulation**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: item 10B.
-- After ***Communications***: it builds on carriers, bandwidth and digital data.
+**Analog Modulation and Receivers**, row 1. It needs only the main tree. Source: item 10A.
+- After ***Communications***: modulation, sidebands, bandwidth and demodulation build on communication systems.
 
-**Noise in Communication Systems**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: item 11A.
-- After ***Communications***: noise limits how well a message is received.
-- After ***Electronics***: the first amplifier adds most of the noise.
-- After ***Digital Signal Processing***: rounding samples adds quantization noise.
+**Multiple Access**, row 1. It needs only the main tree. Source: item 12C.
+- After ***Communications***: multiplexing, bandwidth, digital communication and wireless channels frame multiple-access schemes.
 
 **Analog Filter Design**, row 2. It needs only the main tree, but must come before the topics that build on it. Source: items 4D, 8B.
-- After ***Electronics***: active filters are built with op amps.
-- After ***Signals and Systems***: a filter is chosen by its frequency response.
+- After ***Signals and Systems***: filter specifications, order and frequency response come from linear system analysis.
+- After ***Amplifiers***: active filter stages use op-amp feedback, gain and integrator blocks.
 
 **Electromagnetic Field Exposure**, row 2. Must be outside Antennas and Link Budgets (row 1). Source: item 3B.
-- After **Antennas and Link Budgets**: the field strength depends on antenna power, gain and distance.
-- After ***Public Safety***: exposure limits are safety rules.
+- After **Antennas and Link Budgets**: power density, near and far fields, gain and distance set exposure predictions.
 
-**Optical Fibers**, row 2. Must be outside Waveguides and Microwave Circuits (row 1). Source: item 6F.
-- After **Waveguides and Microwave Circuits**: light travels in modes, as waves do in a waveguide.
-- After ***Semiconductors***: lasers and light detectors are semiconductor devices.
+**Channel Coding**, row 2. It needs only the main tree. Source: item 11C.
+- After ***Communications***: error-correcting codes, digital communication and channel noise provide the coding context.
 
-**Wired Communication**, row 2. Must be outside Digital Modulation (row 1). Source: item 12A.
-- After **Digital Modulation**: data is sent over copper as digital symbols.
-- After ***Transmission Lines***: cable loss and reflections limit the speed.
+**Wired Communication**, row 2. It needs only the main tree. Source: item 12A.
+- After ***Communications***: line coding, clock recovery and intersymbol interference are digital communication topics.
+- After ***Transmission Lines***: cable loss, reflections and characteristic impedance govern wired transmission.
 
 **Wireless Communication**, row 2. Must be outside Antennas and Link Budgets (row 1). Source: item 12B.
-- After **Antennas and Link Budgets**: antenna gain and distance set the received power.
-- After **Digital Modulation**: phones and Wi-Fi use digital modulation.
-- After **Noise in Communication Systems**: the signal must be stronger than the noise.
+- After ***Communications***: wireless channels, bandwidth, noise and signal detection are communication foundations.
+- After **Antennas and Link Budgets**: link budget, gain, polarization and effective aperture determine wireless link range.
 
-**Multiple Access**, row 2. Must be outside Digital Modulation (row 1). Source: item 12C.
-- After **Digital Modulation**: users share a channel by time, frequency or code.
-- After ***Computer Networks***: Ethernet and Wi-Fi show how devices take turns.
+**Communication Traffic Capacity**, row 2. It needs only the main tree. Source: item 12D.
+- After ***Queues and Waiting Lines***: blocking, waiting systems and offered load use queueing theory and Erlang formulas.
 
 **Digital Filter Design**, row 3. Must be outside Analog Filter Design (row 2). Source: items 4D, 4E.
-- After ***Digital Signal Processing***: digital filters work on sampled signals.
-- After **Analog Filter Design**: many digital filters copy an analog design.
+- After ***Digital Signal Processing***: sampling, z-transforms and DFT provide the digital filter framework.
+- After **Analog Filter Design**: analog prototypes and filter order guide IIR design and rounding checks.
 
 **Digital Control Systems**, row 3. It needs only the main tree. Source: item 9F.
-- After ***Control Systems***: it is a control loop run by a computer.
-- After ***Digital Signal Processing***: sampling changes how the loop behaves.
+- After ***Control Systems***: closed-loop response, stability and discrete state-space control build on control systems.
+- After ***Digital Signal Processing***: sampling, hold circuits and z-transforms convert continuous loops into digital controllers.
+
+**Optical Fibers**, row 3. It needs only the main tree. Source: item 6F.
+- After ***Electromagnetic Waves***: guided light, refractive index and total internal reflection follow electromagnetic wave behavior.
 
 **Electromagnetic Compatibility**, row 3. It needs only the main tree. Source: items 6C, 11B.
-- After ***Transmission Lines***: cables and traces can act as unwanted antennas.
-- After ***Electronics***: electronic circuits create and pick up interference, and filters reduce it.
+- After ***Electromagnetic Waves***: shielding, apertures, radiation and coupling depend on electromagnetic waves and fields.
+- After ***Circuit Analysis***: filtering, decoupling and grounding for low noise use circuit and impedance concepts.
 
-**Analog Modulation and Receivers**, row 3. It needs only the main tree. Source: item 10A.
-- After ***Communications***: it goes deeper into AM and FM from basic communications.
+**Digital Modulation**, row 3. It needs only the main tree. Source: item 10B.
+- After ***Communications***: digital communication, bandwidth, channel noise and signal detection frame modulation choices.
 
-**Channel Coding**, row 3. It needs only the main tree. Source: item 11C.
-- After ***Communications***: codes repair the bit errors that channel noise causes.
+**Noise in Communication Systems**, row 3. It needs only the main tree. Source: item 11A.
+- After ***Communications***: channel noise, signal detection, bandwidth and digital communication set noise limits.
+- After ***Statistics***: random noise, variance and bit error estimates rely on statistics.
 
-**Communication Traffic Capacity**, row 3. Must be outside Multiple Access (row 2). Source: item 12D.
-- After **Multiple Access**: you must know how the channels are shared.
-- After ***Queues and Waiting Lines***: calls arrive and wait like a queue.
-
-**Also on this exam, but covered elsewhere:** *Sensors and Instrumentation*; Electrical Grounding (Earthing) (Power); Electric Shock and Arc Flash (Power); *Reliability*; *Measurement Uncertainty*; *Digital Systems*; *Boolean Logic*; *State Machines*; CMOS and Logic Families (Computer Engineering); *Programmable Logic*; *Embedded Systems*; Relays, Ladder Logic, and PLCs (Power); *Material Properties*; *Power Electronics*.
+**Also on this exam, but covered elsewhere:** *Sensors and Instrumentation*; *Public Safety*; Electrical Grounding (Earthing) (Power); Electric Shock and Arc Flash (Power); *Reliability*; *Measurement Uncertainty*; *Electronics*; *Digital Systems*; *Boolean Logic*; *State Machines*; CMOS and Logic Families (Computer Engineering); *Programmable Logic*; *Embedded Systems*; Relays, Ladder Logic, and PLCs (Power); *Material Properties*; *Power Electronics*; *Computer Networks*.
 
 
 ## Mechanical specializations
@@ -2467,135 +2420,129 @@ A topic with no link inside its small tree can be on any row, so its row has no 
 ### HVAC and Refrigeration
 
 **Heating and Cooling Loads**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: item 1A.
-- After ***Refrigeration and HVAC***: heat flows through walls, glass and people; the unit must also remove moisture.
+- After ***Refrigeration and HVAC***: humid air properties and cooling processes underpin latent loads and ventilation drying.
+- After ***Heat Transfer***: wall, roof and window heat flows use combined heat transfer and thermal resistance.
+
+**Hydronic, Steam, and Fuel Piping**, row 1. It needs only the main tree. Source: item 2C.
+- After ***Pumps***: pump head and operating point set pipe loop flow against the worst pressure path.
+- After ***Thermodynamics***: steam properties and phase change explain traps, condensate and water hammer.
+- After ***Heat Transfer***: pipe heat loss and insulation need combined conduction and convection heat transfer.
 
 **Refrigeration Systems**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: item 2E.
-- After ***Refrigeration and HVAC***: real systems build on the basic refrigeration cycle.
+- After ***Refrigeration and HVAC***: vapor compression, refrigerants and heat pumps are introduced in refrigeration and hvac.
 
-**Cooling Towers and Fluid Coolers**, row 1. It needs only the main tree. Source: item 3A.
-- After ***Refrigeration and HVAC***: evaporation depends on the wet-bulb temperature.
-- After ***Mass Balances***: water lost must be replaced by fresh water.
+**Fans**, row 1. It needs only the main tree. Source: item 3E.
+- After ***Pumps***: fan curves, scaling laws and efficiency follow pump turbomachine principles.
+
+**Air-to-Air Energy Recovery**, row 1. It needs only the main tree. Source: item 3G.
+- After ***Refrigeration and HVAC***: enthalpy wheels and total recovery depend on moist air enthalpy and humidity.
+- After ***Heat Exchangers***: recovery devices exchange heat between two air streams by exchanger effectiveness.
+
+**Air Conditioning Processes**, row 2. It needs only the main tree. Source: items 1B, 1C.
+- After ***Refrigeration and HVAC***: psychrometric properties and air processes are the chart basis for every step.
+- After ***Material and Energy Balances***: mass and energy balances for moist air require combined balance methods.
 
 **Ducts and Air Distribution**, row 2. Must be outside Heating and Cooling Loads (row 1). Source: item 2A.
-- After **Heating and Cooling Loads**: each room's load sets how much air it needs.
-- After ***Pipe Flow***: duct pressure loss uses the friction factor.
-
-**Hydronic, Steam, and Fuel Piping**, row 2. Must be outside Heating and Cooling Loads (row 1). Source: item 2C.
-- After **Heating and Cooling Loads**: the load sets how much water must flow.
-- After ***Pumps***: the pump must overcome the pipe losses.
+- After **Heating and Cooling Loads**: room supply airflow is sized from the room heating and cooling load.
+- After ***Pipe Flow***: duct friction and fitting losses use pipe friction and minor loss methods.
 
 **Chillers and Heat Pumps**, row 2. Must be outside Refrigeration Systems (row 1). Source: item 3D.
-- After **Refrigeration Systems**: they are complete refrigeration systems.
-- After ***Heat Exchangers***: the evaporator and condenser are heat exchangers.
+- After **Refrigeration Systems**: chiller and heat pump cycles use real vapor compression and refrigerant selection.
+- After **Heating and Cooling Loads**: heat pump balance point compares building heating load with heat pump output.
+- After ***Engineering Economics***: cold storage economics compare capital cost with time-of-use energy savings.
 
-**Air Conditioning Processes**, row 3. It needs only the main tree, but must come before the topics that build on it. Source: items 1B, 1C.
-- After ***Refrigeration and HVAC***: each process is a path on the psychrometric chart.
+**Heating and Cooling Coils**, row 2. It needs only the main tree. Source: item 3F.
+- After ***Heat Exchangers***: coil heat transfer and surface sizing use heat exchanger effectiveness and energy balances.
+- After ***Refrigeration and HVAC***: wet cooling coils remove moisture below the dew point on the psychrometric chart.
 
-**Ventilation and Air Quality**, row 3. It needs only the main tree, but must come before the topics that build on it. Source: item 2B.
-- After ***Refrigeration and HVAC***: outside air must be heated, cooled or dried.
-- After ***Mass Balances***: indoor pollution is what enters minus what leaves.
+**Ventilation and Air Quality**, row 3. It needs only the main tree. Source: item 2B.
+- After ***Air Quality Engineering***: indoor pollutant limits and dilution models are the basis for ventilation rates.
+- After ***Refrigeration and HVAC***: humidity and dew point control are needed to prevent indoor moisture and mold.
 
-**HVAC Controls**, row 3. Must be outside Ducts and Air Distribution (row 2). Source: item 2D.
-- After **Ducts and Air Distribution**: dampers and airflow are what the controls change.
-- After **Hydronic, Steam, and Fuel Piping**: valves control the flow of hot and chilled water.
-- After ***PID Control***: most room and coil loops use PI or PID control. *(weak link)*
-- After ***Sensors and Instrumentation***: a control loop starts with a measurement.
+**HVAC Controls**, row 3. It needs only the main tree. Source: item 2D.
+- After ***PID Control***: local room loops use proportional, integral and derivative controller actions.
 
-**Fans**, row 3. Must be outside Ducts and Air Distribution (row 2). Source: item 3E.
-- After **Ducts and Air Distribution**: the ducts set the pressure the fan must supply.
-- After ***Pumps***: fan curves work like pump curves.
+**Cooling Towers and Fluid Coolers**, row 3. It needs only the main tree. Source: item 3A.
+- After ***Refrigeration and HVAC***: wet-bulb limit and moist air properties govern tower range and approach.
+- After ***Heat Transfer***: tower performance uses combined heat and mass transfer analogies.
 
-**Heating and Cooling Coils**, row 4. Must be outside Air Conditioning Processes (row 3). Source: item 3F.
-- After **Air Conditioning Processes**: a coil moves air along a heating or cooling path.
-- After ***Heat Exchangers***: a coil is a heat exchanger with fins.
+**HVAC Noise and Vibration Control**, row 3. It needs only the main tree. Source: item 4B.
+- After ***Waves and Quantum Basics***: sound propagation and frequency bands rest on wave behavior and interference.
+- After ***Vibrations***: isolation mounts and vibration limits use natural frequency and transmissibility.
 
-**Air-to-Air Energy Recovery**, row 4. Must be outside Air Conditioning Processes (row 3). Source: item 3G.
-- After **Air Conditioning Processes**: both air streams change temperature and moisture.
-- After **Ventilation and Air Quality**: the fresh air rate sets how much heat can be saved.
-- After ***Heat Exchangers***: effectiveness tells how much heat is passed on.
-
-**HVAC Noise and Vibration Control**, row 4. Must be outside Fans (row 3). Source: item 4B.
-- After **Fans**: the fan is often the main source of noise.
-- After ***Vibrations***: springs under machines work by keeping resonance away.
-
-**Also on this exam, but covered elsewhere:** Boilers, Furnaces, and Waste Heat Recovery (Thermal and Fluid Systems); *Combustion*; Compressors (Thermal and Fluid Systems); *Public Safety*; *Engineering Economics*; *Motors and Generators*; *Three-Phase Power*.
+**Also on this exam, but covered elsewhere:** Boilers, Furnaces, and Waste Heat Recovery (Thermal and Fluid Systems); *Combustion*; Compressors (Thermal and Fluid Systems); *Public Safety*; *Motors and Generators*; *Three-Phase Power*.
 
 
 ### Machine Design and Materials
 
-**Shafts and Keys**, row 1. It needs only the main tree. Source: item 4D.
-- After ***Bearings and Gears***: gear and bearing forces are the loads on the shaft.
-- After ***Tolerances and Fits***: hubs and bearings need the right fit.
-- After ***Beam Deflection***: too much bending ruins gears and bearings.
-- After ***Vibrations***: a shaft must not run at its natural frequency.
+**Non-Threaded Fasteners**, row 1. It needs only the main tree. Source: item 3B.
+- After ***Joining Methods***: pinned and riveted shear checks do not use the bolt preload cited in evidence.
+- After ***Shear and Bending***: long pins in lugs can fail by bending before shear.
 
-**Hydraulic and Pneumatic Systems**, row 1. It needs only the main tree. Source: item 5B.
-- After ***Pumps***: a pump supplies the flow and pressure.
-- After ***Temperature and Gases***: compressed air shrinks and heats up as a gas.
+**Clutches and Brakes**, row 1. It needs only the main tree. Source: item 4C.
+- After ***Machine Design***: clutch and brake torque, energy and heat calculations build on machine design.
 
 **Finite Element Analysis**, row 1. It needs only the main tree. Source: item 6D.
-- After ***Numerical Methods***: the computer solves a large set of equations.
-- After ***Combined Stress***: the results are stresses in several directions at once.
-- After ***Mechanics of Materials***: beam elements use deflection and strain energy. *(weak link)*
+- After ***Linear Algebra***: stiffness matrices and nodal equations are assembled and solved with linear algebra.
+- After ***Stress and Strain***: bar element stiffness and stress recovery start from axial stress and strain.
 
 **Material Testing and Inspection**, row 1. It needs only the main tree. Source: item 6E.
-- After ***Manufacturing Processes***: each process leaves its own kind of defect.
-- After ***Failure and Fatigue***: small cracks grow under repeated load.
-- After ***Electricity and Magnetism***: magnetic particle and eddy current testing use magnetic fields and induction.
-
-**Non-Threaded Fasteners**, row 2. It needs only the main tree. Source: item 3B.
-- After ***Joining Methods***: they fail by the same shear and bearing as bolts.
-- After ***Shear and Bending***: pins and lugs in bending need bending stress and section modulus.
+- After ***Materials Science***: material defects, magnetic metals and alloy types explain which inspection method works.
+- After ***Waves and Quantum Basics***: ultrasonic echoes and radiographic waves depend on wave propagation and diffraction.
+- After ***Electricity and Magnetism***: eddy current and magnetic particle testing rely on magnetic fields and induction.
 
 **Belts and Chains**, row 2. It needs only the main tree. Source: item 4C.
-- After ***Torsion***: the belt must carry the shaft's torque.
+- After ***Bearings and Gears***: belt and chain drives, belt friction and ratios build on bearings and gears.
 
-**Clutches and Brakes**, row 2. It needs only the main tree. Source: item 4C.
-- After ***Dynamics***: the brake must absorb the energy of motion.
-- After ***Stress and Strain***: contact pressure limits the size of the pads.
-- After ***Temperature and Gases***: heat capacity turns the absorbed energy into a rise in temperature.
+**Shafts and Keys**, row 2. It needs only the main tree. Source: item 4D.
+- After ***Machine Design***: shaft stress, critical speed and keys build on core machine design.
+- After ***Bearings and Gears***: shaft deflection limits and bearing fits depend on bearing and gear requirements.
 
 **Springs**, row 2. It needs only the main tree. Source: item 5D.
-- After ***Failure and Fatigue***: a spring is loaded millions of times.
+- After ***Machine Design***: spring stiffness, fatigue and surge build on machine design fundamentals.
 
-**Also on this exam, but covered elsewhere:** *Project Management*; *Project Scheduling*; *Engineering Economics*; *Engineering Design*; *Failure Analysis*; *Systems Engineering*; *Column Buckling*; *Pressure Vessels*; *Motors and Generators*; Internal Combustion Engines (Thermal and Fluid Systems); *Power Cycles*; *Trusses and Frames*; *Sensors and Instrumentation*; *DC Circuits*; *Feedback*; *Embedded Systems*; *Public Safety*; *Quality Engineering*; *Corrosion*.
+**Hydraulic and Pneumatic Systems**, row 2. It needs only the main tree. Source: item 5B.
+- After ***Pumps***: positive displacement pumps and flow-pressure relations drive hydraulic circuits.
+- After ***Temperature and Gases***: compressed air behaves as a compressible gas whose pressure changes with volume.
+
+**Also on this exam, but covered elsewhere:** *Engineering Drawing*; *Tolerances and Fits*; *Project Management*; *Project Scheduling*; *Engineering Economics*; *Engineering Design*; *Failure Analysis*; *Systems Engineering*; *Column Buckling*; *Pressure Vessels*; *Manufacturing Processes*; *Mechanisms*; *Motors and Generators*; Internal Combustion Engines (Thermal and Fluid Systems); *Power Cycles*; *Trusses and Frames*; *Beam Deflection*; *Sensors and Instrumentation*; *DC Circuits*; *Feedback*; *Embedded Systems*; *Public Safety*; *Numerical Methods*; *Quality Engineering*; *Corrosion*.
 
 
 ### Thermal and Fluid Systems
 
-**Steam and Gas Turbines**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: item 3A.
-- After ***Power Cycles***: the turbine is the work step of the cycle.
-- After ***Compressible Flow***: steam and gas speed up through nozzles.
+**Compressors**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: item 2D.
+- After ***Compressible Flow***: gas compression, stagnation and blade passages use compressible flow and thermodynamics.
+
+**Water and Wind Turbines**, row 1. It needs only the main tree. Source: items 2C, 3A.
+- After ***Pumps***: turbine head, flow, efficiency and pumped storage follow pump turbomachine principles.
 
 **Boilers, Furnaces, and Waste Heat Recovery**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: item 3B.
-- After ***Combustion***: the burning fuel supplies the heat.
-- After ***Heat Exchangers***: hot gas passes its heat to water through tubes.
-
-**Steam Condensers**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: item 3C.
-- After ***Power Cycles***: the condenser sets the lowest pressure in the cycle.
-- After ***Heat Exchangers***: steam and cooling water exchange heat through tubes.
+- After ***Combustion***: fuel burning, excess air and flue gas loss set boiler efficiency and fuel use.
+- After ***Heat Exchangers***: economizers, air preheaters, superheaters and heat recovery steam generators are heat exchangers.
 
 **Internal Combustion Engines**, row 1. It needs only the main tree. Source: item 3D.
-- After ***Power Cycles***: real engines are compared with the ideal cycles.
-- After ***Combustion***: burning speed and air-fuel ratio decide the result.
+- After ***Power Cycles***: engine power and efficiency build on Otto, Diesel and air-standard cycles.
+- After ***Combustion***: fuel air mixing, knock and emissions depend on combustion fundamentals.
 
 **Valves, Fittings, and Pipe Joints**, row 2. It needs only the main tree. Source: item 2A.
-- After ***Pipe Flow***: each valve and fitting adds a pressure loss.
-- After ***Pressure Vessels***: the parts must hold the pressure inside.
+- After ***Pipe Flow***: valve pressure loss and pipe sizing use friction and minor loss methods.
+- After ***Pressure Vessels***: pipe wall thickness for internal pressure uses thin-walled vessel hoop stress.
 
-**Compressors**, row 2. It needs only the main tree. Source: item 2D.
-- After ***Compressible Flow***: gas density changes, and the flow can choke.
+**Steam and Gas Turbines**, row 2. Must be outside Compressors (row 1). Source: item 3A.
+- After ***Power Cycles***: gas and steam turbine cycles build on Brayton, Rankine and reheat cycles.
+- After **Compressors**: gas turbine net power with real losses needs compressor efficiency and staging.
 
-**Steam Power Plants**, row 2. Must be outside Steam and Gas Turbines (row 1). Source: items 3D, 4A.
-- After **Steam and Gas Turbines**: the turbine's losses lower the plant's output.
-- After **Boilers, Furnaces, and Waste Heat Recovery**: the boiler's losses raise the fuel used.
-- After **Steam Condensers**: the condenser's vacuum changes the output.
+**Steam Power Plants**, row 2. Must be outside Boilers, Furnaces, and Waste Heat Recovery (row 1). Source: items 3D, 4A.
+- After ***Power Cycles***: plant energy balance, losses and feedwater heating extend the Rankine cycle.
+- After **Boilers, Furnaces, and Waste Heat Recovery**: fuel energy, flue loss and steam generation set plant heat input and heat rate.
 
-**Water and Wind Turbines**, row 3. It needs only the main tree. Source: items 2C, 3A.
-- After ***Pumps***: head, flow and specific speed also describe turbines.
+**Steam Condensers**, row 3. It needs only the main tree. Source: item 3C.
+- After ***Heat Exchangers***: condenser duty, tube area and cooling water flow use exchanger energy balances.
+- After ***Power Cycles***: condenser vacuum and seasonal power loss depend on the Rankine cycle.
 
 **Combined Cycles and Cogeneration**, row 3. Must be outside Steam Power Plants (row 2). Source: item 3D.
-- After **Steam Power Plants**: exhaust heat makes steam for a second cycle.
+- After **Steam Power Plants**: the steam bottoming cycle and heat rate determine combined plant efficiency.
+- After **Steam and Gas Turbines**: gas turbine exhaust and backpressure steam link the two power cycles.
 
 **Also on this exam, but covered elsewhere:** *Refrigeration and HVAC*; *Mass Balances*; Ducts and Air Distribution (HVAC and Refrigeration); HVAC Controls (HVAC and Refrigeration); Fans (HVAC and Refrigeration); Cooling Towers and Fluid Coolers (HVAC and Refrigeration); Refrigeration Systems (HVAC and Refrigeration); Chillers and Heat Pumps (HVAC and Refrigeration); *Engineering Economics*; *Time Value of Money*; *Energy and Environment*; *Project Scheduling*; *Project Management*; Resource Leveling and Time-Cost Trade-Off (Construction); *DC Circuits*; *Motors and Generators*; *Failure and Fatigue*; *Materials Science*; *Public Safety*.
 
@@ -2610,300 +2557,296 @@ A topic with no link inside its small tree can be on any row, so its row has no 
 ### Water Resources and Environmental
 
 **Subcritical and Supercritical Flow**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: item 6D.
-- After ***Open Channel Flow***: both are kinds of flow with a free surface.
+- After ***Open Channel Flow***: critical depth, Froude number and hydraulic jumps come from open channel flow.
 
 **Design Storms**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: items 7A, 7D.
-- After ***Hydrology***: storm size and frequency come from rainfall records.
+- After ***Rainfall and Runoff***: design storms use rainfall intensity, duration, frequency and return period.
+- After ***Probability***: exceedance chance and lifetime risk need basic probability rules.
+
+**Green Stormwater Treatment**, row 1. It needs only the main tree. Source: item 7H.
+- After ***Stormwater and Flood Control***: detention, retention and low-impact design are stormwater treatment topics.
+- After ***Groundwater Flow***: infiltration basins and permeable pavement depend on soil water movement.
 
 **Erosion and Sediment Control**, row 1. It needs only the main tree. Source: item 12C.
-- After ***Rainfall and Runoff***: runoff is what carries the soil.
-- After ***Open Channel Flow***: the speed of water in a channel decides whether it erodes.
-- After ***Soil Classification***: grain size decides how easily soil moves.
+- After ***Rainfall and Runoff***: rainfall runoff and land cover drive soil erosion on bare sites.
+- After ***Open Channel Flow***: channel lining sizing uses uniform flow and channel lining methods.
+- After ***Soil Classification***: soil type and particle size explain why different soils erode easily.
 
 **Water Demand and Storage**, row 1. It needs only the main tree. Source: items 10C, 10D.
-- After ***Water Distribution***: tanks exist to keep the network supplied at peak use.
-- After ***Mass Balances***: storage is the running balance between supply and use.
+- After ***Water Distribution***: storage tanks and service pressure are part of water distribution design.
 
-**Coagulation and Flocculation**, row 1. It needs only the main tree. Source: item 10F.
-- After ***Chemical Treatment***: added chemicals make the particles stick.
-- After ***Physical Treatment***: the clumps are then removed by settling and filtering.
-- After ***Fluid Mixing***: flocculation tank mixing time and power use stirrer-power methods.
-
-**Disinfection Byproducts**, row 1. It needs only the main tree. Source: item 10H.
-- After ***Chemical Treatment***: they form when disinfectants react with matter in the water.
+**Sewers and Lift Stations**, row 1. It needs only the main tree. Source: items 5C, 11A.
+- After ***Open Channel Flow***: partly full sewer flow and self-cleaning speed use open channel hydraulics.
+- After ***Pumps***: lift stations, wet wells and force mains use pump curves and head.
+- After ***Population and Demand Projections***: sewer design flow starts from projected population and peak flow.
 
 **Energy Dissipation**, row 2. Must be outside Subcritical and Supercritical Flow (row 1). Source: item 6B.
-- After **Subcritical and Supercritical Flow**: water loses energy when it jumps from fast to slow flow.
+- After **Subcritical and Supercritical Flow**: stilling basin design needs supercritical flow and hydraulic jump depth relations.
 
-**Hydrographs**, row 2. Must be outside Design Storms (row 1). Source: item 7C.
-- After **Design Storms**: a storm is the input that produces the flow curve.
+**Storm Drains and Culverts**, row 2. Must be outside Subcritical and Supercritical Flow (row 1). Source: item 6C.
+- After **Subcritical and Supercritical Flow**: inlet and outlet control depend on critical depth and channel control sections.
+- After **Design Storms**: culvert and inlet sizing start from a chosen design storm.
 
-**Storm Drains and Culverts**, row 2. Must be outside Design Storms (row 1). Source: item 6C.
-- After **Design Storms**: the storm sets how much water must pass.
-- After **Subcritical and Supercritical Flow**: the type of flow decides what limits the culvert.
-- After ***Stormwater and Flood Control***: it introduces the inlets and storm sewers you size here.
-
-**Total Maximum Daily Load (TMDL)**, row 2. It needs only the main tree. Source: item 9B.
-- After ***Water Quality***: the limit comes from a water quality standard.
-- After ***Mass Balances***: the allowed load is shared between all sources.
+**Stream Dissolved Oxygen**, row 2. It needs only the main tree, but must come before the topics that build on it. Source: item 9A.
+- After ***Water Quality***: oxygen saturation, deficit and sag follow water quality oxygen dynamics.
+- After ***Mass Balances***: mixing river and waste flows needs mass balance calculations.
 
 **Membrane Filtration**, row 2. It needs only the main tree. Source: item 10G.
-- After ***Physical Treatment***: it is a much finer form of filtering.
+- After ***Physical Treatment***: membrane types, flux and fouling are physical treatment topics.
+- After ***General Chemistry***: osmotic pressure and salt rejection depend on solution chemistry.
+
+**Nutrient Removal**, row 2. It needs only the main tree. Source: item 11F.
+- After ***Biological Treatment***: nitrification, denitrification and biological phosphorus removal use biological treatment.
+- After ***Chemical Treatment***: chemical phosphorus removal uses precipitation and chemical dosing.
 
 **Hydraulic and Solids Loading**, row 3. It needs only the main tree. Source: items 4B, 4C.
-- After ***Physical Treatment***: the limits are set for settling and filtering tanks.
-- After ***Mass Balances***: loads are flow times concentration, in and out.
+- After ***Physical Treatment***: settling tank loading uses overflow rate and particle settling from physical treatment.
+- After ***Population and Demand Projections***: peak flow and tank sizing depend on demand projections and peak factors.
 
 **Flow Measurement**, row 3. It needs only the main tree, but must come before the topics that build on it. Source: item 4D.
-- After ***Open Channel Flow***: weirs and flumes turn water depth into flow.
-- After ***Measurement Uncertainty***: flow meter accuracy combines error sources into measurement uncertainty.
+- After ***Open Channel Flow***: weirs and channel flow give the open channel meter equations for flow measurement.
+- After ***Measurement Uncertainty***: flow readings need uncertainty statements from measurement uncertainty methods.
 
-**Well Hydraulics**, row 3. It needs only the main tree. Source: item 8C.
-- After ***Groundwater Flow***: pumping makes groundwater flow toward the well.
+**Total Maximum Daily Load (TMDL)**, row 3. Must be outside Stream Dissolved Oxygen (row 2). Source: item 9B.
+- After **Stream Dissolved Oxygen**: daily pollutant limits use stream oxygen sag and waste assimilative capacity.
 
-**Stream Dissolved Oxygen**, row 3. It needs only the main tree. Source: item 9A.
-- After ***Water Quality***: oxygen level is a basic measure of water quality.
-- After ***Mass Balances***: oxygen used and oxygen gained must be balanced.
+**Disinfection Byproducts**, row 3. It needs only the main tree. Source: item 10H.
+- After ***Chemical Treatment***: chlorine disinfection and byproduct formation are core chemical treatment topics.
 
-**Nutrient Removal**, row 3. It needs only the main tree. Source: item 11F.
-- After ***Biological Treatment***: microbes do most of the work.
-- After ***Chemical Treatment***: chemical phosphorus removal uses coagulation and precipitation dosing.
+**Advanced Treatment**, row 3. It needs only the main tree. Source: items 10J, 11I.
+- After ***Physical Treatment***: carbon adsorption, filtration and membrane steps come from physical treatment.
+- After ***Chemical Treatment***: ozone, ultraviolet and advanced oxidation come from chemical treatment.
 
 **Pipe Materials**, row 4. It needs only the main tree. Source: item 3D.
-- After ***Water Distribution***: a pipe must withstand the pressure in the network.
-- After ***Corrosion***: metal pipes fail when they corrode.
+- After ***Material Properties***: pipe material strength, stiffness and chemical resistance come from material properties.
+
+**Hydrographs**, row 4. It needs only the main tree. Source: item 7C.
+- After ***Hydrology***: hydrograph parts, unit hydrographs and routing are hydrology core topics.
 
 **Rain and Stream Gauging**, row 4. Must be outside Flow Measurement (row 3). Source: item 7F.
-- After **Flow Measurement**: a stream gauge turns water depth into flow.
-- After ***Water Cycle***: rainfall and streamflow are the parts being measured.
+- After **Flow Measurement**: rating curves need measured discharge from velocity-area and meter methods.
+- After ***Distances and Leveling***: stream stage is referenced to vertical datum and leveling benchmarks.
 
-**Green Stormwater Treatment**, row 4. It needs only the main tree. Source: item 7H.
-- After ***Stormwater and Flood Control***: these features also store and release runoff.
-- After ***Water Quality***: the aim is to remove pollutants, so you must know what they are.
+**Well Hydraulics**, row 4. It needs only the main tree. Source: item 8C.
+- After ***Groundwater Flow***: well drawdown, flow to wells and aquifer properties come from groundwater flow.
+- After ***Differential Equations***: unsteady flow and pumping test analysis use differential equation solutions.
 
-**Advanced Treatment**, row 4. It needs only the main tree. Source: items 10J, 11I.
-- After ***Water and Wastewater Treatment***: these steps are added after the usual treatment.
+**Coagulation and Flocculation**, row 4. It needs only the main tree. Source: item 10F.
+- After ***Chemical Treatment***: coagulant dosing, pH and flocculation follow chemical treatment principles.
+- After ***Fluid Mixing***: flocculation tank power and mixing time use stirred tank mixing methods.
 
-**Sewers and Lift Stations**, row 4. It needs only the main tree. Source: items 5C, 11A.
-- After ***Open Channel Flow***: most sewers flow partly full, like channels.
-- After ***Pumps***: a lift station is a set of pumps.
-- After ***Population and Demand Projections***: the number of people decides the flow.
-
-**Also on this exam, but covered elsewhere:** *Construction Estimating*; *Project Scheduling*; *Engineering Economics*; *Slopes and Retaining Walls*; *Settlement*; Compaction (Geotechnical); *Foundation Design*; Drilling and Sampling (Geotechnical); *Soil Strength*; *Concrete Materials*; *Reinforced Concrete Design*; Construction Material Testing (Construction); *Sludge Treatment*; *Water Reuse*; *Earthwork*; Construction Layout (Construction); Underpinning and Nearby Structures (Geotechnical); Construction Site Safety (Construction); Work Zone Traffic Control (Transportation); *Road Geometry*; *Construction Engineering*.
+**Also on this exam, but covered elsewhere:** *Construction Estimating*; *Project Scheduling*; *Engineering Economics*; *Slopes and Retaining Walls*; *Settlement*; Compaction (Geotechnical); *Foundation Design*; Drilling and Sampling (Geotechnical); *Soil Strength*; *Concrete Materials*; *Reinforced Concrete Design*; Construction Material Testing (Construction); *Water and Wastewater Treatment*; *Sludge Treatment*; *Water Reuse*; *Earthwork*; Construction Layout (Construction); Underpinning and Nearby Structures (Geotechnical); Construction Site Safety (Construction); Work Zone Traffic Control (Transportation); *Road Geometry*; *Construction Engineering*.
 
 
 ### Transportation
 
 **Highway Capacity and Level of Service**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: items 2A, 2B.
-- After ***Traffic Flow***: the grades are based on speed, spacing and volume.
+- After ***Traffic Flow***: highway level of service uses traffic flow, density and capacity relationships.
 
-**Traffic Studies**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: item 2D.
-- After ***Traffic Flow***: you must know which traffic measures matter before counting.
+**Travel Demand Forecasting**, row 1. It needs only the main tree. Source: items 2D, 2G.
+- After ***Transportation Engineering***: travel demand forecasting extends transportation planning and trip generation principles.
 
-**Subgrade Testing**, row 1. It needs only the main tree. Source: item 9A.
-- After ***Geotechnical Engineering***: planning subgrade borings and soil treatment uses site exploration and stabilization.
+**Roadside and Barrier Design**, row 1. It needs only the main tree. Source: items 3A, 3B.
+- After ***Road Geometry***: clear zones and barrier needs depend on design speed and road curves.
+
+**Superelevation**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: item 4C.
+- After ***Road Geometry***: superelevation rate and minimum radius use horizontal curve and friction theory.
 
 **Pavement Evaluation and Rehabilitation**, row 1. It needs only the main tree. Source: item 9D.
-- After ***Pavement Design***: you compare the damaged pavement with how it was designed to work.
-- After ***Engineering Economics***: repair plans are compared by their cost over many years.
+- After ***Pavement Design***: pavement condition, distress and repair choices use pavement design knowledge.
+- After ***Engineering Economics***: life-cycle comparison of repair plans uses engineering economics methods.
 
-**Travel Demand Forecasting**, row 2. Must be outside Traffic Studies (row 1). Source: items 2D, 2G.
-- After **Traffic Studies**: forecasts start from counted trips.
-- After ***Regression***: trip numbers are fitted to things like population.
-
-**Road Safety Analysis**, row 2. Must be outside Traffic Studies (row 1). Source: items 2E, 2H.
-- After **Traffic Studies**: a crash rate divides crashes by the traffic counted.
+**Traffic Studies**, row 2. It needs only the main tree, but must come before the topics that build on it. Source: item 2D.
+- After ***Traffic Flow***: traffic studies use flow, speed and headway concepts to plan counts.
+- After ***Statistics***: average and 85th-percentile speeds need sampling and percentile statistics.
 
 **Intersection Capacity**, row 2. Must be outside Highway Capacity and Level of Service (row 1). Source: item 2C.
-- After **Highway Capacity and Level of Service**: it applies the same capacity and service ideas to a junction.
-- After ***Queues and Waiting Lines***: vehicles waiting at a junction form a queue.
+- After **Highway Capacity and Level of Service**: intersection capacity uses level of service, flow rate and delay analysis.
 
 **Road Cross-Sections**, row 2. It needs only the main tree, but must come before the topics that build on it. Source: item 3C.
-- After ***Road Geometry***: widths are added to a road whose line is already set.
+- After ***Road Geometry***: road cross-section dimensions and cross slope follow road geometry and design speed.
 
-**Traffic Signal Timing**, row 3. Must be outside Intersection Capacity (row 2). Source: item 7A.
-- After **Intersection Capacity**: green time is shared according to each approach's capacity.
+**Special Horizontal Curves**, row 2. Must be outside Superelevation (row 1). Source: item 4D.
+- After **Superelevation**: spiral transitions and curve widening build on superelevation and basic curve design.
 
-**Roadside and Barrier Design**, row 3. Must be outside Road Cross-Sections (row 2). Source: items 3A, 3B.
-- After **Road Cross-Sections**: the clear area begins at the edge of the lanes and shoulders.
-- After **Road Safety Analysis**: crash data shows where protection is needed.
+**Interchange Design**, row 2. Must be outside Highway Capacity and Level of Service (row 1). Source: item 6B.
+- After **Highway Capacity and Level of Service**: interchange weaving, merging and lane balance use freeway level of service analysis.
+- After ***Road Geometry***: ramp design uses horizontal curves, vertical curves and design speed.
+
+**Road Safety Analysis**, row 3. Must be outside Traffic Studies (row 2). Source: items 2E, 2H.
+- After **Traffic Studies**: crash rates need traffic counts and exposure data from traffic studies.
+- After ***Human Factors***: driver perception and attention explain what drivers see and miss.
+
+**Signal Warrants and Design**, row 3. Must be outside Intersection Capacity (row 2). Source: items 7B, 7C.
+- After **Intersection Capacity**: signal warrants and hardware layout use intersection capacity, delay and level of service.
+- After **Traffic Studies**: warrant checks need traffic volumes, speeds and counting data from studies.
 
 **Walking and Cycling Design**, row 3. Must be outside Road Cross-Sections (row 2). Source: items 2F, 3D.
-- After **Road Cross-Sections**: paths and bike lanes share the road's width.
+- After **Road Cross-Sections**: accessible paths, sidewalks and bike lanes use street cross-section dimensions.
+- After ***Traffic Flow***: traffic calming and cycling comfort depend on traffic speed and flow.
 
-**Superelevation**, row 3. It needs only the main tree, but must come before the topics that build on it. Source: item 4C.
-- After ***Road Geometry***: the tilt depends on curve radius and speed.
-
-**Intersection and Roundabout Design**, row 3. Must be outside Road Cross-Sections (row 2). Source: items 6A, 6C.
-- After **Road Cross-Sections**: the lanes and sidewalks of each road meet here.
-- After **Intersection Capacity**: capacity decides how many lanes are needed.
+**Intersection and Roundabout Design**, row 3. Must be outside Intersection Capacity (row 2). Source: items 6A, 6C.
+- After ***Road Geometry***: sight triangles and crossing angles use sight distance and road geometry.
+- After **Intersection Capacity**: comparing roundabouts with signals uses intersection capacity and level of service.
 
 **Signs and Pavement Markings**, row 3. It needs only the main tree, but must come before the topics that build on it. Source: item 8A.
-- After ***Road Geometry***: signs are placed using speed and sight distance.
+- After ***Road Geometry***: warning sign placement uses stopping sight distance and reaction distance.
+- After ***Human Factors***: legibility and sign clutter depend on visual perception and attention.
 
-**Signal Warrants and Design**, row 4. Must be outside Traffic Signal Timing (row 3). Source: items 7B, 7C.
-- After **Traffic Signal Timing**: the design includes a timing plan.
-- After **Traffic Studies**: the case for a signal rests on traffic counts.
-
-**Special Horizontal Curves**, row 4. Must be outside Superelevation (row 3). Source: item 4D.
-- After **Superelevation**: the tilt must change smoothly from one curve to the next.
-
-**Interchange Design**, row 4. Must be outside Intersection and Roundabout Design (row 3). Source: item 6B.
-- After **Intersection and Roundabout Design**: ramps often end in ordinary intersections.
-- After **Superelevation**: curved ramps need banking.
+**Traffic Signal Timing**, row 4. Must be outside Signal Warrants and Design (row 3). Source: item 7A.
+- After **Signal Warrants and Design**: timing plans use detector layout, left-turn treatment and signal hardware from signal design.
+- After ***Road Geometry***: yellow and all-red clearance times use design speed and reaction distance.
 
 **Work Zone Traffic Control**, row 4. Must be outside Signs and Pavement Markings (row 3). Source: item 8B.
-- After **Signs and Pavement Markings**: it uses the same signs and markings for a short time.
-- After **Walking and Cycling Design**: temporary walking routes and wheelchair access use pedestrian access rules.
+- After **Signs and Pavement Markings**: work zone signs, markings and tapers follow temporary traffic control rules.
+- After **Walking and Cycling Design**: temporary walking routes must meet accessible path width and slope rules.
+
+**Subgrade Testing**, row 4. It needs only the main tree. Source: item 9A.
+- After ***Geotechnical Engineering***: subgrade strength, sampling and soil treatment use geotechnical engineering methods.
 
 **Also on this exam, but covered elsewhere:** *Construction Estimating*; *Project Scheduling*; *Slopes and Retaining Walls*; Ground Improvement (Geotechnical); *Groundwater Flow*; *Earthwork*; Compaction (Geotechnical); *Rainfall and Runoff*; Green Stormwater Treatment (Water Resources and Environmental); *Stormwater and Flood Control*; *Open Channel Flow*; Storm Drains and Culverts (Water Resources and Environmental); Energy Dissipation (Water Resources and Environmental).
 
 
 ### Construction
 
-**Construction Site Safety**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: item 11A.
-- After ***Public Safety***: rules exist to protect workers and the public.
+**Construction Site Safety**, row 1. It needs only the main tree. Source: item 11A.
+- After ***Public Safety***: site safety rules, protective equipment and accident causes build on public safety.
 
-**Earned Value**, row 1. It needs only the main tree. Source: item 4D.
-- After ***Construction Estimating***: the planned cost comes from the estimate.
-- After ***Project Scheduling***: the planned progress comes from the schedule.
+**Linear Scheduling**, row 1. It needs only the main tree. Source: item 5C.
+- After ***Project Scheduling***: linear schedules use critical path, float and activity sequencing concepts.
 
 **Resource Leveling and Time-Cost Trade-Off**, row 1. It needs only the main tree. Source: items 5D, 5E.
-- After ***Project Scheduling***: tasks are moved within the slack in the schedule.
-- After ***Types of Cost***: finishing sooner trades one cost for another.
+- After ***Project Scheduling***: resource leveling and crashing use critical path, float and task duration.
+- After ***Types of Cost***: time-cost trade-offs compare direct and indirect costs over time.
 
-**Weld and Bolt Installation**, row 1. It needs only the main tree. Source: item 6B.
-- After ***Steel Design***: the design says which joints are needed.
+**Construction Material Testing**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: item 6A.
+- After ***Materials Science***: steel, aggregate, asphalt and wood tests use material structure and properties.
+- After ***Concrete Materials***: slump, air and concrete strength tests use concrete material knowledge.
+- After ***Statistics***: test variation and failed test decisions need sampling and variation statistics.
 
 **Concrete Placement and Early Strength**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: items 6D, 6E.
-- After ***Concrete Materials***: the mix controls how concrete flows and hardens.
+- After ***Concrete Materials***: fresh concrete placing, curing and early strength use concrete material behavior.
 
 **Construction Layout**, row 2. It needs only the main tree. Source: item 2A.
-- After ***Surveying***: it uses survey measurements to mark the plan on the ground.
-- After ***Engineering Drawing***: building layout and staking are read from plans and dimensions.
+- After ***Surveying***: staking, control points and as-built surveys use surveying calculations.
+- After ***Engineering Drawing***: building layout and stake readings start from dimensions on engineering drawings.
 
-**Linear Scheduling**, row 2. It needs only the main tree. Source: item 5C.
-- After ***Project Scheduling***: it is another way to draw a schedule, for work that repeats.
+**Equipment and Productivity**, row 2. It needs only the main tree. Source: items 4D, 9D.
+- After ***Construction Estimating***: equipment production rates and hourly costs use construction estimating methods.
+- After ***Engineering Economics***: rent, lease or buy choices use replacement and option comparison economics.
 
-**Construction Material Testing**, row 2. It needs only the main tree, but must come before the topics that build on it. Source: item 6A.
-- After ***Concrete Materials***: concrete tests check what the mix was designed to do.
-- After ***Soil Classification***: soil tests start from the type of soil.
-- After ***Statistics***: test results are judged by their average and spread.
+**Earned Value**, row 2. It needs only the main tree. Source: item 4D.
+- After ***Project Management***: earned value variances and forecasts use project management cost controls.
+
+**Construction Quality Control**, row 2. Must be outside Construction Material Testing (row 1). Source: item 6C.
+- After **Construction Material Testing**: quality checks act on concrete, steel and soil test results and failures.
+- After ***Control Charts***: material control charts and trends use control limits and out-of-control signals.
+- After ***Quality Engineering***: quality assurance, inspection checklists and acceptance decisions use quality engineering.
 
 **Formwork**, row 2. Must be outside Concrete Placement and Early Strength (row 1). Source: item 10A.
-- After **Concrete Placement and Early Strength**: pouring speed sets the pressure on the mold.
-- After ***Loads and Load Paths***: the mold must carry the concrete, workers and equipment.
-- After ***Shear and Bending***: the mold's boards and beams are checked for bending.
+- After **Concrete Placement and Early Strength**: form removal and pour rate depend on concrete early strength and placement sequence.
+- After ***Mechanics of Materials***: form studs, wales and ties need beam bending, deflection and column checks.
+- After ***Loads and Load Paths***: formwork loads combine live, machine and wind loads using load types and combinations.
 
-**Cranes and Rigging**, row 2. Must be outside Construction Site Safety (row 1). Source: items 9A, 9B.
-- After **Construction Site Safety**: lifting is one of the main dangers on a site.
-- After ***Statics***: a crane tips when its loads are out of balance.
-- After ***Centroids and Moments of Inertia***: the center of gravity decides if a lift is stable.
-
-**Equipment and Productivity**, row 3. It needs only the main tree. Source: items 4D, 9D.
-- After ***Construction Engineering***: machines are chosen to suit the building method.
-- After ***Earthwork***: the volume of soil sets how much work there is.
-- After ***Engineering Economics***: rent, lease or buy decisions compare costs over time.
-
-**Construction Quality Control**, row 3. Must be outside Construction Material Testing (row 2). Source: item 6C.
-- After **Construction Material Testing**: test results show whether work passes.
-- After ***Construction Engineering***: the checks are built into the construction steps.
-- After ***Control Charts***: material control charts and trend signals use control limits.
+**Weld and Bolt Installation**, row 3. It needs only the main tree. Source: item 6B.
+- After ***Joining Methods***: bolt preload, slip-critical joints and weld types come from joining methods.
 
 **Falsework, Scaffolding, and Shoring**, row 3. Must be outside Formwork (row 2). Source: items 10B, 10C.
-- After **Formwork**: it holds up the formwork.
-- After ***Column Buckling***: thin posts can buckle.
-- After **Construction Site Safety**: people work on it and under it.
+- After **Formwork**: falsework and shoring support formwork loads and fresh concrete pressure.
+- After ***Public Safety***: scaffold rules and worker lifts need public safety codes and protective equipment.
 
-**Erection and Temporary Bracing**, row 3. Must be outside Cranes and Rigging (row 2). Source: items 10D, 10F.
-- After **Cranes and Rigging**: cranes put the parts in place.
-- After ***Column Buckling***: parts without bracing can buckle.
-- After ***Structural Analysis***: the unfinished structure must be analyzed at each stage.
+**Cranes and Rigging**, row 3. It needs only the main tree. Source: items 9A, 9B.
+- After ***Equilibrium***: crane stability, outrigger loads and sling forces use equilibrium and force resolution.
 
-**Also on this exam, but covered elsewhere:** *Slopes and Retaining Walls*; *Settlement*; *Effective Stress*; *Foundation Design*; *Road Geometry*; Site Investigation Planning (Geotechnical); *Soil Strength*; *Groundwater Flow*; Drilling and Sampling (Geotechnical); *Reinforced Concrete Design*; Prestressed Concrete (Structural); Timber Design (Structural); Compaction (Geotechnical); *Combined Stress*; *Stormwater and Flood Control*; *Open Channel Flow*; Storm Drains and Culverts (Water Resources and Environmental); *Rainfall and Runoff*; Design Storms (Water Resources and Environmental); Hydrographs (Water Resources and Environmental); Erosion and Sediment Control (Water Resources and Environmental); Seepage, Drainage, and Dewatering (Geotechnical); *Pumps*; Deep Foundation Installation (Geotechnical); Excavation Support (Geotechnical); Work Zone Traffic Control (Transportation).
+**Erection and Temporary Bracing**, row 3. It needs only the main tree. Source: items 10D, 10F.
+- After ***Statics***: temporary cable forces and frame stability use statics and equilibrium.
+- After ***Loads and Load Paths***: erection sequence and temporary load cases use load paths and loads.
+
+**Also on this exam, but covered elsewhere:** *Slopes and Retaining Walls*; *Settlement*; *Effective Stress*; *Foundation Design*; *Road Geometry*; Site Investigation Planning (Geotechnical); *Soil Classification*; *Soil Strength*; *Groundwater Flow*; Drilling and Sampling (Geotechnical); *Steel Design*; *Reinforced Concrete Design*; Prestressed Concrete (Structural); Timber Design (Structural); Compaction (Geotechnical); *Combined Stress*; *Beam Deflection*; *Trusses and Frames*; *Structural Analysis*; *Stormwater and Flood Control*; *Open Channel Flow*; Storm Drains and Culverts (Water Resources and Environmental); *Rainfall and Runoff*; Design Storms (Water Resources and Environmental); Hydrographs (Water Resources and Environmental); Erosion and Sediment Control (Water Resources and Environmental); Seepage, Drainage, and Dewatering (Geotechnical); *Pumps*; Deep Foundation Installation (Geotechnical); *Earthwork*; Excavation Support (Geotechnical); Work Zone Traffic Control (Transportation).
 
 
 ### Geotechnical
 
-**Site Investigation Planning**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: items 1A, 1B.
-- After ***Geotechnical Engineering***: you must know which soil behavior matters before deciding where to look.
+**Site Investigation Planning**, row 1. It needs only the main tree. Source: items 1A, 1B.
+- After ***Geology for Engineers***: desk study and site visit use geologic maps, rocks and site hazards.
+- After ***Soil Classification***: ground model and expected layers need soil formation and classification.
+
+**Drilling and Sampling**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: items 1C, 1D, 1H.
+- After ***Geology for Engineers***: rock coring and boring logs depend on rock types, weathering and rock structure.
+- After ***Soil Classification***: disturbed and undisturbed samples need soil structure and classification basics.
 
 **Problem Soils**, row 1. It needs only the main tree. Source: items 7A, 7C.
-- After ***Geotechnical Engineering***: they are exceptions to normal soil behavior.
+- After ***Soil Classification***: expansive, collapsible, peat and sensitive soils need soil type and classification.
+- After ***Geology for Engineers***: karst and frost related ground behaviour need rock and weathering basics.
 
-**Compaction**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: item 3A.
-- After ***Soil Classification***: how well a soil compacts depends on its type.
+**Seepage, Drainage, and Dewatering**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: items 2E, 6A, 6B.
+- After ***Effective Stress***: uplift, critical gradient and piping use effective stress and flowing water.
+- After ***Groundwater Flow***: seepage quantity and dewatering use Darcy's law, flow nets and hydraulic head.
 
-**Geotechnical Instrumentation**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: item 3C.
-- After ***Geotechnical Engineering***: you must know which movements and pressures are warnings.
+**Earthquake Site Effects**, row 1. It needs only the main tree. Source: item 4A.
+- After ***Geology for Engineers***: seismic waves and site conditions build on earthquake and fault geology.
+- After ***Vibrations***: ground and building period, damping and resonance need vibration theory.
 
-**Drilling and Sampling**, row 2. Must be outside Site Investigation Planning (row 1). Source: items 1C, 1D, 1H.
-- After **Site Investigation Planning**: the plan says where and how deep to drill.
+**Ground Improvement**, row 1. It needs only the main tree. Source: item 5A.
+- After ***Geotechnical Engineering***: ground improvement methods use geotechnical compaction, consolidation and stabilization knowledge.
 
-**Seepage, Drainage, and Dewatering**, row 2. It needs only the main tree, but must come before the topics that build on it. Source: items 2E, 6A, 6B.
-- After ***Groundwater Flow***: it is groundwater flow around a structure.
-- After ***Settlement***: dewatering raises effective stress and can settle nearby buildings.
+**In Situ Testing**, row 2. It needs only the main tree, but must come before the topics that build on it. Source: item 1E.
+- After ***Soil Strength***: in situ tests interpret soil strength, drainage and sensitivity.
 
-**Ground Improvement**, row 2. Must be outside Compaction (row 1). Source: item 5A.
-- After ***Geotechnical Engineering***: the aim is to change strength and settlement.
-- After **Compaction**: several methods work by making soil denser.
+**Rock Classification**, row 2. Must be outside Drilling and Sampling (row 1). Source: item 1G.
+- After **Drilling and Sampling**: rock core recovery and rock quality designation need rock coring methods.
+- After ***Material Properties***: intact rock strength and joint condition use material strength and hardness concepts.
 
-**Geosynthetics and Reinforced Soil**, row 2. Must be outside Compaction (row 1). Source: items 5B, 8B.
-- After ***Slopes and Retaining Walls***: the sheets and grids hold back soil that would slide.
-- After **Compaction**: they are placed between compacted layers.
+**Compaction**, row 2. It needs only the main tree. Source: item 3A.
+- After ***Soil Classification***: compaction curves and optimum water content use soil phases and clay behavior.
 
-**Buried Utilities**, row 2. Must be outside Compaction (row 1). Source: item 5G.
-- After ***Geotechnical Engineering***: the pipe carries the weight of soil and can settle.
-- After **Compaction**: the backfill must be compacted.
+**Geotechnical Instrumentation**, row 2. It needs only the main tree. Source: item 3C.
+- After ***Sensors and Instrumentation***: inclinometers, settlement plates and piezometers use transducers and data acquisition.
 
-**In Situ Testing**, row 3. Must be outside Drilling and Sampling (row 2). Source: item 1E.
-- After **Drilling and Sampling**: many tests are done in or beside drilled holes.
+**Embankments, Earth Dams, and Levees**, row 2. Must be outside Seepage, Drainage, and Dewatering (row 1). Source: item 5D.
+- After ***Slopes and Retaining Walls***: rapid drawdown and steady seepage stability checks use slope stability methods.
+- After ***Settlement***: embankment settlement and stress spread use consolidation and settlement analysis.
+- After **Seepage, Drainage, and Dewatering**: seepage control, internal erosion and filters use seepage and piping principles.
 
-**Rock Classification**, row 3. Must be outside Drilling and Sampling (row 2). Source: item 1G.
-- After **Drilling and Sampling**: ratings are based on the rock cores recovered.
+**Excavation Support**, row 2. Must be outside Seepage, Drainage, and Dewatering (row 1). Source: items 3B, 8C, 8D.
+- After ***Slopes and Retaining Walls***: cantilever and braced wall earth pressures use lateral earth pressure theories.
+- After **Seepage, Drainage, and Dewatering**: wet sand, bottom failure and dewatering need seepage and uplift control.
 
-**Embankments, Earth Dams, and Levees**, row 3. Must be outside Seepage, Drainage, and Dewatering (row 2). Source: item 5D.
-- After ***Slopes and Retaining Walls***: the sides must not slide.
-- After **Seepage, Drainage, and Dewatering**: water must not carry soil out from inside.
-- After **Compaction**: they are built in compacted layers.
+**Chemical, Electrical, and Thermal Soil Behavior**, row 3. It needs only the main tree. Source: items 2B, 7B.
+- After ***Corrosion***: aggressive soil, sulfate attack and buried steel protection use corrosion science.
+- After ***Soil Classification***: soil moisture, clay and three phases affect resistivity and thermal conductivity.
 
-**Excavation Support**, row 3. Must be outside Seepage, Drainage, and Dewatering (row 2). Source: items 3B, 8C, 8D.
-- After ***Slopes and Retaining Walls***: the wall resists the push of the soil.
-- After **Seepage, Drainage, and Dewatering**: water pressure and leaks must be controlled.
+**Liquefaction and Seismic Slope Stability**, row 3. Must be outside In Situ Testing (row 2). Source: item 4B.
+- After ***Slopes and Retaining Walls***: pseudostatic slope analysis and seismic slope movement use slope stability methods.
+- After **In Situ Testing**: cyclic resistance and settlement estimates use SPT and CPT field test data.
 
-**Earthquake Site Effects**, row 4. Must be outside In Situ Testing (row 3). Source: item 4A.
-- After **In Situ Testing**: test results show how stiff the ground is.
-- After ***Vibrations***: shaking grows when it matches the ground's own rhythm.
+**Rock Slopes and Rockfall**, row 3. Must be outside Rock Classification (row 2). Source: item 7D.
+- After **Rock Classification**: planar and wedge failures depend on discontinuities, joint condition and rock strength.
+- After ***Slopes and Retaining Walls***: sliding block safety and slope drainage use slope stability and stabilization methods.
 
-**Rock Slopes and Rockfall**, row 4. Must be outside Rock Classification (row 3). Source: item 7D.
-- After **Rock Classification**: cracks in the rock decide how it fails.
-- After ***Slopes and Retaining Walls***: the idea of driving and resisting forces is the same.
+**Underpinning and Nearby Structures**, row 3. Must be outside Excavation Support (row 2). Source: item 8E.
+- After ***Foundation Design***: existing footings, load transfer and settlement limits use foundation design.
+- After **Excavation Support**: ground movement near a dig and nearby support use excavation support behavior.
 
-**Ground Anchors and Soil Nails**, row 4. Must be outside Excavation Support (row 3). Source: items 8B, 8F.
-- After **Excavation Support**: many of them hold back excavation walls.
+**Deep Foundations**, row 3. Must be outside In Situ Testing (row 2). Source: items 10A, 10B.
+- After ***Foundation Design***: pile bearing capacity, settlement and structural capacity use foundation design.
+- After **In Situ Testing**: pile capacity from field tests uses SPT and CPT test results and correlations.
 
-**Underpinning and Nearby Structures**, row 4. Must be outside Excavation Support (row 3). Source: item 8E.
-- After **Excavation Support**: the digging is what puts nearby buildings at risk.
-- After ***Foundation Design***: you must know how the existing foundation carries its load.
-- After **Geotechnical Instrumentation**: watching nearby buildings during underpinning uses monitoring instruments and warning levels.
+**Geosynthetics and Reinforced Soil**, row 4. It needs only the main tree. Source: items 5B, 8B.
+- After ***Slopes and Retaining Walls***: reinforced wall and slope stability use earth pressure and slope stability.
+- After ***Materials Science***: geotextile, geogrid and geomembrane behavior depends on polymer properties.
 
-**Deep Foundations**, row 4. Must be outside In Situ Testing (row 3). Source: items 10A, 10B.
-- After ***Foundation Design***: they are used when shallow foundations are not enough.
-- After **In Situ Testing**: pile strength is often estimated from field tests.
+**Ground Anchors and Soil Nails**, row 4. It needs only the main tree. Source: items 8B, 8F.
+- After ***Slopes and Retaining Walls***: nailed wall stability and anchor forces use slope stability and earth pressure.
 
-**Chemical, Electrical, and Thermal Soil Behavior**, row 5. It needs only the main tree. Source: items 2B, 7B.
-- After ***Soil Classification***: soil type and water content control these properties.
-- After ***Corrosion***: it explains why buried metal is attacked.
+**Buried Utilities**, row 4. It needs only the main tree. Source: item 5G.
+- After ***Geotechnical Engineering***: trench backfill, soil load and settlement use geotechnical engineering principles.
 
-**Liquefaction and Seismic Slope Stability**, row 5. Must be outside Earthquake Site Effects (row 4). Source: item 4B.
-- After **Earthquake Site Effects**: the check needs the shaking expected at the site.
-- After ***Slopes and Retaining Walls***: earthquake forces are added to a normal slope check.
+**Deep Foundation Installation**, row 4. Must be outside Deep Foundations (row 3). Source: item 10C.
+- After **Deep Foundations**: driven piles, drilled shafts and micropile installation follow deep foundation types.
 
-**Deep Foundation Installation**, row 5. Must be outside Deep Foundations (row 4). Source: item 10C.
-- After **Deep Foundations**: you must know the types before choosing how to install them.
-
-**Deep Foundation Testing**, row 5. Must be outside Deep Foundations (row 4). Source: items 10D, 10E.
-- After **Deep Foundations**: results are compared with the strength used in design.
+**Deep Foundation Testing**, row 4. Must be outside Deep Foundations (row 3). Source: items 10D, 10E.
+- After **Deep Foundations**: pile load tests and integrity tests measure capacity, side resistance and defects.
 
 **Also on this exam, but covered elsewhere:** *Earthwork*; Construction Site Safety (Construction); Erosion and Sediment Control (Water Resources and Environmental); Wind and Earthquake Loads (Structural); *Landfill Design*; *Pavement Design*.
 
@@ -2911,45 +2854,44 @@ A topic with no link inside its small tree can be on any row, so its row has no 
 ### Structural
 
 **Wind and Earthquake Loads**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: items 1D, 1E.
-- After ***Loads and Load Paths***: they are followed down to the ground like other loads.
-- After ***Vibrations***: a building's shaking depends on its natural rhythm.
+- After ***Loads and Load Paths***: wind pressure, earthquake force and load combinations use structural loads.
+- After ***Vibrations***: structural response, damping, period and drift use vibration theory.
+
+**Prestressed Concrete**, row 1. It needs only the main tree. Source: item 4B.
+- After ***Reinforced Concrete Design***: prestressed beams use concrete flexural strength, stress limits and deflection behavior.
 
 **Masonry Design**, row 1. It needs only the main tree. Source: item 4E.
-- After ***Reinforced Concrete Design***: reinforced masonry walls and lintels use steel tension, flexure and shear checks like reinforced concrete.
-
-**Composite Construction**, row 1. It needs only the main tree. Source: item 5C.
-- After ***Steel Design***: the steel beam carries tension.
-- After ***Reinforced Concrete Design***: the slab carries compression.
+- After ***Materials Science***: masonry units, mortar and grout properties depend on ceramic and binder materials.
+- After ***Reinforced Concrete Design***: reinforced masonry walls, lintels and shear walls use reinforced concrete design principles.
 
 **Special Inspections and Submittals**, row 1. It needs only the main tree. Source: items 3A, 3B.
-- After ***Construction Engineering***: the checks happen at set stages of construction.
+- After ***Quality Engineering***: special inspection, hold points and failed work use quality engineering controls.
+- After ***Engineering Drawing***: shop drawings and submittals are checked against design dimensions and views.
 
-**Load Combinations**, row 2. Must be outside Wind and Earthquake Loads (row 1). Source: item 1K.
-- After **Wind and Earthquake Loads**: wind and earthquake loads are main parts of the combinations.
+**Load Combinations**, row 2. It needs only the main tree. Source: item 1K.
+- After ***Loads and Load Paths***: load factors, load combinations and live load placement use structural loads.
 
 **Moving and Impact Loads**, row 2. It needs only the main tree. Source: items 1F, 1H.
-- After ***Structural Analysis***: influence lines are a tool of structural analysis.
-- After ***Failure and Fatigue***: repeated traffic loads can crack steel bridges.
+- After ***Structural Analysis***: worst truck position, influence lines and load sharing use structural analysis.
+- After ***Failure and Fatigue***: repeated truck loads and bridge details need fatigue and S-N concepts.
 
-**Timber Design**, row 2. It needs only the main tree. Source: item 4D.
-- After ***Structural Analysis***: you need the force in each member.
-- After ***Column Buckling***: wood columns can buckle.
+**Composite Construction**, row 2. It needs only the main tree. Source: item 5C.
+- After ***Steel Design***: composite beams use steel beam design, shear studs and connection behavior.
+- After ***Reinforced Concrete Design***: composite slabs and columns use reinforced concrete strength and slab behavior.
 
-**Anchors in Concrete**, row 2. It needs only the main tree. Source: item 5D.
-- After ***Steel Design***: the steel bolt or plate can fail.
-- After ***Reinforced Concrete Design***: the concrete around the bolt can break out.
+**Shear Walls, Braced Frames, and Diaphragms**, row 2. Must be outside Wind and Earthquake Loads (row 1). Source: items 5A, 5B, 5C.
+- After **Wind and Earthquake Loads**: lateral load paths and ductile systems respond to wind and earthquake forces.
+- After ***Structural Analysis***: diaphragm, shear wall and braced frame forces use structural analysis.
 
-**Prestressed Concrete**, row 3. It needs only the main tree. Source: item 4B.
-- After ***Reinforced Concrete Design***: it adds steel tension to ordinary reinforced concrete.
+**Timber Design**, row 3. It needs only the main tree. Source: item 4D.
+- After ***Materials Science***: wood grain, moisture and engineered wood properties come from materials science.
+- After ***Column Buckling***: evidence cites beam deflection from deflection and topic title, not buckling items.
 
-**Shear Walls, Braced Frames, and Diaphragms**, row 3. Must be outside Load Combinations (row 2). Source: items 5A, 5B, 5C.
-- After **Load Combinations**: the walls and frames are sized for combined loads.
-- After ***Steel Design***: braced frames are usually steel.
-- After ***Reinforced Concrete Design***: shear walls and floors are often concrete.
+**Anchors in Concrete**, row 3. It needs only the main tree. Source: item 5D.
+- After ***Reinforced Concrete Design***: anchor breakout, pullout and reinforcement checks use reinforced concrete design.
 
-**Progressive Collapse**, row 3. Must be outside Load Combinations (row 2). Source: item 2G.
-- After **Load Combinations**: a damaged building is checked with its own load combinations.
-- After ***Indeterminate Structures***: extra supports give loads another path.
+**Progressive Collapse**, row 3. It needs only the main tree. Source: item 2G.
+- After ***Structural Analysis***: alternate path analysis, column removal and tie forces use structural analysis.
 
 **Also on this exam, but covered elsewhere:** *Slopes and Retaining Walls*; Formwork (Construction); Falsework, Scaffolding, and Shoring (Construction); Erection and Temporary Bracing (Construction); Underpinning and Nearby Structures (Geotechnical); Construction Site Safety (Construction); Work Zone Traffic Control (Transportation); *Soil Classification*; *Soil Strength*; *Settlement*; *Groundwater Flow*; Construction Material Testing (Construction); *Foundation Design*; Deep Foundations (Geotechnical).
 
@@ -2964,238 +2906,228 @@ A topic with no link inside its small tree can be on any row, so its row has no 
 ### Air Quality
 
 **Air Pollution Meteorology**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: Fundamentals of Air Pollution (Vallero), sections 2.4 to 2.5, 27.2; Air Pollution Control Engineering (de Nevers), chapter 5; Atmospheric Chemistry and Physics (Seinfeld and Pandis), chapters 16, 21; Air pollution course CEE 441 (University of Illinois), week 4; Air Quality ENGG 3180 (University of Guelph), weeks 1 to 5; Air pollution course CE 544 (King Saud University), topic 4; Air Quality Management EMSE 6225 (George Washington University), session 8; Air Pollution and Control (IIT Roorkee), weeks 2 to 3; Specialty descriptions (American Academy of Environmental Engineers and Scientists).
-- After ***Air Dispersion***: the main topic introduces wind, stability and plumes, and this one goes deeper.
+- After ***Air Dispersion***: lapse rate, stability and turbulence set mixing height and plume spread.
+- After ***Temperature and Gases***: temperature, pressure and gas laws explain potential temperature and stability.
 
 **Atmospheric Chemistry**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: Fundamentals of Air Pollution (Vallero), chapter 17, section 28.10; Introduction to Atmospheric Chemistry (Jacob), Stratospheric ozone; Atmospheric Chemistry and Physics (Seinfeld and Pandis), chapters 5, 6; Air pollution course CBE 4405 (Western University), Atmospheric chemistry; Air pollution course CE 544 (King Saud University), topic 3; Air Pollution and Control (IIT Roorkee), weeks 2, 8; Specialty descriptions (American Academy of Environmental Engineers and Scientists).
-- After ***Air Pollutants***: you must know the first pollutants.
-- After ***Reaction Rates***: reaction rates tell how fast they change.
+- After ***Air Pollutants***: ozone, acid rain and pollutant classes frame photochemical smog chemistry.
+- After ***Reaction Rates***: reaction rates and steady state explain lifetimes and photochemical cycles.
 
 **Ambient Air Monitoring**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: Fundamentals of Air Pollution (Vallero), chapters 25, 26; Air Pollution Control Engineering (de Nevers), chapter 4; Air Quality ENGG 3180 (University of Guelph), weeks 10 to 11; Air pollution course CE 544 (King Saud University), topic 7; Air Quality Management EMSE 6225 (George Washington University), session 6; Air Pollution and Control (IIT Roorkee), weeks 3, 12; Specialty descriptions (American Academy of Environmental Engineers and Scientists).
-- After ***Air Pollutants***: you must know what to measure.
-- After ***Measurement Uncertainty***: every reading has an error.
+- After ***Analytical Chemistry***: calibration, blanks and detection limits underpin trustworthy air measurements.
+- After ***Air Pollutants***: criteria pollutants and standard conditions define what monitors measure.
 
-**Emission Estimates and Inventories**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: Fundamentals of Air Pollution (Vallero), section 29.8; Air Pollution Control Engineering (de Nevers), chapter 4; Indoor Air Quality Engineering (Heinsohn and Cimbala), chapter 4; Air Quality ENGG 3180 (University of Guelph), week 10; Air pollution course CE 544 (King Saud University), topic 5; Air Quality Management EMSE 6225 (George Washington University), session 6; Air Pollution and Control (IIT Roorkee), weeks 5 to 6.
-- After ***Air Quality Engineering***: it extends mass balances and emission factors to a whole area.
+**Stack Testing**, row 1. It needs only the main tree. Source: Fundamentals of Air Pollution (Vallero), chapter 24; Air Pollution Control Engineering (de Nevers), chapter 4; Air Quality ENGG 3180 (University of Guelph), weeks 11 to 12; Specialty descriptions (American Academy of Environmental Engineers and Scientists).
+- After ***Fluid Mechanics***: duct flow and traverse profiles support Pitot surveys and velocity calculations.
+- After ***Air Pollutants***: standard conditions and pollutant units convert stack samples to emission rates.
 
-**Indoor Air Pollution**, row 1. It needs only the main tree. Source: Fundamentals of Air Pollution (Vallero), sections 26.10, 28.12; Indoor Air Quality Engineering (Heinsohn and Cimbala), chapters 1 to 6; Air pollution course CBE 4405 (Western University), Indoor air pollution; Air pollution course CE 544 (King Saud University), topic 3; Air Pollution Engineering (Rutgers University), Indoor Air Pollution; Air Pollution and Control (IIT Roorkee), week 7.
-- After ***Air Quality Engineering***: it extends the indoor box model.
+**Thermal and Catalytic Oxidation**, row 1. It needs only the main tree. Source: Air Pollution Control Engineering (de Nevers), chapter 10; Air Pollution Control Engineering (Wang), chapter 7; Air pollution course CEE 441 (University of Illinois), week 14; Air pollution course CE 544 (King Saud University), topic 6; Air Pollution Engineering (Rutgers University), Combustion; Air pollution course CBE 4405 (Western University), Incineration; Specialty descriptions (American Academy of Environmental Engineers and Scientists).
+- After ***Combustion***: fuel-air ratio and energy balances determine auxiliary fuel and explosive limits.
+- After ***Reaction Rates***: reaction rates and activation energy explain temperature-time destruction efficiency.
 
-**Vehicle Emission Control**, row 1. It needs only the main tree. Source: Air Pollution Control Engineering (de Nevers), chapter 13; Fundamentals of Air Pollution (Vallero), sections 29.5, 31.3; Air Quality Management EMSE 6225 (George Washington University), session 13; Air Pollution Engineering (Rutgers University), Combustion; Specialty descriptions (American Academy of Environmental Engineers and Scientists).
-- After ***Emission Controls***: it is an emission control.
-- After ***Combustion***: the pollutants form while fuel burns.
-- After ***Catalysis***: the exhaust passes over a catalyst.
+**Nitrogen Oxide Control**, row 1. It needs only the main tree. Source: Air Pollution Control Engineering (de Nevers), chapter 12; Air pollution course CEE 441 (University of Illinois), week 14; Air pollution course CE 544 (King Saud University), topic 6; Air Pollution Engineering (Rutgers University), Combustion.
+- After ***Combustion***: flame temperature, excess air and staging govern thermal NOx formation.
+- After ***Reaction Rates***: temperature-dependent reaction rates explain NOx formation and SCR/SNCR.
 
-**Atmospheric Deposition**, row 2. Must be outside Atmospheric Chemistry (row 1). Source: Atmospheric Chemistry and Physics (Seinfeld and Pandis), chapters 19, 20; Fundamentals of Air Pollution (Vallero), section 28.9; Air pollution course CEE 441 (University of Illinois), week 8; Air Pollution and Control (IIT Roorkee), week 8.
-- After **Atmospheric Chemistry**: reactions in the air make the acids.
-- After **Air Pollution Meteorology**: wind and stability carry pollution to the surfaces where it deposits.
+**Preventing Emissions at the Source**, row 1. It needs only the main tree. Source: Fundamentals of Air Pollution (Vallero), sections 32.3 to 32.4; Air Quality Management EMSE 6225 (George Washington University), session 13.
+- After ***Air Pollutants***: source prevention targets the pollutants and sources in the air inventory.
+- After ***Engineering Economics***: benefit-cost and life-cycle cost compare source change with add-on controls.
+- After ***Professional Practice***: sustainability and life-cycle analysis support green design and pollution prevention.
+
+**Atmospheric Deposition**, row 2. Must be outside Air Pollution Meteorology (row 1). Source: Atmospheric Chemistry and Physics (Seinfeld and Pandis), chapters 19, 20; Fundamentals of Air Pollution (Vallero), section 28.9; Air pollution course CEE 441 (University of Illinois), week 8; Air Pollution and Control (IIT Roorkee), week 8.
+- After **Air Pollution Meteorology**: boundary layer turbulence and stability control deposition velocity and scavenging.
+- After ***Air Pollutants***: acid rain and airborne particles provide the pollutants that deposit.
 
 **Airborne Particle Behavior**, row 2. It needs only the main tree, but must come before the topics that build on it. Source: Fundamentals of Air Pollution (Vallero), section 30.3; Air Pollution Control Engineering (de Nevers), chapter 8; Indoor Air Quality Engineering (Heinsohn and Cimbala), chapter 8; Atmospheric Chemistry and Physics (Seinfeld and Pandis), chapters 8, 9; Air pollution course CEE 441 (University of Illinois), week 9; Air Pollution Engineering (Rutgers University), Particle Behavior; Air pollution course CBE 4405 (Western University), Particulate control; Specialty descriptions (American Academy of Environmental Engineers and Scientists).
-- After ***Air Pollutants***: you must know what particulate matter is.
-- After ***Fluid Mechanics***: drag from the air controls the movement.
-- After ***Statistics***: a log-normal size plot and its spread need statistics.
+- After ***Fluid Mechanics***: drag, boundary layers and creeping flow govern particle settling and impaction.
+- After ***Statistics***: log-normal distributions describe dust size spread around a median.
 
-**Stack Testing**, row 2. Must be outside Ambient Air Monitoring (row 1). Source: Fundamentals of Air Pollution (Vallero), chapter 24; Air Pollution Control Engineering (de Nevers), chapter 4; Air Quality ENGG 3180 (University of Guelph), weeks 11 to 12; Specialty descriptions (American Academy of Environmental Engineers and Scientists).
-- After **Ambient Air Monitoring**: it uses the same kinds of measurement in hot, moving gas.
-- After ***Bernoulli's Equation***: a Pitot tube gives the gas speed.
+**Source Apportionment**, row 2. Must be outside Ambient Air Monitoring (row 1). Source: Atmospheric Chemistry and Physics (Seinfeld and Pandis), section 26.1; Air Pollution and Control (IIT Roorkee), week 6.
+- After **Ambient Air Monitoring**: filter sampling and quality assurance produce the chemical data used in receptor models.
+- After ***Linear Algebra***: linear systems and eigenvectors solve mass balances and factor analysis.
 
 **Regulatory Dispersion Models**, row 2. Must be outside Air Pollution Meteorology (row 1). Source: Fundamentals of Air Pollution (Vallero), section 27.4; Air Pollution Control Engineering (de Nevers), chapter 6; Atmospheric Chemistry and Physics (Seinfeld and Pandis), chapter 18; Air pollution course CEE 441 (University of Illinois), weeks 5 to 8; Air Quality ENGG 3180 (University of Guelph), weeks 8 to 9; Air pollution course CBE 4405 (Western University), Atmospheric dispersion; Air pollution course CE 544 (King Saud University), topic 5; Air Pollution and Control (IIT Roorkee), week 4.
-- After **Air Pollution Meteorology**: the model needs weather data.
-- After **Emission Estimates and Inventories**: it also needs the emission of each source.
-- After **Atmospheric Chemistry**: grid models with chemistry and city ozone build on atmospheric reactions.
+- After **Air Pollution Meteorology**: stability, mixing height and wind profiles supply dispersion model meteorology.
+- After **Atmospheric Chemistry**: ozone and particle chemistry require photochemical reaction mechanisms.
 
-**Air Quality Standards and Permits**, row 2. Must be outside Ambient Air Monitoring (row 1). Source: Fundamentals of Air Pollution (Vallero), sections 3.7, 29.6; Air Pollution Control Engineering (de Nevers), chapter 3; Air pollution course CEE 441 (University of Illinois), week 1; Air pollution course CE 544 (King Saud University), topic 2; Air Quality Management EMSE 6225 (George Washington University), sessions 10 to 11; Air Pollution and Control (IIT Roorkee), week 10; Specialty descriptions (American Academy of Environmental Engineers and Scientists).
-- After ***Air Quality Engineering***: the rules use the ideas of outdoor air quality and emission control.
-- After **Ambient Air Monitoring**: comparing measurements with a standard uses monitoring averages.
+**Indoor Air Pollution**, row 2. It needs only the main tree. Source: Fundamentals of Air Pollution (Vallero), sections 26.10, 28.12; Indoor Air Quality Engineering (Heinsohn and Cimbala), chapters 1 to 6; Air pollution course CBE 4405 (Western University), Indoor air pollution; Air pollution course CE 544 (King Saud University), topic 3; Air Pollution Engineering (Rutgers University), Indoor Air Pollution; Air Pollution and Control (IIT Roorkee), week 7.
+- After ***Air Quality Engineering***: indoor box models and air exchange rates size ventilation and predict decay.
 
-**Thermal and Catalytic Oxidation**, row 2. It needs only the main tree, but must come before the topics that build on it. Source: Air Pollution Control Engineering (de Nevers), chapter 10; Air Pollution Control Engineering (Wang), chapter 7; Air pollution course CEE 441 (University of Illinois), week 14; Air pollution course CE 544 (King Saud University), topic 6; Air Pollution Engineering (Rutgers University), Combustion; Air pollution course CBE 4405 (Western University), Incineration; Specialty descriptions (American Academy of Environmental Engineers and Scientists).
-- After ***Emission Controls***: it is one of the ways to control gases.
-- After ***Combustion***: it is controlled burning.
-- After ***Catalysis***: a catalyst lowers the temperature needed.
+**Hoods, Ducts, and Exhaust Fans**, row 2. It needs only the main tree. Source: Indoor Air Quality Engineering (Heinsohn and Cimbala), chapter 6, section 1.9; Air pollution course CEE 441 (University of Illinois), week 9; Specialty descriptions (American Academy of Environmental Engineers and Scientists).
+- After ***Pumps***: fan curves, system curves and duct losses select exhaust fans and pressure.
 
-**Nitrogen Oxide Control**, row 2. It needs only the main tree, but must come before the topics that build on it. Source: Air Pollution Control Engineering (de Nevers), chapter 12; Air pollution course CEE 441 (University of Illinois), week 14; Air pollution course CE 544 (King Saud University), topic 6; Air Pollution Engineering (Rutgers University), Combustion.
-- After ***Emission Controls***: it is an emission control.
-- After ***Combustion***: much of it forms in hot flames.
-- After ***Catalysis***: a catalyst speeds the cleanup.
+**Vehicle Emission Control**, row 2. It needs only the main tree. Source: Air Pollution Control Engineering (de Nevers), chapter 13; Fundamentals of Air Pollution (Vallero), sections 29.5, 31.3; Air Quality Management EMSE 6225 (George Washington University), session 13; Air Pollution Engineering (Rutgers University), Combustion; Specialty descriptions (American Academy of Environmental Engineers and Scientists).
+- After ***Combustion***: air-fuel mixture and combustion products determine engine pollutant emissions.
+- After ***General Chemistry***: catalyst redox chemistry and oxygen sensors balance oxidation and reduction.
 
-**Hoods, Ducts, and Exhaust Fans**, row 3. It needs only the main tree, but must come before the topics that build on it. Source: Indoor Air Quality Engineering (Heinsohn and Cimbala), chapter 6, section 1.9; Air pollution course CEE 441 (University of Illinois), week 9; Specialty descriptions (American Academy of Environmental Engineers and Scientists).
-- After ***Emission Controls***: the system feeds a control device.
-- After ***Pumps***: choosing an exhaust fan uses fan and system curves.
+**Emission Estimates and Inventories**, row 3. It needs only the main tree, but must come before the topics that build on it. Source: Fundamentals of Air Pollution (Vallero), section 29.8; Air Pollution Control Engineering (de Nevers), chapter 4; Indoor Air Quality Engineering (Heinsohn and Cimbala), chapter 4; Air Quality ENGG 3180 (University of Guelph), week 10; Air pollution course CE 544 (King Saud University), topic 5; Air Quality Management EMSE 6225 (George Washington University), session 6; Air Pollution and Control (IIT Roorkee), weeks 5 to 6.
+- After ***Mass Balances***: material balance estimates track conserved sulfur, solvent or carbon through a site.
+- After ***Air Pollutants***: inventories rest on emission factors and source classes; stack testing is only helpful context.
+
+**Air Quality Standards and Permits**, row 3. It needs only the main tree, but must come before the topics that build on it. Source: Fundamentals of Air Pollution (Vallero), sections 3.7, 29.6; Air Pollution Control Engineering (de Nevers), chapter 3; Air pollution course CEE 441 (University of Illinois), week 1; Air pollution course CE 544 (King Saud University), topic 2; Air Quality Management EMSE 6225 (George Washington University), sessions 10 to 11; Air Pollution and Control (IIT Roorkee), week 10; Specialty descriptions (American Academy of Environmental Engineers and Scientists).
+- After ***Emission Controls***: best available control technology depends on what control devices can achieve.
+- After ***Environmental Health and Regulations***: environmental law, exposure limits and enforcement frame air regulation.
 
 **Cyclone Design**, row 3. Must be outside Airborne Particle Behavior (row 2). Source: Fundamentals of Air Pollution (Vallero), section 30.4; Air Pollution Control Engineering (de Nevers), chapter 9; Indoor Air Quality Engineering (Heinsohn and Cimbala), section 9.1; Air pollution course CEE 441 (University of Illinois), week 10; Air pollution course CE 544 (King Saud University), topic 6; Air Pollution Engineering (Rutgers University), Cyclones; Air pollution course CBE 4405 (Western University), Particulate control; Specialty descriptions (American Academy of Environmental Engineers and Scientists).
-- After **Airborne Particle Behavior**: particle size decides what is caught.
-- After ***Emission Controls***: the main topic explains the idea of the device.
+- After **Airborne Particle Behavior**: cut diameter and size-weighted efficiency require particle size and settling behavior.
 
 **Electrostatic Precipitator Design**, row 3. Must be outside Airborne Particle Behavior (row 2). Source: Fundamentals of Air Pollution (Vallero), section 30.5; Air Pollution Control Engineering (de Nevers), chapter 9; Air pollution course CEE 441 (University of Illinois), week 10; Air pollution course CE 544 (King Saud University), topic 6; Air Pollution Engineering (Rutgers University), Electrostatic Precipitators; Specialty descriptions (American Academy of Environmental Engineers and Scientists).
-- After **Airborne Particle Behavior**: particle size changes how fast they move.
-- After ***Emission Controls***: the main topic explains the idea of the device.
-- After ***Electricity and Magnetism***: an electric field moves the particles.
+- After ***Electricity and Magnetism***: electric fields and corona charging drive particle migration toward plates.
+- After ***Atoms and Bonding***: gas ions and free electrons explain how corona discharge charges dust.
+- After **Airborne Particle Behavior**: particle size controls charging and the collection efficiency curve.
 
 **Fabric Filter Design**, row 3. Must be outside Airborne Particle Behavior (row 2). Source: Fundamentals of Air Pollution (Vallero), section 30.4; Air Pollution Control Engineering (de Nevers), chapter 9; Indoor Air Quality Engineering (Heinsohn and Cimbala), chapter 9; Air pollution course CEE 441 (University of Illinois), week 11; Air pollution course CE 544 (King Saud University), topic 6; Air Pollution Engineering (Rutgers University), Baghouses; Air pollution course CBE 4405 (Western University), Particulate control; Specialty descriptions (American Academy of Environmental Engineers and Scientists).
-- After **Airborne Particle Behavior**: particles are caught in several ways that depend on size.
-- After ***Emission Controls***: the main topic explains the idea of the device.
+- After **Airborne Particle Behavior**: fiber capture by impaction, interception and diffusion depends on particle size.
+- After ***Temperature and Gases***: humid gas cooling to dew point causes condensation and mud on bags.
 
 **Wet Scrubber Design**, row 3. Must be outside Airborne Particle Behavior (row 2). Source: Fundamentals of Air Pollution (Vallero), section 30.6; Air Pollution Control Engineering (de Nevers), chapter 9; Air pollution course CE 544 (King Saud University), topic 6; Air Pollution Engineering (Rutgers University), Scrubbers; Air pollution course CBE 4405 (Western University), Particulate control; Specialty descriptions (American Academy of Environmental Engineers and Scientists).
-- After **Airborne Particle Behavior**: drops hit large particles more easily than small ones.
-- After ***Emission Controls***: the main topic explains the idea of the device.
+- After **Airborne Particle Behavior**: droplet capture depends on particle inertia, diffusion and size.
+- After ***Temperature and Gases***: hot gas evaporating water creates a wet plume and cooling.
 
-**Gas Absorption for Air Pollution**, row 3. It needs only the main tree, but must come before the topics that build on it. Source: Fundamentals of Air Pollution (Vallero), section 30.9; Air pollution course CEE 441 (University of Illinois), week 13; Air pollution course CE 544 (King Saud University), topic 6; Air Pollution Engineering (Rutgers University), Absorbers; Air pollution course CBE 4405 (Western University), Absorption; Specialty descriptions (American Academy of Environmental Engineers and Scientists).
-- After ***Emission Controls***: it is one of the ways to control gases.
-- After ***Absorption and Extraction***: tower size comes from transfer units.
-
-**Gas Adsorption for Air Pollution**, row 3. It needs only the main tree, but must come before the topics that build on it. Source: Fundamentals of Air Pollution (Vallero), section 30.9; Air Pollution Control Engineering (de Nevers), appendix Adsorber Breakthrough Time; Air pollution course CEE 441 (University of Illinois), week 12; Air pollution course CE 544 (King Saud University), topic 6; Air Pollution Engineering (Rutgers University), Adsorbers; Air pollution course CBE 4405 (Western University), Adsorption; Specialty descriptions (American Academy of Environmental Engineers and Scientists).
-- After ***Emission Controls***: it is one of the ways to control gases.
-- After ***Mass Transfer***: gas must reach the surface of the solid.
-
-**Source Apportionment**, row 4. Must be outside Ambient Air Monitoring (row 1). Source: Atmospheric Chemistry and Physics (Seinfeld and Pandis), section 26.1; Air Pollution and Control (IIT Roorkee), week 6.
-- After **Ambient Air Monitoring**: it starts from monitoring data.
+**Biofilter Design**, row 3. It needs only the main tree. Source: Air Pollution Control Engineering (Wang), chapter 11; Air pollution course CBE 4405 (Western University), Biofilters.
+- After ***Biological Treatment***: fixed-film growth, nutrients and oxygen control microbial pollutant removal.
 
 **Health and Environmental Effects of Air Pollution**, row 4. It needs only the main tree. Source: Fundamentals of Air Pollution (Vallero), chapters 9 to 15; Air Pollution Control Engineering (de Nevers), chapter 2; Indoor Air Quality Engineering (Heinsohn and Cimbala), chapter 2; Air pollution course CEE 441 (University of Illinois), week 1; Air pollution course CE 544 (King Saud University), topic 1; Air Quality Management EMSE 6225 (George Washington University), session 5; Air Pollution and Control (IIT Roorkee), week 1; Specialty descriptions (American Academy of Environmental Engineers and Scientists).
-- After ***Air Pollutants***: you must know the pollutants.
-- After ***Health Risk Assessment***: the size of the harm is judged as a risk.
+- After ***Toxicology***: dose-response and cancer concepts explain pollutant health effects.
+- After ***Air Pollutants***: criteria pollutants, particles and toxics are the pollutants whose effects are matched.
 
-**Biofilter Design**, row 4. It needs only the main tree. Source: Air Pollution Control Engineering (Wang), chapter 11; Air pollution course CBE 4405 (Western University), Biofilters.
-- After ***Emission Controls***: it is one of the ways to control gases.
-- After ***Environmental Microbiology***: living microbes do the work.
+**Gas Absorption for Air Pollution**, row 4. It needs only the main tree. Source: Fundamentals of Air Pollution (Vallero), section 30.9; Air pollution course CEE 441 (University of Illinois), week 13; Air pollution course CE 544 (King Saud University), topic 6; Air Pollution Engineering (Rutgers University), Absorbers; Air pollution course CBE 4405 (Western University), Absorption; Specialty descriptions (American Academy of Environmental Engineers and Scientists).
+- After ***Absorption and Extraction***: packed-tower absorption supplies transfer units, flooding and solvent flow methods.
 
-**Sulfur Oxide Control**, row 4. Must be outside Gas Absorption for Air Pollution (row 3). Source: Air Pollution Control Engineering (de Nevers), chapter 11; Air pollution course CEE 441 (University of Illinois), week 14; Air pollution course CE 544 (King Saud University), topic 6.
-- After **Gas Absorption for Air Pollution**: most plants wash the gas with a lime or limestone mixture.
-- After ***Combustion***: the sulfur comes from the fuel.
+**Gas Adsorption for Air Pollution**, row 4. It needs only the main tree. Source: Fundamentals of Air Pollution (Vallero), section 30.9; Air Pollution Control Engineering (de Nevers), appendix Adsorber Breakthrough Time; Air pollution course CEE 441 (University of Illinois), week 12; Air pollution course CE 544 (King Saud University), topic 6; Air Pollution Engineering (Rutgers University), Adsorbers; Air pollution course CBE 4405 (Western University), Adsorption; Specialty descriptions (American Academy of Environmental Engineers and Scientists).
+- After ***Mass Balances***: carbon mass and vapor loading follow species and steady-state balances.
 
-**Preventing Emissions at the Source**, row 4. It needs only the main tree. Source: Fundamentals of Air Pollution (Vallero), sections 32.3 to 32.4; Air Quality Management EMSE 6225 (George Washington University), session 13.
-- After ***Emission Controls***: prevention is compared with adding a control device.
-- After ***Engineering Economics***: comparing options by life-cycle cost and benefit uses engineering economics.
+**Sulfur Oxide Control**, row 4. It needs only the main tree. Source: Air Pollution Control Engineering (de Nevers), chapter 11; Air pollution course CEE 441 (University of Illinois), week 14; Air pollution course CE 544 (King Saud University), topic 6.
+- After ***General Chemistry***: limestone reactions, acidity and oxidation determine sulfur capture stoichiometry.
+- After ***Combustion***: burning coal and oil releases sulfur dioxide in flue gas.
 
-**Greenhouse Gas Control and Carbon Capture**, row 4. Must be outside Gas Absorption for Air Pollution (row 3). Source: Fundamentals of Air Pollution (Vallero), section 21.5; Air pollution course CEE 441 (University of Illinois), week 14; Air pollution course CE 544 (King Saud University), topic 7.
-- After ***Energy and Environment***: you must know where the gases come from.
-- After **Gas Absorption for Air Pollution**: capture often uses a liquid that absorbs the gas.
-- After ***Combustion***: carbon dioxide from burning fuels needs combustion stoichiometry and heating values.
+**Greenhouse Gas Control and Carbon Capture**, row 4. It needs only the main tree. Source: Fundamentals of Air Pollution (Vallero), section 21.5; Air pollution course CEE 441 (University of Illinois), week 14; Air pollution course CE 544 (King Saud University), topic 7.
+- After ***Combustion***: fuel heating value and combustion products determine carbon dioxide released.
+- After ***Energy Balances***: capture regeneration and energy penalty need heat and mass energy balances.
+- After ***Energy and Environment***: carbon cycle, sinks, global warming potential and cleaner energy frame greenhouse policy.
 
-**Air Pollution Control System Selection**, row 4. Must be outside Hoods, Ducts, and Exhaust Fans (row 3). Source: Fundamentals of Air Pollution (Vallero), section 30.8; Air Pollution Control Engineering (de Nevers), chapter 7; Air pollution course CEE 441 (University of Illinois), week 9; Air pollution course CE 544 (King Saud University), topic 6; Air Pollution Engineering (Rutgers University), Costs.
-- After **Hoods, Ducts, and Exhaust Fans**: the system needs hoods and a fan.
-- After **Cyclone Design**: cheap, but only for coarse dust.
-- After **Electrostatic Precipitator Design**: suits very large gas flows.
-- After **Fabric Filter Design**: catches fine dust, but not wet gas.
-- After **Wet Scrubber Design**: handles wet or sticky dust.
-- After **Gas Absorption for Air Pollution**: for gases that dissolve.
-- After **Gas Adsorption for Air Pollution**: for small amounts of vapor.
-- After **Thermal and Catalytic Oxidation**: for vapors that burn.
-- After ***Engineering Economics***: cost decides between devices that all work.
-- After **Nitrogen Oxide Control**: cement plant control systems also need nitrogen oxide control.
+**Air Pollution Control System Selection**, row 4. Must be outside Air Quality Standards and Permits (row 3). Source: Fundamentals of Air Pollution (Vallero), section 30.8; Air Pollution Control Engineering (de Nevers), chapter 7; Air pollution course CEE 441 (University of Illinois), week 9; Air pollution course CE 544 (King Saud University), topic 6; Air Pollution Engineering (Rutgers University), Costs.
+- After **Air Quality Standards and Permits**: emission limits, permits and BACT define required control efficiency.
+- After **Emission Estimates and Inventories**: uncontrolled emission estimates establish the removal needed and waste mass.
+- After ***Engineering Economics***: capital recovery and annual costs compare control systems fairly.
 
 
 ### Site Assessment and Remediation
 
-**Common Site Contaminants**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: Site Assessment and Remediation (Surbeck and Kuo), chapter 2; Remediation Engineering (Suthersan), chapter 2; Site remediation course CIVL 424 (SUNY Canton), part V; Site remediation course CEE 4320 (Georgia Tech); Technology Screening Matrix (Federal Remediation Technologies Roundtable); Specialty descriptions (American Academy of Environmental Engineers and Scientists).
-- After ***Chemical Partitioning***: partitioning tells where each chemical goes.
-- After ***Toxicology***: toxicology tells why it matters.
-- After ***Soil Classification***: the total mass depends on the grains, water and air in the soil.
+**Cleanup Laws and Process**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: Site Assessment and Remediation (Surbeck and Kuo), chapter 3; MIT 1.34 Waste Containment and Remediation Technology, lecture 2; Contaminated land course (University of Edinburgh), lectures 7 to 8; Site remediation course (IIT Roorkee), part II; Site remediation course CIVL 424 (SUNY Canton), part IV; Site remediation course CEE 4320 (Georgia Tech); Site remediation course (Rutgers University), weeks 1 to 2.
+- After ***Site Remediation***: cleanup levels, remedial investigation and containment frame legal cleanup steps.
+- After ***Environmental Health and Regulations***: environmental law and occupational safety shape cleanup rules and worker plans.
 
-**Groundwater Contamination Modeling**, row 1. It needs only the main tree. Source: Contaminant hydrology course ENVSE 408 (Penn State), topic 6; Contaminated land course (University of Edinburgh), lectures 5 to 6; Site remediation course CIVL 424 (SUNY Canton), part V; Subsurface contamination course CEE 4479 (Western University), week 9; Site remediation course (Rutgers University), week 15.
-- After ***Contaminant Transport***: the model solves the transport equations.
-- After ***Numerical Methods***: it solves them in small steps.
+**Common Site Contaminants**, row 1. It needs only the main tree. Source: Site Assessment and Remediation (Surbeck and Kuo), chapter 2; Remediation Engineering (Suthersan), chapter 2; Site remediation course CIVL 424 (SUNY Canton), part V; Site remediation course CEE 4320 (Georgia Tech); Technology Screening Matrix (Federal Remediation Technologies Roundtable); Specialty descriptions (American Academy of Environmental Engineers and Scientists).
+- After ***Chemical Partitioning***: phase equilibrium, Henry's law and sorption predict floating, sinking, sticking and evaporation.
+- After ***Soil Classification***: three-phase soil relationships and bulk density convert concentration to total mass.
 
-**Caps and Cut-Off Walls**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: MIT 1.34 Waste Containment and Remediation Technology, lecture 8; Site remediation course (IIT Roorkee), parts IV.D.3, IV.C.1; Site remediation course CIVL 424 (SUNY Canton), part VI; Contaminant hydrology course ENVSE 408 (Penn State), topic 8; Technology Screening Matrix (Federal Remediation Technologies Roundtable).
-- After ***Site Remediation***: containment is introduced in the main topic.
+**Risk-Based Cleanup Goals**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: Site Assessment and Remediation (Surbeck and Kuo), chapter 3; MIT 1.34 Waste Containment and Remediation Technology, lecture 15; Contaminated land course (University of Edinburgh), lectures 10 to 11; Site remediation course (IIT Roorkee), part III.
+- After ***Health Risk Assessment***: exposure pathways, daily intake and cancer risk set risk-based cleanup targets.
 
-**Pump-and-Treat Design**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: Site Assessment and Remediation (Surbeck and Kuo), chapter 6; Remediation Engineering (Suthersan), chapter 7; MIT 1.34 Waste Containment and Remediation Technology, lecture 9; Contaminated land course (University of Edinburgh), lecture 17; Site remediation course (IIT Roorkee), part IV.C.2; Site remediation course CIVL 424 (SUNY Canton), part VI; Site remediation course CEE 4320 (Georgia Tech); Technology Screening Matrix (Federal Remediation Technologies Roundtable).
-- After ***Site Remediation***: the main topic introduces the method.
-- After ***Pumps***: the wells need pumps.
+**Pump-and-Treat Design**, row 1. It needs only the main tree. Source: Site Assessment and Remediation (Surbeck and Kuo), chapter 6; Remediation Engineering (Suthersan), chapter 7; MIT 1.34 Waste Containment and Remediation Technology, lecture 9; Contaminated land course (University of Edinburgh), lecture 17; Site remediation course (IIT Roorkee), part IV.C.2; Site remediation course CIVL 424 (SUNY Canton), part VI; Site remediation course CEE 4320 (Georgia Tech); Technology Screening Matrix (Federal Remediation Technologies Roundtable).
+- After ***Site Remediation***: pump-and-treat overview of containment and cleanup frames wellfield design.
 
-**Phytoremediation**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: Contaminated land course (University of Edinburgh), lecture 19; Site remediation course (IIT Roorkee), part IV.D.9; Site remediation course CIVL 424 (SUNY Canton), part VI; Technology Screening Matrix (Federal Remediation Technologies Roundtable).
-- After ***Site Remediation***: the main topic introduces treatment in the ground.
+**Soil Washing and Flushing**, row 1. It needs only the main tree. Source: MIT 1.34 Waste Containment and Remediation Technology, lecture 10; Site remediation course (IIT Roorkee), parts IV.D.6, IV.D.11; Site remediation course CIVL 424 (SUNY Canton), part VI; Contaminant hydrology course ENVSE 408 (Penn State), topic 8; Site remediation course CEE 4320 (Georgia Tech); Technology Screening Matrix (Federal Remediation Technologies Roundtable).
+- After ***Soil Classification***: grain-size distribution and clay content decide if washing separates contamination.
+- After ***Contaminant Transport***: injection flow, transport and capture prevent pushing contamination past wells.
 
-**Excavation and Off-Site Disposal**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: Site Assessment and Remediation (Surbeck and Kuo), chapter 8; Contaminated land course (University of Edinburgh), lecture 15; Site remediation course (IIT Roorkee), parts IV.D.1 to 2; Site remediation course CEE 4320 (Georgia Tech); Technology Screening Matrix (Federal Remediation Technologies Roundtable).
-- After ***Site Remediation***: it is the simplest way to remove a source.
-- After ***Landfill Design***: the soil often goes to a landfill.
-- After ***Hazardous Waste***: some soil is hazardous waste by law.
+**Electrokinetic Remediation**, row 1. It needs only the main tree. Source: Site remediation course CIVL 424 (SUNY Canton), part VI; Contaminant hydrology course ENVSE 408 (Penn State), topic 8; Technology Screening Matrix (Federal Remediation Technologies Roundtable).
+- After ***Electricity and Magnetism***: electric fields and current drive ion migration and electro-osmosis.
+- After ***General Chemistry***: acidity, pH and ion solubility determine metal movement and precipitation.
+- After ***Soil Classification***: clay particle size and surface behavior explain why electrokinetics suits clay.
 
-**Environmental Site Assessment**, row 2. It needs only the main tree, but must come before the topics that build on it. Source: Site Assessment and Remediation (Surbeck and Kuo), chapter 4; Site remediation course CIVL 424 (SUNY Canton), part IV; Specialty descriptions (American Academy of Environmental Engineers and Scientists).
-- After ***Site Remediation***: it is the first step of the process in the main topic.
+**Operation and Long-Term Monitoring**, row 1. It needs only the main tree. Source: Site Assessment and Remediation (Surbeck and Kuo), chapter 9; Contaminated land course (University of Edinburgh), lecture 19; Site remediation course CEE 4320 (Georgia Tech).
+- After ***Site Remediation***: remediation methods and cleanup levels define performance goals and closure proof.
+- After ***Regression***: trend lines, slopes and residuals show whether concentrations truly decline.
+- After ***Hypothesis Testing***: significance tests separate real changes from normal monitoring variability.
 
-**Non-Aqueous Phase Liquids (NAPLs)**, row 2. Must be outside Common Site Contaminants (row 1). Source: MIT 1.34 Waste Containment and Remediation Technology, lectures 4 to 5; Subsurface contamination course CEE 4479 (Western University), weeks 2 to 8; Contaminant hydrology course ENVSE 408 (Penn State), topic 2; Site remediation course CIVL 424 (SUNY Canton), part V; Technology Screening Matrix (Federal Remediation Technologies Roundtable).
-- After ***Contaminant Transport***: some of the liquid dissolves and spreads as a plume.
-- After **Common Site Contaminants**: fuels and solvents are the usual examples.
+**Subsurface Investigation and Monitoring Wells**, row 2. It needs only the main tree, but must come before the topics that build on it. Source: Site Assessment and Remediation (Surbeck and Kuo), chapter 4; MIT 1.34 Waste Containment and Remediation Technology, lectures 6 to 7; Contaminated land course (University of Edinburgh), lectures 11 to 14; Contaminant hydrology course ENVSE 408 (Penn State), topic 7; Subsurface contamination course CEE 4479 (Western University), week 10; Site remediation course CEE 4320 (Georgia Tech); Site remediation course (Rutgers University), week 15; Specialty descriptions (American Academy of Environmental Engineers and Scientists).
+- After ***Site Remediation***: site sampling and remedial investigation set goals for wells and borings.
+- After ***Soil Classification***: soil classification and phase relationships help log cores and design screens.
+- After ***Analytical Chemistry***: data quality blanks, duplicates and detection limits require analytical chemistry quality-control foundations.
 
-**Soil Vapor and Vapor Intrusion**, row 2. Must be outside Common Site Contaminants (row 1). Source: Contaminant hydrology course ENVSE 408 (Penn State), topic 5; Site remediation course (Rutgers University), week 15.
-- After ***Contaminant Transport***: vapors spread and stick as dissolved chemicals do.
-- After **Common Site Contaminants**: only some chemicals evaporate easily.
+**Institutional Controls**, row 2. Must be outside Cleanup Laws and Process (row 1). Source: Site remediation course CIVL 424 (SUNY Canton), part VI; Site remediation course (Rutgers University), week 13; Site remediation course (IIT Roorkee), part IV.B.
+- After **Cleanup Laws and Process**: cleanup records and legal steps authorize long-term land and groundwater limits.
 
-**Treatment of Extracted Groundwater and Off-Gas**, row 2. Must be outside Pump-and-Treat Design (row 1). Source: Site Assessment and Remediation (Surbeck and Kuo), chapter 7; Site remediation course CEE 4320 (Georgia Tech); Contaminant hydrology course ENVSE 408 (Penn State), topic 8; Technology Screening Matrix (Federal Remediation Technologies Roundtable).
-- After **Pump-and-Treat Design**: the water must be brought up first.
-- After ***Physical Treatment***: air stripping and carbon are physical steps.
-- After ***Chemical Treatment***: oxidation and precipitation are chemical steps.
+**Permeable Reactive Barriers**, row 2. It needs only the main tree. Source: Remediation Engineering (Suthersan), chapter 10; MIT 1.34 Waste Containment and Remediation Technology, lecture 11; Contaminated land course (University of Edinburgh), lecture 17; Site remediation course (IIT Roorkee), part IV.C.4; Site remediation course CIVL 424 (SUNY Canton), part VI; Technology Screening Matrix (Federal Remediation Technologies Roundtable).
+- After ***Groundwater Flow***: seepage velocity and flow nets set residence time and funnel capture.
+- After ***Reaction Rates***: redox chemistry comes from chemistry, not kinetics; kinetics only supports reaction-rate thickness.
 
-**Permeable Reactive Barriers**, row 2. Must be outside Caps and Cut-Off Walls (row 1). Source: Remediation Engineering (Suthersan), chapter 10; MIT 1.34 Waste Containment and Remediation Technology, lecture 11; Contaminated land course (University of Edinburgh), lecture 17; Site remediation course (IIT Roorkee), part IV.C.4; Site remediation course CIVL 424 (SUNY Canton), part VI; Technology Screening Matrix (Federal Remediation Technologies Roundtable).
-- After **Caps and Cut-Off Walls**: impermeable walls often guide the water to it.
+**Phytoremediation**, row 2. It needs only the main tree. Source: Contaminated land course (University of Edinburgh), lecture 19; Site remediation course (IIT Roorkee), part IV.D.9; Site remediation course CIVL 424 (SUNY Canton), part VI; Technology Screening Matrix (Federal Remediation Technologies Roundtable).
+- After ***Groundwater Flow***: groundwater flow and soil water uptake determine tree hydraulic control.
+- After ***Environmental Microbiology***: evidence wrongly cites phytostabilization and uptake; microbiology only supports rhizosphere breakdown.
 
-**Bioremediation**, row 2. It needs only the main tree, but must come before the topics that build on it. Source: MIT 1.34 Waste Containment and Remediation Technology, lecture 12; Contaminated land course (University of Edinburgh), lectures 15, 19; Site remediation course (IIT Roorkee), part IV.D.8; Site remediation course CIVL 424 (SUNY Canton), part VI; Contaminant hydrology course ENVSE 408 (Penn State), topic 8; Site remediation course CEE 4320 (Georgia Tech); Technology Screening Matrix (Federal Remediation Technologies Roundtable).
-- After ***Site Remediation***: the main topic introduces treatment in the ground.
-- After ***Environmental Microbiology***: you must know what microbes need.
+**Contaminated Sediments**, row 2. It needs only the main tree. Source: Technology Screening Matrix (Federal Remediation Technologies Roundtable); Contaminated Sediments Remediation (ITRC).
+- After ***Site Remediation***: containment, treatment and monitoring concepts frame sediment remedy choices.
+- After ***Hydrology***: flood flows and stream erosion determine sediment stability and cap design.
 
-**Contaminated Sediments**, row 2. Must be outside Caps and Cut-Off Walls (row 1). Source: Technology Screening Matrix (Federal Remediation Technologies Roundtable); Contaminated Sediments Remediation (ITRC).
-- After **Caps and Cut-Off Walls**: a clean cap can cover the mud.
-- After **Excavation and Off-Site Disposal**: dredging is digging under water.
+**Remedy Selection and Feasibility Studies**, row 2. Must be outside Cleanup Laws and Process (row 1). Source: MIT 1.34 Waste Containment and Remediation Technology, lecture 15; Contaminated land course (University of Edinburgh), lecture 11; Remedial Investigation and Feasibility Study Guidance (EPA); Contaminated Sediments Remediation (ITRC).
+- After **Cleanup Laws and Process**: cleanup law, ARARs and public process set must-pass remedy criteria.
+- After **Risk-Based Cleanup Goals**: risk-based cleanup goals and remedial objectives anchor alternative screening.
+- After ***Engineering Economics***: present-worth and annual-cost methods compare remedy costs across alternatives.
 
-**Risk-Based Cleanup Goals**, row 3. It needs only the main tree, but must come before the topics that build on it. Source: Site Assessment and Remediation (Surbeck and Kuo), chapter 3; MIT 1.34 Waste Containment and Remediation Technology, lecture 15; Contaminated land course (University of Edinburgh), lectures 10 to 11; Site remediation course (IIT Roorkee), part III.
-- After ***Site Remediation***: it joins health risk with the cleanup levels in the main topic.
+**Sustainable Remediation**, row 2. It needs only the main tree. Source: Site Assessment and Remediation (Surbeck and Kuo), chapter 10; Sustainable Resilient Remediation (ITRC); Sustainable remediation framework (CL:AIRE SuRF-UK).
+- After ***Site Remediation***: remedy types and site cleanup stages determine the footprint being compared.
+- After ***Professional Practice***: sustainability, life-cycle analysis and resilience frame sustainable cleanup decisions.
+- After ***Energy and Environment***: energy use, carbon footprint and emissions quantify cleanup footprint and carbon comparisons.
 
-**Soil Vapor Extraction and Air Sparging**, row 3. Must be outside Soil Vapor and Vapor Intrusion (row 2). Source: Site Assessment and Remediation (Surbeck and Kuo), chapter 5; Remediation Engineering (Suthersan), chapter 8; MIT 1.34 Waste Containment and Remediation Technology, lecture 10; Contaminated land course (University of Edinburgh), lecture 17; Site remediation course (IIT Roorkee), part IV.D.7; Site remediation course CIVL 424 (SUNY Canton), part VI; Site remediation course CEE 4320 (Georgia Tech); Technology Screening Matrix (Federal Remediation Technologies Roundtable).
-- After **Soil Vapor and Vapor Intrusion**: the method depends on how vapors move.
-- After ***Site Remediation***: the main topic introduces treatment in the ground.
+**Environmental Site Assessment**, row 3. Must be outside Subsurface Investigation and Monitoring Wells (row 2). Source: Site Assessment and Remediation (Surbeck and Kuo), chapter 4; Site remediation course CIVL 424 (SUNY Canton), part IV; Specialty descriptions (American Academy of Environmental Engineers and Scientists).
+- After **Subsurface Investigation and Monitoring Wells**: phase ii and iii sampling and extent planning require subsurface sampling plans and drilling.
 
-**In Situ Chemical Treatment**, row 3. It needs only the main tree, but must come before the topics that build on it. Source: Remediation Engineering (Suthersan), chapter 5; Site remediation course (IIT Roorkee), part IV.D.5; Site remediation course CIVL 424 (SUNY Canton), part VI; Site remediation course CEE 4320 (Georgia Tech); Technology Screening Matrix (Federal Remediation Technologies Roundtable).
-- After ***Site Remediation***: the main topic introduces treatment in the ground.
+**Non-Aqueous Phase Liquids (NAPLs)**, row 3. It needs only the main tree, but must come before the topics that build on it. Source: MIT 1.34 Waste Containment and Remediation Technology, lectures 4 to 5; Subsurface contamination course CEE 4479 (Western University), weeks 2 to 8; Contaminant hydrology course ENVSE 408 (Penn State), topic 2; Site remediation course CIVL 424 (SUNY Canton), part V; Technology Screening Matrix (Federal Remediation Technologies Roundtable).
+- After ***Phase Equilibrium***: mixture phase equilibrium and Raoult's law govern dissolution and evaporation.
+- After ***Groundwater Flow***: water-table flow, porosity and Darcy's law control NAPL migration and recovery.
+- After ***Fluid Properties***: capillary pressure and relative permeability depend on surface tension and viscosity.
 
-**Solidification and Stabilization**, row 3. It needs only the main tree, but must come before the topics that build on it. Source: MIT 1.34 Waste Containment and Remediation Technology, lecture 8; Contaminated land course (University of Edinburgh), lecture 15; Site remediation course (IIT Roorkee), part IV.D.4; Site remediation course CIVL 424 (SUNY Canton), part VI; Site remediation course CEE 4320 (Georgia Tech); Technology Screening Matrix (Federal Remediation Technologies Roundtable).
-- After ***Site Remediation***: the main topic introduces treatment of soil.
+**Soil Vapor and Vapor Intrusion**, row 3. It needs only the main tree, but must come before the topics that build on it. Source: Contaminant hydrology course ENVSE 408 (Penn State), topic 5; Site remediation course (Rutgers University), week 15.
+- After ***Temperature and Gases***: vapor pressure, partial pressure and gas density drive soil gas concentrations.
+- After ***Chemical Partitioning***: sorption and Henry's law control how chemicals enter soil vapor.
+- After ***Diffusion***: vapor spreading through dry and wet soil follows Fick's law and diffusion coefficients.
 
-**Monitored Natural Attenuation**, row 3. Must be outside Bioremediation (row 2). Source: MIT 1.34 Waste Containment and Remediation Technology, lecture 13; Contaminated land course (University of Edinburgh), lecture 19; Site remediation course (IIT Roorkee), part IV.C.5; Site remediation course CIVL 424 (SUNY Canton), part VI; Site remediation course (Rutgers University), week 13; Site remediation course CEE 4320 (Georgia Tech); Technology Screening Matrix (Federal Remediation Technologies Roundtable).
-- After **Bioremediation**: microbes usually do most of the lasting work.
+**Solidification and Stabilization**, row 3. It needs only the main tree. Source: MIT 1.34 Waste Containment and Remediation Technology, lecture 8; Contaminated land course (University of Edinburgh), lecture 15; Site remediation course (IIT Roorkee), part IV.D.4; Site remediation course CIVL 424 (SUNY Canton), part VI; Site remediation course CEE 4320 (Georgia Tech); Technology Screening Matrix (Federal Remediation Technologies Roundtable).
+- After ***Hazardous Waste***: waste compatibility, treatment and disposal rules constrain binder and waste choices.
+- After ***Concrete Materials***: cement hydration, fly ash and strength testing guide binder mixes and trials.
 
-**Thermal Remediation**, row 3. Must be outside Non-Aqueous Phase Liquids (NAPLs) (row 2). Source: Contaminated land course (University of Edinburgh), lecture 15; Site remediation course (IIT Roorkee), part IV.D.10; Site remediation course CIVL 424 (SUNY Canton), part VI; Contaminant hydrology course ENVSE 408 (Penn State), topic 8; Technology Screening Matrix (Federal Remediation Technologies Roundtable).
-- After **Non-Aqueous Phase Liquids (NAPLs)**: it is often used where oils and solvents are trapped.
-- After ***Site Remediation***: the main topic introduces treatment methods.
-- After ***Heat Transfer***: you must know how heat spreads in the ground.
+**Bioremediation**, row 3. It needs only the main tree, but must come before the topics that build on it. Source: MIT 1.34 Waste Containment and Remediation Technology, lecture 12; Contaminated land course (University of Edinburgh), lectures 15, 19; Site remediation course (IIT Roorkee), part IV.D.8; Site remediation course CIVL 424 (SUNY Canton), part VI; Contaminant hydrology course ENVSE 408 (Penn State), topic 8; Site remediation course CEE 4320 (Georgia Tech); Technology Screening Matrix (Federal Remediation Technologies Roundtable).
+- After ***Environmental Microbiology***: microbial metabolism, electron acceptors and nutrient needs drive biodegradation.
+- After ***General Chemistry***: stoichiometry is a reactions item, not a chemistry item; redox and ph support the link.
 
-**Soil Washing and Flushing**, row 3. Must be outside Non-Aqueous Phase Liquids (NAPLs) (row 2). Source: MIT 1.34 Waste Containment and Remediation Technology, lecture 10; Site remediation course (IIT Roorkee), parts IV.D.6, IV.D.11; Site remediation course CIVL 424 (SUNY Canton), part VI; Contaminant hydrology course ENVSE 408 (Penn State), topic 8; Site remediation course CEE 4320 (Georgia Tech); Technology Screening Matrix (Federal Remediation Technologies Roundtable).
-- After **Non-Aqueous Phase Liquids (NAPLs)**: soaps free trapped oils.
-- After ***Site Remediation***: the main topic introduces treatment methods.
+**Thermal Remediation**, row 3. It needs only the main tree. Source: Contaminated land course (University of Edinburgh), lecture 15; Site remediation course (IIT Roorkee), part IV.D.10; Site remediation course CIVL 424 (SUNY Canton), part VI; Contaminant hydrology course ENVSE 408 (Penn State), topic 8; Technology Screening Matrix (Federal Remediation Technologies Roundtable).
+- After ***Conduction***: thermal conduction and heat capacity determine soil heating energy and time.
+- After ***Electricity and Magnetism***: resistive heating depends on current, soil resistance and electrical power.
+- After ***Groundwater Flow***: fast groundwater flow cools heated soil and requires flow barriers.
 
-**Cleanup Laws and Process**, row 4. It needs only the main tree, but must come before the topics that build on it. Source: Site Assessment and Remediation (Surbeck and Kuo), chapter 3; MIT 1.34 Waste Containment and Remediation Technology, lecture 2; Contaminated land course (University of Edinburgh), lectures 7 to 8; Site remediation course (IIT Roorkee), part II; Site remediation course CIVL 424 (SUNY Canton), part IV; Site remediation course CEE 4320 (Georgia Tech); Site remediation course (Rutgers University), weeks 1 to 2.
-- After ***Site Remediation***: the main topic introduces cleanup levels and laws.
+**Excavation and Off-Site Disposal**, row 3. Must be outside Subsurface Investigation and Monitoring Wells (row 2). Source: Site Assessment and Remediation (Surbeck and Kuo), chapter 8; Contaminated land course (University of Edinburgh), lecture 15; Site remediation course (IIT Roorkee), parts IV.D.1 to 2; Site remediation course CEE 4320 (Georgia Tech); Technology Screening Matrix (Federal Remediation Technologies Roundtable).
+- After **Subsurface Investigation and Monitoring Wells**: sampling plans, data quality and well data prove pit limits and clean endpoints.
+- After ***Slopes and Retaining Walls***: slope stability and earth pressure keep excavation walls and supports safe.
+- After ***Hazardous Waste***: waste classification, transport tracking and disposal rules govern sorted soil.
 
-**Subsurface Investigation and Monitoring Wells**, row 4. Must be outside Environmental Site Assessment (row 2). Source: Site Assessment and Remediation (Surbeck and Kuo), chapter 4; MIT 1.34 Waste Containment and Remediation Technology, lectures 6 to 7; Contaminated land course (University of Edinburgh), lectures 11 to 14; Contaminant hydrology course ENVSE 408 (Penn State), topic 7; Subsurface contamination course CEE 4479 (Western University), week 10; Site remediation course CEE 4320 (Georgia Tech); Site remediation course (Rutgers University), week 15; Specialty descriptions (American Academy of Environmental Engineers and Scientists).
-- After **Environmental Site Assessment**: the first assessment shows where to look.
+**Groundwater Contamination Modeling**, row 4. Must be outside Non-Aqueous Phase Liquids (NAPLs) (row 3). Source: Contaminant hydrology course ENVSE 408 (Penn State), topic 6; Contaminated land course (University of Edinburgh), lectures 5 to 6; Site remediation course CIVL 424 (SUNY Canton), part V; Subsurface contamination course CEE 4479 (Western University), week 9; Site remediation course (Rutgers University), week 15.
+- After ***Contaminant Transport***: advection, dispersion, retardation and decay define the groundwater transport equation.
+- After ***Numerical Methods***: finite element grids, boundary conditions and stability require numerical methods.
+- After **Non-Aqueous Phase Liquids (NAPLs)**: multiphase site models need napl capillary pressure, relative permeability and residual saturation.
 
-**Electrokinetic Remediation**, row 4. It needs only the main tree. Source: Site remediation course CIVL 424 (SUNY Canton), part VI; Contaminant hydrology course ENVSE 408 (Penn State), topic 8; Technology Screening Matrix (Federal Remediation Technologies Roundtable).
-- After ***Site Remediation***: the main topic introduces treatment in the ground.
-- After ***Electricity and Magnetism***: charged particles move in an electric field.
+**Caps and Cut-Off Walls**, row 4. It needs only the main tree. Source: MIT 1.34 Waste Containment and Remediation Technology, lecture 8; Site remediation course (IIT Roorkee), parts IV.D.3, IV.C.1; Site remediation course CIVL 424 (SUNY Canton), part VI; Contaminant hydrology course ENVSE 408 (Penn State), topic 8; Technology Screening Matrix (Federal Remediation Technologies Roundtable).
+- After ***Groundwater Flow***: groundwater flow and Darcy's law estimate seepage through clay and cutoff walls.
+- After ***Soil Classification***: clay, soil classification and phase relationships govern liner and slurry wall behavior.
 
-**Remedy Selection and Feasibility Studies**, row 4. Must be outside Risk-Based Cleanup Goals (row 3). Source: MIT 1.34 Waste Containment and Remediation Technology, lecture 15; Contaminated land course (University of Edinburgh), lecture 11; Remedial Investigation and Feasibility Study Guidance (EPA); Contaminated Sediments Remediation (ITRC).
-- After **Risk-Based Cleanup Goals**: a method must reach the goal.
-- After **Treatment of Extracted Groundwater and Off-Gas**: pumping and treating holds a plume but is slow.
-- After **Permeable Reactive Barriers**: a reactive wall works without power.
-- After **Soil Vapor Extraction and Air Sparging**: vapor extraction suits chemicals that evaporate.
-- After **In Situ Chemical Treatment**: injected chemicals work fast but cost more.
-- After **Solidification and Stabilization**: cement holds metals but does not remove them.
-- After **Monitored Natural Attenuation**: letting nature work is cheap but slow.
-- After **Phytoremediation**: plants suit shallow, light pollution.
-- After **Thermal Remediation**: heat reaches trapped solvents but uses much energy.
-- After **Soil Washing and Flushing**: washing suits sandy soil.
-- After **Excavation and Off-Site Disposal**: digging is quick for small, shallow sources.
-- After ***Engineering Economics***: methods run for years, so cost over time matters.
+**Treatment of Extracted Groundwater and Off-Gas**, row 4. It needs only the main tree. Source: Site Assessment and Remediation (Surbeck and Kuo), chapter 7; Site remediation course CEE 4320 (Georgia Tech); Contaminant hydrology course ENVSE 408 (Penn State), topic 8; Technology Screening Matrix (Federal Remediation Technologies Roundtable).
+- After ***Water and Wastewater Treatment***: treatment trains, removal efficiency and discharge permits order extracted-water steps.
+- After ***Emission Controls***: carbon adsorbers and incineration frame off-gas treatment choices.
 
-**Institutional Controls**, row 5. Must be outside Cleanup Laws and Process (row 4). Source: Site remediation course CIVL 424 (SUNY Canton), part VI; Site remediation course (Rutgers University), week 13; Site remediation course (IIT Roorkee), part IV.B.
-- After **Risk-Based Cleanup Goals**: the limits depend on how clean the site will be.
-- After **Cleanup Laws and Process**: the law makes the limits binding.
+**Soil Vapor Extraction and Air Sparging**, row 4. Must be outside Soil Vapor and Vapor Intrusion (row 3). Source: Site Assessment and Remediation (Surbeck and Kuo), chapter 5; Remediation Engineering (Suthersan), chapter 8; MIT 1.34 Waste Containment and Remediation Technology, lecture 10; Contaminated land course (University of Edinburgh), lecture 17; Site remediation course (IIT Roorkee), part IV.D.7; Site remediation course CIVL 424 (SUNY Canton), part VI; Site remediation course CEE 4320 (Georgia Tech); Technology Screening Matrix (Federal Remediation Technologies Roundtable).
+- After ***Groundwater Flow***: groundwater flow, permeability and unsaturated zone conditions govern gas movement and well spacing.
+- After **Soil Vapor and Vapor Intrusion**: vapor pressure, diffusion and soil gas behavior control extraction and rebound.
 
-**Operation and Long-Term Monitoring**, row 5. Must be outside Remedy Selection and Feasibility Studies (row 4). Source: Site Assessment and Remediation (Surbeck and Kuo), chapter 9; Contaminated land course (University of Edinburgh), lecture 19; Site remediation course CEE 4320 (Georgia Tech).
-- After **Remedy Selection and Feasibility Studies**: you must know the chosen method and its goal.
-- After **Subsurface Investigation and Monitoring Wells**: monitoring wells give the proof.
+**In Situ Chemical Treatment**, row 4. It needs only the main tree. Source: Remediation Engineering (Suthersan), chapter 5; Site remediation course (IIT Roorkee), part IV.D.5; Site remediation course CIVL 424 (SUNY Canton), part VI; Site remediation course CEE 4320 (Georgia Tech); Technology Screening Matrix (Federal Remediation Technologies Roundtable).
+- After ***Contaminant Transport***: groundwater flow, diffusion and contaminant transport control amendment contact.
+- After ***Public Safety***: strong oxidants need hazard data, protective equipment and safe handling rules.
 
-**Sustainable Remediation**, row 5. Must be outside Remedy Selection and Feasibility Studies (row 4). Source: Site Assessment and Remediation (Surbeck and Kuo), chapter 10; Sustainable Resilient Remediation (ITRC); Sustainable remediation framework (CL:AIRE SuRF-UK).
-- After **Remedy Selection and Feasibility Studies**: it adds one more way to compare methods.
-- After ***Energy and Environment***: comparing cleanup carbon footprints uses greenhouse gas accounting.
+**Monitored Natural Attenuation**, row 4. Must be outside Bioremediation (row 3). Source: MIT 1.34 Waste Containment and Remediation Technology, lecture 13; Contaminated land course (University of Edinburgh), lecture 19; Site remediation course (IIT Roorkee), part IV.C.5; Site remediation course CIVL 424 (SUNY Canton), part VI; Site remediation course (Rutgers University), week 13; Site remediation course CEE 4320 (Georgia Tech); Technology Screening Matrix (Federal Remediation Technologies Roundtable).
+- After ***Contaminant Transport***: advection, dispersion, diffusion and decay explain natural plume attenuation.
+- After **Bioremediation**: microbial breakdown and daughter products provide evidence of natural attenuation.
+- After ***Regression***: log concentration slopes and trend tests estimate attenuation rate and cleanup time.
 
 
 ## Chemical specializations
@@ -3208,234 +3140,236 @@ A topic with no link inside its small tree can be on any row, so its row has no 
 ### Control Systems
 
 **Instrument Performance and Selection**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: items 1E, 1F.
-- After ***Sensors and Instrumentation***: you compare sensors by their accuracy and speed.
-- After ***Corrosion***: the fluid can attack the parts that touch it.
+- After ***Sensors and Instrumentation***: transducers, calibration, accuracy and dynamic response define instrument performance.
+- After ***Material Properties***: chemical and material properties determine wetted-part suitability for dirty or corrosive service.
 
 **Control Strategies for Plant Equipment**, row 1. It needs only the main tree. Source: item 2B.
-- After ***Process Control***: each strategy combines basic control loops.
-- After ***Reaction Engineering***: a reactor can run away if heat is not removed.
-- After ***Separation Processes***: you must know what makes a column separate.
-- After ***Drying and Evaporation***: evaporators and dryers have their own balances.
-- After ***Heat Exchangers***: an exchanger is controlled with its flows or a bypass.
-- After ***Pumps***: a pump must be protected from low flow.
+- After ***Process Control***: loop pairing, process dynamics, control valves and control computers frame equipment strategies.
+- After ***Pumps***: pump curves, operating point and cavitation explain pump and compressor control.
 
-**Operator Displays and Alarm Management**, row 1. It needs only the main tree. Source: item 2C.
-- After ***Process Control***: the screens show the loops and alarms of a process.
-- After ***Human Factors***: displays must fit how people see and decide.
+**Control Logic and Batch Sequences**, row 1. It needs only the main tree. Source: items 2B, 2D.
+- After ***Functions and Control Flow***: controller scan, structured text, exception handling and batch steps need program control flow.
+- After ***State Machines***: sequential function charts, steps and timers are state-machine concepts.
 
 **Pressure Relief Devices**, row 1. It needs only the main tree. Source: items 3H, 3I.
-- After ***Process Safety***: relief protects against the hazards found.
-- After ***Pipe Flow***: the inlet and outlet pipes cause pressure drops.
-- After ***Compressible Flow***: gas flow through an open relief valve is usually choked.
+- After ***Process Safety***: relief cases, relief sizing and explosion prevention are process-safety topics.
+- After ***Pipe Flow***: inlet pressure drop, back pressure and chatter depend on pipe pressure losses.
+- After ***Corrosion***: corrosive or dirty fluids dictate relief-valve materials, bellows and rupture devices.
 
 **Pressure and Level Measurement**, row 2. Must be outside Instrument Performance and Selection (row 1). Source: items 1A, 1I, 1J.
-- After **Instrument Performance and Selection**: the instrument must have the right range and material.
-- After ***Fluid Statics***: level is found from the pressure under a liquid.
+- After **Instrument Performance and Selection**: sensor selection, range, suitability and error limits guide pressure and level transmitters.
+- After ***Fluid Statics***: hydrostatic pressure, depth and buoyancy explain level measurement with pressure.
+
+**Temperature Measurement and Thermowells**, row 2. Must be outside Instrument Performance and Selection (row 1). Source: items 1A, 1K.
+- After **Instrument Performance and Selection**: range, accuracy, drift, damping and suitability guide temperature sensor selection.
 
 **Process Analyzers and Sampling**, row 2. Must be outside Instrument Performance and Selection (row 1). Source: item 1B.
-- After **Instrument Performance and Selection**: analyzers also drift and need calibration.
-- After ***Analytical Chemistry***: most use laboratory methods, made automatic.
+- After **Instrument Performance and Selection**: analyzer range, accuracy, drift, plugging and suitability guide instrument selection.
+- After ***Analytical Chemistry***: pH, redox, conductivity, chromatography and optical methods are analytical chemistry techniques.
 
 **Fire and Gas Detection**, row 2. Must be outside Instrument Performance and Selection (row 1). Source: item 1C.
-- After **Instrument Performance and Selection**: detectors are chosen by speed, reliability and surroundings.
-- After ***Process Safety***: flammability limits and gas clouds decide what to detect, and where.
+- After **Instrument Performance and Selection**: detector range, suitability, temperature effects and calibration guide fire and gas selection.
+- After ***Temperature and Gases***: gas concentration, mixtures and partial pressure explain explosive and toxic thresholds.
+- After ***Public Safety***: fire and gas protection follows safety codes, regulations and hazard controls.
 
 **Machinery Monitoring and Protection**, row 2. Must be outside Instrument Performance and Selection (row 1). Source: item 1D.
-- After **Instrument Performance and Selection**: each sensor suits a certain range and speed.
-- After ***Vibrations***: the readings are vibrations of a turning machine.
+- After **Instrument Performance and Selection**: sensor selection, temperature effects, damping and traceability shape machinery monitoring.
+- After ***Vibrations***: vibration measurement, natural frequency and resonance explain shaft and bearing monitoring.
+
+**Control Valve Selection and Installation**, row 2. It needs only the main tree, but must come before the topics that build on it. Source: items 3A, 3B, 3G.
+- After ***Process Control***: control loops, valve action and process dynamics guide valve type and characteristic.
+- After ***Pipe Flow***: pressure drop, friction and piping changes set installed valve characteristics and erosion.
+
+**Functional Safety Life Cycle**, row 2. It needs only the main tree, but must come before the topics that build on it. Source: items 5A, 5G.
+- After ***Process Safety***: process hazards, risk and safety lifecycle goals frame instrumented safety systems.
+- After ***Systems Engineering***: system life cycle, requirements and verification structure safety lifecycle phases.
 
 **Process Flow Meters**, row 3. Must be outside Pressure and Level Measurement (row 2). Source: items 1A, 1H, 1J.
-- After **Pressure and Level Measurement**: many flow meters use a differential pressure transmitter.
-- After ***Pipe Flow***: a meter causes a pressure drop, and its reading depends on the flow in the pipe.
-- After ***Temperature and Gases***: the volume of a gas changes with pressure and temperature.
+- After **Pressure and Level Measurement**: differential-pressure transmitters and impulse pressure measurement underpin many flow meters.
+- After ***Bernoulli's Equation***: orifice and Venturi flow equations come from Bernoulli and continuity.
 
-**Temperature Measurement and Thermowells**, row 3. Must be outside Instrument Performance and Selection (row 1). Source: items 1A, 1K.
-- After **Instrument Performance and Selection**: you choose between sensors by range, speed and accuracy.
-- After ***Fluid Mechanics***: swirls behind the well depend on speed and Reynolds number.
-- After ***Vibrations***: the well must not shake at its natural frequency.
+**Instrument Installation**, row 3. Must be outside Pressure and Level Measurement (row 2). Source: item 1G.
+- After ***Engineering Drawing***: installation detail drawings use dimensions, sections, plans and sketching conventions.
+- After ***Public Safety***: safe isolation, venting and maintenance access follow safety codes and protective practice.
+- After **Pressure and Level Measurement**: installation depends on differential-pressure transmitter hardware, not flowmeter sizing, beta ratio or meter selection.
 
-**Control Drawings and Symbols**, row 3. It needs only the main tree. Source: item 2A.
-- After ***Process Control***: the drawings show control loops.
-- After ***Process Diagrams***: they add detail to the piping and instrumentation diagram.
-- After ***Boolean Logic***: logic diagrams use logic gates.
+**Operator Displays and Alarm Management**, row 3. It needs only the main tree. Source: item 2C.
+- After ***Human Factors***: displays, controls, cognitive load and usability explain operator screens and alarms.
+- After ***Process Control***: alarms, interlocks, sensors and control computers define what an operator must see.
 
-**Control Logic and Batch Sequences**, row 3. It needs only the main tree. Source: items 2B, 2D.
-- After ***Process Control***: sequences work together with the control loops.
-- After ***State Machines***: a sequence is a set of states with conditions between them.
+**Control Valve Sizing**, row 3. Must be outside Control Valve Selection and Installation (row 2). Source: items 3C, 3E.
+- After **Control Valve Selection and Installation**: valve type, trim and flow characteristic are prerequisites for control-valve sizing.
+- After ***Thermodynamics***: gas expansion, flashing and Joule-Thomson cooling need phase and enthalpy thermodynamics.
 
-**Control Valve Selection and Installation**, row 3. It needs only the main tree, but must come before the topics that build on it. Source: items 3A, 3B, 3G.
-- After ***Process Control***: the valve is the part of a loop that acts.
-- After ***Pipe Flow***: its pressure drop is shared with the pipe.
-- After ***Corrosion***: the material must resist the fluid.
+**Valve Actuators and Accessories**, row 3. Must be outside Control Valve Selection and Installation (row 2). Source: items 3D, 3F, 3K, 3L.
+- After **Control Valve Selection and Installation**: valve trim, packing, seat leakage and flow direction set actuator force needs.
 
-**Functional Safety Life Cycle**, row 3. It needs only the main tree, but must come before the topics that build on it. Source: items 5A, 5G.
-- After ***Hazard Analysis***: the life cycle starts from the hazards that were found.
+**Instrument Signals and Loop Wiring**, row 3. Must be outside Instrument Performance and Selection (row 1). Source: items 4A, 4B, 4E.
+- After **Instrument Performance and Selection**: instrument range, span and error types are needed to scale and troubleshoot loops.
 
-**Instrument Installation**, row 4. Must be outside Process Flow Meters (row 3). Source: item 1G.
-- After **Process Flow Meters**: flow meters need straight pipe and careful tubing.
-- After **Temperature Measurement and Thermowells**: a thermowell needs the right place and depth.
+**Safety Integrity Levels and Layers of Protection**, row 3. Must be outside Functional Safety Life Cycle (row 2). Source: item 5B.
+- After **Functional Safety Life Cycle**: safety integrity levels, safety functions and lifecycle phases belong to the safety lifecycle framework.
+- After ***Reliability***: failure probability, redundancy and independence determine protection-layer performance.
 
 **Control System Architecture**, row 4. It needs only the main tree, but must come before the topics that build on it. Source: item 2E.
-- After ***Process Control***: the system must run the control loops of the plant.
-- After ***Computer Networks***: its parts talk over networks.
-- After ***Reliability***: backup parts are chosen by how often things fail.
+- After ***Process Control***: control computers, process sensors, alarms and control valves define control architecture needs.
+- After ***Computer Architecture***: buses, interfaces, interrupts and parallel processors underline controllers and I/O cards.
+- After ***Reliability***: redundancy, availability and maintainability determine which controllers need backups.
 
-**Control Valve Sizing**, row 4. Must be outside Control Valve Selection and Installation (row 3). Source: items 3C, 3E.
-- After **Control Valve Selection and Installation**: the size depends on the type and trim of the valve.
-- After ***Compressible Flow***: gas can reach the speed of sound inside a valve.
+**Self-Acting Regulators**, row 4. Must be outside Valve Actuators and Accessories (row 3). Source: item 3N.
+- After **Valve Actuators and Accessories**: self-operated regulators use diaphragm or piston actuators against a spring.
+- After **Control Valve Sizing**: regulator sizing uses flow coefficient, pressure drop and choked-flow limits.
 
-**Valve Actuators and Accessories**, row 4. Must be outside Control Valve Selection and Installation (row 3). Source: items 3D, 3F, 3K, 3L.
-- After **Control Valve Selection and Installation**: the actuator must fit the valve and its forces.
+**Instrument Power, Grounding, and Noise**, row 4. Must be outside Instrument Signals and Loop Wiring (row 3). Source: item 4D.
+- After **Instrument Signals and Loop Wiring**: loop power, signal cables and fusing build on instrument loop wiring.
+- After ***Electricity and Magnetism***: electric and magnetic fields, inductance and capacitance explain cable coupling and grounding.
 
-**Self-Acting Regulators**, row 4. Must be outside Control Valve Selection and Installation (row 3). Source: item 3N.
-- After **Control Valve Selection and Installation**: a regulator is a valve and a controller in one, so valve types come first. *(weak link)*
+**Industrial Communication Networks**, row 4. Must be outside Instrument Signals and Loop Wiring (row 3). Source: items 4A, 4F.
+- After **Instrument Signals and Loop Wiring**: two-wire power, 4 to 20 mA signals and HART build on loop wiring.
+- After ***Computer Networks***: network topologies, protocol layers and addresses frame industrial bus networks.
 
-**Instrument Signals and Loop Wiring**, row 4. It needs only the main tree, but must come before the topics that build on it. Source: items 4A, 4B, 4E.
-- After ***Sensors and Instrumentation***: the signal starts as the output of a sensor.
+**Control System Testing and Commissioning**, row 4. Must be outside Instrument Signals and Loop Wiring (row 3). Source: items 1L, 2F, 3O.
+- After **Instrument Signals and Loop Wiring**: loop tests, range checks and signal simulation use instrument loop wiring.
+- After **Process Flow Meters**: flow-loop tests need orifice, square-root and flow-computer behavior.
+- After **Valve Actuators and Accessories**: valve stroke tests compare actuator travel with the control signal.
 
-**Safety Integrity Levels and Layers of Protection**, row 4. Must be outside Functional Safety Life Cycle (row 3). Source: item 5B.
-- After **Functional Safety Life Cycle**: this is one phase of the life cycle.
-- After ***Reliability***: failure rates give the chance that a layer fails.
+**Safety Instrumented System Design**, row 4. Must be outside Safety Integrity Levels and Layers of Protection (row 3). Source: items 5C, 5D.
+- After **Safety Integrity Levels and Layers of Protection**: layer analysis sets the required safety integrity level and independence before design.
+
+**Control Drawings and Symbols**, row 5. It needs only the main tree. Source: item 2A.
+- After ***Process Diagrams***: piping and instrumentation tags, equipment symbols and stream tables are the drawings being read.
+- After ***Boolean Logic***: logic diagrams and cause-and-effect tables use Boolean conditions and truth tables.
 
 **Control System Security**, row 5. Must be outside Control System Architecture (row 4). Source: item 2G.
-- After **Control System Architecture**: you protect the parts and networks of this system.
-- After ***Network Security***: the basic protections are the same as in other networks.
+- After **Control System Architecture**: control-system architecture and controllers define the plant attack surface.
+- After ***Network Security***: network security controls, filtering, monitoring and incident response protect plant networks.
 
-**Instrument Power, Grounding, and Noise**, row 5. Must be outside Instrument Signals and Loop Wiring (row 4). Source: item 4D.
-- After **Instrument Signals and Loop Wiring**: noise and voltage drop act on the signal loops.
+**Safety System Validation and Operation**, row 5. Must be outside Safety Instrumented System Design (row 4). Source: items 5E, 5F, 5G.
+- After **Safety Instrumented System Design**: proof tests, bypass limits and failure records depend on designed safety functions.
+- After **Control System Testing and Commissioning**: proof tests and validation before start-up use loop, calibration and valve stroke testing.
 
-**Industrial Communication Networks**, row 5. Must be outside Instrument Signals and Loop Wiring (row 4). Source: items 4A, 4F.
-- After **Instrument Signals and Loop Wiring**: digital networks replace or share the current loop.
-- After ***Computer Networks***: they use the same ideas of addresses, layers and packets.
-
-**Control System Testing and Commissioning**, row 5. Must be outside Instrument Installation (row 4). Source: items 1L, 2F, 3O.
-- After **Instrument Installation**: the installation is checked first.
-- After **Instrument Signals and Loop Wiring**: a loop test sends signals through the wiring.
-- After **Valve Actuators and Accessories**: valves are stroked as a part of the test.
-- After **Control System Architecture**: acceptance tests check the whole system.
-
-**Safety Instrumented System Design**, row 5. Must be outside Safety Integrity Levels and Layers of Protection (row 4). Source: items 5C, 5D.
-- After **Safety Integrity Levels and Layers of Protection**: the design must reach the chosen integrity level.
-- After **Valve Actuators and Accessories**: the last part is a valve that must move.
-- After **Control System Architecture**: the logic runs on a special controller.
-
-**Safety System Validation and Operation**, row 6. Must be outside Safety Instrumented System Design (row 5). Source: items 5E, 5F, 5G.
-- After **Safety Instrumented System Design**: you test what was designed.
-- After **Control System Testing and Commissioning**: validation uses the same loop tests and records.
-
-**Also on this exam, but covered elsewhere:** Relays, Ladder Logic, and PLCs (Power); Motor Starting (Power); Variable Frequency Drives (Power); *Motors and Generators*; *Electronics*; *Digital Signal Processing*; Wiring in Hazardous Areas (Power); Electrical Grounding (Earthing) (Power); Electromagnetic Compatibility (Electronics, Controls, and Communications); Optical Fibers (Electronics, Controls, and Communications); Wired Communication (Electronics, Controls, and Communications).
+**Also on this exam, but covered elsewhere:** Relays, Ladder Logic, and PLCs (Power); Motor Starting (Power); Variable Frequency Drives (Power); *Motors and Generators*; *Electronics*; *Digital Signal Processing*; Wiring in Hazardous Areas (Power); Electrical Grounding (Earthing) (Power); Electromagnetic Compatibility (Electronics, Controls, and Communications); *Circuit Analysis*; Optical Fibers (Electronics, Controls, and Communications); Wired Communication (Electronics, Controls, and Communications).
 
 
 ### Bioprocess Engineering
 
-**Enzyme Kinetics and Biocatalysis**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: Bioprocess Engineering (Shuler and Kargi), sections 3.2, 3.4, 3.5; Bioprocess Engineering Principles (Doran), sections 12.3, 12.4, 12.5, 12.6; Bioprocessing course (University of Edinburgh); Biomanufacturing courses (NC State University), BEC 577; MIT 10.442 Biochemical Engineering, sessions 2 to 5, 8.
-- After ***Biochemistry***: enzymes are proteins.
-- After ***Reaction Rates***: their speed is described with rate laws.
-
 **Cell Growth Stoichiometry and Heat**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: Bioprocess Engineering (Shuler and Kargi), chapter 7; Bioprocess Engineering Principles (Doran), sections 4.6, 5.9, 5.10, 5.11, 12.7, 12.14; MIT 10.442 Biochemical Engineering, sessions 11 to 12.
-- After ***Bioprocessing***: you must know what cells use and make.
-- After ***Energy Balances***: growing cells give off heat.
+- After ***Material and Energy Balances***: element balances, degrees of freedom and energy balances structure growth stoichiometry.
+- After ***Biochemistry***: cell composition, ATP pathways and macromolecule building blocks set growth stoichiometry.
 
-**Genetic Engineering of Cells**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: Bioprocess Engineering (Shuler and Kargi), chapter 8; Bioprocess Engineering Principles (Doran), section 1.1; Biomanufacturing courses (NC State University), BEC 425; Industrial Bioprocessing and Biomanufacturing (University of Alabama at Birmingham), week 2; MIT 10.442 Biochemical Engineering, sessions 31 to 33.
-- After ***Biochemistry***: genes carry the code for proteins.
-- After ***Environmental Microbiology***: microbes are the usual workhorses.
+**Downstream Process Strategy**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: Bioprocess Engineering (Shuler and Kargi), sections 11.1, 11.6; Bioprocess Engineering Principles (Doran), section 11.1; Bioseparations Science and Engineering (Harrison), chapters 1, 2; Bioprocessing course (University of Edinburgh); Biomanufacturing courses (NC State University), BEC 330; Industrial Bioprocessing and Biomanufacturing (University of Alabama at Birmingham), week 10; MIT 10.445 Separation Processes for Biochemical Products, sessions 1 to 2; Downstream processing course (IIT Madras), weeks 1 to 2.
+- After ***Bioprocessing***: product recovery, fermentation and yield coefficients frame downstream process stages.
+- After ***Biochemistry***: protein size, charge, solubility and stability properties govern separation choices.
+- After ***Separation Processes***: separation selection, purity and ordering rules organize downstream processing trains.
 
-**Immobilized Enzymes and Cells**, row 2. Must be outside Enzyme Kinetics and Biocatalysis (row 1). Source: Bioprocess Engineering (Shuler and Kargi), sections 3.3, 9.3; Bioprocess Engineering Principles (Doran), chapter 13; MIT 10.442 Biochemical Engineering, sessions 6 to 7.
-- After **Enzyme Kinetics and Biocatalysis**: the same rate laws apply.
-- After ***Bioprocessing***: cells can be fixed too.
-- After ***Catalysis***: pores slow the reaction, as in solid catalysts.
+**Precipitation and Extraction of Bioproducts**, row 1. It needs only the main tree. Source: Bioprocess Engineering (Shuler and Kargi), section 11.4; Bioprocess Engineering Principles (Doran), sections 11.7, 11.8; Bioseparations Science and Engineering (Harrison), chapters 6, 8; Biomanufacturing courses (NC State University), BEC 330; Downstream processing course (IIT Madras), weeks 6 to 7, 9.
+- After ***Biochemistry***: protein charge, solubility and isoelectric behavior govern precipitation and extraction.
+- After ***Absorption and Extraction***: liquid-liquid extraction and partition equilibria size solvent extraction steps.
+
+**Protein Chromatography**, row 1. It needs only the main tree. Source: Bioprocess Engineering (Shuler and Kargi), section 11.4; Bioprocess Engineering Principles (Doran), sections 11.9, 11.11; Bioseparations Science and Engineering (Harrison), chapter 7; Bioprocessing course (University of Edinburgh); Biomanufacturing courses (NC State University), BEC 330; MIT 10.445 Separation Processes for Biochemical Products, session 5; Downstream processing course (IIT Madras), weeks 9 to 11.
+- After ***Separation Processes***: adsorption, chromatography and purity recovery principles underlie column design.
+- After ***Biochemistry***: protein charge, size, hydrophobicity and binding govern chromatographic selectivity.
+
+**Good Manufacturing Practice and Validation**, row 1. It needs only the main tree. Source: Bioprocess Engineering (Shuler and Kargi), sections 1.4, 14.6; Biomanufacturing courses (NC State University), BEC 480, BEC 485, BEC 575; Industrial Bioprocessing and Biomanufacturing (University of Alabama at Birmingham), week 12; Good Manufacturing Practice Guide (ICH Q7); Viral Safety Evaluation (ICH Q5A); MIT 10.445 Separation Processes for Biochemical Products, session 13.
+- After ***Quality Engineering***: quality systems, inspection points and quality standards underlie batch release and validation.
+- After ***Bioprocessing***: fermentation, sterilization and recovery steps are what batch records and validation cover.
+
+**Enzyme Kinetics and Biocatalysis**, row 2. It needs only the main tree, but must come before the topics that build on it. Source: Bioprocess Engineering (Shuler and Kargi), sections 3.2, 3.4, 3.5; Bioprocess Engineering Principles (Doran), sections 12.3, 12.4, 12.5, 12.6; Bioprocessing course (University of Edinburgh); Biomanufacturing courses (NC State University), BEC 577; MIT 10.442 Biochemical Engineering, sessions 2 to 5, 8.
+- After ***Biochemistry***: enzyme action, protein structure and metabolic regulation explain enzyme behavior and applications.
+- After ***Reaction Rates***: rate laws, half-life and temperature dependence fit enzyme kinetics and deactivation.
 
 **Cell Growth and Product Kinetics**, row 2. Must be outside Cell Growth Stoichiometry and Heat (row 1). Source: Bioprocess Engineering (Shuler and Kargi), chapter 6; Bioprocess Engineering Principles (Doran), sections 12.8, 12.10, 12.11, 12.12, 12.13, 12.15; Industrial Bioprocessing and Biomanufacturing (University of Alabama at Birmingham), week 6; MIT 10.442 Biochemical Engineering, sessions 9 to 10, 13 to 16.
-- After **Cell Growth Stoichiometry and Heat**: the models use yields to join growth, food and product.
+- After ***Bioprocessing***: batch growth, growth rate models and continuous culture introduce cell kinetics.
+- After **Cell Growth Stoichiometry and Heat**: yield, maintenance and oxygen demand link substrate uptake to growth and product.
 
-**Oxygen Transfer and Aeration**, row 2. It needs only the main tree, but must come before the topics that build on it. Source: Bioprocess Engineering (Shuler and Kargi), section 10.1; Bioprocess Engineering Principles (Doran), sections 7.7, 7.8, 8.6, 10.5 to 10.14; Biomanufacturing courses (NC State University), BEC 488; MIT 10.442 Biochemical Engineering, sessions 20 to 21.
-- After ***Bioprocessing***: it uses the two-film theory for a growing culture.
-- After ***Fluid Mixing***: stirring breaks up the bubbles.
+**Genetic Engineering of Cells**, row 2. It needs only the main tree, but must come before the topics that build on it. Source: Bioprocess Engineering (Shuler and Kargi), chapter 8; Bioprocess Engineering Principles (Doran), section 1.1; Biomanufacturing courses (NC State University), BEC 425; Industrial Bioprocessing and Biomanufacturing (University of Alabama at Birmingham), week 2; MIT 10.442 Biochemical Engineering, sessions 31 to 33.
+- After ***Biochemistry***: genetic material, protein synthesis and enzyme action are the molecular basis for gene cloning.
 
-**Protein Engineering**, row 2. Must be outside Genetic Engineering of Cells (row 1). Source: Bioprocess Engineering (Shuler and Kargi), section 14.9; Biomanufacturing courses (NC State University), BEC 577; MIT 10.442 Biochemical Engineering, sessions 34 to 35.
-- After **Genetic Engineering of Cells**: a protein is changed through its gene.
-- After **Enzyme Kinetics and Biocatalysis**: you compare its speed before and after.
+**Cell Removal and Clarification**, row 2. It needs only the main tree. Source: Bioprocess Engineering (Shuler and Kargi), section 11.2; Bioprocess Engineering Principles (Doran), sections 11.2, 11.3, 11.4; Bioseparations Science and Engineering (Harrison), chapters 4, 5; Bioprocessing course (University of Edinburgh); Biomanufacturing courses (NC State University), BEC 330; Industrial Bioprocessing and Biomanufacturing (University of Alabama at Birmingham), week 9; MIT 10.445 Separation Processes for Biochemical Products, sessions 4, 7, 9; Downstream processing course (IIT Madras), weeks 3 to 4.
+- After ***Physical Treatment***: cell settling and centrifugation apply settling velocity and sedimentation principles.
+- After ***Particles and Solids***: cake filtration, compressible cakes and filter aid use packed bed and particle concepts.
 
-**Metabolic Engineering and Synthetic Biology**, row 2. Must be outside Genetic Engineering of Cells (row 1). Source: Bioprocess Engineering (Shuler and Kargi), sections 14.7, 14.8; Bioprocess Engineering Principles (Doran), section 12.16; Bioprocessing course (University of Edinburgh); Biomanufacturing courses (NC State University), BEC 577.
-- After **Genetic Engineering of Cells**: the paths are changed through genes.
-- After **Cell Growth Stoichiometry and Heat**: balances show where the carbon goes.
+**Bioproduct Testing**, row 2. It needs only the main tree. Source: Bioseparations Science and Engineering (Harrison), chapter 2; Biomanufacturing courses (NC State University), BEC 515.
+- After ***Analytical Chemistry***: assay precision, specificity, validation and calibration use analytical chemistry methods.
+- After ***Biochemistry***: protein chemistry and enzyme activity underpin protein, activity and antibody tests.
+- After ***Environmental Microbiology***: sterility, bioburden and endotoxin tests depend on bacteria and microbial control.
 
-**Culture Medium Design**, row 3. Must be outside Cell Growth Stoichiometry and Heat (row 1). Source: Bioprocess Engineering (Shuler and Kargi), section 2.3; Biomanufacturing courses (NC State University), BEC 426; Industrial Bioprocessing and Biomanufacturing (University of Alabama at Birmingham), week 3; MIT 10.442 Biochemical Engineering, sessions 29 to 30.
-- After **Cell Growth Stoichiometry and Heat**: a balance shows how much of each nutrient is needed.
+**Bioprocess Plant Design and Economics**, row 2. Must be outside Downstream Process Strategy (row 1). Source: Bioprocess Engineering Principles (Doran), section 14.7; Bioseparations Science and Engineering (Harrison), chapter 12; Industrial Bioprocessing and Biomanufacturing (University of Alabama at Birmingham), week 13; Biomanufacturing courses (NC State University), BEC 220; MIT 10.445 Separation Processes for Biochemical Products, sessions 10 to 12; Downstream processing course (IIT Madras), weeks 1 to 2.
+- After ***Process Design***: plant design, capital cost, profitability and scale-up methods size bioprocess plants.
+- After **Downstream Process Strategy**: matching upstream and downstream, yield and concentration effects use downstream strategy.
+- After ***Production Systems***: finding the limiting process step uses throughput and bottleneck analysis.
 
-**Sterilization and Aseptic Operation**, row 3. It needs only the main tree, but must come before the topics that build on it. Source: Bioprocess Engineering (Shuler and Kargi), section 10.3; Bioprocess Engineering Principles (Doran), section 14.6; Biomanufacturing courses (NC State University), BEC 426; MIT 10.442 Biochemical Engineering, session 22.
-- After ***Bioprocessing***: you must know why other microbes ruin a batch.
-- After ***Heat Exchangers***: liquids are often sterilized in heat exchangers.
+**Culture Medium Design**, row 3. It needs only the main tree, but must come before the topics that build on it. Source: Bioprocess Engineering (Shuler and Kargi), section 2.3; Biomanufacturing courses (NC State University), BEC 426; Industrial Bioprocessing and Biomanufacturing (University of Alabama at Birmingham), week 3; MIT 10.442 Biochemical Engineering, sessions 29 to 30.
+- After ***Environmental Microbiology***: microbial nutrient needs and growth factors determine medium composition.
+- After ***General Chemistry***: dissolving salts, setting pH and preparing media use solution and acid-base chemistry.
+- After ***Design of Experiments***: medium optimization and limiting nutrient tests need designed experiments.
+
+**Oxygen Transfer and Aeration**, row 3. It needs only the main tree, but must come before the topics that build on it. Source: Bioprocess Engineering (Shuler and Kargi), section 10.1; Bioprocess Engineering Principles (Doran), sections 7.7, 7.8, 8.6, 10.5 to 10.14; Biomanufacturing courses (NC State University), BEC 488; MIT 10.442 Biochemical Engineering, sessions 20 to 21.
+- After ***Bioprocessing***: oxygen transfer, fermentation and scale-up establish bioreactor oxygen supply needs.
+- After ***Mass Transfer***: kLa, interfacial area and film theory govern gas-to-liquid oxygen transfer.
+- After ***Fluid Mixing***: stirrer power, impellers and broth viscosity set gas dispersion and bubble hold-up.
 
 **Bioreactor Design and Operation**, row 3. Must be outside Cell Growth and Product Kinetics (row 2). Source: Bioprocess Engineering (Shuler and Kargi), sections 9.1, 9.2, 9.4, 9.5; Bioprocess Engineering Principles (Doran), sections 14.1, 14.2, 14.3, 14.5; Bioprocessing course (University of Edinburgh); Biomanufacturing courses (NC State University), BEC 488; Industrial Bioprocessing and Biomanufacturing (University of Alabama at Birmingham), weeks 4, 8; MIT 10.442 Biochemical Engineering, sessions 17 to 19.
-- After **Cell Growth and Product Kinetics**: growth models give the size and feed.
-- After **Oxygen Transfer and Aeration**: oxygen often sets the limit.
+- After **Cell Growth and Product Kinetics**: cultivation method, fed-batch feeding and cell recycle rely on growth and product kinetics.
 
-**Production Hosts and Genetic Stability**, row 3. Must be outside Cell Growth and Product Kinetics (row 2). Source: Bioprocess Engineering (Shuler and Kargi), sections 14.1 to 14.5; Bioprocess Engineering Principles (Doran), section 12.9; Biomanufacturing courses (NC State University), BEC 445, BEC 463; Industrial Bioprocessing and Biomanufacturing (University of Alabama at Birmingham), week 2.
-- After **Genetic Engineering of Cells**: the new genes must work in the chosen cell.
-- After **Cell Growth and Product Kinetics**: cells that lose the genes can grow faster.
+**Production Hosts and Genetic Stability**, row 3. Must be outside Genetic Engineering of Cells (row 2). Source: Bioprocess Engineering (Shuler and Kargi), sections 14.1 to 14.5; Bioprocess Engineering Principles (Doran), section 12.9; Biomanufacturing courses (NC State University), BEC 445, BEC 463; Industrial Bioprocessing and Biomanufacturing (University of Alabama at Birmingham), week 2.
+- After **Genetic Engineering of Cells**: plasmid constructs, promoters, markers and transformation underlie host choice and stability.
+- After **Cell Growth and Product Kinetics**: plasmid loss, growth advantage and stability calculations use specific growth rates.
+
+**Protein Engineering**, row 3. Must be outside Genetic Engineering of Cells (row 2). Source: Bioprocess Engineering (Shuler and Kargi), section 14.9; Biomanufacturing courses (NC State University), BEC 577; MIT 10.442 Biochemical Engineering, sessions 34 to 35.
+- After **Genetic Engineering of Cells**: site-directed mutagenesis, variant libraries and screening build on gene cloning methods.
+- After **Enzyme Kinetics and Biocatalysis**: enzyme kinetics, inhibition and stability determine which protein variants are better.
+
+**Metabolic Engineering and Synthetic Biology**, row 3. Must be outside Genetic Engineering of Cells (row 2). Source: Bioprocess Engineering (Shuler and Kargi), sections 14.7, 14.8; Bioprocess Engineering Principles (Doran), section 12.16; Bioprocessing course (University of Edinburgh); Biomanufacturing courses (NC State University), BEC 577.
+- After **Genetic Engineering of Cells**: removing or adding genes and genetic circuits uses gene cloning and transformation tools.
+- After ***Mass Balances***: metabolic flux analysis solves species and element balances around reaction networks.
 
 **Mixed Cultures**, row 3. Must be outside Cell Growth and Product Kinetics (row 2). Source: Bioprocess Engineering (Shuler and Kargi), sections 16.1 to 16.5; MIT 10.442 Biochemical Engineering, sessions 27 to 28.
-- After **Cell Growth and Product Kinetics**: each species has its own growth model.
+- After **Cell Growth and Product Kinetics**: competition, coexistence and washout in mixed cultures use growth kinetics.
+- After ***Differential Equations***: coupled predator-prey and coexistence rates require systems of differential equations.
 
-**Downstream Process Strategy**, row 3. It needs only the main tree, but must come before the topics that build on it. Source: Bioprocess Engineering (Shuler and Kargi), sections 11.1, 11.6; Bioprocess Engineering Principles (Doran), section 11.1; Bioseparations Science and Engineering (Harrison), chapters 1, 2; Bioprocessing course (University of Edinburgh); Biomanufacturing courses (NC State University), BEC 330; Industrial Bioprocessing and Biomanufacturing (University of Alabama at Birmingham), week 10; MIT 10.445 Separation Processes for Biochemical Products, sessions 1 to 2; Downstream processing course (IIT Madras), weeks 1 to 2.
-- After ***Bioprocessing***: you must know what the broth contains.
-- After ***Separation Processes***: you choose between separation methods.
-
-**Bioproduct Testing**, row 3. It needs only the main tree, but must come before the topics that build on it. Source: Bioseparations Science and Engineering (Harrison), chapter 2; Biomanufacturing courses (NC State University), BEC 515.
-- After ***Bioprocessing***: you must know what the cells make and what else is in the broth.
-- After ***Analytical Chemistry***: it uses calibration, light and chromatography.
+**Immobilized Enzymes and Cells**, row 4. Must be outside Enzyme Kinetics and Biocatalysis (row 2). Source: Bioprocess Engineering (Shuler and Kargi), sections 3.3, 9.3; Bioprocess Engineering Principles (Doran), chapter 13; MIT 10.442 Biochemical Engineering, sessions 6 to 7.
+- After **Enzyme Kinetics and Biocatalysis**: immobilized enzyme kinetics modifies Michaelis-Menten rates and inhibition behavior.
+- After ***Mass Transfer***: external mass transfer, diffusion and film theory set bead substrate supply.
 
 **Bioreactor Scale-Up and Scale-Down**, row 4. Must be outside Bioreactor Design and Operation (row 3). Source: Bioprocess Engineering (Shuler and Kargi), section 10.1; Bioprocess Engineering Principles (Doran), sections 8.11, 8.12, 8.13, 8.14, 8.16, 9.7; Bioprocessing course (University of Edinburgh); Biomanufacturing courses (NC State University), BEC 480; MIT 10.442 Biochemical Engineering, sessions 23 to 24.
-- After **Bioreactor Design and Operation**: you scale a chosen reactor.
-- After ***Heat Exchangers***: large tanks are hard to cool.
+- After **Bioreactor Design and Operation**: scale-up starts from reactor configurations, operating modes and construction limits.
+- After **Oxygen Transfer and Aeration**: kLa, oxygen supply and mixing times set scale-up criteria and gradients.
+- After ***Heat Transfer***: cooling surface area and heat removal limit large tank heat generation.
 
-**Bioreactor Monitoring and Control**, row 4. Must be outside Bioreactor Design and Operation (row 3). Source: Bioprocess Engineering (Shuler and Kargi), section 10.2; Bioprocess Engineering Principles (Doran), section 14.4; Biomanufacturing courses (NC State University), BEC 488; Industrial Bioprocessing and Biomanufacturing (University of Alabama at Birmingham), week 5.
-- After **Bioreactor Design and Operation**: you control the way the reactor is run.
-- After ***Process Control***: it uses control loops.
+**Bioreactor Monitoring and Control**, row 4. Must be outside Oxygen Transfer and Aeration (row 3). Source: Bioprocess Engineering (Shuler and Kargi), section 10.2; Bioprocess Engineering Principles (Doran), section 14.4; Biomanufacturing courses (NC State University), BEC 488; Industrial Bioprocessing and Biomanufacturing (University of Alabama at Birmingham), week 5.
+- After ***Process Control***: sensor, controller and final element loops guide bioreactor monitoring and control.
+- After **Oxygen Transfer and Aeration**: dissolved oxygen measurement and oxygen uptake rates drive oxygen and feed control.
+- After **Bioreactor Design and Operation**: tank operation and feeding strategies set the control objectives and disturbances.
 
 **Animal Cell Culture**, row 4. Must be outside Bioreactor Design and Operation (row 3). Source: Bioprocess Engineering (Shuler and Kargi), chapter 12; Bioprocessing course (University of Edinburgh); Biomanufacturing courses (NC State University), BEC 488; Industrial Bioprocessing and Biomanufacturing (University of Alabama at Birmingham), week 1; MIT 10.442 Biochemical Engineering, sessions 25 to 26.
-- After **Bioreactor Design and Operation**: the cells need gentle reactors.
-- After **Culture Medium Design**: they also need complex media.
+- After **Bioreactor Design and Operation**: gentle mixing, microcarriers and reactor performance build on bioreactor design.
+- After **Culture Medium Design**: serum and serum-free media design uses nutrient, growth factor and medium composition rules.
+- After **Oxygen Transfer and Aeration**: gentle aeration without bubbles uses oxygen transfer and bubble damage concepts.
 
-**Cell Removal and Clarification**, row 4. Must be outside Downstream Process Strategy (row 3). Source: Bioprocess Engineering (Shuler and Kargi), section 11.2; Bioprocess Engineering Principles (Doran), sections 11.2, 11.3, 11.4; Bioseparations Science and Engineering (Harrison), chapters 4, 5; Bioprocessing course (University of Edinburgh); Biomanufacturing courses (NC State University), BEC 330; Industrial Bioprocessing and Biomanufacturing (University of Alabama at Birmingham), week 9; MIT 10.445 Separation Processes for Biochemical Products, sessions 4, 7, 9; Downstream processing course (IIT Madras), weeks 3 to 4.
-- After **Downstream Process Strategy**: it is the first step of the plan.
+**Plant Cell Culture**, row 4. Must be outside Bioreactor Design and Operation (row 3). Source: Bioprocess Engineering (Shuler and Kargi), chapter 13; Plant Cell Bioprocessing (IIT Madras), weeks 1 to 8.
+- After **Bioreactor Design and Operation**: gentle mixing of clumped plant cells uses bioreactor types and operating modes.
+- After **Genetic Engineering of Cells**: genetic change of plant cells and hairy roots uses transformation and gene vectors.
+- After ***Engineering Economics***: plant cell culture economics and product value decide whether a process makes sense.
 
-**Membrane Filtration of Bioproducts**, row 4. Must be outside Downstream Process Strategy (row 3). Source: Bioprocess Engineering (Shuler and Kargi), section 11.4; Bioprocess Engineering Principles (Doran), section 11.10; Bioseparations Science and Engineering (Harrison), chapter 4; Bioprocessing course (University of Edinburgh); Biomanufacturing courses (NC State University), BEC 330; MIT 10.445 Separation Processes for Biochemical Products, session 8; Downstream processing course (IIT Madras), weeks 7 to 8.
-- After **Downstream Process Strategy**: membranes are used at several places in the plan.
+**Product Finishing and Formulation**, row 4. It needs only the main tree. Source: Bioprocess Engineering (Shuler and Kargi), section 11.5; Bioprocess Engineering Principles (Doran), sections 11.12, 11.13; Bioseparations Science and Engineering (Harrison), chapters 9, 10, 11; Biomanufacturing courses (NC State University), BEC 532; Industrial Bioprocessing and Biomanufacturing (University of Alabama at Birmingham), week 11; Downstream processing course (IIT Madras), weeks 11 to 12.
+- After ***Drying and Evaporation***: film evaporation, freeze drying, spray drying and vacuum drying use drying principles.
+- After ***Biochemistry***: protein stability, folding and sugar interactions explain formulation protection.
+- After ***Reaction Rates***: shelf life from storage tests uses degradation rate laws and temperature dependence.
 
-**Product Finishing and Formulation**, row 4. Must be outside Downstream Process Strategy (row 3). Source: Bioprocess Engineering (Shuler and Kargi), section 11.5; Bioprocess Engineering Principles (Doran), sections 11.12, 11.13; Bioseparations Science and Engineering (Harrison), chapters 9, 10, 11; Biomanufacturing courses (NC State University), BEC 532; Industrial Bioprocessing and Biomanufacturing (University of Alabama at Birmingham), week 11; Downstream processing course (IIT Madras), weeks 11 to 12.
-- After **Downstream Process Strategy**: it is the last step of the plan.
-- After ***Drying and Evaporation***: many products are dried.
-- After ***Particles and Solids***: others are crystals.
-
-**Good Manufacturing Practice and Validation**, row 4. Must be outside Downstream Process Strategy (row 3). Source: Bioprocess Engineering (Shuler and Kargi), sections 1.4, 14.6; Biomanufacturing courses (NC State University), BEC 480, BEC 485, BEC 575; Industrial Bioprocessing and Biomanufacturing (University of Alabama at Birmingham), week 12; Good Manufacturing Practice Guide (ICH Q7); Viral Safety Evaluation (ICH Q5A); MIT 10.445 Separation Processes for Biochemical Products, session 13.
-- After **Downstream Process Strategy**: every purification step must be proven.
-- After **Sterilization and Aseptic Operation**: so must clean and sterile operation.
-- After **Bioproduct Testing**: a batch is released only after its tests.
-
-**Plant Cell Culture**, row 5. Must be outside Bioreactor Design and Operation (row 3). Source: Bioprocess Engineering (Shuler and Kargi), chapter 13; Plant Cell Bioprocessing (IIT Madras), weeks 1 to 8.
-- After **Bioreactor Design and Operation**: the slow, fragile cells need a suitable reactor.
-- After **Culture Medium Design**: they also need their own medium.
-- After **Genetic Engineering of Cells**: genetic change of plant cells uses gene transfer and selection.
+**Sterilization and Aseptic Operation**, row 5. It needs only the main tree. Source: Bioprocess Engineering (Shuler and Kargi), section 10.3; Bioprocess Engineering Principles (Doran), section 14.6; Biomanufacturing courses (NC State University), BEC 426; MIT 10.442 Biochemical Engineering, session 22.
+- After ***Bioprocessing***: sterilization principles, batch vs continuous operation and fermentation context introduce aseptic processing.
 
 **Tissue Engineering and Gene Therapy**, row 5. Must be outside Animal Cell Culture (row 4). Source: Bioprocess Engineering (Shuler and Kargi), chapter 15; Biomanufacturing courses (NC State University), BEC 488, BEC 483.
-- After **Animal Cell Culture**: both grow animal cells.
-- After **Genetic Engineering of Cells**: gene therapy delivers a changed gene.
+- After **Animal Cell Culture**: tissue growth and viral vector production use animal cell culture and reactors.
+- After **Genetic Engineering of Cells**: viral vectors are built by gene cloning and vector design methods.
 
-**Cell Disruption**, row 5. Must be outside Downstream Process Strategy (row 3). Source: Bioprocess Engineering (Shuler and Kargi), section 11.3; Bioprocess Engineering Principles (Doran), section 11.5; Bioseparations Science and Engineering (Harrison), chapters 1, 3; Bioprocessing course (University of Edinburgh); Biomanufacturing courses (NC State University), BEC 330; MIT 10.445 Separation Processes for Biochemical Products, sessions 3, 6; Downstream processing course (IIT Madras), weeks 2 to 3.
-- After **Downstream Process Strategy**: it is needed only when the plan starts with a product inside the cell.
+**Cell Disruption**, row 5. It needs only the main tree. Source: Bioprocess Engineering (Shuler and Kargi), section 11.3; Bioprocess Engineering Principles (Doran), section 11.5; Bioseparations Science and Engineering (Harrison), chapters 1, 3; Bioprocessing course (University of Edinburgh); Biomanufacturing courses (NC State University), BEC 330; MIT 10.445 Separation Processes for Biochemical Products, sessions 3, 6; Downstream processing course (IIT Madras), weeks 2 to 3.
+- After ***Biochemistry***: cell wall structure, protein folding and inclusion bodies depend on protein and cell biochemistry.
+- After ***Reaction Rates***: product release per pass or minute follows first-order rate and half-life relations.
 
-**Precipitation and Extraction of Bioproducts**, row 5. Must be outside Downstream Process Strategy (row 3). Source: Bioprocess Engineering (Shuler and Kargi), section 11.4; Bioprocess Engineering Principles (Doran), sections 11.7, 11.8; Bioseparations Science and Engineering (Harrison), chapters 6, 8; Biomanufacturing courses (NC State University), BEC 330; Downstream processing course (IIT Madras), weeks 6 to 7, 9.
-- After **Downstream Process Strategy**: these are often early steps in the plan.
-
-**Protein Chromatography**, row 5. Must be outside Downstream Process Strategy (row 3). Source: Bioprocess Engineering (Shuler and Kargi), section 11.4; Bioprocess Engineering Principles (Doran), sections 11.9, 11.11; Bioseparations Science and Engineering (Harrison), chapter 7; Bioprocessing course (University of Edinburgh); Biomanufacturing courses (NC State University), BEC 330; MIT 10.445 Separation Processes for Biochemical Products, session 5; Downstream processing course (IIT Madras), weeks 9 to 11.
-- After **Downstream Process Strategy**: it is often the main purifying step of the plan.
-
-**Bioprocess Plant Design and Economics**, row 5. Must be outside Good Manufacturing Practice and Validation (row 4). Source: Bioprocess Engineering Principles (Doran), section 14.7; Bioseparations Science and Engineering (Harrison), chapter 12; Industrial Bioprocessing and Biomanufacturing (University of Alabama at Birmingham), week 13; Biomanufacturing courses (NC State University), BEC 220; MIT 10.445 Separation Processes for Biochemical Products, sessions 10 to 12; Downstream processing course (IIT Madras), weeks 1 to 2.
-- After **Good Manufacturing Practice and Validation**: the rules shape the building.
-- After **Bioreactor Scale-Up and Scale-Down**: tank size affects the cost.
-- After ***Process Design***: it uses normal process design and cost methods.
+**Membrane Filtration of Bioproducts**, row 5. It needs only the main tree. Source: Bioprocess Engineering (Shuler and Kargi), section 11.4; Bioprocess Engineering Principles (Doran), section 11.10; Bioseparations Science and Engineering (Harrison), chapter 4; Bioprocessing course (University of Edinburgh); Biomanufacturing courses (NC State University), BEC 330; MIT 10.445 Separation Processes for Biochemical Products, session 8; Downstream processing course (IIT Madras), weeks 7 to 8.
+- After ***Separation Processes***: membrane separation and filtration fundamentals govern flux, rejection and membrane area.
 
 
 ## Industrial and Systems specializations
@@ -3447,422 +3381,407 @@ A topic with no link inside its small tree can be on any row, so its row has no 
 
 ### Operations Research
 
-**Optimization Modeling**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: Industrial and Systems Engineering Body of Knowledge (IISE), sections 2.1 to 2.2; Introduction to Operations Research, 9th edition (Hillier and Lieberman), sections 3.4 to 3.6; MIT 15.053 Optimization Methods in Management Science, lecture 2; MIT 15.093J Optimization Methods, lecture 1; Industrial and systems engineering courses (Georgia Tech), ISYE 3133; Linear and Integer Programming Applications (IIT Madras), module 1.
-- After ***Operations Research***: the main topic introduces the model types that you now build yourself.
+**Integer Programming Models**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: Industrial and Systems Engineering Body of Knowledge (IISE), section 2.7; Introduction to Operations Research, 9th edition (Hillier and Lieberman), sections 11.1 to 11.4; MIT 15.053 Optimization Methods in Management Science, lectures 11, 14; MIT 15.093J Optimization Methods, lecture 12; Linear and Integer Programming Applications (IIT Madras), modules 4, 6; Advanced Operations Research (IIT Madras), lecture 12; Linear Programming Problems (IIT Delhi), module 8.
+- After ***Linear Programming***: integer models relax to linear programs and need objective and constraint formulations.
+- After ***Discrete Mathematics***: binary variables, set covering and packing use sets and counting ideas.
 
-**Dynamic Programming Models**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: Industrial and Systems Engineering Body of Knowledge (IISE), section 2.6; Introduction to Operations Research, 9th edition (Hillier and Lieberman), sections 10.2 to 10.4; MIT 15.093J Optimization Methods, lecture 16; MIT 6.231 Dynamic Programming and Stochastic Control, lectures 1 to 3; Selected Topics in Decision Modeling (IIT Kharagpur), weeks 1 to 2.
-- After ***Operations Research***: the main topic introduces the idea of stages.
+**Unconstrained Optimization**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: Industrial and Systems Engineering Body of Knowledge (IISE), section 2.8; Introduction to Operations Research, 9th edition (Hillier and Lieberman), sections 12.2 to 12.5; MIT 15.093J Optimization Methods, lectures 18 to 20; Selected Topics in Decision Modeling (IIT Kharagpur), weeks 5 to 6.
+- After ***Multivariable Calculus***: gradients, curvature and local extrema for unconstrained minimization come from multivariable calculus.
+- After ***Linear Algebra***: solving Newton and conjugate gradient steps needs matrix systems and eigenvectors.
 
-**Markov Chain Analysis**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: Industrial and Systems Engineering Body of Knowledge (IISE), section 2.12; Introduction to Operations Research, 9th edition (Hillier and Lieberman), sections 16.1 to 16.8; Industrial and systems engineering courses (Georgia Tech), ISYE 6761, 6762, 6650.
-- After ***Operations Research***: the main topic introduces states and chance jumps.
+**Multi-Criteria Decision Making**, row 1. It needs only the main tree. Source: Industrial and Systems Engineering Body of Knowledge (IISE), sections 2.2, 2.11; Introduction to Operations Research, 11th edition (Hillier and Lieberman), section 16.7; Advanced Operations Research (IIT Madras), lectures 9 to 10.
+- After ***Linear Programming***: goal programming and priority trade-offs are solved with linear programming models.
 
-**Game Theory Models**, row 1. It needs only the main tree. Source: Industrial and Systems Engineering Body of Knowledge (IISE), section 2.11; Introduction to Operations Research, 9th edition (Hillier and Lieberman), sections 14.1 to 14.6; MIT 15.053 Optimization Methods in Management Science, lectures 7 to 8; Industrial and systems engineering courses (Georgia Tech), ISYE 6230; Linear Programming Problems (IIT Delhi), module 10; Advanced Operations Research (IIT Madras), lecture 33.
-- After ***Operations Research***: the main topic introduces games, and linear programming solves them.
+**Building and Validating Simulation Models**, row 1. It needs only the main tree. Source: Industrial and Systems Engineering Body of Knowledge (IISE), section 2.14; Introduction to Operations Research, 9th edition (Hillier and Lieberman), section 20.5; Industrial and systems engineering courses (Georgia Tech), ISYE 3044, 4045.
+- After ***Process Simulation***: simulation study steps, input distributions and validation extend the basic simulation model cycle.
 
-**Building and Validating Simulation Models**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: Industrial and Systems Engineering Body of Knowledge (IISE), section 2.14; Introduction to Operations Research, 9th edition (Hillier and Lieberman), section 20.5; Industrial and systems engineering courses (Georgia Tech), ISYE 3044, 4045.
-- After ***Process Simulation***: you need the parts of a simulation before a full study.
-- After ***Hypothesis Testing***: tests show whether an input pattern fits the data.
+**Simulation Output Analysis and Optimization**, row 1. It needs only the main tree. Source: Industrial and Systems Engineering Body of Knowledge (IISE), section 2.14; Introduction to Operations Research, 11th edition (Hillier and Lieberman), section 20.5; Industrial and systems engineering courses (Georgia Tech), ISYE 3044, 4045, 6832.
+- After ***Process Simulation***: replications, warm-up and design comparisons extend simulation output and variance reduction methods.
 
-**Integer Programming Models**, row 2. Must be outside Optimization Modeling (row 1). Source: Industrial and Systems Engineering Body of Knowledge (IISE), section 2.7; Introduction to Operations Research, 9th edition (Hillier and Lieberman), sections 11.1 to 11.4; MIT 15.053 Optimization Methods in Management Science, lectures 11, 14; MIT 15.093J Optimization Methods, lecture 12; Linear and Integer Programming Applications (IIT Madras), modules 4, 6; Advanced Operations Research (IIT Madras), lecture 12; Linear Programming Problems (IIT Delhi), module 8.
-- After **Optimization Modeling**: you must first be able to build a model with ordinary variables.
+**System Dynamics Models**, row 1. It needs only the main tree. Source: Industrial and Systems Engineering Body of Knowledge (IISE), section 2.15; MIT 15.871 Introduction to System Dynamics.
+- After ***Differential Equations***: stocks, flows, delays and oscillations are modeled with coupled rate equations.
 
-**Advanced Queueing Models**, row 2. Must be outside Markov Chain Analysis (row 1). Source: Industrial and Systems Engineering Body of Knowledge (IISE), section 2.13; Introduction to Operations Research, 9th edition (Hillier and Lieberman), sections 17.5 to 17.9; Industrial and systems engineering courses (Georgia Tech), ISYE 6656, 4232.
-- After **Markov Chain Analysis**: a queue is a Markov chain that counts customers.
+**Branch and Bound and Cutting Planes**, row 2. Must be outside Integer Programming Models (row 1). Source: Industrial and Systems Engineering Body of Knowledge (IISE), section 2.7; Introduction to Operations Research, 9th edition (Hillier and Lieberman), sections 11.5 to 11.9; MIT 15.053 Optimization Methods in Management Science, lectures 12 to 13; MIT 15.093J Optimization Methods, lecture 13; Selected Topics in Decision Modeling (IIT Kharagpur), weeks 3 to 4; Industrial and systems engineering courses (Georgia Tech), ISYE 7687; Advanced Operations Research (IIT Madras), lectures 13 to 16; Linear Programming Problems (IIT Delhi), module 8.
+- After **Integer Programming Models**: branch and bound and cutting planes solve integer programs built from binary and integer variables.
 
-**Stochastic and Robust Optimization**, row 2. Must be outside Optimization Modeling (row 1). Source: Industrial and Systems Engineering Body of Knowledge (IISE), section 2.9; Introduction to Operations Research, 11th edition (Hillier and Lieberman), chapter 7; MIT 15.093J Optimization Methods, lecture 8; Industrial and systems engineering concentrations (University of Florida), ESI 6341.
-- After **Optimization Modeling**: the uncertain values are the numbers of an ordinary model.
+**Traveling Salesman and Vehicle Routing**, row 2. Must be outside Integer Programming Models (row 1). Source: Industrial and Systems Engineering Body of Knowledge (IISE), section 2.7; MIT 15.053 Optimization Methods in Management Science, lecture 17; Advanced Operations Research (IIT Madras), lectures 24 to 29; Linear and Integer Programming Applications (IIT Madras), modules 8, 11; Industrial and systems engineering courses (Georgia Tech), ISYE 6203.
+- After **Integer Programming Models**: tour and vehicle routing formulations use binary variables and subtour elimination constraints.
 
-**Policies for Markov Decision Processes**, row 2. Must be outside Markov Chain Analysis (row 1). Source: Industrial and Systems Engineering Body of Knowledge (IISE), section 2.9; Introduction to Operations Research, 9th edition (Hillier and Lieberman), sections 19.2 to 19.5; Industrial and systems engineering courses (Georgia Tech), ISYE 6664, 4232; MIT 6.231 Dynamic Programming and Stochastic Control, lectures 5, 10 to 12.
-- After **Markov Chain Analysis**: each action gives its own Markov chain.
-- After **Dynamic Programming Models**: the best policy is found with Bellman's equation.
+**Metaheuristic Search Methods**, row 2. It needs only the main tree. Source: Industrial and Systems Engineering Body of Knowledge (IISE), section 2.10; Introduction to Operations Research, 9th edition (Hillier and Lieberman), sections 13.1 to 13.4; Selected Topics in Decision Modeling (IIT Kharagpur), weeks 7 to 8.
+- After ***Operations Research***: metaheuristics sit inside the operations research survey of heuristic optimization methods.
 
-**Multi-Criteria Decision Making**, row 2. Must be outside Optimization Modeling (row 1). Source: Industrial and Systems Engineering Body of Knowledge (IISE), sections 2.2, 2.11; Introduction to Operations Research, 11th edition (Hillier and Lieberman), section 16.7; Advanced Operations Research (IIT Madras), lectures 9 to 10.
-- After ***Decision Analysis***: it extends factor rating from the main tree.
-- After **Optimization Modeling**: goal programming is a linear program with targets.
+**Dynamic Programming Models**, row 2. It needs only the main tree. Source: Industrial and Systems Engineering Body of Knowledge (IISE), section 2.6; Introduction to Operations Research, 9th edition (Hillier and Lieberman), sections 10.2 to 10.4; MIT 15.093J Optimization Methods, lecture 16; MIT 6.231 Dynamic Programming and Stochastic Control, lectures 1 to 3; Selected Topics in Decision Modeling (IIT Kharagpur), weeks 1 to 2.
+- After ***Operations Research***: dynamic programming is a core operations research method for multistage decisions.
 
-**Simulation Output Analysis and Optimization**, row 2. Must be outside Building and Validating Simulation Models (row 1). Source: Industrial and Systems Engineering Body of Knowledge (IISE), section 2.14; Introduction to Operations Research, 11th edition (Hillier and Lieberman), section 20.5; Industrial and systems engineering courses (Georgia Tech), ISYE 3044, 4045, 6832.
-- After **Building and Validating Simulation Models**: only a checked model is worth analyzing.
+**Constrained Nonlinear Optimization**, row 2. Must be outside Unconstrained Optimization (row 1). Source: Industrial and Systems Engineering Body of Knowledge (IISE), section 2.8; Introduction to Operations Research, 9th edition (Hillier and Lieberman), sections 12.6 to 12.10; MIT 15.093J Optimization Methods, lectures 22 to 24; Industrial and systems engineering courses (Georgia Tech), ISYE 6663, 7683; Selected Topics in Decision Modeling (IIT Kharagpur), weeks 5 to 6; Advanced Operations Research (IIT Madras), lecture 35.
+- After **Unconstrained Optimization**: the KKT tests, quadratic programming and barrier methods extend unconstrained optimality and gradient ideas.
 
-**Advanced Linear Programming Methods**, row 3. It needs only the main tree, but must come before the topics that build on it. Source: Industrial and Systems Engineering Body of Knowledge (IISE), section 2.2; Introduction to Operations Research, 9th edition (Hillier and Lieberman), sections 5.2 to 5.4, 7.1 to 7.4; MIT 15.093J Optimization Methods, lectures 21 to 22; Industrial and systems engineering courses (Georgia Tech), ISYE 6661; Linear Programming Problems (IIT Delhi), modules 5 to 7; Advanced Operations Research (IIT Madras), lectures 2 to 3.
-- After ***Linear Programming***: the revised and dual simplex methods improve the simplex method, and interior-point methods solve the same model in another way.
+**Game Theory Models**, row 2. It needs only the main tree. Source: Industrial and Systems Engineering Body of Knowledge (IISE), section 2.11; Introduction to Operations Research, 9th edition (Hillier and Lieberman), sections 14.1 to 14.6; MIT 15.053 Optimization Methods in Management Science, lectures 7 to 8; Industrial and systems engineering courses (Georgia Tech), ISYE 6230; Linear Programming Problems (IIT Delhi), module 10; Advanced Operations Research (IIT Madras), lecture 33.
+- After ***Linear Programming***: mixed strategy games are solved by linear programming and duality.
+- After ***Probability***: mixed strategies and expected payoffs need planned chances and expected values.
 
-**Network Flow Methods**, row 3. It needs only the main tree, but must come before the topics that build on it. Source: Industrial and Systems Engineering Body of Knowledge (IISE), section 2.5; Introduction to Operations Research, 9th edition (Hillier and Lieberman), sections 9.2 to 9.7; MIT 15.053 Optimization Methods in Management Science, lectures 15 to 16; MIT 15.093J Optimization Methods, lectures 10 to 11; Linear and Integer Programming Applications (IIT Madras), module 7; Advanced Operations Research (IIT Madras), lectures 19 to 23; Linear Programming Problems (IIT Delhi), module 10.
-- After ***Operations Research***: the main topic introduces network models.
+**Optimization Modeling**, row 3. It needs only the main tree. Source: Industrial and Systems Engineering Body of Knowledge (IISE), sections 2.1 to 2.2; Introduction to Operations Research, 9th edition (Hillier and Lieberman), sections 3.4 to 3.6; MIT 15.053 Optimization Methods in Management Science, lecture 2; MIT 15.093J Optimization Methods, lecture 1; Industrial and systems engineering courses (Georgia Tech), ISYE 3133; Linear and Integer Programming Applications (IIT Madras), module 1.
+- After ***Linear Programming***: diet and blending models are linear programs built from variables, limits and a goal.
 
-**Branch and Bound and Cutting Planes**, row 3. Must be outside Integer Programming Models (row 2). Source: Industrial and Systems Engineering Body of Knowledge (IISE), section 2.7; Introduction to Operations Research, 9th edition (Hillier and Lieberman), sections 11.5 to 11.9; MIT 15.053 Optimization Methods in Management Science, lectures 12 to 13; MIT 15.093J Optimization Methods, lecture 13; Selected Topics in Decision Modeling (IIT Kharagpur), weeks 3 to 4; Industrial and systems engineering courses (Georgia Tech), ISYE 7687; Advanced Operations Research (IIT Madras), lectures 13 to 16; Linear Programming Problems (IIT Delhi), module 8.
-- After **Integer Programming Models**: these methods solve the models built there.
+**Transportation and Assignment Methods**, row 3. It needs only the main tree. Source: Industrial and Systems Engineering Body of Knowledge (IISE), sections 2.3 to 2.4; Introduction to Operations Research, 9th edition (Hillier and Lieberman), sections 8.1 to 8.4; Linear and Integer Programming Applications (IIT Madras), modules 2 to 3; Linear Programming Problems (IIT Delhi), module 9.
+- After ***Linear Programming***: transportation and assignment methods are special linear programs solved by simplex and duality ideas.
 
-**Metaheuristic Search Methods**, row 3. It needs only the main tree. Source: Industrial and Systems Engineering Body of Knowledge (IISE), section 2.10; Introduction to Operations Research, 9th edition (Hillier and Lieberman), sections 13.1 to 13.4; Selected Topics in Decision Modeling (IIT Kharagpur), weeks 7 to 8.
-- After ***Operations Research***: the main topic introduces metaheuristics as optimization search methods.
+**Markov Chain Analysis**, row 3. It needs only the main tree. Source: Industrial and Systems Engineering Body of Knowledge (IISE), section 2.12; Introduction to Operations Research, 9th edition (Hillier and Lieberman), sections 16.1 to 16.8; Industrial and systems engineering courses (Georgia Tech), ISYE 6761, 6762, 6650.
+- After ***Probability***: transition chances, conditional steps and long-run behavior build on basic probability.
+- After ***Linear Algebra***: transition matrices, matrix powers and stationary vectors are linear algebra operations.
 
-**Unconstrained Optimization**, row 3. It needs only the main tree, but must come before the topics that build on it. Source: Industrial and Systems Engineering Body of Knowledge (IISE), section 2.8; Introduction to Operations Research, 9th edition (Hillier and Lieberman), sections 12.2 to 12.5; MIT 15.093J Optimization Methods, lectures 18 to 20; Selected Topics in Decision Modeling (IIT Kharagpur), weeks 5 to 6.
-- After ***Operations Research***: the main topic introduces nonlinear models.
-- After ***Multivariable Calculus***: the slopes are partial derivatives.
+**Advanced Queueing Models**, row 3. It needs only the main tree. Source: Industrial and Systems Engineering Body of Knowledge (IISE), section 2.13; Introduction to Operations Research, 9th edition (Hillier and Lieberman), sections 17.5 to 17.9; Industrial and systems engineering courses (Georgia Tech), ISYE 6656, 4232.
+- After ***Queues and Waiting Lines***: birth-and-death queues, priority queues and queueing networks extend basic waiting line models.
 
-**Approximate Dynamic Programming and Reinforcement Learning**, row 3. Must be outside Policies for Markov Decision Processes (row 2). Source: Industrial and Systems Engineering Body of Knowledge (IISE), section 2.9; MIT 6.231 Dynamic Programming and Stochastic Control, lectures 9, 19 to 22.
-- After **Policies for Markov Decision Processes**: it approximates the exact methods.
-- After ***Functions and Control Flow***: training a learning agent requires writing code with loops, functions and lists.
+**Policies for Markov Decision Processes**, row 3. It needs only the main tree, but must come before the topics that build on it. Source: Industrial and Systems Engineering Body of Knowledge (IISE), section 2.9; Introduction to Operations Research, 9th edition (Hillier and Lieberman), sections 19.2 to 19.5; Industrial and systems engineering courses (Georgia Tech), ISYE 6664, 4232; MIT 6.231 Dynamic Programming and Stochastic Control, lectures 5, 10 to 12.
+- After ***Operations Research***: sequential decisions under chance are modeled by Markov decision processes in operations research.
 
-**Transportation and Assignment Methods**, row 4. It needs only the main tree. Source: Industrial and Systems Engineering Body of Knowledge (IISE), sections 2.3 to 2.4; Introduction to Operations Research, 9th edition (Hillier and Lieberman), sections 8.1 to 8.4; Linear and Integer Programming Applications (IIT Madras), modules 2 to 3; Linear Programming Problems (IIT Delhi), module 9.
-- After ***Operations Research***: the main topic introduces both problems.
+**Advanced Linear Programming Methods**, row 4. It needs only the main tree. Source: Industrial and Systems Engineering Body of Knowledge (IISE), section 2.2; Introduction to Operations Research, 9th edition (Hillier and Lieberman), sections 5.2 to 5.4, 7.1 to 7.4; MIT 15.093J Optimization Methods, lectures 21 to 22; Industrial and systems engineering courses (Georgia Tech), ISYE 6661; Linear Programming Problems (IIT Delhi), modules 5 to 7; Advanced Operations Research (IIT Madras), lectures 2 to 3.
+- After ***Linear Programming***: matrix and revised simplex methods extend the simplex steps and duality learned in linear programming.
 
-**Traveling Salesman and Vehicle Routing**, row 4. Must be outside Branch and Bound and Cutting Planes (row 3). Source: Industrial and Systems Engineering Body of Knowledge (IISE), section 2.7; MIT 15.053 Optimization Methods in Management Science, lecture 17; Advanced Operations Research (IIT Madras), lectures 24 to 29; Linear and Integer Programming Applications (IIT Madras), modules 8, 11; Industrial and systems engineering courses (Georgia Tech), ISYE 6203.
-- After **Branch and Bound and Cutting Planes**: exact tours are found by branch and bound.
-- After **Network Flow Methods**: places and roads form a network.
+**Network Flow Methods**, row 4. It needs only the main tree. Source: Industrial and Systems Engineering Body of Knowledge (IISE), section 2.5; Introduction to Operations Research, 9th edition (Hillier and Lieberman), sections 9.2 to 9.7; MIT 15.053 Optimization Methods in Management Science, lectures 15 to 16; MIT 15.093J Optimization Methods, lectures 10 to 11; Linear and Integer Programming Applications (IIT Madras), module 7; Advanced Operations Research (IIT Madras), lectures 19 to 23; Linear Programming Problems (IIT Delhi), module 10.
+- After ***Discrete Mathematics***: shortest paths, spanning trees and cuts need graph and path concepts.
+- After ***Linear Programming***: maximum flow and minimum cost flow use linear programming duality and simplex ideas.
 
-**Large-Scale Optimization**, row 4. Must be outside Advanced Linear Programming Methods (row 3). Source: MIT 15.093J Optimization Methods, lectures 9, 14; Industrial and systems engineering courses (Georgia Tech), ISYE 6662; Advanced Operations Research (IIT Madras), lectures 4 to 7.
-- After **Advanced Linear Programming Methods**: column generation extends the revised simplex method.
-- After **Branch and Bound and Cutting Planes**: Lagrangian relaxation gives bounds for integer programs.
+**Large-Scale Optimization**, row 4. It needs only the main tree. Source: MIT 15.093J Optimization Methods, lectures 9, 14; Industrial and systems engineering courses (Georgia Tech), ISYE 6662; Advanced Operations Research (IIT Madras), lectures 4 to 7.
+- After ***Linear Programming***: column generation and Dantzig-Wolfe decomposition rest on simplex steps and linear programming duality.
 
-**Constrained Nonlinear Optimization**, row 4. Must be outside Unconstrained Optimization (row 3). Source: Industrial and Systems Engineering Body of Knowledge (IISE), section 2.8; Introduction to Operations Research, 9th edition (Hillier and Lieberman), sections 12.6 to 12.10; MIT 15.093J Optimization Methods, lectures 22 to 24; Industrial and systems engineering courses (Georgia Tech), ISYE 6663, 7683; Selected Topics in Decision Modeling (IIT Kharagpur), weeks 5 to 6; Advanced Operations Research (IIT Madras), lecture 35.
-- After **Unconstrained Optimization**: the conditions extend the zero-slope rule to problems with limits.
+**Stochastic and Robust Optimization**, row 4. It needs only the main tree. Source: Industrial and Systems Engineering Body of Knowledge (IISE), section 2.9; Introduction to Operations Research, 11th edition (Hillier and Lieberman), chapter 7; MIT 15.093J Optimization Methods, lecture 8; Industrial and systems engineering concentrations (University of Florida), ESI 6341.
+- After ***Linear Programming***: two-stage, multistage and chance-constrained models are linear programs with extra scenario or risk terms.
+- After ***Probability***: scenarios, chances and expected values need probability distributions.
 
-**System Dynamics Models**, row 4. It needs only the main tree. Source: Industrial and Systems Engineering Body of Knowledge (IISE), section 2.15; MIT 15.871 Introduction to System Dynamics.
-- After ***Differential Equations***: stocks, flows and delays behave like systems of differential equations.
+**Approximate Dynamic Programming and Reinforcement Learning**, row 4. Must be outside Policies for Markov Decision Processes (row 3). Source: Industrial and Systems Engineering Body of Knowledge (IISE), section 2.9; MIT 6.231 Dynamic Programming and Stochastic Control, lectures 9, 19 to 22.
+- After **Policies for Markov Decision Processes**: approximate value functions and learned policies approximate the solutions of Markov decision processes.
 
 
 ### Quality and Reliability
 
 **Quality Planning Tools**, row 1. It needs only the main tree. Source: Certified Quality Engineer list, older version (American Society for Quality), item V.B; Six Sigma (IIT Kharagpur), lectures 12 to 13; NCEES PE Industrial and Systems, item 1A.
-- After ***Quality Engineering***: they add planning tools to the basic charts in the main topic.
+- After ***Quality Engineering***: quality planning tools support quality improvement, process mapping and team problem solving.
 
-**Metrology and Calibration**, row 1. It needs only the main tree. Source: Certified Quality Engineer list, older version (American Society for Quality), item III.D; NIST/SEMATECH e-Handbook of Statistical Methods, section 2.3.
-- After ***Measurement Uncertainty***: calibration corrects the systematic errors that the main topic describes.
-- After ***Tolerances and Fits***: the tolerance decides which gauge is exact enough.
+**Process Capability Studies**, row 1. It needs only the main tree. Source: Statistical Quality Control (Montgomery), chapter 8; NIST/SEMATECH e-Handbook of Statistical Methods, section 6.1.6; Industrial and Systems Engineering Body of Knowledge (IISE), section 5.4.1.3; Certified Quality Engineer list, older version (American Society for Quality), item VI.H; Certified Reliability Engineer list (American Society for Quality), item III.A.6; NCEES PE Industrial and Systems, item 5B; Quality Design and Control (IIT Kharagpur), week 6; Six Sigma (IIT Kharagpur), lectures 24 to 27; Industrial and systems engineering courses (Georgia Tech), ISYE 3039.
+- After ***Quality Engineering***: process capability, natural limits and Taguchi target loss belong to quality engineering.
+- After ***Control Charts***: capability studies require checking that the process is statistically stable first.
 
 **Multivariate and Short-Run Control Charts**, row 1. It needs only the main tree. Source: Statistical Quality Control (Montgomery), chapters 10, 11; NIST/SEMATECH e-Handbook of Statistical Methods, section 6.3.4; Industrial and Systems Engineering Body of Knowledge (IISE), section 5.2.1; Certified Quality Engineer list, older version (American Society for Quality), item VI.G.7.
-- After ***Control Charts***: they extend the basic charts.
-- After ***Linear Algebra***: combined values come from matrices and eigenvectors.
+- After ***Control Charts***: multivariate, short-run and autocorrelated charts extend basic control chart limits and signals.
+- After ***Linear Algebra***: multivariate Hotelling charts, covariance matrices and principal components rely on matrix operations and eigenvectors.
 
 **Acceptance Sampling Plans**, row 1. It needs only the main tree. Source: Statistical Quality Control (Montgomery), chapters 15, 16; NIST/SEMATECH e-Handbook of Statistical Methods, section 6.2; Industrial and Systems Engineering Body of Knowledge (IISE), section 5.2.2; Certified Quality Engineer list, older version (American Society for Quality), item III.C; NCEES PE Industrial and Systems, item 5C; Quality Design and Control (IIT Kharagpur), weeks 7 to 8; Six Sigma (IIT Kharagpur), lectures 54 to 57; Industrial and systems engineering courses (Georgia Tech), ISYE 3039.
-- After ***Quality Engineering***: the main topic introduces sampling and its operating curve.
+- After ***Quality Engineering***: acceptance sampling plans, operating characteristic curves and inspection risks are quality engineering tools.
 
-**Response Surface and Robust Design Methods**, row 1. It needs only the main tree. Source: Statistical Quality Control (Montgomery), chapter 14; NIST/SEMATECH e-Handbook of Statistical Methods, sections 5.3.3.6, 5.5.3, 5.5.6; Industrial and Systems Engineering Body of Knowledge (IISE), section 5.3.3; Certified Quality Engineer list, older version (American Society for Quality), item VI.F.7; Quality Design and Control (IIT Kharagpur), week 12; Six Sigma (IIT Kharagpur), lectures 45 to 46; Industrial and systems engineering courses (Georgia Tech), ISYE 6413.
-- After ***Quality Engineering***: robust design starts from the idea of loss in the main topic.
-- After ***Design of Experiments***: the runs are a designed experiment.
-- After ***Regression***: the curved surface is a regression fitted to the results.
+**Repairable Systems and Availability**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: NIST/SEMATECH e-Handbook of Statistical Methods, section 8.1.7; Reliability Engineering (Elsayed), chapters 3, 9; Certified Reliability Engineer list (American Society for Quality), item I.B.1; Introduction to Reliability Engineering (IIT Kharagpur), weeks 5, 8; Risk-Based Engineering (Homi Bhabha National Institute), week 5.
+- After ***Reliability***: availability, repair rates and repairable system reliability extend basic reliability and maintainability measures.
+- After ***Hypothesis Testing***: trend tests decide statistically whether a repair rate is rising or falling.
 
-**Life Distributions and Hazard Functions**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: NIST/SEMATECH e-Handbook of Statistical Methods, section 8.1.6; Reliability Engineering (Elsayed), chapter 1; Industrial and Systems Engineering Body of Knowledge (IISE), section 5.5.1; Certified Reliability Engineer list (American Society for Quality), items III.A.3 to 4; Introduction to Reliability Engineering (IIT Kharagpur), weeks 2 to 3; Risk-Based Engineering (Homi Bhabha National Institute), week 2; Industrial and systems engineering courses (Georgia Tech), ISYE 6805.
-- After ***Reliability***: the main topic introduces failure rate and the Weibull model.
+**Stress-Strength Analysis and Derating**, row 1. It needs only the main tree. Source: Certified Reliability Engineer list (American Society for Quality), items V.A.2, V.B.1; Risk-Based Engineering (Homi Bhabha National Institute), week 2.
+- After ***Reliability***: load-strength overlap, safety margin and derating assess failure probability and reliability.
 
-**Root Cause Analysis and Corrective Action**, row 2. It needs only the main tree. Source: Certified Quality Engineer list, older version (American Society for Quality), item V.D; Certified Reliability Engineer list (American Society for Quality), items I.B.3 to 4, III.B.6; NCEES PE Industrial and Systems, item 5H.
-- After ***Quality Engineering***: it goes deeper than the fishbone diagram in the main topic.
+**Metrology and Calibration**, row 2. It needs only the main tree. Source: Certified Quality Engineer list, older version (American Society for Quality), item III.D; NIST/SEMATECH e-Handbook of Statistical Methods, section 2.3.
+- After ***Measurement Uncertainty***: calibration, traceability and gauge choice depend on accuracy, errors and uncertainty reporting.
 
-**Process Capability Studies**, row 2. It needs only the main tree. Source: Statistical Quality Control (Montgomery), chapter 8; NIST/SEMATECH e-Handbook of Statistical Methods, section 6.1.6; Industrial and Systems Engineering Body of Knowledge (IISE), section 5.4.1.3; Certified Quality Engineer list, older version (American Society for Quality), item VI.H; Certified Reliability Engineer list (American Society for Quality), item III.A.6; NCEES PE Industrial and Systems, item 5B; Quality Design and Control (IIT Kharagpur), week 6; Six Sigma (IIT Kharagpur), lectures 24 to 27; Industrial and systems engineering courses (Georgia Tech), ISYE 3039.
-- After ***Quality Engineering***: the main topic introduces capability.
+**Response Surface and Robust Design Methods**, row 2. It needs only the main tree. Source: Statistical Quality Control (Montgomery), chapter 14; NIST/SEMATECH e-Handbook of Statistical Methods, sections 5.3.3.6, 5.5.3, 5.5.6; Industrial and Systems Engineering Body of Knowledge (IISE), section 5.3.3; Certified Quality Engineer list, older version (American Society for Quality), item VI.F.7; Quality Design and Control (IIT Kharagpur), week 12; Six Sigma (IIT Kharagpur), lectures 45 to 46; Industrial and systems engineering courses (Georgia Tech), ISYE 6413.
+- After ***Design of Experiments***: response surface, central composite, Box-Behnken and Taguchi designs extend basic experimental design.
 
-**Life Data Analysis**, row 2. Must be outside Life Distributions and Hazard Functions (row 1). Source: NIST/SEMATECH e-Handbook of Statistical Methods, sections 8.2, 8.4.1, 7.2.6; Reliability Engineering (Elsayed), chapter 4; Certified Reliability Engineer list (American Society for Quality), items III.A.7, III.B.2; Introduction to Reliability Engineering (IIT Kharagpur), weeks 6 to 7; Industrial and systems engineering courses (Georgia Tech), ISYE 6805.
-- After **Life Distributions and Hazard Functions**: you fit one of these models.
-- After ***Hypothesis Testing***: goodness-of-fit tests check the choice.
+**Life Distributions and Hazard Functions**, row 2. It needs only the main tree, but must come before the topics that build on it. Source: NIST/SEMATECH e-Handbook of Statistical Methods, section 8.1.6; Reliability Engineering (Elsayed), chapter 1; Industrial and Systems Engineering Body of Knowledge (IISE), section 5.5.1; Certified Reliability Engineer list (American Society for Quality), items III.A.3 to 4; Introduction to Reliability Engineering (IIT Kharagpur), weeks 2 to 3; Risk-Based Engineering (Homi Bhabha National Institute), week 2; Industrial and systems engineering courses (Georgia Tech), ISYE 6805.
+- After ***Reliability***: hazard rates, survival functions and Weibull life models extend basic reliability measures.
 
-**System Reliability Models**, row 2. It needs only the main tree, but must come before the topics that build on it. Source: NIST/SEMATECH e-Handbook of Statistical Methods, section 8.1.8; Reliability Engineering (Elsayed), chapter 2; Industrial and Systems Engineering Body of Knowledge (IISE), section 5.5.1.3; Certified Reliability Engineer list (American Society for Quality), item IV.C.1; Certified Quality Engineer list, older version (American Society for Quality), item IV.C; Introduction to Reliability Engineering (IIT Kharagpur), week 4; Risk-Based Engineering (Homi Bhabha National Institute), week 4.
-- After ***Reliability***: the main topic introduces series and parallel systems.
+**Physics of Failure**, row 2. It needs only the main tree, but must come before the topics that build on it. Source: Certified Reliability Engineer list (American Society for Quality), items IV.C.2 to 3; Reliability Engineering (Elsayed), chapter 7; Industrial and Systems Engineering Body of Knowledge (IISE), section 5.5.3; Risk-Based Engineering (Homi Bhabha National Institute), week 10.
+- After ***Materials Science***: failure mechanisms such as corrosion, creep, fatigue and delamination depend on material structure and damage processes.
+- After ***Reliability***: physics of failure explains the failure mechanisms behind reliability curves and life test results.
 
-**Stress-Strength Analysis and Derating**, row 2. Must be outside Life Distributions and Hazard Functions (row 1). Source: Certified Reliability Engineer list (American Society for Quality), items V.A.2, V.B.1; Risk-Based Engineering (Homi Bhabha National Institute), week 2.
-- After **Life Distributions and Hazard Functions**: load and strength are both described by distributions.
+**Reliability Growth**, row 2. Must be outside Repairable Systems and Availability (row 1). Source: NIST/SEMATECH e-Handbook of Statistical Methods, sections 8.1.9, 8.3.1.3, 8.4.5.2; Certified Reliability Engineer list (American Society for Quality), items I.A.9, IV.A.1.
+- After **Repairable Systems and Availability**: reliability growth tracks failure trends and power law processes across development tests.
 
-**Repairable Systems and Availability**, row 3. Must be outside System Reliability Models (row 2). Source: NIST/SEMATECH e-Handbook of Statistical Methods, section 8.1.7; Reliability Engineering (Elsayed), chapters 3, 9; Certified Reliability Engineer list (American Society for Quality), item I.B.1; Introduction to Reliability Engineering (IIT Kharagpur), weeks 5, 8; Risk-Based Engineering (Homi Bhabha National Institute), week 5.
-- After **System Reliability Models**: a system is up or down depending on its parts.
-- After **Life Distributions and Hazard Functions**: repeated failures need the failure rate over time.
+**Root Cause Analysis and Corrective Action**, row 3. It needs only the main tree. Source: Certified Quality Engineer list, older version (American Society for Quality), item V.D; Certified Reliability Engineer list (American Society for Quality), items I.B.3 to 4, III.B.6; NCEES PE Industrial and Systems, item 5H.
+- After ***Quality Engineering***: root cause analysis, containment and corrective action are core quality improvement practices.
 
-**Accelerated Life Testing**, row 3. Must be outside Life Data Analysis (row 2). Source: NIST/SEMATECH e-Handbook of Statistical Methods, sections 8.1.4 to 8.1.5, 8.3.1.4, 8.4.2 to 8.4.3; Reliability Engineering (Elsayed), chapter 6; Industrial and Systems Engineering Body of Knowledge (IISE), section 5.5.2.4; Certified Reliability Engineer list (American Society for Quality), item IV.B.1; Risk-Based Engineering (Homi Bhabha National Institute), week 3; Industrial and systems engineering courses (Georgia Tech), ISYE 6805.
-- After **Life Data Analysis**: the results are life data that must be carried back to normal conditions.
+**Measurement System Analysis**, row 3. It needs only the main tree. Source: NIST/SEMATECH e-Handbook of Statistical Methods, section 2.4; Statistical Quality Control (Montgomery), chapter 8; Industrial and Systems Engineering Body of Knowledge (IISE), section 5.2.3.5; Certified Quality Engineer list, older version (American Society for Quality), item III.D.4; Six Sigma (IIT Kharagpur), lectures 20 to 21; Industrial and systems engineering courses (Georgia Tech), ISYE 3039.
+- After ***Measurement Uncertainty***: repeatability, reproducibility, bias and gauge error share the measurement error framework.
 
-**Reliability Demonstration and Burn-In**, row 3. Must be outside Life Data Analysis (row 2). Source: NIST/SEMATECH e-Handbook of Statistical Methods, section 8.3.1; Industrial and Systems Engineering Body of Knowledge (IISE), sections 5.5.2.1 to 3; Certified Reliability Engineer list (American Society for Quality), items IV.B.2 to 3.
-- After **Life Data Analysis**: the number of items and hours comes from a life model.
+**Life Data Analysis**, row 3. Must be outside Life Distributions and Hazard Functions (row 2). Source: NIST/SEMATECH e-Handbook of Statistical Methods, sections 8.2, 8.4.1, 7.2.6; Reliability Engineering (Elsayed), chapter 4; Certified Reliability Engineer list (American Society for Quality), items III.A.7, III.B.2; Introduction to Reliability Engineering (IIT Kharagpur), weeks 6 to 7; Industrial and systems engineering courses (Georgia Tech), ISYE 6805.
+- After **Life Distributions and Hazard Functions**: censored life data analysis fits and tests the life distributions and hazard models chosen earlier.
 
-**Design for Reliability**, row 3. Must be outside System Reliability Models (row 2). Source: Quality Design and Control (IIT Kharagpur), weeks 9 to 10; Certified Reliability Engineer list (American Society for Quality), items V.A.4, V.A.7, IV.C.4.
-- After **System Reliability Models**: targets are divided with a system model.
-- After **Stress-Strength Analysis and Derating**: parts are chosen with enough margin.
-- After ***Failure Analysis***: the worst failure modes are designed out.
+**Accelerated Life Testing**, row 3. Must be outside Life Distributions and Hazard Functions (row 2). Source: NIST/SEMATECH e-Handbook of Statistical Methods, sections 8.1.4 to 8.1.5, 8.3.1.4, 8.4.2 to 8.4.3; Reliability Engineering (Elsayed), chapter 6; Industrial and Systems Engineering Body of Knowledge (IISE), section 5.5.2.4; Certified Reliability Engineer list (American Society for Quality), item IV.B.1; Risk-Based Engineering (Homi Bhabha National Institute), week 3; Industrial and systems engineering courses (Georgia Tech), ISYE 6805.
+- After **Life Distributions and Hazard Functions**: acceleration factors and life-stress models project life distributions from high stress back to normal use.
+- After **Physics of Failure**: choosing high test levels that preserve the same failure mechanism requires physics of failure knowledge.
 
-**Quantitative Risk Assessment**, row 3. Must be outside System Reliability Models (row 2). Source: Industrial and Systems Engineering Body of Knowledge (IISE), section 5.5.3.3; Certified Reliability Engineer list (American Society for Quality), items II.A to II.C; Certified Quality Engineer list, older version (American Society for Quality), item IV.F; Risk-Based Engineering (Homi Bhabha National Institute), weeks 4, 6, 9.
-- After **System Reliability Models**: the calculation combines the chances of the parts.
-- After ***Failure Analysis***: the main topic introduces fault trees.
+**Maintenance Planning and Replacement**, row 3. Must be outside Life Distributions and Hazard Functions (row 2). Source: Industrial and Systems Engineering Body of Knowledge (IISE), section 5.5.4; Reliability Engineering (Elsayed), chapter 10; Certified Reliability Engineer list (American Society for Quality), item V.C; Certified Quality Engineer list, older version (American Society for Quality), item IV.D.3; NCEES PE Industrial and Systems, item 5G; Industrial and systems engineering courses (Georgia Tech), ISYE 6805.
+- After **Life Distributions and Hazard Functions**: age replacement, service intervals and random-failure behavior depend on life distributions and hazard rates.
 
-**Quality Management Systems and Audits**, row 4. It needs only the main tree, but must come before the topics that build on it. Source: Certified Quality Engineer list, older version (American Society for Quality), item II.A-D; NCEES PE Industrial and Systems, item 5D; Quality Design and Control (IIT Kharagpur), weeks 2 to 3.
-- After ***Quality Engineering***: the main topic introduces quality standards.
+**Quality Management Systems and Audits**, row 4. It needs only the main tree. Source: Certified Quality Engineer list, older version (American Society for Quality), item II.A-D; NCEES PE Industrial and Systems, item 5D; Quality Design and Control (IIT Kharagpur), weeks 2 to 3.
+- After ***Quality Engineering***: quality systems, standards, audits and document control extend quality engineering practice.
 
-**Degradation and Remaining Life**, row 4. Must be outside Accelerated Life Testing (row 3). Source: NIST/SEMATECH e-Handbook of Statistical Methods, section 8.4.2.3; Industrial and Systems Engineering Body of Knowledge (IISE), section 5.5.2.5; Certified Reliability Engineer list (American Society for Quality), item IV.B.4; Industrial and systems engineering courses (Georgia Tech), ISYE 6810; Risk-Based Engineering (Homi Bhabha National Institute), week 11.
-- After **Accelerated Life Testing**: it predicts life with the same acceleration models, but from slow changes instead of failures.
+**Design for Six Sigma**, row 4. It needs only the main tree. Source: Industrial and Systems Engineering Body of Knowledge (IISE), section 5.4.1.9; Six Sigma (IIT Kharagpur), lectures 59 to 60.
+- After ***Six Sigma***: the DMADV and DMADOV steps adapt the six sigma define-measure-analyze-design-verify framework to new designs.
+- After ***Engineering Design***: design for X and design reviews use engineering design objectives, constraints and production choices.
 
-**Reliability Growth**, row 4. Must be outside Repairable Systems and Availability (row 3). Source: NIST/SEMATECH e-Handbook of Statistical Methods, sections 8.1.9, 8.3.1.3, 8.4.5.2; Certified Reliability Engineer list (American Society for Quality), items I.A.9, IV.A.1.
-- After **Repairable Systems and Availability**: it uses the models of repeated failures, now with a rate that falls because faults are fixed for good.
+**Degradation and Remaining Life**, row 4. Must be outside Life Data Analysis (row 3). Source: NIST/SEMATECH e-Handbook of Statistical Methods, section 8.4.2.3; Industrial and Systems Engineering Body of Knowledge (IISE), section 5.5.2.5; Certified Reliability Engineer list (American Society for Quality), item IV.B.4; Industrial and systems engineering courses (Georgia Tech), ISYE 6810; Risk-Based Engineering (Homi Bhabha National Institute), week 11.
+- After **Life Data Analysis**: degradation paths and thresholds extend life data analysis from failure times to gradual wear measures.
 
-**Maintenance Planning and Replacement**, row 4. Must be outside Repairable Systems and Availability (row 3). Source: Industrial and Systems Engineering Body of Knowledge (IISE), section 5.5.4; Reliability Engineering (Elsayed), chapter 10; Certified Reliability Engineer list (American Society for Quality), item V.C; Certified Quality Engineer list, older version (American Society for Quality), item IV.D.3; NCEES PE Industrial and Systems, item 5G; Industrial and systems engineering courses (Georgia Tech), ISYE 6805.
-- After **Repairable Systems and Availability**: the best time depends on how the failure rate grows.
-- After ***Inventory Control***: spare parts planning uses holding costs, reorder levels and safety stock.
+**Design for Reliability**, row 4. It needs only the main tree. Source: Quality Design and Control (IIT Kharagpur), weeks 9 to 10; Certified Reliability Engineer list (American Society for Quality), items V.A.4, V.A.7, IV.C.4.
+- After ***Reliability***: reliability targets, allocation and parts count predictions build on reliability functions and system structures.
 
-**Warranty Analysis**, row 4. Must be outside Repairable Systems and Availability (row 3). Source: Industrial and Systems Engineering Body of Knowledge (IISE), section 5.5.4.6; Reliability Engineering (Elsayed), chapter 11; Certified Reliability Engineer list (American Society for Quality), items III.B.1 to 2, V.C.1.
-- After **Life Data Analysis**: return data contains many items that have not failed.
-- After **Repairable Systems and Availability**: repaired items can fail again.
+**Warranty Analysis**, row 4. Must be outside Life Data Analysis (row 3). Source: Industrial and Systems Engineering Body of Knowledge (IISE), section 5.5.4.6; Reliability Engineering (Elsayed), chapter 11; Certified Reliability Engineer list (American Society for Quality), items III.B.1 to 2, V.C.1.
+- After **Life Data Analysis**: warranty claims prediction fits life models to claims data with censoring, confidence limits and competing failures.
 
-**Supplier Quality**, row 5. Must be outside Quality Management Systems and Audits (row 4). Source: Industrial and Systems Engineering Body of Knowledge (IISE), sections 8.6.4 to 8.6.8; Certified Quality Engineer list, older version (American Society for Quality), items I.I, III.B; Certified Reliability Engineer list (American Society for Quality), item I.A.8.
-- After **Quality Management Systems and Audits**: a supplier is judged by its own quality system.
+**Supplier Quality**, row 5. It needs only the main tree. Source: Industrial and Systems Engineering Body of Knowledge (IISE), sections 8.6.4 to 8.6.8; Certified Quality Engineer list, older version (American Society for Quality), items I.I, III.B; Certified Reliability Engineer list (American Society for Quality), item I.A.8.
+- After ***Quality Engineering***: supplier qualification, traceability and material review extend quality control and inspection practice.
 
-**Measurement System Analysis**, row 5. It needs only the main tree. Source: NIST/SEMATECH e-Handbook of Statistical Methods, section 2.4; Statistical Quality Control (Montgomery), chapter 8; Industrial and Systems Engineering Body of Knowledge (IISE), section 5.2.3.5; Certified Quality Engineer list, older version (American Society for Quality), item III.D.4; Six Sigma (IIT Kharagpur), lectures 20 to 21; Industrial and systems engineering courses (Georgia Tech), ISYE 3039.
-- After ***Measurement Uncertainty***: it separates kinds of measurement error.
-- After ***Hypothesis Testing***: the usual method is an analysis of variance.
+**System Reliability Models**, row 5. It needs only the main tree. Source: NIST/SEMATECH e-Handbook of Statistical Methods, section 8.1.8; Reliability Engineering (Elsayed), chapter 2; Industrial and Systems Engineering Body of Knowledge (IISE), section 5.5.1.3; Certified Reliability Engineer list (American Society for Quality), item IV.C.1; Certified Quality Engineer list, older version (American Society for Quality), item IV.C; Introduction to Reliability Engineering (IIT Kharagpur), week 4; Risk-Based Engineering (Homi Bhabha National Institute), week 4.
+- After ***Reliability***: block diagrams, redundancy, standby and k-out-of-n systems extend basic series, parallel and reliability measures.
 
-**Design for Six Sigma**, row 5. It needs only the main tree. Source: Industrial and Systems Engineering Body of Knowledge (IISE), section 5.4.1.9; Six Sigma (IIT Kharagpur), lectures 59 to 60.
-- After ***Six Sigma***: it applies the same thinking before the process exists.
+**Reliability Demonstration and Burn-In**, row 5. It needs only the main tree. Source: NIST/SEMATECH e-Handbook of Statistical Methods, section 8.3.1; Industrial and Systems Engineering Body of Knowledge (IISE), sections 5.5.2.1 to 3; Certified Reliability Engineer list (American Society for Quality), items IV.B.2 to 3.
+- After ***Reliability***: demonstration tests, burn-in and reliability targets extend reliability measures and life testing.
 
-**Physics of Failure**, row 5. It needs only the main tree. Source: Certified Reliability Engineer list (American Society for Quality), items IV.C.2 to 3; Reliability Engineering (Elsayed), chapter 7; Industrial and Systems Engineering Body of Knowledge (IISE), section 5.5.3; Risk-Based Engineering (Homi Bhabha National Institute), week 10.
-- After ***Failure Analysis***: it explains how each failure mode happens.
-- After ***Materials Science***: the damage happens inside the material.
+**Quantitative Risk Assessment**, row 5. It needs only the main tree. Source: Industrial and Systems Engineering Body of Knowledge (IISE), section 5.5.3.3; Certified Reliability Engineer list (American Society for Quality), items II.A to II.C; Certified Quality Engineer list, older version (American Society for Quality), item IV.F; Risk-Based Engineering (Homi Bhabha National Institute), weeks 4, 6, 9.
+- After ***Failure Analysis***: probabilistic risk assessment builds accident sequences from fault trees, risk ranking and uncertainty.
 
 
 ### Supply Chain
 
-**Supply Chain Metrics**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: Industrial and Systems Engineering Body of Knowledge (IISE), section 8.1.6; Supply Chain Management (Chopra), chapter 3; CPIM exam content manual (ASCM), item I.D; Modelling and Analytics for Supply Chain Management (IIT Kharagpur), week 1; Supply Chain Analytics (IIT Roorkee), week 7; Supply Chain Engineering course (Youngstown State University), week 1.
-- After ***Supply Chain***: the main topic introduces performance measures.
-- After ***Accounting***: financial supply chain measures come from balance sheets and income statements.
+**Lean and Agile Supply Chains**, row 1. It needs only the main tree. Source: Industrial and Systems Engineering Body of Knowledge (IISE), sections 8.1.4, 8.2.2 to 8.2.3; Supply Chain Management (Chopra), chapter 2; Supply Management course (Duke University), classs 2, 13; Modelling and Analytics for Supply Chain Management (IIT Kharagpur), week 1.
+- After ***Supply Chain***: strategic fit, lean versus agile chains and push-pull boundaries are core supply chain strategy choices.
 
-**Demand Planning and Shaping**, row 1. It needs only the main tree. Source: Industrial and Systems Engineering Body of Knowledge (IISE), sections 8.2.4 to 8.2.6; CPIM exam content manual (ASCM), items III.B to III.E; MIT ESD.260J Logistics Systems, sessions 5 to 6; Supply Chain Management (Chopra), chapters 9, 11.
-- After ***Supply Chain***: it adds decisions across companies to the forecasting methods you already know.
+**Supply Chain Metrics**, row 1. It needs only the main tree. Source: Industrial and Systems Engineering Body of Knowledge (IISE), section 8.1.6; Supply Chain Management (Chopra), chapter 3; CPIM exam content manual (ASCM), item I.D; Modelling and Analytics for Supply Chain Management (IIT Kharagpur), week 1; Supply Chain Analytics (IIT Roorkee), week 7; Supply Chain Engineering course (Youngstown State University), week 1.
+- After ***Supply Chain***: supply chain drivers, SCOR processes and linked performance measures are core supply chain management.
+- After ***Accounting***: cash-to-cash time, turns and return on assets need financial statements and inventory valuation.
 
-**Inventory Models with Uncertain Demand**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: Supply Chain Management (Chopra), chapter 12; MIT ESD.260J Logistics Systems, sessions 11 to 12; MIT ESD.273J Logistics and Supply Chain Management, sessions 15 to 16; Modelling and Analytics for Supply Chain Management (IIT Kharagpur), weeks 6 to 8; Industrial and systems engineering courses (Georgia Tech), ISYE 7205; NCEES PE Industrial and Systems, item 3F.
-- After ***Inventory Control***: it calculates the reorder point and safety stock that the main topic introduces.
+**Product Availability and Postponement**, row 1. It needs only the main tree. Source: Supply Chain Management (Chopra), chapter 13; Supply Management course (Duke University), classs 5 to 6; MIT 15.762J Supply Chain Planning, session 5; MIT ESD.260J Logistics Systems, session 14; Modelling and Analytics for Supply Chain Management (IIT Kharagpur), week 9.
+- After ***Inventory Control***: critical ratio, overage and underage costs and expected leftovers extend the single-period inventory model.
 
-**Joint and Time-Varying Orders**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: Supply Chain Management (Chopra), chapter 11; MIT ESD.260J Logistics Systems, session 9; MIT ESD.273J Logistics and Supply Chain Management, sessions 4 to 5, 10 to 11.
-- After ***Inventory Control***: it relaxes the single item and steady demand of the basic order quantity.
-- After ***Operations Research***: the cheapest order plan is found with dynamic programming.
+**Multi-Echelon Inventory**, row 1. It needs only the main tree. Source: Supply Chain Management (Chopra), chapters 11, 12; MIT ESD.273J Logistics and Supply Chain Management, sessions 6 to 8; MIT 15.762J Supply Chain Planning, sessions 4, 11.
+- After ***Supply Chain***: echelon inventory, safety stock placement, risk pooling and distribution levels are core supply chain design ideas.
 
-**Distribution Channels and Last-Mile Delivery**, row 1. It needs only the main tree. Source: Supply Chain Management (Chopra), chapter 4; Industrial and Systems Engineering Body of Knowledge (IISE), sections 8.2.8, 8.4.4.4; Modelling and Analytics for Supply Chain Management (IIT Kharagpur), week 1; Industrial and systems engineering courses (Georgia Tech), ISYE 6337; Operations and Supply Chain Management (IIT Madras), week 10.
-- After ***Supply Chain***: it compares ways to pass through the distribution levels.
+**Freight Transportation**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: Supply Chain Management (Chopra), chapter 14; Industrial and systems engineering courses (Georgia Tech), ISYE 6336; MIT ESD.260J Logistics Systems, sessions 20 to 23, 25; Industrial and Systems Engineering Body of Knowledge (IISE), section 8.4.4; NCEES PE Industrial and Systems, item 3I.
+- After ***Supply Chain***: truckload, intermodal, consolidation and transport-stock trade-offs extend transportation modes and network design.
 
-**Supply Chain Risk and Resilience**, row 1. It needs only the main tree. Source: Industrial and Systems Engineering Body of Knowledge (IISE), sections 8.1.5, 8.1.8, 8.6.11 to 8.6.12; CPIM exam content manual (ASCM), item I.E; Supply Chain Management (Chopra), chapter 6; Supply Management course (Duke University), class 10; Modelling and Analytics for Supply Chain Management (IIT Kharagpur), week 11; Global Supply Chain Management (IISc Bangalore), lectures 9 to 11; Industrial and systems engineering courses (Georgia Tech), ISYE 6610.
-- After ***Supply Chain***: it goes deeper into supply chain risk.
+**Warehouse Design and Storage**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: Warehouse and Distribution Science (Bartholdi and Hackman), chapters 6 to 9; Industrial and systems engineering courses (Georgia Tech), ISYE 6202; Modelling and Analytics for Supply Chain Management (IIT Kharagpur), week 4; NCEES PE Industrial and Systems, items 2C, 3H.
+- After ***Facility Layout***: storage systems, material handling, space counts and distance metrics come from facility layout.
 
-**Lean and Agile Supply Chains**, row 2. It needs only the main tree. Source: Industrial and Systems Engineering Body of Knowledge (IISE), sections 8.1.4, 8.2.2 to 8.2.3; Supply Chain Management (Chopra), chapter 2; Supply Management course (Duke University), classs 2, 13; Modelling and Analytics for Supply Chain Management (IIT Kharagpur), week 1.
-- After ***Supply Chain***: the main topic introduces strategy.
-- After ***Lean Improvement***: removing waste is one of the choices.
+**Joint and Time-Varying Orders**, row 2. It needs only the main tree. Source: Supply Chain Management (Chopra), chapter 11; MIT ESD.260J Logistics Systems, session 9; MIT ESD.273J Logistics and Supply Chain Management, sessions 4 to 5, 10 to 11.
+- After ***Inventory Control***: joint replenishment, time-varying lot sizing and exchange curves extend ordering, setup and holding cost trade-offs.
 
-**Customer Segments and Service Levels**, row 2. It needs only the main tree. Source: Industrial and Systems Engineering Body of Knowledge (IISE), sections 8.6.1 to 8.6.3, 8.6.9; CPIM exam content manual (ASCM), items III.A, VII.B; Supply Chain Engineering course (Boston University).
-- After ***Supply Chain***: the chain in the main topic is what keeps the service promise.
+**Distribution Channels and Last-Mile Delivery**, row 2. It needs only the main tree. Source: Supply Chain Management (Chopra), chapter 4; Industrial and Systems Engineering Body of Knowledge (IISE), sections 8.2.8, 8.4.4.4; Modelling and Analytics for Supply Chain Management (IIT Kharagpur), week 1; Industrial and systems engineering courses (Georgia Tech), ISYE 6337; Operations and Supply Chain Management (IIT Madras), week 10.
+- After ***Supply Chain***: distribution channels, last-mile delivery and omnichannel choices extend distribution levels and transportation modes.
 
-**Product Availability and Postponement**, row 2. Must be outside Inventory Models with Uncertain Demand (row 1). Source: Supply Chain Management (Chopra), chapter 13; Supply Management course (Duke University), classs 5 to 6; MIT 15.762J Supply Chain Planning, session 5; MIT ESD.260J Logistics Systems, session 14; Modelling and Analytics for Supply Chain Management (IIT Kharagpur), week 9.
-- After **Inventory Models with Uncertain Demand**: the profit is calculated from expected sales, shortages and leftovers.
+**Order Picking and Sortation**, row 2. Must be outside Warehouse Design and Storage (row 1). Source: Industrial and Systems Engineering Body of Knowledge (IISE), sections 8.5.1, 8.5.3 to 8.5.4; Warehouse and Distribution Science (Bartholdi and Hackman), chapters 10 to 11; Industrial and systems engineering courses (Georgia Tech), ISYE 6335.
+- After **Warehouse Design and Storage**: picking routes, batch picking and fast-pick areas build on warehouse aisles, product placement and slotting.
 
-**Multi-Echelon Inventory**, row 2. Must be outside Inventory Models with Uncertain Demand (row 1). Source: Supply Chain Management (Chopra), chapters 11, 12; MIT ESD.273J Logistics and Supply Chain Management, sessions 6 to 8; MIT 15.762J Supply Chain Planning, sessions 4, 11.
-- After **Inventory Models with Uncertain Demand**: safety stock is set for each level.
-- After **Joint and Time-Varying Orders**: order timing is matched between levels.
-- After ***Supply Chain***: the main topic introduces the levels.
+**Cross-Docking**, row 2. Must be outside Warehouse Design and Storage (row 1). Source: Industrial and Systems Engineering Body of Knowledge (IISE), section 8.5.2; Warehouse and Distribution Science (Bartholdi and Hackman), chapter 13; Supply Management course (Duke University), class 4; NCEES PE Industrial and Systems, item 3G.
+- After **Warehouse Design and Storage**: cross-dock layout, flow and storage trade-offs build on warehouse purpose, racks and aisle design.
+- After **Freight Transportation**: cross-docking relies on freight consolidation, truckload movements and intermodal transfer.
 
-**Supply Chain Network Design**, row 2. It needs only the main tree, but must come before the topics that build on it. Source: Supply Chain Management (Chopra), chapter 5; MIT ESD.260J Logistics Systems, session 17; Industrial and systems engineering courses (Georgia Tech), ISYE 3103, 4111; Modelling and Analytics for Supply Chain Management (IIT Kharagpur), weeks 4, 12; Industrial and Systems Engineering Body of Knowledge (IISE), section 8.2.10; Supply Chain Engineering course (Youngstown State University), weeks 2 to 3.
-- After ***Supply Chain***: the main topic introduces the question, and this topic solves it with models.
+**Warehouse Management Systems and Automation**, row 2. Must be outside Warehouse Design and Storage (row 1). Source: Industrial and Systems Engineering Body of Knowledge (IISE), section 8.5.5; Warehouse and Distribution Science (Bartholdi and Hackman), chapters 4, 12; Industrial and systems engineering courses (Georgia Tech), ISYE 6202; CPIM exam content manual (ASCM), item V.D.
+- After **Warehouse Design and Storage**: warehouse software and automation depend on storage layout, racks, picking areas and slotting choices.
 
-**Supply Chain Finance**, row 2. Must be outside Supply Chain Metrics (row 1). Source: Supply Management course (Duke University), class 7; Industrial and systems engineering courses (Georgia Tech), ISYE 6332; CPIM exam content manual (ASCM), item I.D.
-- After **Supply Chain Metrics**: the cash conversion cycle is one of the metrics.
-- After ***Time Value of Money***: comparing an early-payment discount with a loan uses interest and present value.
+**Warehouse Profiling and Benchmarking**, row 2. Must be outside Warehouse Design and Storage (row 1). Source: Warehouse and Distribution Science (Bartholdi and Hackman), chapters 14 to 15; Modelling and Analytics for Supply Chain Management (IIT Kharagpur), week 5.
+- After **Warehouse Design and Storage**: warehouse activity profiling, popular items and lines per order guide storage and picking design.
+- After ***Linear Programming***: data envelopment analysis and the efficient frontier are computed with linear programming.
+
+**Reverse Logistics and Circular Supply Chains**, row 2. It needs only the main tree. Source: Industrial and Systems Engineering Body of Knowledge (IISE), section 8.3; CPIM exam content manual (ASCM), items V.E, VII.C.
+- After ***Supply Chain***: returns, disposition, remanufacturing and return networks extend network design and sustainable supply chain choices.
+
+**Customer Segments and Service Levels**, row 3. It needs only the main tree. Source: Industrial and Systems Engineering Body of Knowledge (IISE), sections 8.6.1 to 8.6.3, 8.6.9; CPIM exam content manual (ASCM), items III.A, VII.B; Supply Chain Engineering course (Boston University).
+- After ***Supply Chain***: customer segmentation, service policies and backorder priorities are supply chain service decisions.
+
+**Demand Planning and Shaping**, row 3. It needs only the main tree. Source: Industrial and Systems Engineering Body of Knowledge (IISE), sections 8.2.4 to 8.2.6; CPIM exam content manual (ASCM), items III.B to III.E; MIT ESD.260J Logistics Systems, sessions 5 to 6; Supply Chain Management (Chopra), chapters 9, 11.
+- After ***Forecasting***: demand planning extends forecasts with aggregation, promotion effects and new product methods.
+
+**Inventory Models with Uncertain Demand**, row 3. It needs only the main tree. Source: Supply Chain Management (Chopra), chapter 12; MIT ESD.260J Logistics Systems, sessions 11 to 12; MIT ESD.273J Logistics and Supply Chain Management, sessions 15 to 16; Modelling and Analytics for Supply Chain Management (IIT Kharagpur), weeks 6 to 8; Industrial and systems engineering courses (Georgia Tech), ISYE 7205; NCEES PE Industrial and Systems, item 3F.
+- After ***Inventory Control***: uncertain demand inventory models extend reorder points, safety stock, service levels and periodic review.
 
 **Distribution Requirements Planning**, row 3. It needs only the main tree. Source: CPIM exam content manual (ASCM), item VII.A; MIT ESD.260J Logistics Systems, session 15.
-- After ***Production Planning***: it uses the logic of material requirements planning.
-- After ***Supply Chain***: the needs come from several levels of warehouses.
+- After ***Inventory Control***: time-phased order points, safety stock and replenishment planning extend inventory ordering rules.
+- After ***Forecasting***: location forecasts at each warehouse drive distribution requirements.
 
-**Strategic Sourcing**, row 3. It needs only the main tree, but must come before the topics that build on it. Source: Supply Chain Management (Chopra), chapter 15; Industrial and Systems Engineering Body of Knowledge (IISE), sections 8.6.5 to 8.6.6, 8.4.3; CPIM exam content manual (ASCM), items IV.E to IV.F; MIT 15.762J Supply Chain Planning, session 7; MIT ESD.260J Logistics Systems, session 19; Supply Management course (Duke University), classs 9 to 10; Modelling and Analytics for Supply Chain Management (IIT Kharagpur), week 2; Industrial and systems engineering courses (Georgia Tech), ISYE 6337.
-- After ***Supply Chain***: it goes deeper into make or buy.
+**Supply Chain Coordination**, row 3. It needs only the main tree. Source: Supply Chain Management (Chopra), chapter 10; MIT ESD.273J Logistics and Supply Chain Management, sessions 20 to 21, 24; Supply Management course (Duke University), classs 3 to 4; Industrial and systems engineering courses (Georgia Tech), ISYE 4301; Modelling and Analytics for Supply Chain Management (IIT Kharagpur), week 10; Operations and Supply Chain Management (IIT Madras), week 7.
+- After ***Supply Chain***: bullwhip causes, information sharing and supply chain coordination are core supply chain topics.
 
-**Global Supply Chains**, row 3. Must be outside Supply Chain Network Design (row 2). Source: Supply Chain Management (Chopra), chapter 6; Industrial and systems engineering courses (Georgia Tech), ISYE 6337; Supply Management course (Duke University), class 9; Modelling and Analytics for Supply Chain Management (IIT Kharagpur), weeks 4, 11 to 12; Global Supply Chain Management (IISc Bangalore), lectures 1 to 2.
-- After **Supply Chain Network Design**: it adds countries to the network decision.
-- After ***Decision Analysis***: evaluating location choices under currency risk uses decision trees.
+**Product Design for the Supply Chain**, row 3. It needs only the main tree. Source: Industrial and Systems Engineering Body of Knowledge (IISE), section 8.2.7; MIT 15.762J Supply Chain Planning, session 9; Supply Chain Engineering course (Boston University).
+- After ***Supply Chain***: design for logistics, supplier involvement and product life cycle planning link product design to supply chain choices.
+- After ***Engineering Design***: design for X, packaging constraints and design objectives come from engineering design practice.
 
-**Freight Transportation**, row 3. It needs only the main tree, but must come before the topics that build on it. Source: Supply Chain Management (Chopra), chapter 14; Industrial and systems engineering courses (Georgia Tech), ISYE 6336; MIT ESD.260J Logistics Systems, sessions 20 to 23, 25; Industrial and Systems Engineering Body of Knowledge (IISE), section 8.4.4; NCEES PE Industrial and Systems, item 3I.
-- After ***Supply Chain***: it goes deeper into the transportation modes.
+**Supply Chain Network Design**, row 4. It needs only the main tree. Source: Supply Chain Management (Chopra), chapter 5; MIT ESD.260J Logistics Systems, session 17; Industrial and systems engineering courses (Georgia Tech), ISYE 3103, 4111; Modelling and Analytics for Supply Chain Management (IIT Kharagpur), weeks 4, 12; Industrial and Systems Engineering Body of Knowledge (IISE), section 8.2.10; Supply Chain Engineering course (Youngstown State University), weeks 2 to 3.
+- After ***Supply Chain***: network trade-offs, facility location, distribution tiers and network design are core supply chain decisions.
+- After ***Facility Layout***: gravity location, distance metrics and facility location come from plant layout methods.
 
-**Warehouse Design and Storage**, row 3. It needs only the main tree, but must come before the topics that build on it. Source: Warehouse and Distribution Science (Bartholdi and Hackman), chapters 6 to 9; Industrial and systems engineering courses (Georgia Tech), ISYE 6202; Modelling and Analytics for Supply Chain Management (IIT Kharagpur), week 4; NCEES PE Industrial and Systems, items 2C, 3H.
-- After ***Facility Layout***: it applies layout and storage systems to one building.
-- After ***Inventory Control***: the space needed depends on stock levels.
+**Global Supply Chains**, row 4. It needs only the main tree. Source: Supply Chain Management (Chopra), chapter 6; Industrial and systems engineering courses (Georgia Tech), ISYE 6337; Supply Management course (Duke University), class 9; Modelling and Analytics for Supply Chain Management (IIT Kharagpur), weeks 4, 11 to 12; Global Supply Chain Management (IISc Bangalore), lectures 1 to 2.
+- After ***Supply Chain***: offshoring, global network design, total cost and supply chain risk extend supply chain strategy and network choices.
+- After ***Decision Analysis***: comparing locations over several uncertain years uses decision trees and expected values.
 
-**Product Design for the Supply Chain**, row 3. Must be outside Product Availability and Postponement (row 2). Source: Industrial and Systems Engineering Body of Knowledge (IISE), section 8.2.7; MIT 15.762J Supply Chain Planning, session 9; Supply Chain Engineering course (Boston University).
-- After **Product Availability and Postponement**: modular parts make postponement possible.
-- After ***Supply Chain***: product size and weight change the transport and storage in the main topic.
-
-**Supply Chain Coordination**, row 4. It needs only the main tree, but must come before the topics that build on it. Source: Supply Chain Management (Chopra), chapter 10; MIT ESD.273J Logistics and Supply Chain Management, sessions 20 to 21, 24; Supply Management course (Duke University), classs 3 to 4; Industrial and systems engineering courses (Georgia Tech), ISYE 4301; Modelling and Analytics for Supply Chain Management (IIT Kharagpur), week 10; Operations and Supply Chain Management (IIT Madras), week 7.
-- After ***Supply Chain***: it gives the cures for the bullwhip effect.
-
-**Logistics Service Providers**, row 4. Must be outside Freight Transportation (row 3). Source: Industrial and Systems Engineering Body of Knowledge (IISE), section 8.2.9; MIT ESD.260J Logistics Systems, sessions 23 to 24; CPIM exam content manual (ASCM), item IV.F.
-- After **Freight Transportation**: you must know what freight services exist.
-- After **Strategic Sourcing**: hiring a provider is a buying decision.
-
-**Order Picking and Sortation**, row 4. Must be outside Warehouse Design and Storage (row 3). Source: Industrial and Systems Engineering Body of Knowledge (IISE), sections 8.5.1, 8.5.3 to 8.5.4; Warehouse and Distribution Science (Bartholdi and Hackman), chapters 10 to 11; Industrial and systems engineering courses (Georgia Tech), ISYE 6335.
-- After **Warehouse Design and Storage**: the walking distance depends on where goods are stored.
-
-**Cross-Docking**, row 4. Must be outside Warehouse Design and Storage (row 3). Source: Industrial and Systems Engineering Body of Knowledge (IISE), section 8.5.2; Warehouse and Distribution Science (Bartholdi and Hackman), chapter 13; Supply Management course (Duke University), class 4; NCEES PE Industrial and Systems, item 3G.
-- After **Warehouse Design and Storage**: a cross-dock is a warehouse with almost no storage, so it builds on warehouse design.
-- After **Freight Transportation**: its value comes from combining loads.
-
-**Reverse Logistics and Circular Supply Chains**, row 4. Must be outside Supply Chain Network Design (row 2). Source: Industrial and Systems Engineering Body of Knowledge (IISE), section 8.3; CPIM exam content manual (ASCM), items V.E, VII.C.
-- After **Supply Chain Network Design**: return drop-off locations and center sizing are network design under uncertain volumes.
+**Supply Chain Risk and Resilience**, row 4. It needs only the main tree. Source: Industrial and Systems Engineering Body of Knowledge (IISE), sections 8.1.5, 8.1.8, 8.6.11 to 8.6.12; CPIM exam content manual (ASCM), item I.E; Supply Chain Management (Chopra), chapter 6; Supply Management course (Duke University), class 10; Modelling and Analytics for Supply Chain Management (IIT Kharagpur), week 11; Global Supply Chain Management (IISc Bangalore), lectures 9 to 11; Industrial and systems engineering courses (Georgia Tech), ISYE 6610.
+- After ***Supply Chain***: risk types, risk pooling, redundancy and resilience extend supply chain risk and network design.
 
 **Sustainable Supply Chain Management**, row 4. It needs only the main tree. Source: Supply Chain Management (Chopra), chapter 17; MIT ESD.273J Logistics and Supply Chain Management, session 23; Supply Management course (Duke University), class 12; Global Supply Chain Management (IISc Bangalore), lectures 26 to 28; CPIM exam content manual (ASCM), item I.G; Industrial and Systems Engineering Body of Knowledge (IISE), section 8.1.7.
-- After ***Supply Chain***: it goes deeper into the sustainable supply chain.
+- After ***Supply Chain***: carbon footprint, sustainability by driver and green logistics extend sustainable supply chain strategy and network choices.
 
-**Supply Contracts**, row 5. Must be outside Supply Chain Coordination (row 4). Source: Supply Chain Management (Chopra), chapter 15; MIT ESD.260J Logistics Systems, session 18; MIT ESD.273J Logistics and Supply Chain Management, sessions 13 to 14; MIT 15.762J Supply Chain Planning, session 6; Supply Chain Engineering course (Boston University); Industrial and Systems Engineering Body of Knowledge (IISE), section 8.6.8.2.
-- After **Supply Chain Coordination**: a contract is one way to make separate companies act as one.
+**Supply Chain Finance**, row 4. It needs only the main tree. Source: Supply Management course (Duke University), class 7; Industrial and systems engineering courses (Georgia Tech), ISYE 6332; CPIM exam content manual (ASCM), item I.D.
+- After ***Accounting***: working capital, cash flow, receivables and income come from financial accounting statements.
+- After ***Time Value of Money***: early payment discounts, payment terms and trade credit compare cash flows across time.
+
+**Supply Contracts**, row 5. It needs only the main tree. Source: Supply Chain Management (Chopra), chapter 15; MIT ESD.260J Logistics Systems, session 18; MIT ESD.273J Logistics and Supply Chain Management, sessions 13 to 14; MIT 15.762J Supply Chain Planning, session 6; Supply Chain Engineering course (Boston University); Industrial and Systems Engineering Body of Knowledge (IISE), section 8.6.8.2.
+- After ***Inventory Control***: double marginalization, buyback and revenue sharing analyze ordering risk with single-period inventory and cost trade-offs.
+
+**Strategic Sourcing**, row 5. It needs only the main tree. Source: Supply Chain Management (Chopra), chapter 15; Industrial and Systems Engineering Body of Knowledge (IISE), sections 8.6.5 to 8.6.6, 8.4.3; CPIM exam content manual (ASCM), items IV.E to IV.F; MIT 15.762J Supply Chain Planning, session 7; MIT ESD.260J Logistics Systems, session 19; Supply Management course (Duke University), classs 9 to 10; Modelling and Analytics for Supply Chain Management (IIT Kharagpur), week 2; Industrial and systems engineering courses (Georgia Tech), ISYE 6337.
+- After ***Supply Chain***: total cost, outsourcing, sourcing portfolios and supplier relationships extend make-buy and supplier selection strategy.
 
 **Pricing and Revenue Management**, row 5. It needs only the main tree. Source: Supply Chain Management (Chopra), chapter 16; Industrial and systems engineering courses (Georgia Tech), ISYE 4301; MIT ESD.273J Logistics and Supply Chain Management, sessions 17 to 18; MIT ESD.260J Logistics Systems, session 25; Supply Chain Engineering course (Boston University).
-- After ***Inventory Control***: saving a seat for a later buyer uses the single-period model.
+- After ***Inventory Control***: protection levels, booking limits and overbooking extend single-period inventory and service level decisions under uncertain demand.
 
-**Warehouse Management Systems and Automation**, row 5. Must be outside Order Picking and Sortation (row 4). Source: Industrial and Systems Engineering Body of Knowledge (IISE), section 8.5.5; Warehouse and Distribution Science (Bartholdi and Hackman), chapters 4, 12; Industrial and systems engineering courses (Georgia Tech), ISYE 6202; CPIM exam content manual (ASCM), item V.D.
-- After **Order Picking and Sortation**: the system gives orders to the picking process.
-
-**Warehouse Profiling and Benchmarking**, row 5. Must be outside Order Picking and Sortation (row 4). Source: Warehouse and Distribution Science (Bartholdi and Hackman), chapters 14 to 15; Modelling and Analytics for Supply Chain Management (IIT Kharagpur), week 5.
-- After **Order Picking and Sortation**: picking uses the most labor, so its data show where to improve.
-- After ***Linear Programming***: comparing sites with several inputs and outputs is solved as a linear program.
+**Logistics Service Providers**, row 5. It needs only the main tree. Source: Industrial and Systems Engineering Body of Knowledge (IISE), section 8.2.9; MIT ESD.260J Logistics Systems, sessions 23 to 24; CPIM exam content manual (ASCM), item IV.F.
+- After ***Supply Chain***: third-party logistics, carrier selection and outsourcing extend make-buy and supplier relationship strategy.
 
 **Supply Chain Information Systems**, row 5. It needs only the main tree. Source: Industrial and systems engineering courses (Georgia Tech), ISYE 6339; Industrial and Systems Engineering Body of Knowledge (IISE), section 8.1.9; Supply Chain Analytics (IIT Roorkee), week 8; Operations and Supply Chain Management (IIT Madras), week 11; CPIM exam content manual (ASCM), item VIII.C.
-- After ***Supply Chain***: the data follow goods between companies.
-- After ***Production Planning***: the systems connect with enterprise resource planning.
+- After ***Supply Chain***: information systems for scanning, transport, visibility and analytics support supply chain coordination and performance.
 
 
 ### Human Factors and Ergonomics
 
-**Task Analysis**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: Handbook of Human Factors and Ergonomics, 5th edition (Salvendy and Karwowski), chapter 13; Human Factors in System Design course (University of Florida), week 2; Industrial and systems engineering courses (Georgia Tech), ISYE 4009; Core competencies in ergonomics (Board of Certification in Professional Ergonomics), item 1.4.
-- After ***Human Factors***: you look for what the person must notice, decide and do.
+**Human Factors Research Methods**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: Engineering Psychology and Human Performance (Wickens, Helton, Hollands and Banbury), chapter 2; MIT 16.400 Human Factors Engineering, lectures 4 to 5; Human Factors in System Design course (University of Florida), week 3; Human Factors in Engineering course (Purdue University); Core competencies in ergonomics (Board of Certification in Professional Ergonomics), item 1.1.
+- After ***Design of Experiments***: experimental design and counterbalancing build on randomized designs and blocking.
+- After ***Codes of Ethics***: informed consent and privacy duties build on professional ethics and confidentiality.
 
-**Hearing, Touch, and Balance**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: MIT 16.400 Human Factors Engineering, lectures 6, 14; Human Factors in System Design course (University of Florida), week 4; Human Factors in Engineering and Design course (University of Colorado Boulder), module 1; Human Factors in Engineering course (Purdue University); Handbook of Human Factors and Ergonomics, 5th edition (Salvendy and Karwowski), chapter 3.
-- After ***Human Factors***: these senses also start information processing.
+**Task Analysis**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: Handbook of Human Factors and Ergonomics, 5th edition (Salvendy and Karwowski), chapter 13; Human Factors in System Design course (University of Florida), week 2; Industrial and systems engineering courses (Georgia Tech), ISYE 4009; Core competencies in ergonomics (Board of Certification in Professional Ergonomics), item 1.4.
+- After ***Methods Analysis***: process charts and operation analysis break jobs into observable steps.
+- After ***Human Factors***: cognitive engineering and information processing explain decisions, information needs, and function allocation.
+
+**Visual Perception**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: MIT 16.400 Human Factors Engineering, lectures 1 to 2; Human Factors in System Design course (University of Florida), week 3; Human Factors in Engineering and Design course (University of Colorado Boulder), module 1; Human Factors in Engineering course (Purdue University); Handbook of Human Factors and Ergonomics, 5th edition (Salvendy and Karwowski), chapter 3; Introduction to Human Factors and Ergonomics (Bridger), chapter 10.
+- After ***Human Factors***: human information processing and display design explain perception limits and pattern recognition.
+- After ***Algebra and Trigonometry***: visual angle and letter-size calculations use trigonometry and similar triangles.
 
 **Signal Detection and Vigilance**, row 1. It needs only the main tree. Source: Engineering Psychology and Human Performance (Wickens, Helton, Hollands and Banbury), chapter 3; Human Factors in System Design course (University of Florida), weeks 4 to 5; Human Factors in Engineering and Design course (University of Colorado Boulder), module 2; Human Factors in Engineering course (Purdue University).
-- After ***Human Factors***: it describes one decision step.
-- After ***Statistics***: signal and noise are two normal curves.
+- After ***Statistics***: sensitivity d-prime and ROC curves use normal distributions and standard scores.
+- After ***Human Factors***: signal detection explains inspection and vigilance within human information processing.
 
-**Memory and Skill Learning**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: Engineering Psychology and Human Performance (Wickens, Helton, Hollands and Banbury), chapter 8; Human Factors in Engineering and Design course (University of Colorado Boulder), module 2; Human Factors in Engineering course (Purdue University).
-- After ***Human Factors***: it goes deeper into remembering.
+**Attention and Multitasking**, row 1. It needs only the main tree, but must come before the topics that build on it. Source: Engineering Psychology and Human Performance (Wickens, Helton, Hollands and Banbury), chapters 4, 11; MIT 16.400 Human Factors Engineering, lecture 18; Human Factors in Engineering and Design course (University of Colorado Boulder), module 2; Human Factors in Engineering course (Purdue University).
+- After ***Human Factors***: selective attention, distraction, and display design build on human information processing.
 
-**Whole-Body and Hand-Arm Vibration**, row 1. It needs only the main tree. Source: Industrial and Systems Engineering Body of Knowledge (IISE), section 6.10.8; Handbook of Human Factors and Ergonomics, 5th edition (Salvendy and Karwowski), chapter 19; Introduction to Human Factors and Ergonomics (Bridger), chapter 11; Human Factors Engineering (IIT Kharagpur), week 8; Human Factors in Engineering and Design course (University of Colorado Boulder), module 3.
-- After ***Ergonomics***: it goes deeper into workplace vibration.
+**Warnings and Hazard Communication**, row 1. It needs only the main tree. Source: Handbook of Human Factors and Ergonomics, 5th edition (Salvendy and Karwowski), chapter 24; Core competencies in ergonomics (Board of Certification in Professional Ergonomics), item 2.2; Introduction to Human Factors and Ergonomics for Engineers (Lehto and Landry), chapter 17.
+- After ***Human Factors***: warning perception, comprehension, compliance, and testing build on human factors foundations.
 
-**Human Factors Research Methods**, row 2. It needs only the main tree, but must come before the topics that build on it. Source: Engineering Psychology and Human Performance (Wickens, Helton, Hollands and Banbury), chapter 2; MIT 16.400 Human Factors Engineering, lectures 4 to 5; Human Factors in System Design course (University of Florida), week 3; Human Factors in Engineering course (Purdue University); Core competencies in ergonomics (Board of Certification in Professional Ergonomics), item 1.1.
-- After ***Human Factors***: the main topic gives the questions to study.
-- After ***Hypothesis Testing***: tests show whether a difference is real.
+**Sleep and Shift Work**, row 1. It needs only the main tree. Source: MIT 16.400 Human Factors Engineering, lecture 19; Human Factors Engineering (IIT Kharagpur), week 11; Core competencies in ergonomics (Board of Certification in Professional Ergonomics), items 1.3, 2.4.
+- After ***Human Factors***: circadian rhythms and sleep stages are biological, not derived from human information processing.
 
-**Attention and Multitasking**, row 2. It needs only the main tree, but must come before the topics that build on it. Source: Engineering Psychology and Human Performance (Wickens, Helton, Hollands and Banbury), chapters 4, 11; MIT 16.400 Human Factors Engineering, lecture 18; Human Factors in Engineering and Design course (University of Colorado Boulder), module 2; Human Factors in Engineering course (Purdue University).
-- After ***Human Factors***: it goes deeper into one limit of information processing.
+**Usability Evaluation**, row 2. Must be outside Human Factors Research Methods (row 1). Source: Handbook of Human Factors and Ergonomics, 5th edition (Salvendy and Karwowski), chapters 37 to 38; Introduction to Human Factors and Ergonomics (Bridger), chapter 14; Industrial and systems engineering courses (Georgia Tech), ISYE 4009; Cognitive Ergonomics (IIT Roorkee), week 2; Core competencies in ergonomics (Board of Certification in Professional Ergonomics), item 3.1.
+- After ***Usability***: usability heuristics, thinking aloud, and testing methods are the direct toolkit for evaluation.
+- After **Human Factors Research Methods**: user tests need valid measures, controlled comparisons, and unbiased task observations.
 
-**Human Decision Making**, row 2. Must be outside Memory and Skill Learning (row 1). Source: Engineering Psychology and Human Performance (Wickens, Helton, Hollands and Banbury), chapter 9; Handbook of Human Factors and Ergonomics, 5th edition (Salvendy and Karwowski), chapter 6; Industrial and systems engineering courses (Georgia Tech), ISYE 6223; Human Factors in System Design course (University of Florida), weeks 6 to 7; MIT 16.400 Human Factors Engineering, lecture 17; Human Factors in Engineering course (Purdue University).
-- After **Memory and Skill Learning**: people often decide by comparing with remembered cases.
+**Memory and Skill Learning**, row 2. It needs only the main tree, but must come before the topics that build on it. Source: Engineering Psychology and Human Performance (Wickens, Helton, Hollands and Banbury), chapter 8; Human Factors in Engineering and Design course (University of Colorado Boulder), module 2; Human Factors in Engineering course (Purdue University).
+- After ***Human Factors***: working memory and expertise build on human information processing and cognitive engineering.
 
-**Training System Design**, row 2. Must be outside Memory and Skill Learning (row 1). Source: Handbook of Human Factors and Ergonomics, 5th edition (Salvendy and Karwowski), chapter 16; Core competencies in ergonomics (Board of Certification in Professional Ergonomics), items 1.7, 2.8; Human factors course (University of Texas at Austin), week 8.
-- After **Memory and Skill Learning**: practice is planned from how skill grows.
-- After **Task Analysis**: the content comes from the task.
+**Visual Display Design**, row 2. Must be outside Visual Perception (row 1). Source: Industrial and Systems Engineering Body of Knowledge (IISE), section 6.12.2; Introduction to Human Factors and Ergonomics (Bridger), chapter 13; Engineering Psychology and Human Performance (Wickens, Helton, Hollands and Banbury), chapters 4 to 5; Human Factors in System Design course (University of Florida), weeks 7 to 8; MIT 16.400 Human Factors Engineering, lecture 7; Handbook of Human Factors and Ergonomics, 5th edition (Salvendy and Karwowski), chapters 35 to 36; Human factors course (University of Texas at Austin), week 12.
+- After **Visual Perception**: legibility, contrast, color coding, and grouping depend on visual perception limits.
+- After **Attention and Multitasking**: visual search and clutter control depend on selective attention and change detection.
 
-**Work Physiology and Fatigue**, row 2. It needs only the main tree, but must come before the topics that build on it. Source: Industrial and Systems Engineering Body of Knowledge (IISE), section 6.4; Introduction to Human Factors and Ergonomics (Bridger), chapters 7 to 8; Human Factors Engineering (IIT Kharagpur), week 3; Ergonomics for Beginners (IIT Guwahati), lecture 7; NCEES PE Industrial and Systems, item 4I.
-- After ***Ergonomics***: muscles need energy and oxygen to keep working.
+**Mental Workload Assessment**, row 2. Must be outside Attention and Multitasking (row 1). Source: Industrial and Systems Engineering Body of Knowledge (IISE), section 6.13.2; Handbook of Human Factors and Ergonomics, 5th edition (Salvendy and Karwowski), chapter 7; Engineering Psychology and Human Performance (Wickens, Helton, Hollands and Banbury), chapter 12; Human Factors in Engineering and Design course (University of Colorado Boulder), module 3; MIT 16.400 Human Factors Engineering, lecture 18; Human Factors in Engineering course (Purdue University).
+- After **Attention and Multitasking**: divided attention, resource limits, and task switching underpin mental workload.
+- After **Human Factors Research Methods**: rating scales and task comparisons need reliable measures and controlled designs.
 
-**Noise Exposure and Hearing Protection**, row 2. Must be outside Hearing, Touch, and Balance (row 1). Source: Industrial and Systems Engineering Body of Knowledge (IISE), sections 6.10.2 to 6.10.7; Handbook of Human Factors and Ergonomics, 5th edition (Salvendy and Karwowski), chapter 18; Introduction to Human Factors and Ergonomics (Bridger), chapter 11; Human Factors Engineering (IIT Kharagpur), week 9; NCEES PE Industrial and Systems, item 4H.
-- After **Hearing, Touch, and Balance**: damage depends on how the ear works.
-- After ***Ergonomics***: it goes deeper into workplace noise.
+**Human Performance Models**, row 2. Must be outside Task Analysis (row 1). Source: Handbook of Human Factors and Ergonomics, 5th edition (Salvendy and Karwowski), chapters 26 to 27; Industrial and systems engineering courses (Georgia Tech), ISYE 6215, 7790; Introduction to Human Factors and Ergonomics for Engineers (Lehto and Landry), chapters 8, 12.
+- After **Task Analysis**: task networks and keystroke models start from task descriptions and information needs.
+- After ***Work Measurement***: keystroke and pointing time estimates build on predetermined time systems.
+- After **Human Factors Research Methods**: model validation needs reliable measures and controlled comparison with real users.
 
-**Auditory and Tactile Displays**, row 3. Must be outside Attention and Multitasking (row 2). Source: Industrial and Systems Engineering Body of Knowledge (IISE), section 6.12.3; Human Factors in Engineering course (Purdue University); Human Factors in Simple and Complex Systems (Proctor and Van Zandt), chapter 8.
-- After **Hearing, Touch, and Balance**: signals must be easy to hear or feel.
-- After **Attention and Multitasking**: they work because attention can move to another sense.
+**Lighting and the Visual Environment**, row 2. Must be outside Visual Perception (row 1). Source: Industrial and Systems Engineering Body of Knowledge (IISE), sections 6.9.2 to 6.9.5; Introduction to Human Factors and Ergonomics (Bridger), chapter 10; Human Factors Engineering (IIT Kharagpur), week 7; Human Factors in Engineering and Design course (University of Colorado Boulder), module 3; Human Factors in Engineering course (Purdue University).
+- After ***Ergonomics***: lighting metrics and glare control build on ergonomics lighting foundations.
+- After **Visual Perception**: contrast sensitivity, color vision, and acuity determine lighting and glare requirements.
 
-**Warnings and Hazard Communication**, row 3. Must be outside Attention and Multitasking (row 2). Source: Handbook of Human Factors and Ergonomics, 5th edition (Salvendy and Karwowski), chapter 24; Core competencies in ergonomics (Board of Certification in Professional Ergonomics), item 2.2; Introduction to Human Factors and Ergonomics for Engineers (Lehto and Landry), chapter 17.
-- After **Attention and Multitasking**: a warning must first be noticed.
-- After **Memory and Skill Learning**: it must match what people already know.
+**Sociotechnical and Participatory Design**, row 2. Must be outside Task Analysis (row 1). Source: Industrial and Systems Engineering Body of Knowledge (IISE), sections 6.2.1 to 6.2.3; Handbook of Human Factors and Ergonomics, 5th edition (Salvendy and Karwowski), chapter 8; Core competencies in ergonomics (Board of Certification in Professional Ergonomics), item 1.2; Ergonomics for Beginners (IIT Guwahati); Human Factors in Engineering course (Purdue University).
+- After **Task Analysis**: work system analysis and mapping people, tools, and tasks build on task analysis.
+- After ***Organizational Behavior***: organizational levels, change, and psychosocial factors build on organizational behavior.
 
-**Mental Workload Assessment**, row 3. Must be outside Attention and Multitasking (row 2). Source: Industrial and Systems Engineering Body of Knowledge (IISE), section 6.13.2; Handbook of Human Factors and Ergonomics, 5th edition (Salvendy and Karwowski), chapter 7; Engineering Psychology and Human Performance (Wickens, Helton, Hollands and Banbury), chapter 12; Human Factors in Engineering and Design course (University of Colorado Boulder), module 3; MIT 16.400 Human Factors Engineering, lecture 18; Human Factors in Engineering course (Purdue University).
-- After **Attention and Multitasking**: workload comes from limited attention.
-- After **Human Factors Research Methods**: measures need a fair test.
+**Human Decision Making**, row 3. It needs only the main tree. Source: Engineering Psychology and Human Performance (Wickens, Helton, Hollands and Banbury), chapter 9; Handbook of Human Factors and Ergonomics, 5th edition (Salvendy and Karwowski), chapter 6; Industrial and systems engineering courses (Georgia Tech), ISYE 6223; Human Factors in System Design course (University of Florida), weeks 6 to 7; MIT 16.400 Human Factors Engineering, lecture 17; Human Factors in Engineering course (Purdue University).
+- After ***Decision Analysis***: normative decision theory, utility, and decision support build on decision analysis.
+- After ***Human Factors***: biases, stress effects, and metacognition build on cognitive engineering.
 
-**Situation Awareness**, row 3. Must be outside Attention and Multitasking (row 2). Source: Handbook of Human Factors and Ergonomics, 5th edition (Salvendy and Karwowski), chapter 17; MIT 16.400 Human Factors Engineering, lecture 15; Human Factors in System Design course (University of Florida), week 6; Human Factors in Engineering course (Purdue University); Core competencies in ergonomics (Board of Certification in Professional Ergonomics), item 1.5.
-- After **Attention and Multitasking**: you must first notice events.
-- After **Memory and Skill Learning**: you then hold and combine them in memory.
+**Situation Awareness**, row 3. Must be outside Memory and Skill Learning (row 2). Source: Handbook of Human Factors and Ergonomics, 5th edition (Salvendy and Karwowski), chapter 17; MIT 16.400 Human Factors Engineering, lecture 15; Human Factors in System Design course (University of Florida), week 6; Human Factors in Engineering course (Purdue University); Core competencies in ergonomics (Board of Certification in Professional Ergonomics), item 1.5.
+- After **Attention and Multitasking**: noticing facts and losing the picture depend on attention and change detection.
+- After **Memory and Skill Learning**: understanding and predicting depend on working memory, mental models, and expertise.
 
-**Human Error**, row 3. Must be outside Attention and Multitasking (row 2). Source: Industrial and Systems Engineering Body of Knowledge (IISE), sections 6.13.3 to 6.13.4; Handbook of Human Factors and Ergonomics, 5th edition (Salvendy and Karwowski), chapter 20; Human Factors in System Design course (University of Florida), week 9; Cognitive Ergonomics (IIT Roorkee), week 3; Ergonomics for Beginners (IIT Guwahati), lecture 27; Human Reliability Analysis course (University of Maryland); Human Factors in Engineering course (Purdue University).
-- After **Task Analysis**: an error is a step that differs from the task.
-- After **Memory and Skill Learning**: lapses come from memory.
-- After **Attention and Multitasking**: slips come from attention.
+**Training System Design**, row 3. Must be outside Memory and Skill Learning (row 2). Source: Handbook of Human Factors and Ergonomics, 5th edition (Salvendy and Karwowski), chapter 16; Core competencies in ergonomics (Board of Certification in Professional Ergonomics), items 1.7, 2.8; Human factors course (University of Texas at Austin), week 8.
+- After **Task Analysis**: training needs analysis and objectives start from detailed task and information analysis.
+- After **Memory and Skill Learning**: practice spacing, retention, and transfer of training build on memory and skill learning.
 
-**Occupational Biomechanics**, row 3. It needs only the main tree, but must come before the topics that build on it. Source: Industrial and Systems Engineering Body of Knowledge (IISE), sections 6.4.2, 6.7.1; Handbook of Human Factors and Ergonomics, 5th edition (Salvendy and Karwowski), chapter 12; Introduction to Human Factors and Ergonomics (Bridger), chapter 2; Applied Ergonomics (IIT Kanpur), week 11; NCEES PE Industrial and Systems, item 4I.
-- After ***Ergonomics***: it calculates the forces that the main topic introduces.
+**Human Error**, row 3. Must be outside Memory and Skill Learning (row 2). Source: Industrial and Systems Engineering Body of Knowledge (IISE), sections 6.13.3 to 6.13.4; Handbook of Human Factors and Ergonomics, 5th edition (Salvendy and Karwowski), chapter 20; Human Factors in System Design course (University of Florida), week 9; Cognitive Ergonomics (IIT Roorkee), week 3; Ergonomics for Beginners (IIT Guwahati), lecture 27; Human Reliability Analysis course (University of Maryland); Human Factors in Engineering course (Purdue University).
+- After **Memory and Skill Learning**: slips, lapses, and skill-based behavior depend on working memory and skill learning.
 
-**Sleep and Shift Work**, row 3. Must be outside Work Physiology and Fatigue (row 2). Source: MIT 16.400 Human Factors Engineering, lecture 19; Human Factors Engineering (IIT Kharagpur), week 11; Core competencies in ergonomics (Board of Certification in Professional Ergonomics), items 1.3, 2.4.
-- After **Work Physiology and Fatigue**: sleep loss adds to the fatigue from work.
+**Whole-Body and Hand-Arm Vibration**, row 3. It needs only the main tree. Source: Industrial and Systems Engineering Body of Knowledge (IISE), section 6.10.8; Handbook of Human Factors and Ergonomics, 5th edition (Salvendy and Karwowski), chapter 19; Introduction to Human Factors and Ergonomics (Bridger), chapter 11; Human Factors Engineering (IIT Kharagpur), week 8; Human Factors in Engineering and Design course (University of Colorado Boulder), module 3.
+- After ***Ergonomics***: vibration exposure, body resonance, and vibration control build on ergonomics.
 
-**Working in Heat and Cold**, row 3. Must be outside Work Physiology and Fatigue (row 2). Source: Industrial and Systems Engineering Body of Knowledge (IISE), section 6.5; Introduction to Human Factors and Ergonomics (Bridger), chapter 9; Human Factors Engineering (IIT Kharagpur), week 8; Human Factors in Engineering and Design course (University of Colorado Boulder), module 3; Human Factors in Engineering course (Purdue University).
-- After **Work Physiology and Fatigue**: physical work makes body heat.
+**Hearing, Touch, and Balance**, row 4. It needs only the main tree, but must come before the topics that build on it. Source: MIT 16.400 Human Factors Engineering, lectures 6, 14; Human Factors in System Design course (University of Florida), week 4; Human Factors in Engineering and Design course (University of Colorado Boulder), module 1; Human Factors in Engineering course (Purdue University); Handbook of Human Factors and Ergonomics, 5th edition (Salvendy and Karwowski), chapter 3.
+- After ***Human Factors***: sensation, sound displays, and information processing explain hearing, touch, and balance limits.
 
-**Human-Centered Systems Design**, row 4. Must be outside Task Analysis (row 1). Source: Industrial and Systems Engineering Body of Knowledge (IISE), section 6.12.1; Handbook of Human Factors and Ergonomics, 5th edition (Salvendy and Karwowski), chapter 2; Core competencies in ergonomics (Board of Certification in Professional Ergonomics), item 2.1; Applied Ergonomics (IIT Kanpur), week 2.
-- After **Task Analysis**: requirements come from the tasks people must do.
+**Interface and Interaction Design**, row 4. It needs only the main tree. Source: Industrial and systems engineering courses (Georgia Tech), ISYE 4009; Handbook of Human Factors and Ergonomics, 5th edition (Salvendy and Karwowski), chapter 36; Core competencies in ergonomics (Board of Certification in Professional Ergonomics), item 2.3; Cognitive Ergonomics (IIT Roorkee), week 2.
+- After ***Usability***: interface structure, feedback, error prevention, and form flow build on usability principles.
 
-**Visual Perception**, row 4. It needs only the main tree, but must come before the topics that build on it. Source: MIT 16.400 Human Factors Engineering, lectures 1 to 2; Human Factors in System Design course (University of Florida), week 3; Human Factors in Engineering and Design course (University of Colorado Boulder), module 1; Human Factors in Engineering course (Purdue University); Handbook of Human Factors and Ergonomics, 5th edition (Salvendy and Karwowski), chapter 3; Introduction to Human Factors and Ergonomics (Bridger), chapter 10.
-- After ***Human Factors***: seeing is the first step of information processing.
-
-**Movement and Manual Control**, row 4. It needs only the main tree, but must come before the topics that build on it. Source: MIT 16.400 Human Factors Engineering, lectures 9 to 10, 21; Handbook of Human Factors and Ergonomics, 5th edition (Salvendy and Karwowski), chapter 4; Engineering Psychology and Human Performance (Wickens, Helton, Hollands and Banbury), chapter 6; Human Factors in System Design course (University of Florida), week 8; Human Factors in Engineering course (Purdue University).
-- After ***Human Factors***: it goes deeper into the action step.
-- After ***Algebra and Trigonometry***: Fitts's and Hick-Hyman laws are calculated with logarithms.
-
-**Team Performance**, row 4. Must be outside Situation Awareness (row 3). Source: Handbook of Human Factors and Ergonomics, 5th edition (Salvendy and Karwowski), chapter 15; Human Factors in System Design course (University of Florida), week 13; Human factors course (University of Texas at Austin), week 8.
-- After ***Organizational Behavior***: the main topic introduces how groups work.
-- After **Situation Awareness**: a team needs a shared picture.
+**Human-Automation Interaction**, row 4. Must be outside Situation Awareness (row 3). Source: Handbook of Human Factors and Ergonomics, 5th edition (Salvendy and Karwowski), chapters 28, 52, 44; Engineering Psychology and Human Performance (Wickens, Helton, Hollands and Banbury), chapter 13; Human Factors in System Design course (University of Florida), weeks 10 to 11; MIT 16.400 Human Factors Engineering, lecture 15; Human factors course (University of Texas at Austin), week 9; Industrial and systems engineering courses (Georgia Tech), ISYE 6224.
+- After **Situation Awareness**: supervisory control, mode confusion, and taking back control depend on situation awareness.
+- After **Mental Workload Assessment**: adaptive automation and out-of-loop monitoring depend on mental workload assessment.
 
 **Human Reliability Analysis**, row 4. Must be outside Human Error (row 3). Source: Handbook of Human Factors and Ergonomics, 5th edition (Salvendy and Karwowski), chapter 20; Human Reliability Analysis course (University of Maryland); Human factors course (University of Texas at Austin), week 9; Human Factors in Engineering course (Purdue University).
-- After **Human Error**: you must first name the possible errors.
-- After ***Reliability***: the chances combine like those of parts.
+- After **Human Error**: error identification and performance shaping factors build on human error classification.
+- After ***Statistics***: error probability ranges and data variability need distributions and confidence intervals.
 
-**Manual Handling Assessment**, row 4. Must be outside Occupational Biomechanics (row 3). Source: Industrial and Systems Engineering Body of Knowledge (IISE), section 6.7; Handbook of Human Factors and Ergonomics, 5th edition (Salvendy and Karwowski), chapters 22 to 23; Introduction to Human Factors and Ergonomics (Bridger), chapter 6; Human Factors Engineering (IIT Kharagpur), week 4; NCEES PE Industrial and Systems, item 4H.
-- After **Occupational Biomechanics**: one limit is the force on the back.
-- After **Work Physiology and Fatigue**: another is the energy used.
+**Accident Investigation**, row 4. Must be outside Human Error (row 3). Source: Handbook of Human Factors and Ergonomics, 5th edition (Salvendy and Karwowski), chapter 32; Introduction to Human Factors and Ergonomics (Bridger), chapter 15; Human factors course (University of Texas at Austin), week 13; Human Factors in System Design course (University of Florida), week 11; Making Sense of Accidents course (University of Toronto).
+- After **Human Error**: error classification and performance shaping factors support finding system causes.
 
-**Repetitive Work and Upper-Limb Disorders**, row 4. Must be outside Occupational Biomechanics (row 3). Source: Industrial and Systems Engineering Body of Knowledge (IISE), section 6.6; Introduction to Human Factors and Ergonomics (Bridger), chapter 5; Human Factors Engineering (IIT Kharagpur), week 6; NCEES PE Industrial and Systems, item 4H; Human Factors in Engineering course (Purdue University).
-- After **Occupational Biomechanics**: the damage depends on force, posture and repetition.
+**Applied Anthropometry**, row 4. It needs only the main tree, but must come before the topics that build on it. Source: Industrial and Systems Engineering Body of Knowledge (IISE), sections 6.3.3 to 6.3.6; Handbook of Human Factors and Ergonomics, 5th edition (Salvendy and Karwowski), chapter 11; Introduction to Human Factors and Ergonomics (Bridger), chapter 3; MIT 16.400 Human Factors Engineering, lecture 20; Human Factors Engineering (IIT Kharagpur), week 2; Applied Ergonomics (IIT Kanpur), week 3; Ergonomics for Beginners (IIT Guwahati), lectures 8 to 14; NCEES PE Industrial and Systems, item 4L.
+- After ***Ergonomics***: anthropometry, population variation, and fitting trials build on ergonomics foundations.
 
-**Sociotechnical and Participatory Design**, row 4. It needs only the main tree, but must come before the topics that build on it. Source: Industrial and Systems Engineering Body of Knowledge (IISE), sections 6.2.1 to 6.2.3; Handbook of Human Factors and Ergonomics, 5th edition (Salvendy and Karwowski), chapter 8; Core competencies in ergonomics (Board of Certification in Professional Ergonomics), item 1.2; Ergonomics for Beginners (IIT Guwahati); Human Factors in Engineering course (Purdue University).
-- After ***Ergonomics***: it goes deeper into macroergonomics.
-- After ***Organizational Behavior***: change depends on groups and culture.
+**Occupational Biomechanics**, row 4. It needs only the main tree, but must come before the topics that build on it. Source: Industrial and Systems Engineering Body of Knowledge (IISE), sections 6.4.2, 6.7.1; Handbook of Human Factors and Ergonomics, 5th edition (Salvendy and Karwowski), chapter 12; Introduction to Human Factors and Ergonomics (Bridger), chapter 2; Applied Ergonomics (IIT Kanpur), week 11; NCEES PE Industrial and Systems, item 4I.
+- After ***Ergonomics***: body levers, joint moments, back loading, and tissue tolerance build on ergonomics.
 
-**Usability Evaluation**, row 5. Must be outside Human-Centered Systems Design (row 4). Source: Handbook of Human Factors and Ergonomics, 5th edition (Salvendy and Karwowski), chapters 37 to 38; Introduction to Human Factors and Ergonomics (Bridger), chapter 14; Industrial and systems engineering courses (Georgia Tech), ISYE 4009; Cognitive Ergonomics (IIT Roorkee), week 2; Core competencies in ergonomics (Board of Certification in Professional Ergonomics), item 3.1.
-- After **Human Factors Research Methods**: a user test is a small study with people.
-- After **Human-Centered Systems Design**: it tests the prototypes of the design process.
+**Work Physiology and Fatigue**, row 4. It needs only the main tree, but must come before the topics that build on it. Source: Industrial and Systems Engineering Body of Knowledge (IISE), section 6.4; Introduction to Human Factors and Ergonomics (Bridger), chapters 7 to 8; Human Factors Engineering (IIT Kharagpur), week 3; Ergonomics for Beginners (IIT Guwahati), lecture 7; NCEES PE Industrial and Systems, item 4I.
+- After ***Ergonomics***: energy expenditure, oxygen uptake, heart rate, and work-rest schedules build on ergonomics.
 
-**Visual Display Design**, row 5. Must be outside Visual Perception (row 4). Source: Industrial and Systems Engineering Body of Knowledge (IISE), section 6.12.2; Introduction to Human Factors and Ergonomics (Bridger), chapter 13; Engineering Psychology and Human Performance (Wickens, Helton, Hollands and Banbury), chapters 4 to 5; Human Factors in System Design course (University of Florida), weeks 7 to 8; MIT 16.400 Human Factors Engineering, lecture 7; Handbook of Human Factors and Ergonomics, 5th edition (Salvendy and Karwowski), chapters 35 to 36; Human factors course (University of Texas at Austin), week 12.
-- After **Visual Perception**: the size and color must be easy to see.
-- After **Attention and Multitasking**: the layout must guide attention.
+**Auditory and Tactile Displays**, row 5. Must be outside Hearing, Touch, and Balance (row 4). Source: Industrial and Systems Engineering Body of Knowledge (IISE), section 6.12.3; Human Factors in Engineering course (Purdue University); Human Factors in Simple and Complex Systems (Proctor and Van Zandt), chapter 8.
+- After **Hearing, Touch, and Balance**: auditory masking, loudness, speech intelligibility, and touch determine display choice.
 
-**Human-Automation Interaction**, row 5. Must be outside Mental Workload Assessment (row 3). Source: Handbook of Human Factors and Ergonomics, 5th edition (Salvendy and Karwowski), chapters 28, 52, 44; Engineering Psychology and Human Performance (Wickens, Helton, Hollands and Banbury), chapter 13; Human Factors in System Design course (University of Florida), weeks 10 to 11; MIT 16.400 Human Factors Engineering, lecture 15; Human factors course (University of Texas at Austin), week 9; Industrial and systems engineering courses (Georgia Tech), ISYE 6224.
-- After **Mental Workload Assessment**: automation changes workload.
-- After **Situation Awareness**: people who only watch can lose the picture.
-- After **Human Decision Making**: trust is a judgment under uncertainty.
+**Team Performance**, row 5. It needs only the main tree. Source: Handbook of Human Factors and Ergonomics, 5th edition (Salvendy and Karwowski), chapter 15; Human Factors in System Design course (University of Florida), week 13; Human factors course (University of Texas at Austin), week 8.
+- After ***Communication and Teamwork***: closed-loop communication and team coordination build on communication and teamwork skills.
+- After ***Organizational Behavior***: team roles, leadership, and shared expectations build on group and organizational behavior.
 
-**Human Performance Models**, row 5. Must be outside Movement and Manual Control (row 4). Source: Handbook of Human Factors and Ergonomics, 5th edition (Salvendy and Karwowski), chapters 26 to 27; Industrial and systems engineering courses (Georgia Tech), ISYE 6215, 7790; Introduction to Human Factors and Ergonomics for Engineers (Lehto and Landry), chapters 8, 12.
-- After **Human Decision Making**: the model needs decision rules.
-- After **Movement and Manual Control**: it also needs movement times.
+**Resilience Engineering**, row 5. Must be outside Accident Investigation (row 4). Source: Human Factors in System Design course (University of Florida), weeks 12 to 14; Making Sense of Accidents course (University of Toronto).
+- After **Accident Investigation**: accident models, hindsight bias, and near misses ground resilience theory comparison.
+- After ***Organizational Behavior***: organizational slack, mindfulness, and culture build on organizational behavior.
 
-**Accident Investigation**, row 5. Must be outside Human Error (row 3). Source: Handbook of Human Factors and Ergonomics, 5th edition (Salvendy and Karwowski), chapter 32; Introduction to Human Factors and Ergonomics (Bridger), chapter 15; Human factors course (University of Texas at Austin), week 13; Human Factors in System Design course (University of Florida), week 11; Making Sense of Accidents course (University of Toronto).
-- After **Human Error**: it traces errors back to the system.
+**Design for Diverse Users**, row 5. Must be outside Applied Anthropometry (row 4). Source: Industrial and Systems Engineering Body of Knowledge (IISE), sections 6.3.7, 6.2.5; Handbook of Human Factors and Ergonomics, 5th edition (Salvendy and Karwowski), chapters 46 to 49; Core competencies in ergonomics (Board of Certification in Professional Ergonomics), item 1.1.
+- After ***Usability***: accessibility and inclusive design build on usability heuristics and user-centered design.
+- After **Applied Anthropometry**: wheelchair access and adjustable spaces use percentiles, reach, and population variation.
 
-**Applied Anthropometry**, row 5. It needs only the main tree, but must come before the topics that build on it. Source: Industrial and Systems Engineering Body of Knowledge (IISE), sections 6.3.3 to 6.3.6; Handbook of Human Factors and Ergonomics, 5th edition (Salvendy and Karwowski), chapter 11; Introduction to Human Factors and Ergonomics (Bridger), chapter 3; MIT 16.400 Human Factors Engineering, lecture 20; Human Factors Engineering (IIT Kharagpur), week 2; Applied Ergonomics (IIT Kanpur), week 3; Ergonomics for Beginners (IIT Guwahati), lectures 8 to 14; NCEES PE Industrial and Systems, item 4L.
-- After ***Ergonomics***: the main topic introduces body measurements.
-- After ***Statistics***: sizes are chosen with percentiles.
+**Repetitive Work and Upper-Limb Disorders**, row 5. Must be outside Occupational Biomechanics (row 4). Source: Industrial and Systems Engineering Body of Knowledge (IISE), section 6.6; Introduction to Human Factors and Ergonomics (Bridger), chapter 5; Human Factors Engineering (IIT Kharagpur), week 6; NCEES PE Industrial and Systems, item 4H; Human Factors in Engineering course (Purdue University).
+- After **Occupational Biomechanics**: joint moments, muscle activity, and tissue tolerance underpin upper-limb disorder risk.
+- After **Work Physiology and Fatigue**: repetition, rest, and muscle fatigue inform RULA, REBA, and job rotation.
 
-**Lighting and the Visual Environment**, row 5. Must be outside Visual Perception (row 4). Source: Industrial and Systems Engineering Body of Knowledge (IISE), sections 6.9.2 to 6.9.5; Introduction to Human Factors and Ergonomics (Bridger), chapter 10; Human Factors Engineering (IIT Kharagpur), week 7; Human Factors in Engineering and Design course (University of Colorado Boulder), module 3; Human Factors in Engineering course (Purdue University).
-- After **Visual Perception**: the need for light depends on how the eye works.
-- After ***Ergonomics***: it goes deeper into workplace lighting.
+**Seated and Standing Work**, row 5. Must be outside Applied Anthropometry (row 4). Source: Industrial and Systems Engineering Body of Knowledge (IISE), section 6.8; Introduction to Human Factors and Ergonomics (Bridger), chapter 4; Human Factors Engineering (IIT Kharagpur), weeks 5 to 6; Ergonomics for Beginners (IIT Guwahati), lectures 15 to 18; Handbook of Human Factors and Ergonomics, 5th edition (Salvendy and Karwowski), chapter 14.
+- After **Applied Anthropometry**: seat height, working height, and reach ranges depend on percentiles and body dimensions.
+- After **Occupational Biomechanics**: neutral posture and sit-stand strain depend on joint moments and tissue tolerance.
 
-**Ergonomics Programs and Audits**, row 5. Must be outside Manual Handling Assessment (row 4). Source: Industrial and Systems Engineering Body of Knowledge (IISE), sections 6.1.3 to 6.1.4; Handbook of Human Factors and Ergonomics, 5th edition (Salvendy and Karwowski), chapters 33 to 34; Human Factors in Engineering course (Purdue University).
-- After **Manual Handling Assessment**: risky lifting jobs are found this way.
-- After **Repetitive Work and Upper-Limb Disorders**: so are risky repeated tasks.
-- After **Sociotechnical and Participatory Design**: a program needs managers and workers.
-- After ***Engineering Economics***: ROI and the cost-benefit case use payback and benefit-cost analysis.
+**Working in Heat and Cold**, row 5. Must be outside Work Physiology and Fatigue (row 4). Source: Industrial and Systems Engineering Body of Knowledge (IISE), section 6.5; Introduction to Human Factors and Ergonomics (Bridger), chapter 9; Human Factors Engineering (IIT Kharagpur), week 8; Human Factors in Engineering and Design course (University of Colorado Boulder), module 3; Human Factors in Engineering course (Purdue University).
+- After **Work Physiology and Fatigue**: energy expenditure, heart rate, and work-rest schedules underpin heat-work limits.
 
-**Controls and Compatibility**, row 6. Must be outside Visual Display Design (row 5). Source: Industrial and Systems Engineering Body of Knowledge (IISE), sections 6.12.4 to 6.12.5; Introduction to Human Factors and Ergonomics (Bridger), chapter 13; Engineering Psychology and Human Performance (Wickens, Helton, Hollands and Banbury), chapter 10; Human Factors in System Design course (University of Florida), week 8; Human Factors in Engineering and Design course (University of Colorado Boulder), module 4; Human Factors in Engineering course (Purdue University).
-- After **Movement and Manual Control**: size and distance follow movement laws.
-- After **Visual Display Design**: a control must match its display.
+**Noise Exposure and Hearing Protection**, row 5. Must be outside Hearing, Touch, and Balance (row 4). Source: Industrial and Systems Engineering Body of Knowledge (IISE), sections 6.10.2 to 6.10.7; Handbook of Human Factors and Ergonomics, 5th edition (Salvendy and Karwowski), chapter 18; Introduction to Human Factors and Ergonomics (Bridger), chapter 11; Human Factors Engineering (IIT Kharagpur), week 9; NCEES PE Industrial and Systems, item 4H.
+- After ***Ergonomics***: noise exposure, hearing protection, and noise control build on ergonomics noise foundations.
+- After **Hearing, Touch, and Balance**: loudness, masking, and speech intelligibility explain noise effects and hearing damage.
 
-**Interface and Interaction Design**, row 6. Must be outside Visual Display Design (row 5). Source: Industrial and systems engineering courses (Georgia Tech), ISYE 4009; Handbook of Human Factors and Ergonomics, 5th edition (Salvendy and Karwowski), chapter 36; Core competencies in ergonomics (Board of Certification in Professional Ergonomics), item 2.3; Cognitive Ergonomics (IIT Roorkee), week 2.
-- After **Human-Centered Systems Design**: it is a human-centered process.
-- After **Visual Display Design**: the screen is a visual display.
+**Human-Centered Systems Design**, row 6. It needs only the main tree. Source: Industrial and Systems Engineering Body of Knowledge (IISE), section 6.12.1; Handbook of Human Factors and Ergonomics, 5th edition (Salvendy and Karwowski), chapter 2; Core competencies in ergonomics (Board of Certification in Professional Ergonomics), item 2.1; Applied Ergonomics (IIT Kanpur), week 2.
+- After ***Usability***: user-centered design and low-fidelity prototypes are core to human-centered system design.
+- After ***Systems Engineering***: human systems integration and staged validation follow systems engineering life-cycle practice.
 
-**Resilience Engineering**, row 6. Must be outside Accident Investigation (row 5). Source: Human Factors in System Design course (University of Florida), weeks 12 to 14; Making Sense of Accidents course (University of Toronto).
-- After **Accident Investigation**: it answers the limits of simple accident models.
+**Movement and Manual Control**, row 6. It needs only the main tree. Source: MIT 16.400 Human Factors Engineering, lectures 9 to 10, 21; Handbook of Human Factors and Ergonomics, 5th edition (Salvendy and Karwowski), chapter 4; Engineering Psychology and Human Performance (Wickens, Helton, Hollands and Banbury), chapter 6; Human Factors in System Design course (University of Florida), week 8; Human Factors in Engineering course (Purdue University).
+- After ***Feedback***: tracking, control lag, gain, and pilot-induced oscillation build on feedback control.
+- After ***Human Factors***: reaction time, choice laws, and movement limits build on human information processing.
 
-**Design for Diverse Users**, row 6. Must be outside Applied Anthropometry (row 5). Source: Industrial and Systems Engineering Body of Knowledge (IISE), sections 6.3.7, 6.2.5; Handbook of Human Factors and Ergonomics, 5th edition (Salvendy and Karwowski), chapters 46 to 49; Core competencies in ergonomics (Board of Certification in Professional Ergonomics), item 1.1.
-- After **Applied Anthropometry**: designing for the average person or the usual percentiles leaves some people out.
+**Controls and Compatibility**, row 6. It needs only the main tree. Source: Industrial and Systems Engineering Body of Knowledge (IISE), sections 6.12.4 to 6.12.5; Introduction to Human Factors and Ergonomics (Bridger), chapter 13; Engineering Psychology and Human Performance (Wickens, Helton, Hollands and Banbury), chapter 10; Human Factors in System Design course (University of Florida), week 8; Human Factors in Engineering and Design course (University of Colorado Boulder), module 4; Human Factors in Engineering course (Purdue University).
+- After ***Human Factors***: control types, compatibility, feedback, and panel layout build on human factors foundations.
 
-**Seated and Standing Work**, row 6. Must be outside Applied Anthropometry (row 5). Source: Industrial and Systems Engineering Body of Knowledge (IISE), section 6.8; Introduction to Human Factors and Ergonomics (Bridger), chapter 4; Human Factors Engineering (IIT Kharagpur), weeks 5 to 6; Ergonomics for Beginners (IIT Guwahati), lectures 15 to 18; Handbook of Human Factors and Ergonomics, 5th edition (Salvendy and Karwowski), chapter 14.
-- After **Applied Anthropometry**: heights and reach come from body sizes.
-- After **Occupational Biomechanics**: posture changes the load on the back.
+**Manual Handling Assessment**, row 6. Must be outside Occupational Biomechanics (row 4). Source: Industrial and Systems Engineering Body of Knowledge (IISE), section 6.7; Handbook of Human Factors and Ergonomics, 5th edition (Salvendy and Karwowski), chapters 22 to 23; Introduction to Human Factors and Ergonomics (Bridger), chapter 6; Human Factors Engineering (IIT Kharagpur), week 4; NCEES PE Industrial and Systems, item 4H.
+- After **Occupational Biomechanics**: low-back compression, shear, and tissue tolerance underpin lifting limits.
+- After **Work Physiology and Fatigue**: energy use, fatigue, and work-rest limits inform acceptable load tables and pace.
+
+**Ergonomics Programs and Audits**, row 6. It needs only the main tree. Source: Industrial and Systems Engineering Body of Knowledge (IISE), sections 6.1.3 to 6.1.4; Handbook of Human Factors and Ergonomics, 5th edition (Salvendy and Karwowski), chapters 33 to 34; Human Factors in Engineering course (Purdue University).
+- After ***Public Safety***: injury records, hazard controls, and safety regulations build on public safety principles.
+- After ***Engineering Economics***: cost-benefit cases, payback, and return on investment use engineering economics.
+- After ***Ergonomics***: ranking ergonomic risks requires hazard knowledge from ergonomics, not just safety and economics.
 

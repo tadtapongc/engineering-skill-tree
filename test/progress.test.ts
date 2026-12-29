@@ -4,7 +4,9 @@ import { requiredFor, topics } from "../src/data/index.ts";
 import { isReady, missingBefore, parse, serialize, toMark } from "../src/progress.ts";
 
 test("marking a topic with its path includes all unlearned prerequisites", () => {
-  assert.equal(toMark(new Set(), "controls").length, 10);
+  const pathLen = requiredFor("controls").size + 1;
+  assert.ok(pathLen >= 5);
+  assert.equal(toMark(new Set(), "controls").length, pathLen);
   const learned = new Set(toMark(new Set(), "ode"));
   assert.deepEqual(toMark(learned, "ode"), []);
   assert.ok(!toMark(learned, "controls").includes("calculus"));
@@ -12,7 +14,7 @@ test("marking a topic with its path includes all unlearned prerequisites", () =>
 
 test("flexible progress allows marking or unmarking a single topic and reports gaps below it", () => {
   const learned = new Set(["controls"]);
-  assert.equal(missingBefore(learned, "controls").length, 9);
+  assert.equal(missingBefore(learned, "controls").length, requiredFor("controls").size);
   assert.ok(!isReady(learned, "controls"));
   const full = new Set(toMark(new Set(), "controls"));
   full.delete("calculus");
