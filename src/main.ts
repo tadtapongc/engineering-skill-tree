@@ -312,18 +312,23 @@ function markButton(node: Node) {
   return el("div", { className: done ? "mark done" : "mark" }, el("span", { textContent: status }), button, ...extra);
 }
 
+const specializationIds = specializations.flatMap((specialization) => specialization.topics.map((node) => node.id));
+
 function drawProgress() {
   progressToggle.textContent = `Progress: ${learnedIn(topics.keys())} of ${topics.size}`;
   progressToggle.setAttribute("aria-expanded", String(!progress.hidden));
-  byId<HTMLElement>("progress-list").replaceChildren(...MAJORS.map((major) => {
-    const ids = topicsOf(major.id);
+  const row = (label: string, ids: string[], region: string) => {
     const count = learnedIn(ids);
     const bar = el("progress", { max: ids.length, value: count });
-    bar.setAttribute("aria-label", major.name);
-    const item = el("li", {}, el("span", { textContent: major.name }), el("span", { textContent: `${count} of ${ids.length}` }), bar);
-    item.dataset.region = major.id;
+    bar.setAttribute("aria-label", label);
+    const item = el("li", {}, el("span", { textContent: label }), el("span", { textContent: `${count} of ${ids.length}` }), bar);
+    item.dataset.region = region;
     return item;
-  }));
+  };
+  byId<HTMLElement>("progress-list").replaceChildren(
+    ...MAJORS.map((major) => row(major.name, topicsOf(major.id), major.id)),
+    row("Specializations", specializationIds, "foundation"),
+  );
 }
 
 function toggleProgress(show = progress.hidden === true) {
@@ -507,6 +512,11 @@ function drawBar(lit: Set<string> | null) {
     button.setAttribute("aria-controls", "panel");
     button.addEventListener("click", () => {
       openPanel = openPanel === kind ? null : kind;
+      if (openPanel) {
+        toggleProgress(false);
+        toggleMethod(false);
+        about.open = false;
+      }
       refresh();
     });
     return button;
@@ -654,7 +664,7 @@ function pathButton(node: Node) {
 function topicList(title: string, ids: string[], empty: string) {
   const section = el("div", { className: "topics" }, el("h3", { textContent: title }));
   if (ids.length === 0) section.append(el("p", { textContent: empty }));
-  section.append(...ids.map((id) => topicButton(topics.get(id)!)));
+  section.append(...ids.map((id) => pathButton(topics.get(id)!)));
   return section;
 }
 
@@ -717,7 +727,7 @@ function open(node: Node, pushHistory = true) {
     ...(helpful.length ? [el("details", { ontoggle: placeFind }, el("summary", { textContent: `Helpful background: ${plural(helpful.length)}` }),
       el("p", { className: "note", textContent: "Useful context, not a required step on the learning path." }),
       el("ul", { className: "learn helpful topics" }, ...helpful.map(([target, reason]) =>
-        el("li", {}, topicButton(topics.get(target)!), el("span", { textContent: reason })))))] : []),
+        el("li", {}, pathButton(topics.get(target)!), el("span", { textContent: reason })))))] : []),
     el("details", { ontoggle: placeFind }, el("summary", { textContent: "Majors and sources" }),
       el("h3", { textContent: majors.length === MAJORS.length ? "Used in all seven majors" : "Used in" }),
       ...(majors.length === MAJORS.length ? [] : [el("ul", { className: "used" }, ...majors)]),
