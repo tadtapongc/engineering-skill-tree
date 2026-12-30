@@ -1,224 +1,233 @@
-vectors: splitting vectors into components and finding angles uses trigonometry and sine and cosine laws
-linalg: orthogonality, bases and linear transformations use vector components, dot products and unit vectors
-calculus: differentiating and integrating powers, logs and sines uses algebra rules and trigonometric identities
-multivar: partial derivatives, multiple integrals and gradient optimization extend single-variable derivatives and integrals | gradient, curl, divergence and surface integrals use vector components, dot products and cross products
-ode: solving differential equations uses derivatives, antiderivatives, integration methods and series
-complex: quadratic formulas, powers, roots and polar angles come from algebra and trigonometry
-numerical: step-by-step differential equation solutions use initial conditions and boundary value setups from differential equations | numerical goals need short scripts that compute, store results and print answers using variables and expressions
-probability: algebra has no combinations; counting sits in discrete and probability's own permutation item
-statistics: distributions, expected values and variance of samples come from probability rules
-regression: least-squares slopes, correlation and residuals use sums, means and standard deviations of data
-hypothesis: compares sample means using standard deviation, t distribution and chi-square distribution
-uncertainty: combining repeated readings uses standard deviation and confidence ranges from statistics | reporting a result and its precision uses significant figures and unit rules
-kinematics: displacement, velocity, relative motion and projectile paths use vector components and addition | finding velocity and position from acceleration graphs uses derivatives and integrals
-newton: acceleration, circular motion and velocity changes from kinematics are used to apply Newton's second law
-energy: work and the work-energy theorem use force, friction and gravity from Newton's laws
-em: integrals and derivatives evaluate Gauss's, Faraday's and capacitance relations | electric fields, Coulomb forces and magnetic forces on wires use vector components and cross products
-waves: wave functions, the Schrödinger equation and particle energy levels use derivatives and integrals
-gases: the ideal gas law and kinetic theory formulas are rearranged to solve for pressure, volume or temperature | temperature scales, pressure units and gas constants need unit conversion and consistent units
-reactions: formulas, element symbols and molar masses come from atoms and chemical names | balancing equations and finding limiting reactants uses algebra to solve for unknown amounts | stoichiometry, molar mass and yield calculations use unit conversion and dimensional analysis
-chemistry: moles, molar mass, balanced equations and reaction types are needed for solutions and equilibrium
-matprops: density, stress, strength and conductivity values need consistent units and significant figures
-materials: crystal structure, bonding and atomic arrangement explain grains, defects and material families | stiffness, strength, ductility and conductivity are compared when selecting and strengthening materials
-corrosion: oxidation, reduction, galvanic cells and pH explain corrosion cells, anodes and Pourbaix diagrams | material properties and chemical properties explain how metals degrade and which coatings work
-fluidprops: viscosity and shear stress describe drag forces between fluid layers using force and motion | density, specific weight, viscosity and vapor pressure need consistent units and conversions
-fluidstatics: vapor pressure plays no role in fluidstatics items such as pressure-depth, manometers or buoyancy
-bernoulli: pressure, elevation and pressure head in flowing fluid build on hydrostatic pressure and manometers | the equation is conservation of energy per unit volume using kinetic and potential energy
-fluids: streamlines, continuity and the energy equation extend Bernoulli's equation to real flow with losses
-pipeflow: laminar and turbulent flow, the energy equation and Reynolds number explain friction losses in pipes
-pumps: system curves, friction losses, minor losses and flow meters come from pipe flow analysis
-thermolaws: internal energy, heat, boundary work and the first law use work and conservation of energy | temperature, heat capacity, phase changes and gas pressure give the working fluid for heat engines
-thermo: enthalpy, entropy changes, isentropic efficiency and steady-flow devices apply the first and second laws
-tvm: compound interest, annuities and present worth use exponential functions, logarithms and equation solving
-econ: present worth, annual worth, rate of return and payback use time value of money formulas | break-even, replacement, life-cycle cost and incremental analysis compare fixed, variable and sunk costs
-practice: engineer's public duty, conflicts of interest and professional rights come from codes of ethics | regulations, risk, codes and standards shape safe and responsible engineering practice
-engdesign: sustainability, life-cycle analysis and professional responsibility motivate design objectives and production choices
-controlflow: conditions, loops and functions build on variables and expressions
-datastruct: implementing linked lists, trees and recursion uses loops and functions
-proglang: functions, scope and recursion explain functional and event-driven languages
-complexity: counting operations in loops and functions needs control flow knowledge | growth rates compare exponentials, logarithms and polynomials
-algorithms: sorting, searching and graph algorithms operate on data structures | choosing fast methods and verifying their cost uses big-O analysis | correctness proofs, induction and graph concepts support algorithm design
-databases: indexes, tables and query structures build on data structures
-os: processes, interrupts, memory and buses run on computer hardware | scheduling queues, page tables and file trees use data structures
-concurrency: threads, scheduling and shared memory build on operating system processes
-netsec: firewalls, ports and secure connections depend on network protocols
-unittest: tests call functions and check their return values and error handling
-testing: structure-based tests follow code paths, branches and loops
-patterns: objects and classes organize the functions and data written in code
-softdesign: design principles, interfaces and patterns shape the system parts | class, sequence and state models describe the design
-architecture: architectural styles build on designed parts, interfaces and trade-offs | client-server, microservices and distributed systems communicate over networks
-codequality: reviewing and rewriting code requires reading functions, loops and conditions
-cicd: frequent integration merges small changes from version control branches | automated tests on every change run unit test suites
-operations: deployment pipelines deliver built and tested software to servers
-maintenance: reading and fixing unfamiliar code requires understanding functions and control flow
-softsecurity: secure design and threat modeling are part of software design | encryption, authentication and vulnerability concepts come from network security
-ml: measuring models, sampling data and overfitting use statistics | data sets, neural network weights and gradients are vectors and matrices | gradient descent and training minimize functions using derivatives
-ai: search, game playing and planning use graph search algorithms | language models, computer vision and reinforcement learning build on machine learning
-construct: debugging and defensive programming work on functions, loops and error handling
-theory: formal languages, grammars and proofs come from discrete mathematics | problems in P and NP and reductions use growth of functions and hard problems
-dc: dc entry point needs algebra to rearrange Ohm's law and solve series-parallel equations
-thevenin: uses Ohm's law and series-parallel reduction of resistive circuits
-phasors: alternating-current circuits use Ohm's law and Kirchhoff's laws just like DC circuits | phasors are complex numbers and impedance adds in rectangular or polar form
-circuits: node and mesh analysis with impedances extends Kirchhoff's laws to AC | capacitor and inductor transients are first-order differential equations
-semiconductors: covalent bonding and valence electrons explain crystals and doping | drift and diffusion use electric fields moving charged carriers | energy bands and tunneling come from quantum wave behavior
-transistors: diodes and transistors rely on PN junctions and doped regions | biasing, load lines and switches use basic DC circuit analysis
-opamps: the common-emitter amplifier and differential stages use transistors | capacitor and resistor circuits, frequency response and impedance shape amplifier behavior
-electronics: active filters, oscillators and instrumentation amplifiers use op amps
-powerelec: switching devices and transistor switches are the building blocks of converters | converters, rectifiers and inverters use AC and DC circuit analysis
-fourier: finding Fourier coefficients needs integration and tests for series convergence
-laplace: the Laplace transform solves linear differential equations with initial conditions
-signals: frequency response and filtering are described by Fourier components | impulse response, convolution and transfer functions come from transform analysis | resonance and analog filters use RLC circuit behavior
-dsp: sampling, discrete-time systems and frequency response build on signal analysis
-feedback: block diagrams simplify into transfer functions using Laplace transform algebra
-stability: the Nyquist criterion tests the stability of a feedback loop
-controls: margins, root locus and stability limits use stability tests
-pid: tuning and response measures come from control system analysis
-sensors: bridge circuits and voltage dividers use resistance and Ohm's law | accuracy, error sources and calibration follow measurement uncertainty practice
-threephase: real, reactive and apparent power relationships come from AC power analysis
-transformers: mutual inductance, magnetic flux and Faraday's law explain the transformer | three-phase transformers connect windings in delta or wye
-motors: force on a conductor and back EMF come from electromagnetism | rotating magnetic fields and induction motors need three-phase concepts
-power: per-unit bases are taught in power itself, not among transformers items | fault currents are often found from a network Thevenin equivalent
-maxwell: the four Maxwell equations combine electric and magnetic laws from physics | divergence, curl and surface integrals express Maxwell's equations compactly | wave equation solutions describe traveling plane waves
-txlines: wavelength, propagation speed and plane waves decide when a wire is a line | characteristic impedance, reflection and matching use impedance concepts
-comms: sampling, quantization and digital filters carry digital messages | channel noise, detection and error rates use probability models
-statemachines: latches, next-state logic and state encoding use gates and Boolean algebra
-digital: sequential logic, flip-flops and timing come from state machines
-fpga: programmable logic implements combinational and sequential digital circuits
-computerarch: processor datapaths, registers and memory are built from digital circuits
-embedded: embedded programs use conditions, loops and functions | microcontrollers, registers, memory and interrupts follow processor architecture
-forces: force components in 3D and moments use vector components and cross products
-equilibrium: setting the sum of forces and moments to zero uses resultants and couples | free-body diagrams and friction laws are required for supports and slipping or tipping
-centroids: centroid and area moment integrals use definite integration from calculus
-statics: truss, frame and machine problems apply equilibrium equations to connected parts
-rigidbody: kinematics and Newton's laws link force and moment to rigid body acceleration | moments and couples cause rotational acceleration of a rigid body | mass moment of inertia measures resistance to angular acceleration
-impulse: impulse and momentum follow from force acting over time in Newton's law
-dynamics: rotational and general plane motion give the kinematics of moving machine parts | collisions and momentum principles solve rigid body impact problems | work, kinetic energy and power give the energy method for rigid bodies
-vibrations: second-order differential equations with damping and forcing model vibrating systems | the mass-spring equation of motion comes from Newton's second law
-mechanisms: link velocities and instantaneous centers use relative motion analysis of rigid bodies
-stress: internal axial forces come from cutting a member and applying equilibrium | elastic modulus and stress-strain behavior come from material properties
-bending: internal beam forces come from cuts and statics methods | the neutral axis and area moment of inertia use centroid properties | bending and shear stress formulas use normal and shear stress definitions
-torsion: internal torque along a shaft comes from cuts and equilibrium | torsional shear stress and angle of twist use shear stress and shear modulus | polar moment of inertia describes how a round shaft resists twisting
-mom: beam deflection and statically indeterminate beams build on beam bending theory | strain energy and impact loads require work and energy conservation principles
-vessels: hoop and longitudinal stresses use normal stress and Hooke's law
-mohr: shafts under bending contribute normal stresses to combined loading | twisting contributes shear stress in combined loading problems
-fatigue: yield theories and combined loading checks use principal and maximum shear stresses
-machine: shaft life and stress concentration come from fatigue and failure analysis | critical speed of shafts and resonance use vibration analysis | brakes, clutches and flywheels use rotational energy and power equations
-gears: bearing life and tooth surface durability are fatigue calculations | lubricant viscosity controls the film that separates bearing surfaces
-joining: bolt, weld and bearing stresses use normal and shear stress formulas
-gdt: reading tolerances, datums and geometric symbols on drawings uses drawing conventions
-conduction: energy balances and the first law give the heat conduction equation
-convection: boundary layers, turbulence and dimensionless groups describe moving fluid flow | thermal boundary layers and heat transfer coefficients build on conduction
-radiation: heat transfer by thermal radiation uses energy and absolute temperature concepts
-heattransfer: surface coefficients and boundary layers combine convective heat transfer with conduction | radiative exchange adds a surface heat loss path to combined heat transfer
-heatex: overall heat transfer coefficients and combined heat transfer give exchanger performance | energy balances on both fluids use enthalpy and steady-flow properties
-powercycles: steam tables, enthalpy and isentropic processes give power cycle analysis
-combustion: balancing fuel with oxygen and stoichiometry uses chemical reaction principles | enthalpies of formation and energy balances give heat release and flame temperature
-hvac: refrigerant properties, phase changes and enthalpy drive refrigeration and psychrometric calculations
-compressible: control-volume conservation laws give the equations for compressible gas flow | isentropic processes, enthalpy and entropy changes describe high-speed gas flow
-trusses: method of joints and sections are required to solve truss and frame member forces
-loads: tributary areas and load paths use equilibrium to distribute loads to supports
-deflection: beam curvature and deflections come from bending moments and beam theory | frame member forces from frame analysis feed frame deflection calculations
-buckling: the elastic curve and beam differential equation give Euler's buckling formula
-structural: frame analysis and internal member forces come from truss and frame methods | moving load analysis and load paths come from load studies
-indeterminate: determinate analysis and reactions come from structural analysis | compatibility and force methods use beam and frame deflections
-steel: member forces and moment diagrams for steel design come from structural analysis | compression members use column buckling and slenderness concepts | bolted and welded connection strengths come from joining methods
-concrete: concrete compressive strength and material behavior come from concrete materials | flexural and shear design use beam bending stress and shear stress | strength design and beam sizing require factored load combinations and building code loads
-effstress: soil phases, unit weights and water content give total stress and pore pressure | pore water pressure below the water table follows hydrostatic pressure with depth
-soilstrength: drained and undrained strength depends on effective stress and pore pressure | friction angle and cohesion describe shear strength using shear stress concepts
-consolidation: consolidation and settlement depend on effective stress and pore water pressure
-geotech: shear strength and field strength tests guide ground behavior checks | settlement predictions and stress increase with depth come from consolidation
-foundations: bearing capacity comes from soil shear strength parameters | settlement of footings comes from consolidation and compression analysis | reinforced concrete footing design uses flexural and shear design
-slopes: slope safety factors and wall pressures use soil shear strength
-surveying: benchmarks, field notes and distance measurement come from leveling | bearings, coordinates and areas use trigonometry and analytic geometry
-earthwork: cross-sections and ground elevations for volume calculations come from surveying
-roads: stopping distance and curve friction use motion equations and Newton's laws
-traffic: random vehicle arrivals and headway variability use probability models
-transport: signal timing, capacity and traffic control devices use traffic flow theory | project evaluation and benefit-cost comparisons come from engineering economics
-pavement: subgrade support and soil strength come from soil strength analysis | equivalent single axle loads come from traffic volume and vehicle mix
-openchannel: energy, momentum and dimensionless groups give open channel flow equations
-waterdist: pumping head, system curves and storage pressure come from pump analysis | average, peak and fire demands come from population and demand projections
-stormwater: flood routing, storage basins and design storms come from hydrology | gutter, sewer and spillway flows use open channel equations
-waterres: flood control, dams and reservoir routing come from stormwater management | wells, aquifers and safe pumping come from groundwater flow | future water demand and reservoir sizing need demand projections | comparing supply options uses benefit-cost and present-worth analysis
-estimating: quantity takeoff and reading specifications use engineering drawing conventions | unit prices, labor, equipment and overhead costs come from cost types
-construction: bids, cost control and budget comparisons use construction estimating | contract administration and project delivery use contract principles | task order, critical path and schedule crashing use project scheduling methods | site safety planning and accident prevention use public safety principles
-runoff: starts from precipitation, infiltration and watersheds in the water cycle
-hydrology: turns rainfall losses and runoff estimates into river flow and floods | flood frequency estimates use exceedance probability and return periods
-groundwater: starts from infiltration, storage, baseflow and watersheds in the water cycle
-partitioning: uses solubility and chemical equilibrium to predict pollutant distribution
-transportcontam: advection and plumes move with groundwater flow toward wells | retardation and decay depend on sorption and chemical partitioning
-remediation: finding how far pollution spread uses contaminant transport and plumes
-waterquality: uses pH, alkalinity, solubility and equilibrium to interpret water tests | explains oxygen use by microbes, nutrients and algal growth
-microbiology: starts from cell structure, metabolism and the main groups of microbes
-phystreat: settling velocity and tank overflow rate use density and viscosity
-chemtreat: hardness, alkalinity and microbial tests set treatment targets
-biotreat: uses microbial growth, oxygen needs and biofilms to treat waste | waste strength and oxygen demand are measured by BOD and solids | sizing tanks and sludge balances use mass balances | secondary clarifiers and sludge settling use physical treatment
-watertreat: adds chemical treatment steps such as disinfection and softening | adds biological secondary treatment and sludge handling
-sludge: sludge comes from settling and biological wastewater treatment
-reuse: reclaimed water comes from a complete treatment train
-airpollutants: identifies pollutants and the reactions that form ozone and acid rain | standard conditions and ppm conversions use gas laws
-dispersion: wind turbulence and boundary layers carry and mix pollution | gaussian plume concentrations use the normal distribution
-aircontrol: device choice depends on whether the pollutant is dust or gas
-airquality: outdoor air quality uses dispersion to estimate pollutant concentrations | emission controls reduce the pollutants that air quality rules limit | air mass balance and the indoor box model use mass balances
-solidwaste: waste generation, recycling and disposal are counted with mass balances | collection and recycling choices compare fixed and variable costs
-landfill: landfill design handles the waste left after reduction and recycling | liners, leachate and monitoring wells protect groundwater | site exploration, permeability and settlement guide liner and slope design
-hazwaste: hazardous properties, compatibility and treatment depend on chemical reactivity
-waste: burying is one option in an integrated waste plan | waste laws cover both normal and hazardous waste | future waste amounts use population and per-person generation forecasts
-toxicology: dose and exposure act on cells, organs and ecosystems
-riskassess: toxicity values and dose-response set safe doses for people | exposure pathways follow pollution from its source to people
-envhealth: occupational health, protective controls and regulations use safety principles | exposure limits and health effects rest on dose and toxicity | decibel calculations use logarithms and powers of ten
-energyimpact: compares power, efficiency and energy use across sources
-popdemand: arithmetic, geometric and logistic growth formulas use algebra
-massbalance: stoichiometry, limiting reactant and yield set up balances
-recycle: multiunit, recycle and purge balances extend mass balances
-energybalance: energy balances are written per stream amount using mass balances | closed and open energy balances use the first law
-balances: combined mass and energy balances extend energy balances
-phaseeq: solution equilibrium and solubility support phase equilibrium calculations | vapor pressure and phase changes are gas-liquid basics
-rxneq: gibbs energy of reaction and temperature effects require chemical thermodynamics beyond phase equilibrium
-chemthermo: equations of state and real-fluid properties extend thermodynamics | activity models and excess properties extend phase equilibrium
-organic: functional groups, acids and bases build on general chemistry
-analytical: titrations, redox and equilibrium are the basis of analysis | experimental errors, accuracy and uncertainty affect measured results | calibration curves and unknown amounts use least-squares fitting
-biochem: starts from cell molecules, respiration and photosynthesis | functional groups and reactions explain biomolecule structure and behavior
-kinetics: reaction rates, concentration and stoichiometry come from chemistry | integrated rate laws and half-life use derivatives and integrals
-catalysis: rate laws, elementary steps and rate-limiting steps describe catalysis | catalysts speed reactions without changing the final equilibrium | pore diffusion and effectiveness factor use diffusion inside pellets
-reactors: reactor sizing uses material balances on batch and flow reactors | conversion and reactor volume depend on reaction rate
-rxneng: reactor types and sizing set conversion and residence time | energy balances on reactors find temperature and heat exchange
-bioprocess: microbial growth curves and oxygen needs drive bioprocesses | fermenter operation uses batch, continuous and stirred tank reactors
-diffusion: species conservation is a mass balance for one substance | fick's law and unsteady diffusion use derivatives and integrals
-masstransfer: fick's law and diffusion coefficients underlie mass transfer | film theory and dimensionless correlations mirror convective heat transfer
-distillation: vapor-liquid equilibrium and boiling diagrams set the separation | reboiler and condenser duties come from energy balances
-absorption: gas solubility and liquid-liquid equilibrium set solvent capacity | packed column height and transfer units use mass transfer
-separations: distillation provides a key boiling-based separation method | absorption and extraction provide key fluid separation methods
-drying: latent heat and heat balances set drying energy needs | humidification and drying rates depend on mass transfer
-solids: flow through packed and fluidized beds uses fluid mechanics | particle size distribution uses distributions and histograms
-mixing: impeller flow, power number and turbulence use fluid mechanics
-processdesign: combined material and energy balances underpin process design | choosing separation steps and sizing equipment uses separation processes | choosing reaction steps and sizing reactors uses reactor design | capital cost, profitability and replacement choices use engineering economics
-processcontrol: proportional, integral and derivative loops and tuning are the basis of process control | process sensors supply temperature, pressure, level and flow measurements
-hazop: hazard and operability studies examine piping and instrument diagrams node by node | hazard identification and protective safeguards use safety principles
-processsafety: hazard and operability studies identify hazards and safeguards to design against | gas cloud dispersion predicts where a leak travels | runaway heating and relief loads come from energy balances | runaway reactions depend on how reaction rate rises with temperature
-plantops: safe limits, emergency procedures and management of change use process safety
-doe: randomization, blocking and variance reduction use statistics
-lp: simplex method and duality use matrix algebra
-queues: exponential arrivals and service times need continuous distributions taught in statistics
-opsresearch: linear programming underpins transportation, assignment and integer models | network, integer and dynamic programming use discrete structures | markov chains and decision processes use probability
-simulation: input distributions, variance reduction and output analysis use statistics | simulation programs need loops, conditions and functions absent from programming basics
-forecasting: moving averages, trend and seasonal decomposition use statistics
-inventory: holding, ordering and setup costs are cost concepts | safety stock and service level calculations need normal distribution from statistics
-mfg: casting, forming, machining and molding are chosen from material behavior
-prodplanning: plans start from demand forecasts and sales estimates | lot sizing and material ordering use inventory control
-production: line balancing and work cells arrange machines and workstations
-supplychain: risk pooling, safety stock and stock placement use inventory control | demand information and the bullwhip effect use forecasting | network design and vehicle routing use operations research
-timestudy: work sampling, sample size and average times use statistics
-workdesign: body sizes, posture and fatigue set safe work design | staffing and work standards use measured task times
-ergonomics: muscles, joints and body systems respond to work demands | moments and forces model loads on the back and joints | anthropometric design uses population measurements and percentiles
-humanfactors: usability testing and user-centered design evaluate human interaction | accident causes and prevention use safety principles
-controlcharts: control limits and process variation use sampling and standard deviation
-quality: robust design and process improvement use designed experiments
-sixsigma: define, measure, analyze, improve and control projects apply quality tools | showing a change worked uses significance tests
-schedulingcpm: network diagrams and critical paths use graph concepts | pert deadline probability needs normal distribution and standard deviation from statistics
-projmgmt: task networks, critical path and float support project schedules | budgets and earned value use cost concepts
-depreciation: replacement and payback decisions after tax use engineering economics
-decisions: expected values, decision trees and risk use probability
-reliability: failure rates, life testing and distributions use statistics
-fmea: risk ranking and fault-tree chances use probability | accident prevention and hazard controls use safety principles
-systems: requirements specification, validation and traceability drive systems engineering | conceptual design, alternatives and trade studies use engineering design
-accounting: overhead, direct and indirect costs, and contribution margin use cost concepts
+vectors: Splitting vectors into components and finding angles between them rely on right-triangle trigonometry
+linalg: Linear independence, orthogonality, and matrix transformations operate directly on vectors and dot products
+calculus: Differentiating and integrating functions requires manipulating polynomials, exponentials, logarithms, and trig identities
+multivar: Partial derivatives, multivariable optimization, and multiple integrals extend single-variable differentiation and integration | Gradients, tangent planes, curl, and flux integrals rely on vector algebra, dot products, and cross products
+ode: Setting up and solving differential equations depends on derivatives, antiderivatives, and integration techniques | Oscillating second-order solutions come from complex characteristic roots converted to sines and cosines via Euler's formula
+complex: Converting complex numbers to polar form and solving quadratics require algebra, angles, and trigonometry
+numerical: Implementing numerical integration and step-by-step ODE solvers in code requires loops, lists, and functions | Numerical curve fitting, splines, and pivoting build directly on matrix algebra and Gaussian elimination | Coding Runge-Kutta and adaptive solvers extends differential equations, initial conditions, and Euler's method
+probability: Evaluating binomial and Poisson probabilities and variance formulas requires exponents and algebraic expressions
+statistics: Understanding sample-mean variability, normal probabilities, and confidence intervals requires random variables, expectation, and variance | Continuous probability distributions define the share of values in a range as an integral under a curve
+regression: Computing least-squares slopes, correlation, and goodness of fit builds directly on sample means and spread
+hypothesis: Computing test statistics and p-values requires sample means, standard deviations, and normal, t, and chi-square distributions
+uncertainty: Reporting a measured value with its uncertainty requires matching units, precision, and significant figures | Quantifying uncertainty from repeated readings requires sample means, standard deviations, and confidence intervals | Finding how each measured input drives total output uncertainty requires partial derivatives for sensitivity
+kinematics: Projectile and curved motion split displacement, velocity, and acceleration into directional vector components | Velocity is the derivative of position and displacement comes from integrating velocity over time | Kinematics equations require converting speed, time, and distance into consistent physical units
+newton: Applying F=ma to linked objects and curved paths requires acceleration, dependent motion, and circular kinematics
+energy: Finding work done by gravity and friction on a slope requires identifying forces with free-body diagrams
+em: Voltage is electrical potential energy per charge, and electrical power extends mechanical work and power
+waves: Atomic spectra and matter waves depend on energy conservation, kinetic energy, and potential energy | Finding allowed energies in a box requires solving the second-order Schrödinger differential equation | Atomic spectra and the exclusion principle describe electrons transitioning between allowed energy levels in an atom
+gases: Converting between moles in the ideal gas law and gas mass requires knowing moles and molar mass | Calorimetry balances heat using conservation of energy, and kinetic theory links temperature to particle kinetic energy
+reactions: Balancing reactions and computing molar masses require reading chemical formulas and atomic weights from the periodic table | Stoichiometry converts between mass, moles, and particle counts using unit conversions and scientific notation | Balancing chemical equations and scaling reactant ratios use basic algebraic equations
+chemistry: Molarity, titration calculations, and balanced chemical equilibria require moles, molar mass, and reaction stoichiometry
+matprops: Comparing material density, modulus, and strength requires consistent derived units and unit conversion | Reading stiffness as slope and interpreting stress-strain graphs require basic linear equations and graphing
+materials: Understanding crystal structures, dislocations, and why metals, ceramics, and polymers differ relies on atomic bonding | Evaluating how microstructure changes strength or hardness and selecting a material requires clear property definitions
+corrosion: Corrosion acts as a galvanic cell whose behavior depends on redox reactions, standard potentials, and pH
+fluidprops: Finding viscous drag force and specific weight relies on force concepts and weight from Newton's laws
+fluidstatics: Hydrostatic pressure, tank forces, and buoyancy all depend on fluid density and specific weight
+bernoulli: Interpreting pressure drops and manometer readings in Venturi meters relies on fluid statics and pressure head | Bernoulli's equation applies mechanical energy conservation to flowing fluid without friction or shaft work
+fluids: The general fluid energy equation and mass balance directly extend Bernoulli's equation and continuity to real flows
+pipeflow: Sizing pipes requires the Reynolds number to find friction factors and the energy equation for head loss
+pumps: Finding a pump's operating point requires building the pipe system head-loss curve from pipe flow equations
+thermolaws: Carnot efficiency needs absolute kelvin temperatures, and gas process heat and work rely on ideal gas relations
+thermo: Analyzing turbines and compressors applies the first law, entropy, and reversible efficiency limits to real fluids
+tvm: Compounding interest, discounting future sums, and solving loan payment formulas require exponents and algebra
+econ: Comparing machines across different lifespans requires discounting cash flows with present-worth and annuity formulas | Break-even, replacement, and life-cycle comparisons depend on separating fixed, variable, operating, and sunk costs
+practice: Judging personal engineering responsibility for software and societal impacts builds directly on professional codes of ethics
+controlflow: Writing branches, loops, and functions builds directly on variables, expressions, and basic program syntax
+datastruct: Representing networks and traversing vertices and edges build directly on graphs from discrete mathematics | Comparing data structures by runtime and memory use directly requires Big-O complexity analysis
+proglang: Comparing typing rules, functional recursion, lambdas, and event callbacks builds directly on control flow and functions
+complexity: Comparing logarithmic, polynomial, and exponential runtimes at scale requires algebraic function growth | Counting loop iterations and recursive work to determine Big-O runtime requires understanding control flow
+algorithms: Binary search, sorting, and shortest-path algorithms operate directly on arrays, heaps, and graph representations
+databases: Speeding up database lookups with indexes and choosing storage engines directly relies on trees, B-trees, and hash tables
+os: Context switching, virtual memory paging, and device handling depend directly on CPU registers, memory, and interrupts | Process scheduling queues, free-memory lists, and hierarchical file systems rely directly on core data structures
+concurrency: Understanding how interleaved thread execution causes races and deadlocks builds directly on OS processes and scheduling
+netsec: Placing firewalls, interpreting open TCP/UDP ports, and securing network traffic build directly on computer networks
+unittest: Isolating units with test doubles and fixing failing assertions build directly on software construction and debugging
+testing: Designing state-transition and specification-based tests draws directly from behavioral models and requirements | Planning integration, system, and regression testing extends unit test cases, boundaries, and coverage
+patterns: Classes, interfaces, and information hiding extend structured records and abstract data types
+softdesign: Communicating and reviewing system component structure and interactions build directly on software models
+architecture: Deciding where data lives and how storage scales with traffic relies on relational and nonrelational databases | Designing client-server, microservice, and load-balanced distributed architectures relies directly on network protocols | Evaluating system styles, quality trade-offs, and service boundaries extends high-level software design and fault tolerance
+codequality: Triaging static or dynamic analysis warnings and managing technical debt build on software construction practices | Reviewing small changes before acceptance operates on commits and branches in version control
+cicd: Stopping broken changes in a CI pipeline requires automated unit test suites that fail on regressions | Continuous integration pipelines run automatically whenever code commits are pushed or merged in version control
+operations: Deploying applications reliably across environments and executing safe rollbacks build directly on CI/CD pipelines | Operating live services, monitoring availability, and failing over across data centers depend on computer networks | Packaging applications in containers relies on operating-system process isolation and file systems | Recovering live services after a data-center outage relies directly on database backup and restoration
+maintenance: Assessing legacy systems, analyzing change impact, and deciding whether to rebuild depend on code quality and debt | Fixing bugs safely in unfamiliar software relies on reproducing bug reports and running regression tests | Retiring a legacy system without losing records requires database backup, export, and recovery procedures
+softsecurity: Spotting SQL injection bugs and isolating user records require understanding database queries and tables | Securing logins, avoiding cryptographic mistakes, and prioritizing vulnerabilities build directly on security fundamentals
+ml: Cleaning datasets and running training-and-evaluation loops in code requires lists, loops, and functions | Training models with gradient descent and neural-network backpropagation requires gradients and the multivariable chain rule | Representing datasets and computing neural network layer outputs directly rely on matrix arithmetic | Supervised prediction, loss residuals, and generalization to unseen test data directly extend statistical regression ~
+ai: Heuristic route search, game trees, and constraint solvers directly extend graph algorithms and backtracking | Choosing between search and learning and understanding modern language or vision AI build on machine learning
+construct: Design by contract, generics, and reusable components build directly on interfaces and object-oriented principles
+theory: Pushdown automata remember nested brackets with a stack, which data structures teaches
+dc: Solving DC circuits with Ohm's and Kirchhoff's laws builds directly on voltage, current, resistance, and power
+thevenin: Finding Thevenin and Norton equivalents and applying superposition build directly on DC circuit laws
+phasors: Representing AC sine-wave magnitudes, phase shifts, and impedances directly uses complex numbers and polar form | Solving series and parallel AC circuits generalizes Ohm's law and Kirchhoff's laws using impedance
+circuits: Solving AC networks, circuit resonance, and complex power triangles relies directly on phasors and impedance | Predicting transient capacitor and inductor responses after switching solves first-order linear differential equations
+semiconductors: Explaining charge drift and built-in PN junction barriers requires electric fields, current, and conductivity | Semiconductor energy bands, doping levels, and quantum tunneling arise directly from atomic energy levels and wave functions
+transistors: Designing AC-to-DC rectifiers, setting DC bias load lines, and switching loads rely on circuit analysis | Understanding diode conduction and transistor current control depends directly on PN junctions and doped semiconductors
+opamps: Analyzing single-transistor and differential amplifier stages and reading op-amp limits require transistor biasing and data sheets
+electronics: Cascading amplifier stages, building active filters, and designing oscillators rely directly on op-amp and transistor amplifier models | Choosing filter topologies and predicting amplifier frequency response require frequency-domain system analysis
+powerelec: Power converters and inverters rapidly switch diodes, MOSFETs, and thyristors using semiconductor switch principles
+fourier: Computing Fourier series coefficients and transform integrals requires calculus integration and infinite series | Evaluating frequency spectra and transform properties relies on Euler's formula and complex exponentials
+laplace: Laplace transforms convert linear differential equations with initial conditions into algebraic transfer functions
+signals: Analyzing filter frequency responses and separating voice from hum directly requires Fourier spectra
+dsp: Coding a smoothing difference-equation filter over sampled arrays requires loops, lists, and functions | Preventing aliasing and designing digital filters directly extend continuous frequency response and discrete-time systems
+feedback: Reducing control block diagrams and calculating closed-loop sensitivity operate directly on Laplace transfer functions
+stability: Finding the maximum stable gain tests the closed-loop characteristic equation formed from feedback block diagrams | Evaluating Nyquist stability and phase lag from time delays relies on frequency response from signals
+controls: Designing controllers with root locus and Bode margins builds directly on pole stability and Nyquist tests
+pid: Implementing a discrete PID controller with anti-windup limits in code requires loops, functions, and conditionals | Choosing and tuning P, PI, or PID gains trades off overshoot, settling time, and steady-state error
+sensors: Selecting accurate sensors and evaluating calibration quality depend directly on measurement uncertainty concepts | Turning tiny sensor signals into computer readings requires instrumentation amplifiers, active filtering, and analog-to-digital conversion
+threephase: Analyzing three-phase balanced loads and power-factor correction builds directly on AC analysis and the power triangle
+transformers: Connecting three-phase transformers and calculating loaded voltage regulation require wye-delta relations and power factor
+motors: Synchronous and induction motor speeds come from rotating magnetic fields driven by three-phase AC power
+power: Per-unit grid modeling, load flow, and short-circuit fault calculations rely on three-phase transformer models
+maxwell: Maxwell's equations unify and extend Gauss's, Faraday's, and Ampère's laws from electricity and magnetism | Expressing Maxwell's equations and computing electromagnetic wave power through surfaces require vector calculus | Deriving traveling plane-wave solutions and wavelengths requires solving the second-order electromagnetic wave equation
+txlines: Comparing trace length to signal wavelength and computing wave speed require electromagnetic wave principles | Calculating reflection coefficients and matching transmission-line loads directly uses complex AC impedance
+comms: Finding signal bandwidths and designing AM, FM, and frequency-multiplexed channels require frequency-domain signal analysis | Estimating bit-error rates in noisy communication channels evaluates tail probabilities of normal noise distributions
+statemachines: Implementing state tables with flip-flops and gates requires Boolean simplification and combinational logic gates
+digital: Analyzing sequential digital circuits, memory elements, and clock speed limits builds directly on flip-flops and state machines
+fpga: Deciding when an FPGA outperforms a CPU requires comparing hardware parallelism against processor architecture
+computerarch: Writing assembly loops and understanding call-stack frames require knowing high-level loops, functions, and parameters | Processor ALUs, registers, memory hierarchies, and pipelined clock stages are built directly from digital logic blocks
+embedded: Programming microcontroller peripherals, interrupts, and bit registers requires understanding processor architecture and memory | Safely switching motor currents from low-power microcontroller pins requires transistor switch and diode circuits
+forces: Combining forces, computing moments, and reducing distributed loads build directly on vector forces from Newton's laws
+equilibrium: Finding beam support reactions requires balancing all forces, distributed loads, and moments to zero
+centroids: Centroids and area or mass moments of inertia are defined by integrating position over shapes | Computing center of mass and rotational inertia requires separating mass from weight in consistent units
+statics: Solving trusses, frames, internal cuts, and friction wedges applies equilibrium equations and two-force member rules
+rigidbody: Finding angular acceleration of rotating bodies requires summing moments of forces around the rotation axis | Newton's rotational law directly requires the body's center of mass and mass moment of inertia
+impulse: Impulse and momentum conservation come directly from integrating Newton's second and third laws over time
+dynamics: Rigid-body energy and angular momentum methods extend rotational kinematics and kinetics to multi-part machines | Rigid-body work-energy and rotational power directly extend particle work, kinetic energy, and energy conservation | Solving impacts on spinning bars generalizes linear momentum conservation and collisions to angular momentum
+vibrations: Solving free, damped, and forced vibration amplitudes directly uses second-order linear differential equations and resonance | Deriving the equation of motion for a mass-spring system starts with Newton's second law and spring forces
+mechanisms: Finding link and slider speeds relies on rigid-body rotation, relative velocity, and instantaneous centers
+stress: Finding normal and shear stress in a bar or bolt starts by finding internal forces at a cut | Computing elastic stretch, thermal stress, and safe bolt loads requires stiffness, strength, and thermal expansion
+bending: Relating beam curvature to bending stress and shear stress requires normal stress, shear stress, and Hooke's law | Locating the neutral axis and computing section modulus require the cross-section's centroid and moment of inertia
+torsion: Twisting a shaft creates shear stress and angle of twist governed by shear modulus | Calculating shaft stress and twist requires the section's polar moment of inertia | Converting motor power and rotation speed into shaft torque requires the definition of mechanical power
+mom: Beam deflection, indeterminate beam reactions, and comparing strength against stiffness build directly on bending theory | Elastic beam deflection curves and column buckling loads come from solving second-order boundary-value differential equations
+vessels: Sizing tank walls and shrink-fit pressures relies on normal stress, Hooke's law, and Poisson's ratio | Vessel wall stresses depend on internal gauge pressure acting uniformly over the shell
+mohr: Finding worst-case stresses in a bent and twisted shaft combines normal bending stress with shear | Evaluating combined shaft loading requires adding torsional shear stress before rotating stress elements
+fatigue: Applying von Mises, Tresca, and brittle failure rules requires principal stresses and maximum shear stress
+machine: Sizing shafts and springs for long service life requires fatigue limits, mean-stress checks, and stress concentrations | Checking shaft deflection and computing spring stiffness rely on beam deflection and elastic strain energy | Sizing brakes and flywheels requires calculating rotational kinetic energy and stopping torque for spinning loads
+gears: Bearing life and gear tooth bending and wear limits are governed by repeated-load fatigue and surface contact
+joining: Sizing bolts and fillet welds requires evaluating tensile, shear, and bearing stresses against material limits
+gdt: Interpreting tolerance callouts, datums, and fits requires reading standard orthographic views and dimensions
+conduction: Conduction equations balance heat flow and stored thermal energy using the first law of thermodynamics | Cooling times and fin temperature profiles are solved directly as first- and second-order differential equations | Calculating conductive heat loss and cooling speed requires material thermal conductivity and density
+convection: Convective heat transfer correlations depend on Reynolds numbers, flow regimes, and boundary layers from fluid mechanics | The Nusselt number defines convective heat transfer relative to fluid conduction across the surface film
+radiation: Radiative heat exchange uses energy balance, absolute temperatures, and Kirchhoff's law from thermodynamics
+heattransfer: Overall heat transfer through walls and Biot numbers combine conduction with convective surface coefficients | Finding surface temperatures under combined effects requires adding radiative heat exchange to conduction and convection
+heatex: Sizing a heat exchanger and predicting outlet temperatures depend on the overall heat transfer coefficient | Predicting outlet temperatures applies steady-flow enthalpy balances to both hot and cold streams
+powercycles: Analyzing engine and power plant cycles requires property diagrams, steam tables, ideal gas processes, and steady-flow devices
+combustion: Calculating fuel heat release and adiabatic flame temperature applies steady-flow enthalpy balances to reacting gas mixtures
+hvac: Refrigeration performance and moist-air cooling balances depend on enthalpy, phase behavior, and gas mixtures
+compressible: Isentropic nozzle flow, speed of sound, and shock entropy jumps rely on ideal gas thermodynamics | Deriving pressure jumps across shocks requires control-volume mass, momentum, and energy balances
+trusses: Finding axial forces, shear, and bending moments inside frame members builds directly on beam shear and moment diagrams
+loads: Drawing influence lines and finding peak bridge moments from moving trucks rely on shear and moment diagrams | Finding beam tributary areas and tracing load paths start from reading dimensions on building floor plans
+deflection: Computing frame sidesway by virtual work requires finding internal axial forces and moments in every frame member | Virtual work finds frame movement from the work done by loads, an energy idea | Frame movement is computed from the reactions and moments of the loaded frame
+buckling: Comparing elastic buckling load against yielding requires axial stress, elastic modulus, and Hooke's law | Finding a column's buckling direction and slenderness ratio directly requires minimum moment of inertia and radius of gyration
+structural: Idealizing a building into a structural model and analyzing moving loads rely on load paths and influence lines
+indeterminate: Solving indeterminate beams and frames requires enforcing deformation compatibility using beam deflection and rotation formulas | Structural computer analysis assembles and solves global stiffness equations using matrix algebra and linear solvers
+steel: Selecting steel columns and checking unbraced beams directly apply slenderness, effective length, and buckling limits | Choosing a real steel beam requires checking beam deflections against serviceability limits as well as strength | Bolt strength and joints loaded in shear are needed to design a bolted steel connection
+concrete: Reinforced concrete beam and column design directly uses specified concrete compressive strength and creep behavior | Strength design of concrete beams and columns starts with factored load combinations from building codes
+effstress: Computing total vertical stress in dry and saturated soil layers requires unit weights from soil phase relations | Pore water pressure and submerged buoyant soil weight come directly from hydrostatic pressure with depth
+soilstrength: Soil shear strength depends on effective grain-to-grain stress and how pore water pressure responds to loading | Extracting friction angle and cohesion from triaxial tests requires plotting Mohr's circles of principal stresses
+consolidation: Clay consolidation happens as excess pore pressure drains into higher effective stress across soil layers
+geotech: Interpreting field strength tests on boring logs and identifying weak ground rely on soil strength concepts | Evaluating building ground risks requires understanding stress spread with depth and clay settlement
+foundations: Choosing and sizing footings, mats, or piles builds on site exploration, bearing strength, and settlement | Choosing footing thickness and reinforcing steel applies reinforced concrete flexure, shear, and bar development rules
+slopes: Bearing capacity shows whether a retaining wall presses too hard on the soil and sinks
+surveying: Traverses, total stations, and contour maps build on distance measurement, benchmarks, field notes, and loop closure
+earthwork: Converting bank cut volume into loose truckloads and compacted fill requires soil weight-volume relationships | Setting a road alignment to balance cut and fill uses stationing, design grades, and vertical curves | Cut and fill volumes start from ground heights measured along the road
+roads: Braking distance on grades and cornering radii on tilted curves depend on friction and centripetal force
+traffic: Finding peak road capacity and jam shock-wave speed maximizes flow versus density using calculus derivatives | Modeling random vehicle arrivals, headways, and traffic queues relies on probability and the Poisson distribution
+transport: Timing intersection signals and sizing transit lanes rely on traffic flow, capacity, and peak-hour factors
+pavement: Evaluating road subgrades and aggregate drainage directly uses AASHTO soil classification and particle gradation | Designing rigid concrete slabs and testing road stone depend on concrete strength, shrinkage, and aggregate properties
+openchannel: Analyzing specific energy, Froude number, and hydraulic jumps applies mass, momentum, and energy balances from fluid mechanics
+waterdist: Balancing flows and pressures in looped municipal water mains relies on pipe head-loss equations and grade lines | Estimating town water use, peak hourly flow, and tank storage builds on population demand projections
+stormwater: Sizing street gutters, gravity storm sewers, and pond spillways relies on Manning's equation and open-channel hydraulics | Sizing detention ponds and routing storm runoff through basins directly apply hydrographs and reservoir routing
+waterres: Sizing town reservoirs and planning flood control require streamflow hydrographs, flood frequency, and reservoir routing | Setting sustainable annual groundwater pumping limits relies on aquifer storage, drawdown, and well hydraulics | Estimating town water storage and comparing conservation options requires projecting future population and water demand
+estimating: Accurate quantity takeoffs of concrete and steel require reading dimensions, views, and construction plans | Building a construction bid separates direct labor, materials, and equipment from indirect overhead costs | Converting plan dimensions into cubic volumes, weights, and unit prices requires accurate unit conversions
+construction: Bidding, choosing site equipment, and tracking construction costs build directly on estimating and crew productivity | Selecting project delivery methods and managing change orders and claims require basic contract law | Sequencing building activities and measuring schedule impacts from design changes require critical-path scheduling | Identifying job-site hazards and enforcing controls build directly on public safety, regulations, and protective gear
+runoff: Estimating watershed runoff balances precipitation against infiltration and surface storage across the watershed | Assigning curve numbers for watershed infiltration depends on whether local soils are sandy or clay-rich
+hydrology: Building flood hydrographs and routing storms through ponds starts from watershed rainfall-runoff methods | Estimating a 100-year flood from historical stream records fits probability distributions using statistics
+groundwater: Darcy's law, hydraulic head gradients, and radial well flow apply laminar fluid energy and mass conservation
+partitioning: Predicting how a spilled chemical partitions between water, soil, and fat uses solubility and equilibrium constants | Henry's law and volatilization balance aqueous concentrations against partial pressures in the air | Explaining chemical buildup in fish relies on how fat-soluble molecules cross membranes into lipids
+transportcontam: Predicting chemical arrival at a well starts with groundwater seepage velocity and aquifer porosity | Calculating how much soil sorption slows a plume requires chemical partitioning coefficients | Modeling how a contaminant plume spreads and decays extends unsteady diffusion and species conservation
+remediation: Planning plume delineation wells and selecting subsurface cleanup methods depend on contaminant transport behavior | Setting risk-based site cleanup goals for future land uses directly applies health risk assessment | Determining legal liability and regulatory site cleanup standards builds on environmental laws
+waterquality: Understanding BOD decay, algal blooms, and pathogen indicators builds directly on environmental microbiology and chemistry | Finding the minimum dissolved oxygen in a river applies the Streeter-Phelps first-order differential equation
+microbiology: Understanding microbial cell types, metabolism, reproduction, and nutrient cycles builds directly on basic biology | Predicting microbial growth and chemical disinfection requires understanding pH and redox energy transfers
+phystreat: Sizing clarifiers and backwashing filters require particle drag settling velocities and fluid flow continuity | Matching screens, settling, filtration, and carbon to source water depends on water solids and turbidity
+chemtreat: Calculating softening doses and balancing chlorine disinfection rely on water hardness, alkalinity, and microbial quality
+biotreat: Separating microbes in a secondary clarifier and diagnosing bulking rely on sedimentation and settling velocity | Sizing activated sludge tanks and tracking sludge return require steady-state biomass and waste mass balances
+watertreat: Selecting drinking-water steps for muddy rivers or hard well water uses coagulation, softening, and disinfection | Laying out a wastewater plant combines primary physical steps with biological secondary and nutrient removal
+sludge: Estimating primary and biological sludge loads and biogas yields builds on wastewater treatment trains
+reuse: Selecting fit-for-purpose and potable reuse trains adds advanced polishing onto conventional wastewater and drinking-water treatment | Comparing water conservation against reclaimed reuse for a town requires its water demand and wastewater flow
+airpollutants: Converting gas concentrations between ppm and mass per volume uses the ideal gas law and molar mass
+dispersion: Downwind dispersion modeling takes source emission rates and reports ambient concentrations in standard air units | Predicting smoke rise and turbulent mixing relies on fluid buoyancy, boundary layers, and turbulent flow | The Gaussian plume model spreads pollution as a normal curve described by standard deviations
+aircontrol: Matching control equipment to dust, acid gas, or solvent streams depends on pollutant phase and properties | Evaluating the trade between collection efficiency and fan power relies on blower pressure-drop and power relations
+airquality: Checking ambient air compliance links area emission inventories to downwind concentrations via dispersion modeling | Comparing city air-improvement options requires knowing how control technologies reduce source emissions | Solving indoor box models for required fresh airflow directly applies steady and unsteady species mass balances
+solidwaste: Estimating municipal waste tonnage and truck fleet size starts from per-person waste generation and population | Comparing recycling revenues against collection and sorting expenses relies on fixed, variable, and operating costs
+landfill: Estimating landfill lifespan, leachate strength, and gas yield depends on waste generation rates and composition | Siting landfills, sizing low-permeability clay liners, and placing monitoring wells require groundwater flow fundamentals | Selecting a safe landfill site avoids active faults and relies on low-permeability clay minerals
+hazwaste: Judging corrosivity, preventing incompatible chemical reactions, and neutralizing acid or metal wastes require aqueous chemistry | Classifying hazardous and radioactive wastes and following legal tracking rules build on safety data sheets and regulations | Identifying toxic hazardous wastes relies on acute and chronic toxicity thresholds from toxicology
+waste: Evaluating burying against burning and recycling requires knowing landfill siting, leachate, gas, and waste volumes | Regional waste planning must separate normal waste from hazardous streams under strict waste laws | Comparing long-term waste collection, plant, and landfill closure costs relies on engineering economics | Comparing cradle-to-grave impacts and engaging neighbors draw directly on life-cycle analysis and engineering responsibility | Defending a regional waste plan relies on environmental regulations and impact review rules
+toxicology: Computing safe daily doses in milligrams per kilogram requires precise mass and prefix conversions | Reading logarithmic dose-response graphs and scaling by uncertainty factors rely on algebra and logarithms
+riskassess: Calculating hazard quotients and cancer risk compares site intake against safe doses and toxicity curves
+envhealth: Workplace hazard controls, spill response plans, and regulatory compliance build directly on public safety fundamentals | Setting workplace exposure limits and protecting long-term worker health rely on toxicology dose-response concepts
+energyimpact: Comparing building insulation and air-leak upgrades requires calculating wall and window heat losses | Estimating trip carbon footprints and power-plant emissions applies fuel-based emission factors
+popdemand: Projecting future populations with arithmetic, geometric, and logistic models requires linear, exponential, and logarithmic formulas | Converting per-person daily use into town-wide average and peak flow rates requires careful unit conversions
+massbalance: Setting system boundaries and labeling unknown stream variables starts with reading process flow diagrams | Calculating outlet flows around chemical reactors directly requires stoichiometry and limiting-reactant accounting | Solving unsteady tank accumulation over time requires setting up and integrating first-order differential equations
+recycle: Solving coupled recycle, bypass, and purge streams extends single-unit steady-state mass balances and conversion
+energybalance: Process energy balances need stream flow rates and reacted mole amounts found from mass balances first | Calculating unit heating and cooling duties applies enthalpy and steady-flow energy equations from thermodynamics | Finding process pump power applies the fluid mechanical energy equation including head losses
+balances: Solving multi-unit flowsheets with coupled mass and energy balances relies on recycle balances and tear streams | Combined plant balances and transient tank heating extend steady and closed-system energy balances
+phaseeq: Predicting non-ideal vapor-liquid and liquid-liquid equilibrium requires Gibbs energy, fugacity, and activity models | Gas solubility and partially miscible liquid mixtures extend solution equilibrium and solubility from general chemistry | Computing mixture vapor pressures and boiling points builds directly on pure-liquid vapor pressure
+rxneq: Calculating equilibrium constants from thermodynamic tables and real-mixture activities builds directly on chemical thermodynamics | Finding equilibrium compositions and temperature-pressure shifts generalizes basic chemical equilibrium constants | Equilibrium composition is turned into the highest possible conversion with the conversion idea from mass balances
+chemthermo: Computing real-gas enthalpy, entropy, and exergy extends ideal-gas and compressibility thermodynamics to high pressures | Deriving Maxwell relations, partial molar quantities, and real-gas property departures requires multivariable partial derivatives
+organic: Predicting organic mechanisms and reaction direction relies on acid-base pKa values, equilibria, and redox
+analytical: Metal titrations, gravimetric precipitation, and electrochemical sensors build directly on aqueous chemistry and redox equilibria | Quantifying unknowns from instrument calibration curves requires fitting least-squares lines and checking residuals | Separating systematic bias from random scatter and reporting analytical uncertainty require measurement uncertainty methods
+biochem: Tracing biochemical pathways like glycolysis and the Krebs cycle deepens cell metabolism and biomolecule roles | Tracing sugar and lipid breakdown in metabolism relies on organic functional groups and reaction types
+kinetics: Measuring reaction rates and fitting concentration-dependent rate laws require molar concentration from chemistry | Predicting reactant concentration over time requires integrating rate laws as separable differential equations
+catalysis: Deriving catalytic rate laws and identifying rate-limiting surface steps directly build on elementary reaction kinetics | Checking whether reactants reach a catalyst pellet's core compares reaction speed against internal pore diffusion | Explaining why catalysts speed reactions without shifting final conversion relies directly on reaction equilibrium
+reactors: Sizing batch, stirred-tank, and plug-flow reactors requires substituting the reaction rate law into design equations | Reactor sizing equations are species mole balances relating reactor volume to reactant conversion
+rxneng: Optimizing selectivity and modeling nonideal reactors build directly on ideal CSTR, PFR, and packed-bed equations | Checking reactor overheating couples reaction conversion with open-system energy balances and heat of reaction | Evaluating cooling jackets and thermal stability requires calculating heat removal using an overall heat transfer coefficient | Finding catalyst bed pressure drop directly applies packed-bed flow equations from particle and solids mechanics | Choosing reactor temperatures and conditions for high yield respects thermodynamic reaction equilibrium limits
+bioprocess: Choosing and sizing batch or continuous fermenters directly applies batch and stirred-tank reactor mass balances | Scaling up bioreactors faces the mixing trade-offs between impeller power, shear, blending time, and gas dispersion | Purifying bioproducts from fermentation broth sequences filtration, membranes, and chromatography from separation processes | Reading lag, growth and stationary phases of a fermenter uses the microbial growth curve
+diffusion: Fick's law relates molecular flux directly to spatial gradients in molar or mass concentration | Calculating gas diffusion rates converts partial pressures into molar concentrations using the ideal gas law | A species balance on a small volume, with storage over time, describes how spreading changes with time
+masstransfer: Film models and mass-transfer dimensionless groups compare convective transport directly against molecular diffusion | Mass-transfer correlations mirror heat-convection analogies, and evaporative cooling couples convective heat and mass transfer | Identifying whether gas or liquid resistance controls transfer requires interfacial phase equilibrium partition relations
+distillation: Finding real distillation column height from equilibrium stages relies directly on mass-transfer efficiency and phase equilibrium | Deriving column operating lines, feed quality, and reboiler-condenser duties requires steady-flow mass and energy balances
+absorption: Sizing packed absorption and stripping columns uses transfer units derived from two-film mass transfer
+separations: Comparing alternative separation methods and sequencing columns starts from distillation's volatility limits and energy costs | Selecting and ordering multi-step separations requires comparing distillation against absorption, stripping, and solvent extraction
+drying: Predicting drying rates and why drying slows down couples surface mass transfer with internal moisture diffusion | Finding dryer airflow and heat duties relies on humidity charts and coupled mass-energy balances
+solids: Finding packed-bed pressure drop and minimum fluidization velocity balances fluid drag against particle weight
+mixing: Finding impeller power numbers and scaling up stirred tanks rely on Reynolds numbers and dimensionless similarity
+processdesign: Synthesizing and comparing chemical plant routes requires choosing and sizing the separation train | Heat integration with pinch analysis sizes heat-recovery exchangers between hot and cold process streams | Evaluating whether a chemical plant is profitable requires payback, present worth, and rate-of-return analysis | Siting hazardous plant units away from people applies inherently safer design and leak-dispersion risk
+processcontrol: Modeling first- and second-order process step responses builds on unsteady material and energy balances | Selecting and tuning cascade, ratio, and plant control loops builds directly on PID control actions
+hazop: Running a HAZOP study on a pipe requires reading valves, flows, and control loops on a P&ID | Identifying chemical hazards and evaluating independent safeguards build on safety data sheets and accident causation
+processsafety: Sizing relief valves for runaway reactors requires modeling exothermic heat generation and reactor thermal instability | Calculating gas leak rates and pressure relief valve areas relies on choked compressible flow equations | Predicting downwind hazard distances after a toxic or flammable gas leak applies atmospheric dispersion models | Risk as chance and effect, and safety data sheets, are used to pick a safer material
+plantops: Safe start-up, shutdown, and emergency procedures depend on plant instrumentation, alarms, and automatic interlocks | Issuing hot-work welding permits and reviewing plant changes depend on explosion prevention and process safety | Troubleshooting off-spec distillation products requires understanding column flooding, reflux ratio, and tray operation | Starting pumps safely without dead-heading or cavitation requires understanding pump curves and NPSH | Selecting preventive, predictive, or corrective maintenance for critical machinery relies on failure rates and maintainability
+doe: Testing whether factor main effects and interactions are real relies directly on ANOVA hypothesis tests | Fitting curved response surfaces to find optimal process settings requires multiple regression and curve fitting
+lp: Simplex pivoting, shadow prices, and duality rely directly on matrix operations and Gaussian elimination
+queues: Standard waiting-line formulas assume Poisson arrivals and exponential service times from probability and statistics
+opsresearch: Shortest-path, maximum-flow, and spanning-tree optimization models operate directly on graphs | Transportation, assignment, and integer optimization models directly generalize linear programming formulations and solvers | Formulating Markov chains and sequential stochastic decision models requires transition probabilities and expected values
+simulation: Writing a discrete-event or Monte Carlo simulation requires loops, lists, and functions in code | Building a waiting-line simulation and deciding when formulas fail build directly on queueing models | Fitting input distributions and choosing enough runs to compare two layouts rely on hypothesis testing
+forecasting: Separating sales trends from random residuals and evaluating forecast errors build directly on regression
+inventory: Setting safety stock and single-period order quantities for target service levels requires normal distribution quantiles | Minimizing total inventory cost balances fixed ordering costs against variable holding expenses
+mfg: Selecting casting, forming, machining, or molding steps depends on alloy solidification, ductility, and polymer behavior | Quantity decides the process because fixed tooling cost is shared over all the parts made
+prodplanning: Building multi-month aggregate and master production plans starts from seasonal demand forecasts | Choosing MRP lot sizes and balancing stock against overtime rely on inventory control models | Verifying machine capacity and sequencing shop-floor jobs depend directly on throughput and bottleneck rates
+production: Deciding whether automation or robots justify their capital expense requires break-even and present-worth analysis | Finding bottlenecks and balancing assembly-line stations directly depend on measured work-element standard times
+supplychain: Quantifying warehouse risk pooling and stock buildup along a supply chain relies on safety-stock models | Deciding whether to manufacture in-house or outsource parts builds on engineering make-or-buy economics | Understanding how forecast errors amplify upstream explains the bullwhip effect and value of demand sharing | Locating warehouses and planning multi-truck delivery routes directly apply operations-research network and integer models
+timestudy: Finding required stopwatch cycles and work-sampling observations directly uses normal confidence-interval sample sizing
+workdesign: Designing adjustable workstations and safe hand tools directly applies anthropometry, biomechanics, and lifting limits | Redesigning repetitive jobs with greater variety and autonomous teams builds on motivation and stress principles | Determining staffing levels, rest allowances, and fair output incentives requires measured task standard times
+ergonomics: Calculating lower-back and joint forces during lifting applies static force and moment equilibrium | Sizing desks and reach zones for 5th-to-95th percentile users directly uses normal body-size distributions | Checking workplaces for unsafe noise and thermal exposure relies directly on decibel scales and exposure limits
+controlcharts: Setting three-sigma control limits and spotting out-of-control shifts rely on the central limit theorem
+quality: Evaluating process capability requires confirming statistical stability with control charts and natural variation limits
+sixsigma: Testing process changes and proving improvement statistically during DMAIC rely on designed experiments | Calculating sigma levels from defects and selecting DMAIC tools build directly on quality engineering
+schedulingcpm: Estimating on-time completion probability in PERT combines task variances using the normal distribution
+projmgmt: Building a project budget and interpreting earned-value cost variances rely on cost-estimation basics | Tracking schedule variance in earned value and structuring work packages build directly on project scheduling
+depreciation: Tracking book value, taxable income, and after-tax cash flow builds directly on financial accounting statements | Evaluating why accelerated depreciation increases present value and shifts replacement timing requires engineering economics
+decisions: Folding back decision trees and pricing perfect information directly require expected value and conditional probability
+reliability: Modeling component lifetimes, failure rates, and redundant system reliability builds directly on continuous probability distributions
+fmea: Ranking hazard severity and preventing failure chains build directly on safety and accident causation
+systems: Comparing competing system concepts over their full life cycle requires life-cycle cost analysis | Turning user needs into system functions and trade studies extends engineering design to multi-team systems | Tracing each system requirement down to verification tests builds directly on requirements traceability
+accounting: Assigning full product costs, overhead rates, and contribution margins builds directly on cost categories
+lean: Mapping process waiting times and designing pull systems build directly on cycle time, WIP, and bottlenecks
+modeling: Drawing state diagrams and action sequences translates user requirements into checkable software models | Modeling system entities and class diagrams relies directly on objects, classes, and inheritance
+lifecycle: Choosing Waterfall versus Agile and planning sprint backlogs start from prioritized user stories and requirement stability
+layout: Choosing product, process, or cell layouts and counting machines build directly on production flow metrics
+discrete: Proving algebraic formulas by induction and reducing large powers require comfort with algebra and exponents
+watercycle: Delineating watershed boundaries on a map directly requires reading topographic contour lines
+concretemix: Proportioning concrete ingredients by volume and testing hardened samples require density and material strength concepts
+soils: Understanding how rock weathers into soil and why certain clays swell builds directly on geology | Computing unit weight, void ratio, and saturation requires careful mass, weight, and volume unit conversions | Solving soil phase diagrams for void ratio, porosity, and water content requires rearranging algebraic ratios
+networks: Matching IP addresses and subnet masks to choose a packet's next hop requires binary number systems ~
+leveling: Recording field elevations and checking level-loop closure rely on measurement units and precision | Setting pipe slopes and correcting tilted tape measurements require linear equations and right-triangle trigonometry
+versioncontrol: Tracking source edits, resolving code merge conflicts, and spotting breaking changes require basic programming familiarity

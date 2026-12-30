@@ -19,7 +19,7 @@ export interface SpecializationTopic extends Topic {
   items: string[];
 }
 
-/** A small extra tree that continues from one major. Its topics may need main-tree topics or each other. */
+/** A small extra tree that continues from one major. Its topics may need main-tree topics, each other, or topics of other specializations. */
 export interface SpecializationData {
   id: string;
   name: string;

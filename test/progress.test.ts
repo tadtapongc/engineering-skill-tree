@@ -27,7 +27,8 @@ test("a topic is ready when it is unlearned and all its direct prerequisites are
   for (const id of topics.keys()) assert.equal(isReady(learned, id), toMark(learned, id).length === 1, id);
   assert.ok(isReady(new Set(), "algebra"));
   // Even with a gap further down (algebra unmarked), having all direct prerequisites learned makes ode ready.
-  assert.ok(isReady(new Set(["calculus"]), "ode"));
+  assert.ok(requiredFor("ode").has("algebra") && !topics.get("ode")!.needs.includes("algebra"));
+  assert.ok(isReady(new Set(topics.get("ode")!.needs), "ode"));
 });
 
 test("saved progress survives a round trip, a removed topic and a bad file", () => {

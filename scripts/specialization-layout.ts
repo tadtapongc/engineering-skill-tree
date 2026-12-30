@@ -25,7 +25,7 @@ for (const { name, topics } of specializations) {
   const big = count > 30;
   const steps = big ? 240_000 : 60_000;
   // The largest ones also start in learning order and search more freely, or a link can stay stuck pointing back toward the main tree.
-  const huge = count > 60;
+  const huge = count > 55;
   if (huge) seed = 1;
   const spare = count > 50 ? 2 : big ? 1 : 0;
   const columns = Math.ceil(Math.sqrt(count * 1.4)) + spare;

@@ -1,63 +1,63 @@
-dataformats: number systems and Boolean ideas explain bit patterns, binary codes and overflow
-errorcodes: binary codes, parity checks and Hamming distance use Boolean and number-system basics
-compression: entropy and average code length rely on probabilities and expected values | prefix codes and Huffman coding build and walk binary trees | transform coding and image formats depend on frequency transforms
-compperf: instructions, cycles, cache and buses are the basis for performance measurement
-processor: datapath, control, pipelining and registers come from computer architecture
-cmos: combinational and sequential logic explain gates, fan-out and timing paths | transistor switches and biasing are the core of CMOS gates
-memdevices: digital memory, timing diagrams and sequential logic frame memory-cell behavior
-memsystems: virtual memory, address translation, paging and file systems drive storage design
-interfaces: microcontroller pins, timing, interrupts and registers drive serial interfaces | pull-up resistors and level shifting use voltage, resistance and Ohm's law
-parallel: threads, locks, message passing and load sharing are core parallel work | distributed systems and cloud services communicate over packet networks
-rtos: task priorities, mutual exclusion and message queues come from concurrency
-virtualization: processes, virtual memory, paging and protection underpin hypervisors and containers
-firmware: boot, interrupts and memory-mapped devices are embedded hardware topics
-debugtools: breakpoints, stepping and stack traces follow functions, calls and control flow | registers, memory and assembly explain debugger views of machine state
-safetycritical: hazard analysis and safe states start from public safety and risk concepts | defensive code, language restrictions and test links require control-flow literacy
-timing: gate delay, loading and logic levels set the timing paths being analysed
-signaling: termination, reflections and characteristic impedance explain clean high-speed board links
-chipdesign: hardware description languages and FPGA trade-offs frame custom chip choices | static timing checks and corners depend on setup/hold, slack and path analysis
-dft: fault models, scan chains and test patterns act on digital logic and registers
-hdlverify: hardware description and testbench code are written in an HDL flow | test cases, assertions and coverage organize self-checking verification
-netdesign: layered models, IP addressing, routing and wireless networks are design building blocks
-elecdemand: electrical demand and connected load use power, current and voltage basics | payback and energy-saving comparisons use engineering economics methods
-lighting: lamp efficacy and yearly energy use compare power to useful light
-wiring: wire resistance, current and voltage drop rest on Ohm's law and circuit power | code limits, working space and safe installations come from public safety practice
-hazloc: classified locations follow safety codes, regulations and hazard controls | intrinsic safety limits circuit energy, voltage and current below ignition levels
-grounding: step, touch voltage and equipment grounding protect people from shock | grounding needs basic voltage, current and resistance, not three-phase supply, delta-wye or power-factor correction
-specialplaces: special occupancies apply branch-circuit, feeder and equipment rules to unusual spaces | ground-fault protection and equipment grounding underpin wet and patient-care safety
-surge: traveling waves, reflections and characteristic impedance explain surge behavior on lines | lightning rods, down conductors and arresters need a low-resistance earth path
-metering: instrument transformers scale voltage and current using turns ratio and polarity
-equiptest: making equipment safe, lockout and protective equipment come from safety practice | insulation tests need ac rms values, impedance and power-factor measurements
-ladder: relay contacts, seal-in paths and interlocks are combinational and sequential logic | controller programs and structured languages need conditions, loops and program structure
-motorstart: starting current, torque and slip are induction-motor characteristics | motor contactors, seal-in circuits and overload interlocks follow relay ladder logic
-drives: frequency controls induction-motor speed, slip and torque-speed behavior | rectifier, DC link and inverter sections of a drive are power electronics
-renewables: solar cells, maximum power tracking and grid inverters are power-electronic systems | wind generators use synchronous, induction and variable-speed generator concepts | wind power and yearly output rest on kinetic energy and power scaling
-gridstorage: batteries, flow cells and hydrogen storage depend on redox and electrolysis | power and energy ratings, pumped hydro and compressed air store mechanical energy | charging, discharging and grid interface need power-conversion converters
-xfmrconn: turns ratio, mutual induction and three-phase transformer models underpin winding connections
-voltreg: voltage drop, line models, reactive power and per-unit analysis frame regulation
-powerquality: harmonics, distortion and total harmonic distortion use Fourier series ideas | voltage unbalance, neutral currents and sags act on three-phase systems
-powerflow: per-unit models, line models and load-flow concepts precede numerical power-flow studies | matrix methods in admittance and Newton-Raphson steps require linear algebra, not just helpful background
-faults: per-unit models, symmetrical components and system impedance frame fault calculations | generator reactances and motor contributions require synchronous and induction machine behavior
-powerstab: power angle, network models and per-unit analysis are needed for stability studies | synchronous machine rotors, torque and speed set the swing dynamics
-overcurrent: breaker and fuse ratings must protect wire ampacity and insulation from overheating | interrupting ratings and breaker selection need available short-circuit fault current
-relaying: fault types, currents and single-line diagrams set relay zones and settings | current and voltage transformers scale and isolate signals for protective relays
-coordination: fuse, breaker and recloser behavior is needed for selective overcurrent coordination | relay picking, time settings and protection zones establish selective coordination
-arcflash: available fault current, breaker clearing and fuse operation define arc energy
-batteries: terminal voltage, internal resistance, capacity and cell packs use basic circuit laws | battery cells, charging and redox reactions depend on electrochemistry
-circuitlimits: maximum ratings, power dissipation and relay spikes concern transistor switches and data sheets | coil spikes, RC transients and power dissipation are circuit-analysis topics
-filterdesign: filter specifications, order and frequency response come from linear system analysis | active filter stages use op-amp feedback, gain and integrator blocks
-digfilter: sampling, z-transforms and DFT provide the digital filter framework | analog prototypes and filter order guide IIR design and rounding checks
-digicontrol: closed-loop response, stability and discrete state-space control build on control systems | sampling, hold circuits and z-transforms convert continuous loops into digital controllers
-waveguides: transmission-line impedance, reflection and matching explain waveguides and Smith charts
-antennas: radiation, polarization, wave power and plane waves set antenna fundamentals
-emexposure: power density, near and far fields, gain and distance set exposure predictions
-fiber: guided light, refractive index and total internal reflection follow electromagnetic wave behavior
-emc: shielding, apertures, radiation and coupling depend on electromagnetic waves and fields | filtering, decoupling and grounding for low noise use circuit and impedance concepts
-anamod: modulation, sidebands, bandwidth and demodulation build on communication systems
-digimod: digital communication, bandwidth, channel noise and signal detection frame modulation choices
-commnoise: channel noise, signal detection, bandwidth and digital communication set noise limits | random noise, variance and bit error estimates rely on statistics
-chancoding: error-correcting codes, digital communication and channel noise provide the coding context
-wired: line coding, clock recovery and intersymbol interference are digital communication topics | cable loss, reflections and characteristic impedance govern wired transmission
-wireless: wireless channels, bandwidth, noise and signal detection are communication foundations | link budget, gain, polarization and effective aperture determine wireless link range
-multaccess: multiplexing, bandwidth, digital communication and wireless channels frame multiple-access schemes
-trafficcap: blocking, waiting systems and offered load use queueing theory and Erlang formulas
+dataformats: Encoding signed integers, overflow flags, and IEEE 754 floats builds directly on binary number systems | Mapping character strings into ASCII and variable-length UTF-8 bytes builds on basic programming data types
+errorcodes: Constructing Gray codes, parity checks, and binary polynomial CRCs relies directly on binary number logic | Relating minimum Hamming code distance to error detection and correction limits builds on discrete math
+compression: Computing symbol entropy and expected code length requires discrete probability distributions and expectation | JPEG lossy compression relies on frequency-domain transforms and quantizing high-frequency coefficients
+compperf: Relating instruction count, CPI, clock period, and parallel bottlenecks directly builds on computer architecture | Profiling hot spots before optimizing code directly applies disciplined software tuning practices
+processor: Resolving pipeline data and branch hazards and designing superscalar execution directly deepen computer architecture | Number formats explain which processors need floating-point, vector or specialized arithmetic hardware
+cmos: Combining complementary pull-up and pull-down MOSFET pairs directly constructs CMOS logic gates | Realizing inverting, NAND, and NOR gate truth tables in silicon requires basic logic gate definitions
+memdevices: Comparing six-transistor SRAM, single-transistor DRAM, and floating-gate flash builds on MOSFET operation | Reading memory chip access times and array organization directly extends digital memory and timing diagrams
+memsystems: Expanding memory width and depth from chips and comparing SSDs build directly on memory devices | Caching recent virtual-to-physical page translations in a TLB requires OS virtual memory fundamentals | Parity and correction concepts explain how RAID levels rebuild lost data
+interfaces: Configuring serial buses, DMA transfers, and watchdog timers directly extends microcontroller interfacing | Mixed logic families and voltage limits explain safe level shifting and pull-up choices
+parallel: Partitioning work across threads or message-passing nodes builds directly on concurrent programming | Calculating redundant multi-server availability and repair turnaround directly applies reliability analysis | Comparing IaaS, PaaS, and SaaS deployment duties builds directly on cloud service models
+rtos: Preventing priority inversion on shared locks and passing inter-task messages build on concurrency | Evaluating deterministic embedded deadlines and timing jitter extends microcontroller real-time scheduling
+virtualization: You must know what an operating system and its kernel do to compare machines and containers
+firmware: Verifying firmware authenticity and preventing tampering during updates rely on cryptographic hashes and signatures | Microcontroller startup, registers and interrupt handling introduce the firmware boot sequence
+debugtools: Using breakpoints, watchpoints, and non-intrusive tracing deepens practical software debugging skills | You must know memory, registers and the call stack to watch a value change
+safetycritical: Identifying and ranking safety-critical software hazards directly applies failure-mode risk analysis | Tracing every safety hazard to verified requirements and independent test cases builds on formal testing
+timing: Computing setup slack, hold violations, and maximum clock frequency directly deepens digital timing analysis
+signaling: Placing matched termination resistors to eliminate high-speed reflections directly applies transmission-line theory | Evaluating fast bit margins and switching noise builds on digital timing diagrams and clock speed | Channel frequency response and convolution explain eye closure and equalization fixes
+chipdesign: Comparing FPGAs against custom ASICs and synthesizing RTL code into gates directly extends FPGA design | Mapping synthesized logic to standard cells and checking worst-case delay corners rely on CMOS gate physics | Amortizing high upfront mask costs against per-die wafer yield requires fixed and variable cost analysis | Poisson defect statistics give the yield used to find cost per good chip | Static timing checks verify setup, hold and critical-path timing during chip design
+dft: Propagating stuck-at fault effects to chip outputs requires combinational and sequential logic analysis
+hdlverify: Writing self-checking simulation testbenches and clocked assertions requires hardware description language design | Using reference models, regression suites, and functional coverage directly applies software testing principles
+netdesign: Planning VLANs, IP subnet prefixes, routing protocols, and access-point layouts directly applies computer networks | Path loss, fading and interference explain where wireless access points give reliable coverage
+elecdemand: Evaluating efficiency upgrades and peak-shifting payback directly applies engineering economics | Computing average demand and load factor from interval readings requires statistical means | Calculating peak demand and load factor from interval readings relies on electric metering
+lighting: Planning a bright, glare-free classroom directly requires luminance, reflectance, and glare control | You need power multiplied by time to compare the yearly energy of two lamps
+wiring: Sizing residential panels and feeders starts from connected load and demand factors
+hazloc: Specifying explosion-proof raceways, purged panels, and intrinsically safe circuits extends electrical wiring design | Classifying flammable gas and dust divisions or zones directly applies process-safety flammability limits
+grounding: You must know what the neutral of a supply is before you connect it to earth
+specialplaces: Segregating hospital essential branches, fire alarms, and standby feeders builds directly on wiring design | You must know bonding and touch voltage to list the extra protection of a pool | You must know what codes and standards are to find the right part of one
+surge: Explaining lightning surge wave reflections and why long arrester leads worsen voltage spikes requires transmission lines | Routing lightning down-conductors and surge arresters safely into low-impedance earth relies on electrical grounding
+metering: Selecting CT and VT ratios, respecting polarity, and avoiding open-CT hazards builds directly on transformers
+equiptest: Lockout and voltage verification are the safe isolation steps before equipment testing
+ladder: Wiring normally closed fail-safe switches and relay coils across control rails relies on DC series-parallel circuits
+motorstart: Drawing start-stop motor starter control circuits with overload contacts applies relay ladder logic | Estimating voltage dip during motor starting requires power-system voltage-drop calculation | You must know how a motor's torque changes with speed to choose a way to start it
+drives: Synthesizing adjustable-frequency motor power with rectifiers and PWM inverters builds directly on power electronics | Keeping motor flux constant across speeds and braking hoist loads builds directly on AC motor dynamics | Showing that halving fan speed cuts power to one-eighth directly applies cubic fan affinity laws | Rotational work and kinetic energy explain braking energy handling for cranes and hoists
+renewables: Sizing solar strings to inverter voltage limits and tracking maximum power relies directly on power electronics | Estimating annual wind generation from cubic speed power curves directly extends wind turbine fundamentals
+gridstorage: Battery capacity, C-rate, and cycle life govern storage sizing and technology choice
+xfmrconn: The per-unit system simplifies transformer bank values across both voltage sides
+voltreg: Comparing load tap changers against reactive compensation builds directly on transformer tap-changer operation
+powerquality: Explaining how drives and rectifiers inject triplen harmonics that overheat neutral wires builds on power electronics | Quantifying three-phase voltage unbalance and neutral currents relies directly on three-phase circuits | Calculating total harmonic distortion from distorted waveforms directly applies Fourier harmonic series
+powerflow: Formulating bus power balances and identifying overloaded transmission lines directly deepens grid load flow | Solving coupled nonlinear bus voltage equations iteratively directly requires numerical root-finding methods | Incremental operating costs determine economic dispatch among generating units
+faults: Modeling zero-sequence paths blocked or grounded by delta-wye banks requires three-phase transformer connections | Matrix inversion builds the bus impedance matrix used for network fault currents
+powerstab: Closed-loop control and disturbance rejection explain frequency regulation after a plant trip | Rotational inertia and angular momentum are the rotor dynamics in the swing equation | Finding critical clearing time requires analyzing fault currents and power transfer during faults | You must know how a rotor turns with the field to see when a generator falls out of step
+overcurrent: Checking breaker interrupting ratings requires calculating available fault current at the site | A device must trip before the wire passes its safe current and its insulation fails
+relaying: Setting distance, overcurrent, and directional protection zones starts directly from grid fault currents and impedances | Wiring differential and directional relays so external faults cancel requires instrument-transformer ratios and polarity
+coordination: Grading inverse-time relay pickups and time dials for radial selectivity directly builds on protective relaying | Coordinating fuse melt curves with fast recloser trips builds directly on overcurrent protection devices
+arcflash: Computing arc-flash incident energy requires knowing how fast breakers and fuses clear faults | Safe work steps start from protective gear and safety rules, which Public Safety explains first
+batteries: Electrochemical cell voltage and reversible charging reactions govern battery chemistry and safe charge limits | Series-parallel pack wiring, internal resistance voltage drop, and amp-hour runtime extend DC circuit analysis
+circuitlimits: Reading semiconductor data-sheet ratings and clamping surges protects transistors and diodes within safe limits | Checking transistor junction temperature from power dissipation directly applies thermal resistance
+filterdesign: Building active low-pass and notch filter stages without inductors directly uses op-amp feedback circuits | Choosing Butterworth or Chebyshev order to meet passband and stopband cuts extends analog frequency response | A two-pole filter is designed from its transfer function and poles
+digfilter: Designing FIR/IIR filters, checking pole rounding stability, and preventing decimation aliasing build on DSP | Converting standard Butterworth or Chebyshev prototypes into digital IIR filters requires analog filter design
+digicontrol: Discretizing analog controllers and placing digital closed-loop poles directly extend feedback control design | Writing pulse transfer functions and checking unit-circle poles require Z-transforms and difference equations
+waveguides: Impedance matching and reflection coefficients on transmission lines underpin Smith charts and S-parameters | You must know decibels to read return loss and insertion loss
+antennas: Matching antenna feed lines and accounting for reflection losses feed directly into radio link budgets | Phased-array beam steering directly applies wave interference and constructive phase shifting | You must know decibels to add gains and losses in a link budget
+emexposure: Estimating safe standoff distance from transmitter power and antenna gain uses far-field power density
+fiber: Refraction and boundary wave guidance explain total internal reflection, acceptance angle, and fiber modes | Summing fiber attenuation and splice losses against dispersion limits applies communication link-budget analysis | You must know decibels to add up the losses of a fiber link
+emc: Electromagnetic wave reflection and absorption at boundaries explain shielding, slot leakage, and board radiation | Circuit inductance, capacitance, and resonance explain noise coupling paths, decoupling capacitors, and input filters
+anamod: Calculating AM sideband power and FM Carson bandwidth directly deepens analog modulation | Building superheterodyne receiver stages relies on local oscillators and intermediate-frequency active filters
+digimod: Signal-to-noise ratio and bit-error performance guide the choice of modulation order and scheme | Recovering quadrature symbols relies on mixers, local oscillators, and carrier phase locking
+commnoise: Calculating Shannon channel capacity and bit error rates directly deepens communication channel noise | Cascaded receiver noise figure and thermal noise power build directly on electronic amplifier noise | Determining bit depth from the 6 dB per bit rule directly applies ADC quantization error
+chancoding: Channel noise and error-control trade-offs determine whether to resend packets or add forward error correction | Viterbi decoding finds the best path through a trellis using dynamic programming | Tracing convolutional encoder states and trellises relies on finite-state machine diagrams
+wired: Digital pulse bandwidth and dispersion explain intersymbol interference, line coding, and cable equalization | Reading eye diagrams and opening closed eyes builds on high-speed digital signal integrity
+wireless: Predicting wireless range with path loss and fade margin directly extends antenna link budgets | Planning cellular channel reuse relies on frequency, time, and code channel division | You must know what a symbol is to see when late copies overlap
+multaccess: Sharing channel bandwidth across users via frequency, time, or spreading codes extends multiplexing
+trafficcap: Sizing call channels with Erlang B blocking and Erlang C waiting directly applies multi-server queueing

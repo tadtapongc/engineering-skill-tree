@@ -8,7 +8,7 @@
  */
 import { readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
-import { nodes, requiredFor, topics as built } from "../src/data/index.ts";
+import { nodes, topics as built } from "../src/data/index.ts";
 
 interface Draft { id: string; name: string; needs: string[]; items: string[]; list: List }
 interface List { file: string; name: string; topics: Draft[]; elsewhere: Map<string, string[]> }
@@ -44,13 +44,13 @@ const nameOf = (id: string) => drafts.get(id)?.name ?? built.get(id)?.name;
 const isNew = new Set(lists.map((list) => list.name));
 const taken = new Map([...built.values()].filter((node) => !isNew.has(node.specialization?.name ?? "")).map((node) => [node.name.toLowerCase(), node.id]));
 
-/** A topic and everything before it, in the draft or the main tree. */
+/** A topic and everything before it, in the draft or the app. */
 function path(id: string, seen = new Set<string>()): Set<string> {
   if (seen.has(id)) return seen;
   seen.add(id);
   const draft = drafts.get(id);
   if (draft) for (const need of draft.needs) path(need, seen);
-  else if (nodes.has(id)) for (const need of requiredFor(id)) seen.add(need);
+  else if (built.has(id)) for (const need of built.get(id)!.needs) path(need, seen);
   return seen;
 }
 
@@ -76,7 +76,7 @@ for (const list of lists) {
     if (nodes.has(topic.id) || taken.has(topic.name.toLowerCase())) problems.push(`${topic.id}: already in the app`);
     if (new Set(topic.needs).size !== topic.needs.length) problems.push(`${topic.id}: the same link twice`);
     for (const need of topic.needs) {
-      if (!nodes.has(need) && drafts.get(need)?.list !== list) problems.push(`${topic.id}: may not need ${need}`);
+      if (!nameOf(need)) problems.push(`${topic.id}: unknown topic ${need}`);
       if (topic.needs.some((other) => other !== need && path(other).has(need))) problems.push(`${topic.id}: ${need} is already implied`);
       if (path(need).has(topic.id)) problems.push(`${topic.id}: loops through ${need}`);
     }

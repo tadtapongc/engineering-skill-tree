@@ -34,15 +34,15 @@ const P = JSON.parse(readFileSync(root + "/src/data/specialization-layout.json",
 const nm = (id) => topics.get(id).name, row = (id) => P[id][1] / 150 + 1; let links2 = 0;
 for (const major of MAJORS) {
   const own = specializations.filter((s) => s.major === major.id); if (!own.length) continue;
-  body.push(`\n## ${major.name} specializations\n\nEach one is a small tree outside the ${major.name} area. Its topics come from the sources named in each popup. Row 1 is nearest to the main tree. *Italic* marks a topic in the main tree.\n\nA topic with no link inside its small tree can be on any row, so its row has no meaning.\n`);
+  body.push(`\n## ${major.name} specializations\n\nEach one is a small tree outside the ${major.name} area. Its topics come from the sources named in each popup. Row 1 is nearest to the main tree. *Italic* marks a topic in the main tree. A name in brackets is the other specialization that a topic comes from.\n\nA topic with no link inside its small tree can be on any row, so its row has no meaning.\n`);
 for (const s of own) {
   body.push(`\n### ${s.name}\n`);
   for (const n of [...s.topics].sort((a, b) => row(a.id) - row(b.id))) {
-    const inner = n.needs.filter((id) => P[id]).sort((a, b) => row(b) - row(a)), r = row(n.id);
-    const place = inner.length ? `Must be outside ${nm(inner[0])} (row ${row(inner[0])}).` : n.unlocks.length ? "It needs only the main tree, but must come before the topics that build on it." : "It needs only the main tree.";
+    const inner = n.needs.filter((id) => topics.get(id).specialization === n.specialization).sort((a, b) => row(b) - row(a)), r = row(n.id);
+    const place = inner.length ? `Must be outside ${nm(inner[0])} (row ${row(inner[0])}).` : `${!n.needs.length ? "Starting point, needs nothing first." : n.needs.some((id) => P[id]) ? "It needs nothing else in this small tree." : "It needs only the main tree."}${n.unlocks.some((id) => topics.get(id).specialization === n.specialization) ? " It must come before the topics that build on it." : ""}`;
     body.push(`**${n.name}**, row ${r}. ${place} Source: ${s.url ? `${n.items.length > 1 ? "items" : "item"} ${n.items.join(", ")}` : sourcesOf(n.id).map(({ text }) => text).join("; ")}.`);
     const reasons = why.get(n.id) ?? []; if (reasons.length !== n.needs.length) throw new Error(`${n.id}: ${reasons.length} reasons for ${n.needs.length} links`);
-    n.needs.forEach((need, i) => { links2++; const w = reasons[i].endsWith("~"), text = reasons[i].replace(/\s*~$/, ""), label = P[need] ? `**${nm(need)}**` : `***${nm(need)}***`; if (w) weak.push(`- **${nm(need)} → ${n.name}** (${s.name}): ${text}.`); body.push(`- After ${label}: ${text}.${w ? " *(weak link)*" : ""}`); });
+    n.needs.forEach((need, i) => { links2++; const w = reasons[i].endsWith("~"), text = reasons[i].replace(/\s*~$/, ""), other = topics.get(need).specialization, label = !other ? `***${nm(need)}***` : other === n.specialization ? `**${nm(need)}**` : `**${nm(need)}** (${other.name})`; if (w) weak.push(`- **${nm(need)} → ${n.name}** (${s.name}): ${text}.`); body.push(`- After ${label}: ${text}.${w ? " *(weak link)*" : ""}`); });
     body.push("");
   }
   const lit = new Set(s.topics.flatMap((t) => [...requiredFor(t.id)])), rest = s.alsoOnExam.filter((id) => !lit.has(id));

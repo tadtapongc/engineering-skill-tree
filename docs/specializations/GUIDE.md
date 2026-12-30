@@ -97,7 +97,7 @@ Do not aim for a number of topics. The first Civil draft had 10 in each, with no
 Then link each new topic to what must be learned first:
 
 - A link means "learn this first", not "this is related".
-- Link only to the main tree or to the same specialization.
+- Link to the main tree or to any specialization. A main-tree topic links only to the main tree.
 - Leave out a link that another link already implies.
 
 Write the result in `worksheet.txt`:

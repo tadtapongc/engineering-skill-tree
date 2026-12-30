@@ -77,7 +77,7 @@ MAJORS.forEach((major, i) => {
 
 // ---- Specializations: a badge outside each major, and a small tree further out that stays hidden until opened ----
 
-interface Place { group: SVGGElement; badge: SVGGElement; x: number; y: number; radius: number }
+interface Place { group: SVGGElement; badge: SVGGElement; box: (typeof badges)[number]; x: number; y: number; radius: number }
 const places = new Map<Specialization, Place>();
 /** Six names at the top stand in two rows: how far along the sector each one is. */
 const sixAtTop = [-0.38, -0.35, 0, 0, 0.335, 0.38];
@@ -150,7 +150,7 @@ for (const [i, major] of MAJORS.entries()) {
     alignBadges.push(align);
 
     const middle = inner - 110 + h / 2;
-    places.set(specialization, { group, badge, x: middle * ux, y: middle * uy, radius: Math.max(w, h / 2 + 60) });
+    places.set(specialization, { group, badge, box: badges.at(-1)!, x: middle * ux, y: middle * uy, radius: Math.max(w, h / 2 + 60) });
   });
 }
 document.fonts?.ready.then(() => alignBadges.forEach((align) => align()));
@@ -158,16 +158,24 @@ document.fonts?.ready.then(() => alignBadges.forEach((align) => align()));
 const links = all.flatMap((node) =>
   node.needs.map((need) => {
     const home = node.specialization;
-    // Links from the main tree out to a specialization are long, so they show only for a selected topic.
-    const reach = home !== undefined && topics.get(need)!.specialization === undefined;
+    const other = topics.get(need)!.specialization;
+    // Links into a specialization from outside it are long, so they show only for a selected topic.
+    const reach = home !== undefined && other !== home;
     const parent = home && !reach ? places.get(home)!.group : world;
-    const [x1, y1] = positions[need];
     const [x2, y2] = positions[node.id];
+    // Only one small tree is open at a time, so a link from another specialization starts at the edge of its button.
+    const [x1, y1] = other && reach ? badgeEdge(places.get(other)!.box, x2, y2) : positions[need];
     // Long links fade so they do not hide the local structure; selecting a topic brings its links back.
     const strength = Math.max(0.22, Math.min(1, 240 / Math.hypot(x2 - x1, y2 - y1))).toFixed(2);
     return { from: need, to: node.id, reach, line: draw("line", { class: reach ? "link reach" : "link", "data-region": node.region, x1, y1, x2, y2, "stroke-opacity": strength }, parent) };
   }),
 );
+
+/** Where a line from the middle of a specialization button to a point leaves the button. */
+function badgeEdge({ x, y, width, height }: Place["box"], toX: number, toY: number): [number, number] {
+  const part = Math.min(width / 2 / Math.abs(toX - x), height / 2 / Math.abs(toY - y));
+  return [x + (toX - x) * part, y + (toY - y) * part];
+}
 
 /** Splits a name into short lines so labels do not run into their neighbors. */
 function wrap(name: string, width = 15): string[] {
@@ -397,7 +405,8 @@ function refresh() {
     shape.setAttribute("aria-description", done ? "Learned" : ready ? "Ready to learn" : "Not ready yet");
   }
   for (const { from, to, reach, line } of links) {
-    const on = visible(topics.get(from)!) && visible(topics.get(to)!) && (!reach || selected !== null);
+    // A path may run through a closed specialization, where its topics are hidden.
+    const on = visible(topics.get(from)!) && visible(topics.get(to)!) && (!reach || (selected !== null && topics.get(to)!.specialization === activeSpecialization));
     line.classList.toggle("dim", !on);
     line.classList.toggle("lit", lit !== null && on);
     line.classList.toggle("learned", learned.has(from) && learned.has(to));
@@ -412,7 +421,9 @@ function refresh() {
     badge.setAttribute("aria-pressed", String(open));
     const first = badge.querySelector("tspan")!;
     first.textContent = `${open ? "−" : "+"}${first.textContent!.slice(1)}`;
-    const faded = activeMajor !== null && specialization.major !== activeMajor;
+    const needed = selected !== null && !open && specialization.topics.some(({ id }) => lit!.has(id));
+    badge.classList.toggle("needed", needed);
+    const faded = activeMajor !== null && specialization.major !== activeMajor && !needed;
     badge.classList.toggle("dim", faded);
     badge.setAttribute("tabindex", faded ? "-1" : "0");
   }
@@ -576,8 +587,15 @@ function pathList(steps: Node[][]) {
   };
   return el("div", { className: "path topics" },
     el("p", { textContent: "Learn one step at a time. Topics in the same step can be learned in any order." }),
-    el("ol", {}, ...steps.map((step, i) => el("li", {}, el("strong", { textContent: title(step, i) }), ...step.map(topicButton)))),
+    el("ol", {}, ...steps.map((step, i) => el("li", {}, el("strong", { textContent: title(step, i) }), ...step.map(pathButton)))),
   );
+}
+
+/** Names the specialization of a topic that is not in the main tree or the open small tree. */
+function pathButton(node: Node) {
+  const button = topicButton(node);
+  if (node.specialization && node.specialization !== activeSpecialization) button.append(el("small", { textContent: ` (${node.specialization.name})` }));
+  return button;
 }
 
 function topicList(title: string, ids: string[], empty: string) {

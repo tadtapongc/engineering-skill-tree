@@ -64,16 +64,18 @@ export const specializations: Specialization[] = specializationData.map((data) =
     specialization.topics.push(node);
     topics.set(node.id, node);
   }
-  for (const node of specialization.topics) {
-    for (const id of node.needs) {
-      const needed = topics.get(id);
-      if (!needed) throw new Error(`${node.id} needs unknown topic: ${id}`);
-      // A main-tree topic lists only main-tree topics, because scripts/layout.ts places that tree on its own.
-      if (needed.specialization) needed.unlocks.push(node.id);
-    }
-  }
   return specialization;
 });
+
+// A topic may need topics of any specialization, so link them only after all are added.
+for (const node of specializations.flatMap((specialization) => specialization.topics)) {
+  for (const id of node.needs) {
+    const needed = topics.get(id);
+    if (!needed) throw new Error(`${node.id} needs unknown topic: ${id}`);
+    // A main-tree topic lists only main-tree topics, because scripts/layout.ts places that tree on its own.
+    if (needed.specialization) needed.unlocks.push(node.id);
+  }
+}
 
 /** Every topic required before the given one, not including itself. */
 export function requiredFor(id: string): Set<string> {

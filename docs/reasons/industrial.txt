@@ -1,116 +1,115 @@
-lpmodel: diet and blending models are linear programs built from variables, limits and a goal
-lpadv: matrix and revised simplex methods extend the simplex steps and duality learned in linear programming
-transassign: transportation and assignment methods are special linear programs solved by simplex and duality ideas
-netflow: shortest paths, spanning trees and cuts need graph and path concepts | maximum flow and minimum cost flow use linear programming duality and simplex ideas
-ipmodel: integer models relax to linear programs and need objective and constraint formulations | binary variables, set covering and packing use sets and counting ideas
-ipsolve: branch and bound and cutting planes solve integer programs built from binary and integer variables
-routing: tour and vehicle routing formulations use binary variables and subtour elimination constraints
-decomp: column generation and Dantzig-Wolfe decomposition rest on simplex steps and linear programming duality
-metaheur: metaheuristics sit inside the operations research survey of heuristic optimization methods
-dynprog: dynamic programming is a core operations research method for multistage decisions
-uncopt: gradients, curvature and local extrema for unconstrained minimization come from multivariable calculus | solving Newton and conjugate gradient steps needs matrix systems and eigenvectors
-conopt: the KKT tests, quadratic programming and barrier methods extend unconstrained optimality and gradient ideas
-markovch: transition chances, conditional steps and long-run behavior build on basic probability | transition matrices, matrix powers and stationary vectors are linear algebra operations
-queuemod: birth-and-death queues, priority queues and queueing networks extend basic waiting line models
-stochopt: two-stage, multistage and chance-constrained models are linear programs with extra scenario or risk terms | scenarios, chances and expected values need probability distributions
-mdp: sequential decisions under chance are modeled by Markov decision processes in operations research
-adp: approximate value functions and learned policies approximate the solutions of Markov decision processes
-gamemod: mixed strategy games are solved by linear programming and duality | mixed strategies and expected payoffs need planned chances and expected values
-mcda: goal programming and priority trade-offs are solved with linear programming models
-simbuild: simulation study steps, input distributions and validation extend the basic simulation model cycle
-simout: replications, warm-up and design comparisons extend simulation output and variance reduction methods
-sysdyn: stocks, flows, delays and oscillations are modeled with coupled rate equations
-qtools: quality planning tools support quality improvement, process mapping and team problem solving
-rootcause: root cause analysis, containment and corrective action are core quality improvement practices
-qms: quality systems, standards, audits and document control extend quality engineering practice
-supplierq: supplier qualification, traceability and material review extend quality control and inspection practice
-measlab: calibration, traceability and gauge choice depend on accuracy, errors and uncertainty reporting
-msa: repeatability, reproducibility, bias and gauge error share the measurement error framework
-capab: process capability, natural limits and Taguchi target loss belong to quality engineering | capability studies require checking that the process is statistically stable first
-spcadv: multivariate, short-run and autocorrelated charts extend basic control chart limits and signals | multivariate Hotelling charts, covariance matrices and principal components rely on matrix operations and eigenvectors
-samplans: acceptance sampling plans, operating characteristic curves and inspection risks are quality engineering tools
-robustdoe: response surface, central composite, Box-Behnken and Taguchi designs extend basic experimental design
-dfss: the DMADV and DMADOV steps adapt the six sigma define-measure-analyze-design-verify framework to new designs | design for X and design reviews use engineering design objectives, constraints and production choices
-lifedist: hazard rates, survival functions and Weibull life models extend basic reliability measures
-lifedata: censored life data analysis fits and tests the life distributions and hazard models chosen earlier
-sysrel: block diagrams, redundancy, standby and k-out-of-n systems extend basic series, parallel and reliability measures
-repairsys: availability, repair rates and repairable system reliability extend basic reliability and maintainability measures | trend tests decide statistically whether a repair rate is rising or falling
-stressstr: load-strength overlap, safety margin and derating assess failure probability and reliability
-physfail: failure mechanisms such as corrosion, creep, fatigue and delamination depend on material structure and damage processes | physics of failure explains the failure mechanisms behind reliability curves and life test results
-accel: acceleration factors and life-stress models project life distributions from high stress back to normal use | choosing high test levels that preserve the same failure mechanism requires physics of failure knowledge
-reltest: demonstration tests, burn-in and reliability targets extend reliability measures and life testing
-degrad: degradation paths and thresholds extend life data analysis from failure times to gradual wear measures
-relgrow: reliability growth tracks failure trends and power law processes across development tests
-reldesign: reliability targets, allocation and parts count predictions build on reliability functions and system structures
-riskpra: probabilistic risk assessment builds accident sequences from fault trees, risk ranking and uncertainty
-maintopt: age replacement, service intervals and random-failure behavior depend on life distributions and hazard rates
-warranty: warranty claims prediction fits life models to claims data with censoring, confidence limits and competing failures
-scstrategy: strategic fit, lean versus agile chains and push-pull boundaries are core supply chain strategy choices
-scmetrics: supply chain drivers, SCOR processes and linked performance measures are core supply chain management | cash-to-cash time, turns and return on assets need financial statements and inventory valuation
-custserv: customer segmentation, service policies and backorder priorities are supply chain service decisions
-demandplan: demand planning extends forecasts with aggregation, promotion effects and new product methods
-invstoch: uncertain demand inventory models extend reorder points, safety stock, service levels and periodic review
-lotdyn: joint replenishment, time-varying lot sizing and exchange curves extend ordering, setup and holding cost trade-offs
-availpost: critical ratio, overage and underage costs and expected leftovers extend the single-period inventory model
-multiech: echelon inventory, safety stock placement, risk pooling and distribution levels are core supply chain design ideas
-drp: time-phased order points, safety stock and replenishment planning extend inventory ordering rules | location forecasts at each warehouse drive distribution requirements
-sccoord: bullwhip causes, information sharing and supply chain coordination are core supply chain topics
-contractsc: double marginalization, buyback and revenue sharing analyze ordering risk with single-period inventory and cost trade-offs
-sourcing: total cost, outsourcing, sourcing portfolios and supplier relationships extend make-buy and supplier selection strategy
-revmgmt: protection levels, booking limits and overbooking extend single-period inventory and service level decisions under uncertain demand
-scnetwork: network trade-offs, facility location, distribution tiers and network design are core supply chain decisions | gravity location, distance metrics and facility location come from plant layout methods
-distchan: distribution channels, last-mile delivery and omnichannel choices extend distribution levels and transportation modes
-globalsc: offshoring, global network design, total cost and supply chain risk extend supply chain strategy and network choices | comparing locations over several uncertain years uses decision trees and expected values
-scrisk: risk types, risk pooling, redundancy and resilience extend supply chain risk and network design
-freight: truckload, intermodal, consolidation and transport-stock trade-offs extend transportation modes and network design
-logprov: third-party logistics, carrier selection and outsourcing extend make-buy and supplier relationship strategy
-whdesign: storage systems, material handling, space counts and distance metrics come from facility layout
-orderpick: picking routes, batch picking and fast-pick areas build on warehouse aisles, product placement and slotting
-crossdock: cross-dock layout, flow and storage trade-offs build on warehouse purpose, racks and aisle design | cross-docking relies on freight consolidation, truckload movements and intermodal transfer
-whsystems: warehouse software and automation depend on storage layout, racks, picking areas and slotting choices
-whperf: warehouse activity profiling, popular items and lines per order guide storage and picking design | data envelopment analysis and the efficient frontier are computed with linear programming
-scinfo: information systems for scanning, transport, visibility and analytics support supply chain coordination and performance
-revlogist: returns, disposition, remanufacturing and return networks extend network design and sustainable supply chain choices
-greensc: carbon footprint, sustainability by driver and green logistics extend sustainable supply chain strategy and network choices
-dfsc: design for logistics, supplier involvement and product life cycle planning link product design to supply chain choices | design for X, packaging constraints and design objectives come from engineering design practice
-scfinance: working capital, cash flow, receivables and income come from financial accounting statements | early payment discounts, payment terms and trade credit compare cash flows across time
-hfmethods: experimental design and counterbalancing build on randomized designs and blocking | informed consent and privacy duties build on professional ethics and confidentiality
-taskanalysis: process charts and operation analysis break jobs into observable steps | cognitive engineering and information processing explain decisions, information needs, and function allocation
-hcdesign: user-centered design and low-fidelity prototypes are core to human-centered system design | human systems integration and staged validation follow systems engineering life-cycle practice
-usabeval: usability heuristics, thinking aloud, and testing methods are the direct toolkit for evaluation | user tests need valid measures, controlled comparisons, and unbiased task observations
-vispercep: human information processing and display design explain perception limits and pattern recognition | visual angle and letter-size calculations use trigonometry and similar triangles
-hearsense: sensation, sound displays, and information processing explain hearing, touch, and balance limits
-sigdetect: sensitivity d-prime and ROC curves use normal distributions and standard scores | signal detection explains inspection and vigilance within human information processing
-attention: selective attention, distraction, and display design build on human information processing
-memskill: working memory and expertise build on human information processing and cognitive engineering
-hdecision: normative decision theory, utility, and decision support build on decision analysis | biases, stress effects, and metacognition build on cognitive engineering
-movecontrol: tracking, control lag, gain, and pilot-induced oscillation build on feedback control | reaction time, choice laws, and movement limits build on human information processing
-displaydes: legibility, contrast, color coding, and grouping depend on visual perception limits | visual search and clutter control depend on selective attention and change detection
-audiodisp: auditory masking, loudness, speech intelligibility, and touch determine display choice
-warnings: warning perception, comprehension, compliance, and testing build on human factors foundations
-controldes: control types, compatibility, feedback, and panel layout build on human factors foundations
-interactdes: interface structure, feedback, error prevention, and form flow build on usability principles
-workload: divided attention, resource limits, and task switching underpin mental workload | rating scales and task comparisons need reliable measures and controlled designs
-sitaware: noticing facts and losing the picture depend on attention and change detection | understanding and predicting depend on working memory, mental models, and expertise
-automhf: supervisory control, mode confusion, and taking back control depend on situation awareness | adaptive automation and out-of-loop monitoring depend on mental workload assessment
-teamperf: closed-loop communication and team coordination build on communication and teamwork skills | team roles, leadership, and shared expectations build on group and organizational behavior
-trainsys: training needs analysis and objectives start from detailed task and information analysis | practice spacing, retention, and transfer of training build on memory and skill learning
-hperfmodel: task networks and keystroke models start from task descriptions and information needs | keystroke and pointing time estimates build on predetermined time systems | model validation needs reliable measures and controlled comparison with real users
-humerror: slips, lapses, and skill-based behavior depend on working memory and skill learning
-hreliab: error identification and performance shaping factors build on human error classification | error probability ranges and data variability need distributions and confidence intervals
-accinvest: error classification and performance shaping factors support finding system causes
-resileng: accident models, hindsight bias, and near misses ground resilience theory comparison | organizational slack, mindfulness, and culture build on organizational behavior
-anthrodes: anthropometry, population variation, and fitting trials build on ergonomics foundations
-divusers: accessibility and inclusive design build on usability heuristics and user-centered design | wheelchair access and adjustable spaces use percentiles, reach, and population variation
-biomechoc: body levers, joint moments, back loading, and tissue tolerance build on ergonomics
-workphys: energy expenditure, oxygen uptake, heart rate, and work-rest schedules build on ergonomics
-manualhand: low-back compression, shear, and tissue tolerance underpin lifting limits | energy use, fatigue, and work-rest limits inform acceptable load tables and pace
-reptask: joint moments, muscle activity, and tissue tolerance underpin upper-limb disorder risk | repetition, rest, and muscle fatigue inform RULA, REBA, and job rotation
-postwork: seat height, working height, and reach ranges depend on percentiles and body dimensions | neutral posture and sit-stand strain depend on joint moments and tissue tolerance
-circadian: circadian rhythms and sleep stages are biological, not derived from human information processing
-thermalenv: energy expenditure, heart rate, and work-rest schedules underpin heat-work limits
-lightvis: lighting metrics and glare control build on ergonomics lighting foundations | contrast sensitivity, color vision, and acuity determine lighting and glare requirements
-noisexp: noise exposure, hearing protection, and noise control build on ergonomics noise foundations | loudness, masking, and speech intelligibility explain noise effects and hearing damage
-vibexp: vibration exposure, body resonance, and vibration control build on ergonomics
-sociotech: work system analysis and mapping people, tools, and tasks build on task analysis | organizational levels, change, and psychosocial factors build on organizational behavior
-ergoprog: injury records, hazard controls, and safety regulations build on public safety principles | cost-benefit cases, payback, and return on investment use engineering economics | ranking ergonomic risks requires hazard knowledge from ergonomics, not just safety and economics
+lpmodel: Building a blending model means writing a goal and limits as a linear program
+lpadv: Applying revised simplex, dual simplex, and complementary slackness directly extends linear programming
+transassign: The shipping table is a special linear program, so you need limits, goals and the simplex idea first
+netflow: Executing step-by-step shortest-path and greedy minimum-spanning-tree methods builds on graph algorithms | Formulating minimum-cost flow and network simplex pivots directly applies linear programming and duality
+ipmodel: Encoding fixed charges, logical rules, and facility-opening choices extends linear optimization modeling
+ipsolve: Solving mixed-integer formulations with relaxation and branching requires integer programming modeling first | Re-optimizing LP relaxations rapidly after adding branching limits or cutting planes uses the dual simplex method
+routing: Writing binary arc-selection models with subtour elimination and capacity limits requires integer programming modeling | Solving street-covering Chinese postman tours and shortest-distance vehicle routes builds on network flows
+decomp: Pricing new columns via dual variables and optimizing Lagrangian dual bounds directly extend advanced LP
+metaheur: Encoding delivery tours and evaluating route mutations requires vehicle-routing problem structure
+dynprog: Dynamic programming and divide and conquer explain how repeated subproblems and stored table values are reused | When chance decides the outcome, you compare choices by expected value
+uncopt: Classifying stationary points and taking steepest-descent steps rely directly on multivariable gradients and derivatives
+conopt: Extending unconstrained convexity and gradient optimality to constrained feasible sets builds on unconstrained optimization | Interpreting dual multipliers and complementary slackness in KKT conditions extends linear programming duality
+markovch: Defining state transition probabilities and memoryless arrival processes relies directly on probability | Computing multi-step matrix powers and solving steady-state or hitting-time linear systems requires linear algebra
+queuemod: Analyzing finite buffers, service-time variance, priorities, and networks directly deepens basic queueing | Deriving steady-state queue probabilities from birth-and-death flow balance requires continuous-time Markov chains
+stochopt: Formulating multi-stage recourse and robust optimization models extends deterministic optimization modeling | Futures with chances and limits that hold most of the time need random variables and expected value
+mdp: Evaluating how state transition probabilities evolve under a chosen policy builds directly on Markov chains | Iterating optimal state values under discounted future rewards directly applies stochastic dynamic programming | One way to find the best rule is a linear program, so you need its goal and limits
+adp: Approximating optimal policies via Q-learning and temporal-difference updates directly extends Markov decision processes | Fitting compact parameterized value or policy functions from state features relies on machine learning
+gamemod: The best mix in a game is found by solving a small linear program | A mixed plan is judged by its expected payoff, so you need expected value
+mcda: Weighing multi-attribute options and screening dominated alternatives directly deepens decision analysis | Minimizing weighted or prioritized deviations from multiple targets directly applies linear programming
+simbuild: Structuring a full discrete-event simulation study from conceptual scoping to verification deepens simulation fundamentals
+simout: Designing independent steady-state replications and removing warm-up bias follow simulation model building
+sysdyn: Mapping positive reinforcing and negative balancing feedback loops directly applies control feedback concepts
+rootcause: Structured containment, Five Whys, and 8D corrective action directly deepen quality problem-solving diagrams | Proving with defect data that a corrective action truly eliminated the problem requires hypothesis testing
+qms: Writing controlled procedures and auditing ISO 9001 compliance build directly on quality management standards | Clear writing makes procedures usable and audit findings readable
+supplierq: Evaluating suppliers on quality, delivery, and risk extends supply-chain supplier selection | Segregating failed incoming lots and dispositioning them through a review board builds on quality control
+measlab: Maintaining calibration traceability and monitoring gauge drift directly apply measurement uncertainty principles | Matching caliper, micrometer, or optical gauge resolution to part drawings requires tolerance fundamentals | Fitting and applying a multi-point calibration line to correct raw readings requires linear regression
+msa: Quantifying gauge bias, linearity, and resolution builds directly on measurement uncertainty
+capab: Confirming that gauge variation is small enough before measuring process spread requires measurement system analysis | You must know what process capability compares before you calculate its indexes
+spcadv: Extending univariate EWMA and short-run target charts to correlated multivariate streams builds on control charts | Computing Hotelling T-squared covariance distances and principal component scores requires linear algebra
+samplans: Designing AQL, LTPD, AOQL, and sequential sampling plans directly deepens acceptance sampling OC curves | Sample size and error risks determine sampling plan parameters
+robustdoe: Building central composite and Box-Behnken curved-surface experiments directly extends designed experiments
+dfss: Choosing DMADV redesign over DMAIC improvement and predicting launch sigma levels builds on Six Sigma | Translating customer needs into Design for X assembly and service reviews extends engineering design
+lifedist: Converting between hazard functions, survival curves, and Weibull or lognormal models deepens basic reliability
+lifedata: Fitting Weibull or lognormal parameters to censored life data requires life distribution functions | Testing goodness of fit and bounding survival percentiles rely directly on statistical inference
+sysrel: Modeling state transitions for standby switching and load-sharing repairable units requires Markov chains | The chance that two of three pumps work comes from the reliability of single parts in series and parallel
+repairsys: Distinguishing inherent, achieved, and operational readiness builds directly on reliability availability and maintainability | Modeling repeated repair events as renewal or nonhomogeneous Poisson processes builds directly on Markov processes | Plotting repair dates over time checks for a worsening trend | You must know a hypothesis test to tell a real trend from chance
+stressstr: Computing the interference probability where random load exceeds random strength requires normal distribution math
+physfail: Predicting cyclic mechanical, creep, and thermal solder-joint lifetimes directly applies fatigue and fracture mechanics | Diagnosing chemical material loss and cracking builds directly on corrosion mechanisms | Nondestructive tests reveal internal cracks and damage without breaking parts
+accel: Scaling accelerated failure distributions back to normal operating conditions relies on parametric life distributions | Raising temperature or voltage without triggering unrealistic failure modes requires understanding physical failure mechanisms | The Arrhenius equation links heat, activation energy and reaction speed
+reltest: Sizing zero-failure and confidence-bound reliability demonstration tests relies directly on life data inference | Cost comparison shows whether early failures justify burn-in expense
+degrad: Picking a measurable physical indicator and failure threshold requires knowing the underlying damage mechanism | Extrapolating wear readings along a degradation path to a failure threshold relies on regression prediction | Capturing vibration, thermal, or current warning signals from running machines builds on sensor instrumentation | Confidence bounds turn a predicted life into a range
+relgrow: Tracking falling failure rates across test-analyze-fix cycles builds directly on reliability life testing | Fitting straight log-log Duane trends and power-law growth curves relies directly on regression
+reldesign: Allocating a system reliability target across components and choosing backups directly applies system reliability models | Allocating system targets to parts mirrors requirements allocation and trade studies
+riskpra: Quantifying top-event fault-tree probabilities and accident event sequences directly deepens FMEA fault trees | Propagating parameter and random uncertainty across rare-event risk models relies on Monte Carlo simulation | HAZOP event trees link causes through safeguards to accident outcomes
+maintopt: Deciding whether planned replacement beats run-to-failure depends on whether the hazard rate rises with age | Minimizing expected maintenance cost per operating hour directly applies economic replacement analysis | Setting spare-part stock levels to avoid equipment downtime builds directly on inventory safety stock
+warranty: Turning staggered sales and return dates in a Nevada chart into failure forecasts requires censored life-data analysis | Comparing costs over time shows which warranty length is affordable
+scstrategy: Aligning chain responsiveness with implied demand uncertainty directly deepens supply-chain strategy | Designing low-waste pull flow and placing the push-pull boundary build directly on lean systems
+scmetrics: Linking operational drivers and SCOR fill-rate indicators into a KPI tree deepens supply-chain performance | Cash-to-cash cycle time combines receivables, payables and cash flow concepts
+custserv: Tailoring delivery speed and fill-rate commitments across customer segments builds on supply-chain strategy
+demandplan: Coordinating price promotions against seasonal capacity and inventory builds on sales and operations planning
+invstoch: Setting reorder points for fill-rate targets under random demand and lead times directly extends inventory control
+lotdyn: Solving multi-period Wagner-Whitin order schedules optimally directly applies dynamic programming | Time-varying lot sizing extends production lot sizing to changing demand each week
+availpost: Computing seasonal critical ratios, expected leftovers, and postponement value directly deepens single-period inventory
+multiech: Optimizing safety stock placement across multi-stage distribution builds directly on stochastic inventory models | Quantifying centralized warehouse savings with the square-root law directly extends supply-chain risk pooling
+drp: Rolling branch warehouse time-phased order schedules into factory master schedules directly mirrors MRP logic
+sccoord: Diagnosing order amplification causes and setting up VMI or CPFR directly deepens the bullwhip effect
+contractsc: Setting buyback and revenue-sharing terms to eliminate under-ordering directly builds on single-period critical-ratio math
+sourcing: Structuring make-or-buy choices and dual-sourcing portfolios directly extends supply-chain sourcing
+revmgmt: Setting high-fare seat protection and overbooking levels directly applies critical-ratio underage-overage math
+scnetwork: Trading warehouse count against transport and pooled stock cost directly deepens supply-chain network design | Modeling fixed warehouse opening costs and capacity allocation relies directly on integer facility-location models | Locating a single warehouse by demand-weighted coordinates directly applies the center-of-gravity method
+distchan: Lowering home-delivery parcel cost with lockers or consolidated drops builds on parcel freight networks
+globalsc: Valuing multi-year global plant locations under exchange-rate swings directly applies decision trees | Landed cost adds ocean freight and inventory tied up during long transit
+scrisk: Mapping multi-tier supplier dependencies and designing resilient backup capacity directly deepens supply-chain risk
+freight: Consolidating LTL loads, intermodal containers, and supplier milk runs directly deepens transportation modes | A milk run is a vehicle routing tour visiting several suppliers
+logprov: Evaluating 3PL/4PL outsourcing boundaries, lane bids, and performance contracts builds directly on strategic sourcing | Comparing carrier lanes, transit reliability, and damage rates builds directly on freight transportation
+whdesign: Sizing pallet storage lanes, aisle configurations, and rack layouts directly deepens facility layout design | Slotting fast-moving items into convenient fast-pick zones directly applies ABC item classification
+orderpick: Minimizing picker walking distance across warehouse aisles directly applies tour routing optimization | Order profile and lines per order determine the best picking method for small orders
+crossdock: Assigning inbound and outbound dock doors to minimize cross-dock travel directly applies facility layout charts | Deciding when fast truck-to-truck consolidation beats regional warehousing builds directly on freight transport
+whsystems: Estimating AS/RS crane throughput and selecting racks or carousels builds directly on warehouse storage design
+whperf: Constructing multi-input warehouse efficiency frontiers with data envelopment analysis relies on linear programming
+scinfo: Maintaining clean item master data and tracing record discrepancies require relational database fundamentals
+revlogist: Prioritizing reuse, repair, and recycling over landfill disposal builds directly on the waste hierarchy | You must know how to place and size sites to choose return centers
+greensc: Quantifying freight greenhouse-gas totals directly applies carbon-footprint accounting | Balancing people, planet, and profit in life-cycle sustainability reporting builds on engineering practice | Choosing report measures uses the metric and KPI-tree thinking from metrics
+dfsc: Forecasting the new product and its cannibalization shows how fast old stock clears
+scfinance: Distinguishing profitable accrual earnings from working-capital cash tied up in inventory requires accounting | Converting an early-payment supplier discount into an equivalent annual interest rate uses engineering economics
+hfmethods: Counterbalancing order effects across within-subject and between-subject user trials directly applies experimental design
+taskanalysis: Breaking work into step hierarchies and link-movement charts directly extends industrial methods study | Functional analysis and allocation show how to assign each function to people or machines
+hcdesign: Testing a paper prototype uses usability test methods with real users
+usabeval: Sizing user tests and scoring satisfaction scales cleanly require human-factors experimental research methods | Heuristic checks compare a screen against interface design principles
+vispercep: The letter size at a given distance comes from an angle in a triangle
+hearsense: Predicting auditory masking and speech clarity across noise frequencies builds directly on acoustics
+sigdetect: Computing d-prime from hit and false-alarm z-scores directly requires standard normal distributions
+attention: Predicting dual-task interference and inattentional blindness directly deepens human information processing
+memskill: Interruptions and distractions make people forget steps held in working memory
+hdecision: Explaining heuristics, confirmation bias, and stress narrowing builds directly on human cognitive processing | Contrasting real framing biases against rational choice benchmarks requires normative decision analysis
+movecontrol: Feedback-loop response explains how lag and gain cause overshoot and instability
+displaydes: Visual search limits explain why extra items slow finding the information that matters | To redesign a misleading chart you must know how cut axes and wrong sizes mislead
+audiodisp: Noise measurement and speech masking checks show whether a spoken message carries
+warnings: Eliminating or guarding a hazard before resorting to labels directly applies the hierarchy of controls | Testing whether people understand a symbol needs a research design with measured responses | Design changes that remove reliance on warnings come from error-tolerant design and forcing functions
+controldes: Task analysis shows the order of use that should guide panel grouping | You must know why people make errors with controls before you arrange them to prevent mistakes
+interactdes: Task steps and information needs define what each screen must show | You must know system feedback to find where a user cannot tell what happened
+workload: A second task shows spare capacity only if you know how two tasks share attention | To find the busiest minute you lay the steps of the job along a time line
+sitaware: Display design shows how to present trends and key readings clearly
+automhf: Preventing mode confusion and enabling safe human takeover directly rely on situation awareness | Choosing how much automation to use is a function-allocation decision
+teamperf: Diagnosing dropped messages and training closed-loop callouts builds directly on team communication | Training design gives methods, fidelity and spacing for practicing rare emergencies
+trainsys: Identifying what workers must learn versus support with checklists starts directly from task analysis | Job aids and design changes are error-management options compared with training
+hperfmodel: Summing pointing, keystroke, and choice times in GOMS models relies directly on manual control laws | Simulating stochastic task networks and validating outputs against human trials relies on simulation | Comparing predictions with measured behavior requires valid, reliable experimental measures | Keystroke-level modeling builds on predetermined time systems and work elements
+humerror: Memory limits explain why people forget steps and misapply a known rule
+hreliab: Identifying step-level human errors and performance-shaping multipliers builds directly on human error theory | Combining task step error probabilities along THERP event trees directly applies quantitative risk assessment
+accinvest: Tracing operator actions back to latent organizational failures builds directly on human error models | Organizational levels and culture are what multi-level accident changes target | Structured root cause analysis teaches findings that address system causes | You look for small failures that joined into one accident, which Public Safety explains first
+resileng: Moving beyond linear root-cause chains to systemic coupling builds directly on modern accident investigation
+anthrodes: Designing doors for tall clearance and shelves for short reach directly deepens ergonomic anthropometry
+divusers: Accommodating wheelchair clearances, children, and limited reach builds directly on applied anthropometry | Workplace and tool design shows how to adapt tasks and equipment for one worker
+biomechoc: Calculating elbow moments and low-back spinal disc compression directly applies static equilibrium of levers | Worker capacity and fatigue data are needed to compare demands with people
+workphys: Relating oxygen uptake to energy output and aerobic versus anaerobic limits relies on cellular respiration | Work and energy accounting is the basis for estimating kilocalories per minute
+manualhand: Understanding why reach, twist, and load raise spinal disc stress underpins the NIOSH lifting equation
+reptask: Selecting bent-handle tools and muscle-alternating job rotations directly builds on manual work design | Posture and tissue load principles underlie the RULA and REBA risk scores
+postwork: Matching chair adjustments, desk heights, and reach zones to users relies directly on applied anthropometry | Joint moments explain why bending and static postures strain the body
+circadian: Designing forward shift rotations and fatigue risk limits directly deepens shift-work scheduling
+thermalenv: Interpreting wet-bulb globe temperature and evaporative cooling limits requires humid-air psychrometrics | Balancing metabolic heat against convective, radiative, and evaporative losses directly applies combined heat transfer | Metabolic heat from work and work-rest scheduling are the basis of WBGT limits
+lightvis: Preventing screen glare and selecting natural color rendering lamps relies on visual perception limits
+noisexp: Hearing sensitivity and masking explain how noise damages hearing and how protection is rated
+vibexp: Evaluating hand-arm and whole-body daily vibration doses directly deepens occupational vibration ergonomics | Avoiding human body resonance and choosing suspension seats directly apply mechanical vibration control
+sociotech: Running participatory ergonomics sessions and optimizing work systems directly deepens macroergonomics | Anticipating organizational ripple effects, safety culture, and psychosocial stress requires organizational behavior | Work-system mapping starts from task descriptions and links among people and tools
+ergoprog: Prioritizing high-risk physical jobs for lifting aids builds directly on manual handling risk scores | Auditing workplaces for repetitive-strain risks relies directly on upper-limb assessment scores | Justifying ergonomic equipment by comparing injury and productivity savings against cost requires engineering economics | Before-and-after comparison needs a paired or two-group test to show real change

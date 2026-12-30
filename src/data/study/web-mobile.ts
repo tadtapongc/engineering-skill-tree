@@ -151,7 +151,7 @@ export default {
     learn: [
       ["Fitts's law", "pointing time grows with distance D and shrinks with width W: T = a + b log2(2D / W)", "ixdf Fitts’ Law: log2"],
       ["Hick's law", "choice time grows with the logarithm of the number of equal choices n: T = a + b log2(n)", "ixdf Hick’s Law: RT = a + b log2 (n)"],
-      ["Independent and dependent variables", "what you change, and what you measure", "nngroup Between-Subjects vs. Within-Subjects Study Design: independent variable"],
+      ["Independent and dependent variables", "what you change in a design, such as the menu, and what you measure, such as task time", "nngroup Between-Subjects vs. Within-Subjects Study Design: independent variable"],
       ["Within- and between-subjects designs", "each person tries all designs, or each person tries only one", "nngroup Between-Subjects vs. Within-Subjects Study Design: between subjects"],
       ["Order effects", "practice or tiredness changes later results, so the order is mixed", "nngroup Between-Subjects vs. Within-Subjects Study Design: randomization"],
       ["Null hypothesis", "the starting claim that the designs do not differ", "stats 10.4 Matched or Paired Samples"],

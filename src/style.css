@@ -173,6 +173,8 @@ main { position: relative; min-height: 0; overflow: hidden; }
 .badge[aria-pressed="true"] text { fill: #fff; }
 .badge:focus-visible rect { stroke: var(--ink); stroke-width: 14; }
 .badge.dim:not(:focus-visible) text { opacity: 0.35; }
+/* The selected topic's path runs through this specialization. */
+.badge.needed:not(:focus-visible) rect { stroke: var(--region); stroke-width: 10; }
 
 .link { stroke: var(--region); stroke-width: 1.25; opacity: 0.6; vector-effect: non-scaling-stroke; }
 .link.dim { opacity: 0.12; }
@@ -259,6 +261,7 @@ main { position: relative; min-height: 0; overflow: hidden; }
 
 .topics button { margin: 0 16px 0 0; padding: 3px 0; font-size: 14px; text-align: left; }
 .topics button.learned::before { content: "✓"; width: auto; height: auto; background: none; color: var(--region); font-weight: 700; }
+.topics button small { color: var(--muted); }
 .topics button:hover { text-decoration: underline; text-underline-offset: 3px; }
 #popup .helpful li { display: flex; flex-direction: column; gap: 2px; }
 #popup .helpful button { margin: 0; font-weight: 600; }

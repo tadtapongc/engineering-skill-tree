@@ -225,6 +225,30 @@ try {
   check("Escape moves focus to the specialization button", focus === "geotechnical", focus);
 
   await tab.run(enter("[data-specialization=water]"));
+  // Pipe Materials needs a topic of the closed Geotechnical tree.
+  const crossing = await tab.run(`(() => {
+    const topic = document.querySelector("[data-id=pipemat]");
+    topic.dispatchEvent(new KeyboardEvent("keydown", { key: "Enter", bubbles: true }));
+    const button = document.querySelector("[data-specialization=geotechnical]");
+    const b = button.querySelector("rect").getBoundingClientRect();
+    const dots = [...document.querySelectorAll(".node .dot")].map((dot) => dot.getBoundingClientRect()).filter((box) => box.width);
+    const near = (p, box) => p.x > box.left - 3 && p.x < box.right + 3 && p.y > box.top - 3 && p.y < box.bottom + 3;
+    const buttons = [...document.querySelectorAll(".badge rect")].map((rect) => rect.getBoundingClientRect());
+    const ends = [...document.querySelectorAll(".link.reach.lit")].map((line) => {
+      const matrix = line.getScreenCTM();
+      return [1, 2].map((n) => new DOMPoint(line["x" + n].baseVal.value, line["y" + n].baseVal.value).matrixTransform(matrix));
+    });
+    const found = {
+      fromButton: ends.some(([from]) => near(from, b)),
+      loose: ends.filter(([from, to]) => ![...dots, ...buttons].some((box) => near(from, box)) || !dots.some((box) => near(to, box))).length,
+      marked: button.classList.contains("needed") && !button.classList.contains("dim"),
+      named: [...document.querySelectorAll("#popup .path small")].some((name) => name.textContent.includes("Geotechnical")),
+    };
+    document.querySelector(".close").click();
+    found.cleared = !document.querySelector(".badge.needed, .link.reach.lit");
+    return found;
+  })()`);
+  check("a need in another specialization is linked from its button", crossing.fromButton && !crossing.loose && crossing.marked && crossing.named && crossing.cleared, crossing);
   await tab.run(press("[data-key=also]"));
   for (const [width, height] of [[1280, 720], [760, 800], [390, 800]]) {
     await tab.size(width, height);

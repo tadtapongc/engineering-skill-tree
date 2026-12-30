@@ -1,30 +1,30 @@
-coolload: humid air properties and cooling processes underpin latent loads and ventilation drying | wall, roof and window heat flows use combined heat transfer and thermal resistance
-airproc: psychrometric properties and air processes are the chart basis for every step | mass and energy balances for moist air require combined balance methods
-ducts: room supply airflow is sized from the room heating and cooling load | duct friction and fitting losses use pipe friction and minor loss methods
-ventilation: indoor pollutant limits and dilution models are the basis for ventilation rates | humidity and dew point control are needed to prevent indoor moisture and mold
-hydronic: pump head and operating point set pipe loop flow against the worst pressure path | steam properties and phase change explain traps, condensate and water hammer | pipe heat loss and insulation need combined conduction and convection heat transfer
-hvaccontrol: local room loops use proportional, integral and derivative controller actions
-refrig: vapor compression, refrigerants and heat pumps are introduced in refrigeration and hvac
-chillers: chiller and heat pump cycles use real vapor compression and refrigerant selection | heat pump balance point compares building heating load with heat pump output | cold storage economics compare capital cost with time-of-use energy savings
-coolingtower: wet-bulb limit and moist air properties govern tower range and approach | tower performance uses combined heat and mass transfer analogies
-fans: fan curves, scaling laws and efficiency follow pump turbomachine principles
-coils: coil heat transfer and surface sizing use heat exchanger effectiveness and energy balances | wet cooling coils remove moisture below the dew point on the psychrometric chart
-recovery: enthalpy wheels and total recovery depend on moist air enthalpy and humidity | recovery devices exchange heat between two air streams by exchanger effectiveness
-acoustics: sound propagation and frequency bands rest on wave behavior and interference | isolation mounts and vibration limits use natural frequency and transmissibility
-pins: pinned and riveted shear checks do not use the bolt preload cited in evidence | long pins in lugs can fail by bending before shear
-belts: belt and chain drives, belt friction and ratios build on bearings and gears
-brakes: clutch and brake torque, energy and heat calculations build on machine design
-shafts: shaft stress, critical speed and keys build on core machine design | shaft deflection limits and bearing fits depend on bearing and gear requirements
-springs: spring stiffness, fatigue and surge build on machine design fundamentals
-fluidpower: positive displacement pumps and flow-pressure relations drive hydraulic circuits | compressed air behaves as a compressible gas whose pressure changes with volume
-fea: stiffness matrices and nodal equations are assembled and solved with linear algebra | bar element stiffness and stress recovery start from axial stress and strain
-ndt: material defects, magnetic metals and alloy types explain which inspection method works | ultrasonic echoes and radiographic waves depend on wave propagation and diffraction | eddy current and magnetic particle testing rely on magnetic fields and induction
-valves: valve pressure loss and pipe sizing use friction and minor loss methods | pipe wall thickness for internal pressure uses thin-walled vessel hoop stress
-compressors: gas compression, stagnation and blade passages use compressible flow and thermodynamics
-turbines: gas and steam turbine cycles build on Brayton, Rankine and reheat cycles | gas turbine net power with real losses needs compressor efficiency and staging
-hydrowind: turbine head, flow, efficiency and pumped storage follow pump turbomachine principles
-boilers: fuel burning, excess air and flue gas loss set boiler efficiency and fuel use | economizers, air preheaters, superheaters and heat recovery steam generators are heat exchangers
-condensers: condenser duty, tube area and cooling water flow use exchanger energy balances | condenser vacuum and seasonal power loss depend on the Rankine cycle
-engines: engine power and efficiency build on Otto, Diesel and air-standard cycles | fuel air mixing, knock and emissions depend on combustion fundamentals
-steamplant: plant energy balance, losses and feedwater heating extend the Rankine cycle | fuel energy, flue loss and steam generation set plant heat input and heat rate
-combined: the steam bottoming cycle and heat rate determine combined plant efficiency | gas turbine exhaust and backpressure steam link the two power cycles
+coolload: Calculating wall conduction, solar window gains, and thermal-mass lag directly requires combined heat transfer | Humidity and the psychrometric chart separate moisture removal from cooling of air
+airproc: The sensible and latent loads of the room set the supply air it needs
+ducts: Determining room supply airflow rates starts directly from calculated sensible heating and cooling loads | Sizing rectangular ducts and finding critical-path pressure losses directly apply pipe friction and minor losses
+ventilation: Calculating outdoor dilution airflow and pollutant limits directly applies indoor air box models and air-quality standards | Evaluating the extra fan energy penalty of high-efficiency particle filters requires fan pressure and power curves | Reading building plans shows whether an intake sits near exhausts
+hydronic: Selecting a circulator pump for the critical hydronic loop path requires pump head and system curves | Finding required hot or chilled water flow rates starts from the building heating or cooling load
+hvaccontrol: Diagnosing room temperature control loops and tuning reset rules build directly on PID feedback control | Controlling water coils with modulating valves and supply-water reset relies on hydronic heating loops
+refrig: Analyzing real vapor-compression, multistage, cascade, and absorption systems directly extends the basic refrigeration cycle | Two-stage refrigeration uses intercooled multistage compression principles
+chillers: Calculating chiller power and comparing vapor-compression equipment build directly on real refrigeration cycles | Finding a heat pump's balance point matches declining outdoor heating output against the building's heating load | Cold storage economics compare night and day power costs over time
+coolingtower: Sizing cooling towers for wet-bulb approach on peak humid days combines design weather and moist-air balances | Calculating total tower water consumption balances evaporation, drift losses, and salt blowdown
+fans: Matching fan curves to system resistance and scaling airflow or power with speed directly apply turbomachinery laws | Finding where a fan curve meets a duct system requires computing duct static and total pressure losses
+coils: Calculating air-to-water coil heat transfer and sizing finned-tube area directly applies heat exchanger methods | Sizing a wet cooling coil to meet both temperature and humidity targets requires psychrometric air-conditioning balances
+recovery: Comparing enthalpy wheels, heat pipes, and run-around loops relies on heat exchanger effectiveness | The outdoor air rate and moisture needs decide how much heat and moisture recovery can save
+acoustics: Combining equipment noise levels and checking room criteria directly require the logarithmic decibel scale | Selecting spring mounts whose natural frequency isolates machine speed relies directly on forced vibration control
+pins: Checking riveted and pinned joints for shear, bearing, and tear-out extends shear-joint fastener calculations | Checking whether a long clevis pin in a lug bends before shearing requires beam bending stress
+belts: Sizing belt and chain drives, computing tight-to-slack tensions, and checking slip directly extend power transmission fundamentals | Power in rotation gives the torque of a drive from its power and speed
+brakes: Cooling between stops depends on heat transfer from the brake surfaces | The torque of a plate clutch is friction that resists turning on a flat disc | The energy of one stop is the energy stored in moving and spinning parts
+shafts: Sizing shafts for cyclic bending and torque, checking critical whirling speed, and sizing keys extend machine design | Whirl is a shaft resonance set by natural frequency and critical speed
+springs: Checking whether a long slender compression spring will buckle sideways applies column buckling principles | To check a spring for millions of cycles you need life curves and the endurance limit
+fluidpower: Relating cylinder speed, relief pressure, and hydraulic power to flow rate requires positive-displacement pump principles
+fea: Assembling element stiffness matrices and solving nodal displacements by hand directly requires linear algebra | Deriving bar and beam element equations and verifying FEA deflections by hand rely on structural deflection methods
+ndt: Deciding where defects hide on welded joints requires understanding weld geometry and joint stress paths | Magnetic particle testing only works on ferrous magnetic metals, not nonferrous ones
+valves: Selecting valves, fittings, and pipe diameters depends directly on minor head losses and pipe friction | Sizing pipe wall thickness and choosing pressure-rated joints directly apply hoop stress in pressurized piping
+compressors: Computing real gas compression work, axial blade velocity triangles, and intercooling savings requires compressible thermodynamics | Selecting reciprocating versus centrifugal compressors and avoiding surge build on turbomachinery performance curves
+turbines: Analyzing gas turbines with real losses, regeneration, reheat, and steam extraction extends Brayton and Rankine cycles | Net gas turbine power subtracts the real work of its axial compressor, found from compressor efficiency
+hydrowind: You must know flow and water height as energy to estimate the power of a dam
+boilers: Calculating boiler fuel use and chimney flue-gas losses builds directly on heating values and excess-air combustion | Sizing economizers, air preheaters, and heat-recovery steam generators applies two-stream heat exchanger energy balances
+condensers: Finding condenser cooling-water flow and tube surface area directly applies heat-exchanger energy balances and LMTD | Explaining how warmer summer cooling water raises condenser vacuum pressure and cuts plant output requires the Rankine cycle
+engines: Comparing spark-ignition and diesel engine output and compression limits builds directly on Otto and Diesel cycles | Explaining fuel-air mixing, auto-ignition knock, and exhaust emissions depends directly on combustion chemistry and fuels | Engine power comes from torque and rotating speed, a relation taught with shafts
+steamplant: Tracking fuel energy through a steam power plant to heat rate requires boiler efficiency and superheating | Computing turbine steam extraction for open and closed feedwater heaters relies directly on real turbine stage work | Identifying heat rejection losses in a steam plant energy balance depends on condenser duty and vacuum pressure
+combined: Evaluating combined-cycle and cogeneration efficiency builds directly on steam plant balances, boilers, and gas turbines
