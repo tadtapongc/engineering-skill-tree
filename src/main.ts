@@ -221,6 +221,8 @@ const message = byId<HTMLElement>("message");
 const progress = byId<HTMLElement>("progress");
 const about = byId<HTMLDetailsElement>("about");
 const progressToggle = byId<HTMLButtonElement>("progress-toggle");
+const method = byId<HTMLElement>("method");
+const methodToggle = byId<HTMLButtonElement>("method-toggle");
 function load() {
   try {
     return parse(localStorage.getItem(STORAGE_KEY) ?? "") ?? new Set<string>();
@@ -303,11 +305,38 @@ function drawProgress() {
 
 function toggleProgress(show = progress.hidden === true) {
   progress.hidden = !show;
-  if (show) about.open = false;
+  if (show) {
+    about.open = false;
+    toggleMethod(false);
+  }
   progressToggle.setAttribute("aria-expanded", String(show));
 }
+
+function toggleMethod(show = method.hidden === true) {
+  method.hidden = !show;
+  if (show) {
+    about.open = false;
+    progress.hidden = true;
+    progressToggle.setAttribute("aria-expanded", "false");
+    if (selected || openPanel) close();
+    const title = byId<HTMLElement>("method-title");
+    title.tabIndex = -1;
+    title.focus({ preventScroll: true });
+  }
+  methodToggle.setAttribute("aria-expanded", String(show));
+}
+
 progressToggle.addEventListener("click", () => toggleProgress());
-about.addEventListener("toggle", () => about.open && toggleProgress(false));
+methodToggle.addEventListener("click", () => toggleMethod());
+method.querySelector<HTMLButtonElement>(".method-close")!.addEventListener("click", () => {
+  toggleMethod(false);
+  methodToggle.focus();
+});
+about.addEventListener("toggle", () => {
+  if (!about.open) return;
+  toggleProgress(false);
+  toggleMethod(false);
+});
 
 byId<HTMLButtonElement>("export").addEventListener("click", () => {
   const url = URL.createObjectURL(new Blob([serialize(learned)], { type: "application/json" }));
@@ -623,6 +652,7 @@ function sourceLine(id: string) {
 function open(node: Node) {
   openPanel = null;
   toggleProgress(false);
+  toggleMethod(false);
   about.open = false;
   if (node.specialization && node.specialization !== activeSpecialization) setSpecialization(node.specialization);
   const another = node !== selected;
@@ -781,7 +811,10 @@ svg.addEventListener("keydown", (event) => {
 
 window.addEventListener("keydown", (event) => {
   if (event.key !== "Escape") return;
-  if (!progress.hidden) {
+  if (!method.hidden) {
+    toggleMethod(false);
+    methodToggle.focus();
+  } else if (!progress.hidden) {
     toggleProgress(false);
     progressToggle.focus();
   } else if (about.open) {

@@ -32,6 +32,66 @@
         </div>
         <input type="file" id="import-file" accept=".json,application/json" aria-label="Progress file" hidden />
       </section>
+      <section id="method" role="dialog" aria-labelledby="method-title" hidden>
+        <div class="method-head">
+          <h2 id="method-title">How this tree was built</h2>
+          <button type="button" class="method-close" aria-label="Close">×</button>
+        </div>
+        <p class="method-lead">
+          999 engineering topics across 7 majors and 25 specializations, built from published exam lists, textbooks and courses, with AI-assisted prerequisite links checked in blind passes.
+        </p>
+        <ol class="method-steps">
+          <li>
+            <h3>1. Collect topics from published sources</h3>
+            <p>
+              The 253 main-tree topics come from ABET, NCEES FE exam specifications and SWEBOK.
+              The 25 specializations (746 topics) cover 12 official NCEES PE exam lists and 13 non-exam areas where every topic is backed by at least two independent publishers (textbooks, university courses or standards) — 253 cited sources in all.
+            </p>
+          </li>
+          <li>
+            <h3>2. Write study notes and self-check goals</h3>
+            <p>
+              Each topic was given plain-English "What to learn" items (9,396 total, every item citing a real section of a source) and observable "You know it when you can" skills (3,124 total), capped at 25 words per sentence.
+            </p>
+          </li>
+          <li>
+            <h3>3. Reconnect all 999 topics from zero</h3>
+            <p>
+              To avoid bias from earlier drafts, all links were rebuilt from scratch using only each topic's study items and goals, without looking at the old graph.
+              Two AI models independently drafted required prerequisites and optional helpful links, and disagreements were resolved one by one.
+            </p>
+          </li>
+          <li>
+            <h3>4. Audit with planted mistakes</h3>
+            <p>
+              Fresh checkers audited all 54 batches — plus a separate pass focused on links across fields — with planted mistakes of both kinds (fake wrong links and removed real links) to measure whether errors were actually caught.
+              Batches under 80% detection were split into smaller pieces and checked again; the remaining weak batches were read directly.
+              Only after locking the new graph were the old links opened for comparison (1 reversed link was fixed).
+            </p>
+          </li>
+          <li>
+            <h3>5. Enforced rules, layout and tests</h3>
+            <p>
+              Every required link (1,903 total) is direct only — no cycles, no redundant shortcuts — and carries a plain-English reason shown under <strong>Learn first</strong>.
+              Cross-specialization links (126) and true starting points (25) are allowed.
+              A layout optimizer places topics outward in learning order without overlaps, backed by automated unit and browser tests.
+            </p>
+          </li>
+        </ol>
+        <div class="method-limits">
+          <h3>Limits and transparency</h3>
+          <p>
+            The learning order, link reasons and self-check goals are AI-assisted judgment, not official exam sequences.
+            Planted-mistake checks showed checkers caught wrong links reliably (~91%) but missed roughly half of removed cross-field links, so some cross-field links may still be missing or arguable.
+          </p>
+          <p>
+            See every link reason and known weak links in
+            <a href="https://github.com/tadtapongc/engineering-skill-tree/blob/main/EXPLANATION.md" target="_blank" rel="noreferrer">EXPLANATION.md</a>
+            and the structural rules in
+            <a href="https://github.com/tadtapongc/engineering-skill-tree/blob/main/docs/RULES.md" target="_blank" rel="noreferrer">RULES.md</a>.
+          </p>
+        </div>
+      </section>
       <div id="message" role="status" hidden></div>
     </main>
     <footer>
@@ -42,6 +102,7 @@
         <li data-region="foundation"><i class="topic ready"></i>Ready to learn</li>
         <li class="note">Gray: shared · Outward: learning order</li>
       </ul>
+      <button type="button" id="method-toggle" aria-expanded="false" aria-controls="method">Method</button>
       <details id="about">
         <summary>Unofficial draft: sources</summary>
         <p>

@@ -263,6 +263,21 @@ try {
   }
   await tab.size(1280, 720);
 
+  await tab.run(press("#method-toggle"));
+  const methodCheck = await tab.run(`(() => {
+    const el = document.querySelector("#method");
+    const box = el.getBoundingClientRect();
+    const area = document.querySelector("main").getBoundingClientRect();
+    return {
+      open: !el.hidden && document.querySelector("#method-toggle").getAttribute("aria-expanded") === "true",
+      steps: el.querySelectorAll(".method-steps li").length,
+      inside: box.left >= area.left - 1 && box.right <= area.right + 1 && box.top >= area.top - 1 && box.bottom <= area.bottom + 1,
+    };
+  })()`);
+  await tab.escape();
+  const methodClosed = await tab.run(`document.querySelector("#method").hidden && document.activeElement.id === "method-toggle"`);
+  check("Method tab opens inside the window and closes on Escape", methodCheck.open && methodCheck.steps === 5 && methodCheck.inside && methodClosed, { methodCheck, methodClosed });
+
   await tab.run(enter("[data-id=algebra]"));
   await tab.run(press(".mark button"));
   const other = await openTab();
