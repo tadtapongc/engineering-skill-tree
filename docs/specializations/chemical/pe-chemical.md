@@ -1,5 +1,7 @@
 # PE Chemical against the main tree
 
+> **Historical note:** Initial gap audit taken before the missing topics (`mixing`, `plantops`) and Chemical major tags (`powercycles`, `hvac`, `compressible`, etc.) were added.
+
 The PE Chemical exam covers the whole major, so it is not a specialization. Its 41 items ([list](https://ncees.org/wp-content/uploads/2022/09/PE-Che_Jan2020-1.pdf)) were sorted by hand to find what the main tree lacks. Judged by topic descriptions and "What to learn" terms.
 
 | Item | Covered by | Gap |

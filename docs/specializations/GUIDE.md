@@ -2,6 +2,8 @@
 
 Civil was the first major with specializations. This guide repeats what worked there, with Civil as the example. Nothing enters the app until step 6, and two steps need the owner's approval.
 
+> **Note:** The `worksheet.txt` and `<specialization>.txt` files in this folder are historical authoring drafts from when each specialization was first added. Current prerequisite links live in `src/data/`, `docs/reasons/`, and `EXPLANATION.md`.
+
 | Step | Result | Civil example |
 |---|---|---|
 | 1. Find the source | A published list for each specialization | Five NCEES PE Civil exams |
@@ -108,7 +110,7 @@ combos|Load Combinations|windseis|1K
 = 1A loads;4F mattest
 ```
 
-- A new id and name must not be used by any topic already in the app, also not in another specialization. The coverage script checks names against the main tree only.
+- A new id and name must not be used by any topic already in the app, also not in another specialization. The coverage script checks names against all topics already in the app.
 - `#` starts a specialization: the text file of its list, then its name.
 - A topic line is `id|name|learn first|items`.
 - `=` lists items covered elsewhere, each with the topics that cover it.
@@ -164,7 +166,7 @@ Show the owner what was accepted, rejected and why. **Stop here until the owner 
 ## 7. Test
 
 - `npm test`, `npm run build` and `npm run test:browser`
-- In a browser, at desktop and phone size: each badge opens and closes, no names overlap, a topic lights its path in both trees, search finds the new topics, "Extra topics for the PE exam" and the learning path open, and marking a topic marks its path.
+- In a browser, at desktop and phone size: each badge opens and closes, no names overlap, a topic lights its path in both trees, search finds the new topics, "Extra topics for the PE exam" and the learning path open, and marking a topic works (with an optional shortcut to mark its path).
 - Look at screenshots as well. For Civil, badges that touched each other and unreadably small text were found this way.
 
 ## 8. Explain in writing

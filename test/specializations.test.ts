@@ -11,6 +11,12 @@ test("specializations add to the main tree without changing it", () => {
   assert.equal(specializations.length, 25);
   assert.equal(topics.size, nodes.size + all.length);
   for (const node of nodes.values()) for (const id of [...node.needs, ...node.unlocks]) assert.ok(nodes.has(id), `${node.id} -> ${id}`);
+  for (const node of all) {
+    for (const id of requiredFor(node.id)) {
+      const needed = topics.get(id)!;
+      if (needed.specialization) assert.ok(needed.majors.has(node.specialization!.major), `${needed.id} missing major ${node.specialization!.major}`);
+    }
+  }
 });
 
 test("specialization links never loop or repeat what another link implies", () => {

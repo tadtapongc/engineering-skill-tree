@@ -117,3 +117,10 @@ for (const node of nodes.values()) {
     for (const major of taughtBy) nodes.get(id)!.majors.add(major);
   }
 }
+
+for (const node of specializations.flatMap((specialization) => specialization.topics)) {
+  for (const id of requiredFor(node.id)) {
+    const needed = topics.get(id)!;
+    if (needed.specialization) needed.majors.add(node.specialization!.major);
+  }
+}

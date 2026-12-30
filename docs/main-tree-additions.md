@@ -1,5 +1,7 @@
 # Main tree additions
 
+> **Historical note:** This is the original authoring record for these six additions. Current prerequisite links live in `src/data/`, `docs/reasons/`, and `EXPLANATION.md`.
+
 Six new topics and small additions to topics that exist.
 
 Sources: `swebok` SWEBOK v4 (chapter.topic) | `earle` Physical Geology, Earle (section) | `uct` University of Cape Town GEO1008F, Introduction to Geology for Civil Engineers (course outline) | `env`, `ind`, `chem`, `ece`, `mech`, `civil` NCEES FE lists | `iitkgp` IIT Kharagpur, Water and Wastewater Engineering (lecture and section) | `iitk` IIT Kanpur, Water Quantity Estimation (lecture heading) | `kfupm` KFUPM CE 370, Lecture 2 | `oxob` Organizational Behavior, OpenStax (section) | `oxfa`, `oxma` Principles of Accounting volumes 1 and 2, OpenStax (section) | `carleton` Introduction to Theory of Computation, Maheshwari and Smid, Carleton University (section)

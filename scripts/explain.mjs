@@ -67,7 +67,7 @@ This is about the main tree. The specializations are explained in their own sect
 
 "After X" means learn X first. Links show only the direct step. If A leads to B and B leads to C, there is no separate line from A to C.
 
-The links and reasons are Claude's own judgment, not copied from the exam lists, which do not give a learning order.
+The links and reasons are AI-assisted judgment from a blind multi-model rebuild, not copied from the exam lists, which do not give a learning order.
 
 ## Weakest links
 
