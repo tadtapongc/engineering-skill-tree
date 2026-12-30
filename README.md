@@ -2,6 +2,8 @@
 
 An interactive map of **999 engineering topics** across **7 majors** and **25 specializations**, arranged from the center outward in learning order.
 
+**Live site:** https://engineering-skill-tree.vercel.app
+
 ![Engineering Skill Tree preview](public/preview.png)
 
 ## What is inside
