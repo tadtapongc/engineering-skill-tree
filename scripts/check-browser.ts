@@ -35,8 +35,8 @@ const portFile = join(profile, "DevToolsActivePort");
 const port = (await until("the browser", () => (existsSync(portFile) ? readFileSync(portFile, "utf8") : ""))).split("\n")[0];
 
 /** Opens one more tab; all tabs share the same storage. */
-async function openTab() {
-  const { webSocketDebuggerUrl } = await (await fetch(`http://127.0.0.1:${port}/json/new?${url}`, { method: "PUT" })).json();
+async function openTab(path = "") {
+  const { webSocketDebuggerUrl } = await (await fetch(`http://127.0.0.1:${port}/json/new?${encodeURI(url + path).replaceAll("#", "%23")}`, { method: "PUT" })).json();
   const socket = new WebSocket(webSocketDebuggerUrl);
   await new Promise((done) => (socket.onopen = done));
   const waiting = new Map<number, (answer: any) => void>();
@@ -277,6 +277,15 @@ try {
   await tab.escape();
   const methodClosed = await tab.run(`document.querySelector("#method").hidden && document.activeElement.id === "method-toggle"`);
   check("Method tab opens inside the window and closes on Escape", methodCheck.open && methodCheck.steps === 5 && methodCheck.inside && methodClosed, { methodCheck, methodClosed });
+
+  await tab.run(enter("[data-id=heattransfer]"));
+  const hashSet = await tab.run(`location.hash === "#heattransfer"`);
+  await tab.run(`history.back()`);
+  await sleep(100);
+  const hashBacked = await tab.run(`document.querySelector("#popup").hidden && location.hash === ""`);
+  const deep = await openTab("#heattransfer");
+  const deepTitle = await deep.run(`document.querySelector("#popup").hidden ? null : document.querySelector("#popup-title").textContent`);
+  check("topic URLs sync with the hash and open directly", hashSet && hashBacked && deepTitle === "Heat Transfer", { hashSet, hashBacked, deepTitle });
 
   await tab.run(enter("[data-id=algebra]"));
   await tab.run(press(".mark button"));

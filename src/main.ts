@@ -2,14 +2,37 @@ import "@fontsource-variable/ibm-plex-sans";
 import "./style.css";
 import { createCamera } from "./camera.ts";
 import { learningPath, MAJORS, nodes, requiredFor, specializations, topics, type Node, type Specialization } from "./data/index.ts";
-import { HELPFUL } from "./data/helpful.ts";
 import { sourcesOf, studySource } from "./data/sources.ts";
-import { STUDY, type Study } from "./data/study.ts";
+import type { Study } from "./data/study.ts";
 import { isReady, missingBefore, parse, serialize, toMark } from "./progress.ts";
-import { reasonsOf } from "./reasons.ts";
 import layout from "./data/layout.json";
 import specializationLayout from "./data/specialization-layout.json";
 import type { MajorId } from "./data/types.ts";
+
+type Details = {
+  STUDY: Record<string, Study>;
+  HELPFUL: Record<string, [string, string][]>;
+  reasonsOf: (id: string) => string[];
+};
+let details: Details | null = null;
+let detailsPromise: Promise<Details> | null = null;
+
+function loadDetails() {
+  if (details) return Promise.resolve(details);
+  if (!detailsPromise) {
+    detailsPromise = Promise.all([
+      import("./data/study.ts"),
+      import("./data/helpful.ts"),
+      import("./reasons.ts"),
+    ]).then(([studyModule, helpfulModule, reasonsModule]) => {
+      details = { STUDY: studyModule.STUDY, HELPFUL: helpfulModule.HELPFUL, reasonsOf: reasonsModule.reasonsOf };
+      if (selected) open(selected, false);
+      if (search.value.trim()) showResults();
+      return details;
+    });
+  }
+  return detailsPromise;
+}
 
 const positions = { ...layout } as unknown as Record<string, [number, number]>;
 const all = [...topics.values()];
@@ -649,7 +672,7 @@ function sourceLine(id: string) {
     ...sources.flatMap(({ text, url }, i) => [i ? "; " : "", el("a", { href: url, target: "_blank", rel: "noreferrer", textContent: text })]));
 }
 
-function open(node: Node) {
+function open(node: Node, pushHistory = true) {
   openPanel = null;
   toggleProgress(false);
   toggleMethod(false);
@@ -657,10 +680,12 @@ function open(node: Node) {
   if (node.specialization && node.specialization !== activeSpecialization) setSpecialization(node.specialization);
   const another = node !== selected;
   selected = node;
+  if (pushHistory && location.hash !== `#${node.id}`) history.pushState(null, "", `#${node.id}`);
+  if (!details) void loadDetails();
   const steps = learningPath([...requiredFor(node.id), node.id]);
-  const reasons = reasonsOf(node.id);
-  const helpful = HELPFUL[node.id] ?? [];
-  const study = STUDY[node.id];
+  const reasons = details?.reasonsOf(node.id) ?? [];
+  const helpful = details?.HELPFUL[node.id] ?? [];
+  const study = details?.STUDY[node.id];
   const closeButton = el("button", { type: "button", className: "close", textContent: "×" });
   closeButton.setAttribute("aria-label", "Close");
   closeButton.addEventListener("click", () => close(true));
@@ -725,11 +750,12 @@ function findButton(node: Node) {
   return button;
 }
 
-function close(returnFocus = false) {
+function close(returnFocus = false, pushHistory = true) {
   const shape = selected && shapes.get(selected.id);
   selected = null;
   openPanel = null;
   popup.hidden = true;
+  if (pushHistory && location.hash) history.pushState(null, "", location.pathname + location.search);
   refresh();
   if (returnFocus) shape?.focus({ preventScroll: true });
 }
@@ -836,11 +862,12 @@ let active = 0;
 
 function showResults() {
   const query = search.value.trim().toLowerCase();
+  if (query && !details) void loadDetails();
   const rank = (node: Node) => {
     const name = node.name.toLowerCase();
     return name.startsWith(query) ? 0 : name.includes(` ${query}`) ? 1 : name.includes(query) ? 2 : 3;
   };
-  const termIn = (node: Node) => STUDY[node.id]?.learn.find(([term]) => term.toLowerCase().includes(query))?.[0];
+  const termIn = (node: Node) => details?.STUDY[node.id]?.learn.find(([term]) => term.toLowerCase().includes(query))?.[0];
   matches = query ? all.filter((n) => n.name.toLowerCase().includes(query) || termIn(n)).sort((a, b) => rank(a) - rank(b)).slice(0, 8) : [];
   active = Math.min(active, Math.max(0, matches.length - 1));
   results.replaceChildren(
@@ -906,7 +933,25 @@ window.addEventListener("resize", () => {
   placeGo();
 });
 
+function topicFromHash() {
+  try {
+    return topics.get(decodeURIComponent(location.hash.slice(1)));
+  } catch {
+    return undefined;
+  }
+}
+
+window.addEventListener("popstate", () => {
+  const node = topicFromHash();
+  if (node) open(node, false);
+  else if (selected || !popup.hidden) close(false, false);
+});
+
 fit();
 refresh();
 // The whole tree is too small to read on a phone, so start closer in.
 if (phone.matches) camera.zoomBy(0.42 / labelScale);
+const initial = topicFromHash();
+if (initial) open(initial, false);
+// Load study notes and link reasons right after first paint so the map opens fast.
+setTimeout(() => { void loadDetails(); }, 0);
