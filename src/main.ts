@@ -313,6 +313,17 @@ function markButton(node: Node) {
 }
 
 const specializationIds = specializations.flatMap((specialization) => specialization.topics.map((node) => node.id));
+const usedInSpecializations = new Map<string, Specialization[]>();
+for (const specialization of specializations) {
+  for (const node of specialization.topics) {
+    for (const need of node.needs) {
+      if (topics.get(need)!.specialization === specialization) continue;
+      const list = usedInSpecializations.get(need) ?? [];
+      if (!list.includes(specialization)) list.push(specialization);
+      usedInSpecializations.set(need, list);
+    }
+  }
+}
 
 function drawProgress() {
   progressToggle.textContent = `Progress: ${learnedIn(topics.keys())} of ${topics.size}`;
@@ -705,6 +716,11 @@ function open(node: Node, pushHistory = true) {
     item.dataset.region = major.id;
     return item;
   });
+  const usedInSpecs = (usedInSpecializations.get(node.id) ?? []).map((specialization) => {
+    const item = el("li", { textContent: specialization.name });
+    item.dataset.region = specialization.major;
+    return item;
+  });
   popup.replaceChildren(
     closeButton,
     el("div", { className: "title" }, el("p", { className: "kind", textContent: node.specialization ? `${node.specialization.name} specialization` : node.core ? "Core subject" : "Topic" }), title),
@@ -731,6 +747,7 @@ function open(node: Node, pushHistory = true) {
     el("details", { ontoggle: placeFind }, el("summary", { textContent: "Majors and sources" }),
       el("h3", { textContent: majors.length === MAJORS.length ? "Used in all seven majors" : "Used in" }),
       ...(majors.length === MAJORS.length ? [] : [el("ul", { className: "used" }, ...majors)]),
+      ...(usedInSpecs.length ? [el("h3", { textContent: node.specialization ? "Used in other specializations" : "Used in specializations" }), el("ul", { className: "used" }, ...usedInSpecs)] : []),
       ...(study ? [basis(study)] : []),
       sourceLine(node.id),
     ),
