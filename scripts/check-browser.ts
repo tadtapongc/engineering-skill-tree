@@ -243,12 +243,13 @@ try {
       loose: ends.filter(([from, to]) => ![...dots, ...buttons].some((box) => near(from, box)) || !dots.some((box) => near(to, box))).length,
       marked: button.classList.contains("needed") && !button.classList.contains("dim"),
       named: [...document.querySelectorAll("#popup .path small")].some((name) => name.textContent.includes("Geotechnical")),
+      reasons: [...document.querySelectorAll("#popup .reasons li")].length > 0 && [...document.querySelectorAll("#popup .reasons li")].every((li) => li.querySelector("button")?.textContent && li.querySelector("span")?.textContent.trim().length > 10),
     };
     document.querySelector(".close").click();
     found.cleared = !document.querySelector(".badge.needed, .link.reach.lit");
     return found;
   })()`);
-  check("a need in another specialization is linked from its button", crossing.fromButton && !crossing.loose && crossing.marked && crossing.named && crossing.cleared, crossing);
+  check("a need in another specialization is linked from its button", crossing.fromButton && !crossing.loose && crossing.marked && crossing.named && crossing.reasons && crossing.cleared, crossing);
   await tab.run(press("[data-key=also]"));
   for (const [width, height] of [[1280, 720], [760, 800], [390, 800]]) {
     await tab.size(width, height);

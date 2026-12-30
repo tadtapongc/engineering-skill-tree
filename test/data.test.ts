@@ -1,4 +1,5 @@
 import assert from "node:assert/strict";
+import { readdirSync, readFileSync } from "node:fs";
 import { test } from "node:test";
 import { MAJORS, nodes, requiredFor, topics } from "../src/data/index.ts";
 import { HELPFUL } from "../src/data/helpful.ts";
@@ -66,5 +67,24 @@ test("helpful background links point to real, distinct topics not already requir
       seen.add(target);
       assert.ok(reason && reason.split(/\s+/).length <= 25, `${id} -> ${target}: bad reason`);
     }
+  }
+});
+
+test("every direct prerequisite has a reason in docs/reasons", () => {
+  const dir = new URL("../docs/reasons/", import.meta.url);
+  const reasons = new Map<string, string[]>();
+  for (const file of readdirSync(dir)) {
+    for (const line of readFileSync(new URL(file, dir), "utf8").trim().split(/\r?\n/)) {
+      const colon = line.indexOf(":");
+      const id = line.slice(0, colon).trim();
+      assert.ok(topics.has(id), `unknown topic ${id} in ${file}`);
+      assert.ok(!reasons.has(id), `duplicate topic ${id} in ${file}`);
+      reasons.set(id, line.slice(colon + 1).split("|").map((part) => part.trim().replace(/\s*~$/, "")));
+    }
+  }
+  for (const node of topics.values()) {
+    const list = reasons.get(node.id) ?? [];
+    assert.equal(list.length, node.needs.length, `${node.id}: ${list.length} reasons for ${node.needs.length} links`);
+    for (const text of list) assert.ok(text.length > 0, `${node.id}: empty reason`);
   }
 });

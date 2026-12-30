@@ -6,6 +6,7 @@ import { HELPFUL } from "./data/helpful.ts";
 import { sourcesOf, studySource } from "./data/sources.ts";
 import { STUDY, type Study } from "./data/study.ts";
 import { isReady, missingBefore, parse, serialize, toMark } from "./progress.ts";
+import { reasonsOf } from "./reasons.ts";
 import layout from "./data/layout.json";
 import specializationLayout from "./data/specialization-layout.json";
 import type { MajorId } from "./data/types.ts";
@@ -627,6 +628,7 @@ function open(node: Node) {
   const another = node !== selected;
   selected = node;
   const steps = learningPath([...requiredFor(node.id), node.id]);
+  const reasons = reasonsOf(node.id);
   const helpful = HELPFUL[node.id] ?? [];
   const study = STUDY[node.id];
   const closeButton = el("button", { type: "button", className: "close", textContent: "×" });
@@ -652,6 +654,10 @@ function open(node: Node) {
         el("p", { className: "note", textContent: "Self-check examples written for this app, not official exam criteria." }),
         el("ul", { className: "learn" }, ...study.goals.map((goal) => el("li", { textContent: goal })))),
     ] : []),
+    ...(node.needs.length ? [el("details", { ontoggle: placeFind }, el("summary", { textContent: `Learn first: ${plural(node.needs.length)}` }),
+      el("p", { className: "note", textContent: "Direct prerequisites and why this topic builds on them." }),
+      el("ul", { className: "learn reasons topics" }, ...node.needs.map((need, i) =>
+        el("li", {}, pathButton(topics.get(need)!), el("span", { textContent: reasons[i] ?? "" })))))] : []),
     ...(steps.length > 1 ? [el("details", { ontoggle: placeFind }, el("summary", { textContent: `Learning path: ${steps.flat().length} topics in ${steps.length} steps` }), pathList(steps))] : []),
     ...(helpful.length ? [el("details", { ontoggle: placeFind }, el("summary", { textContent: `Helpful background: ${plural(helpful.length)}` }),
       el("p", { className: "note", textContent: "Useful context, not a required step on the learning path." }),
